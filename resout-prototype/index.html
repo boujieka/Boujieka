@@ -1,0 +1,256 @@
+<title>RESOUT Prototype</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday product, calm and scholarly
+   IDEA the result is a strip of the Ramesside dream book: scene, verdict (bad in red ink), meaning, with its source
+   PICTURE the analysed dream laid out as papyrus columns, one row per scene, labels as seals
+   COLOUR papyrus ground, night green band, gold wordmark, red ink for ḏw, RES-007 label colours
+   TYPE Figtree 800 for display, Figtree for text
+   LAYOUT laptop: form left 380px, papyrus result right; phone: title, result, form */
+:root{color-scheme:light dark;
+--bg:light-dark(#F4EBD9,#0F1A14);--surf:light-dark(#FFFDF7,#1E3A2B);--surf2:light-dark(#EFE3CC,#162820);
+--ink:light-dark(#1A1A17,#F4EBD9);--mute:light-dark(#5C5A52,#B8B2A3);--line:light-dark(#D9CBAE,#2E4B3B);
+--gold:light-dark(#7A5C16,#E3C77A);--red:light-dark(#A3301F,#E59A86);--night:#0F1A14;
+--att:light-dark(#1F6B45,#6FBF92);--par:light-dark(#2F5D8A,#7FA8D6);--hyp:light-dark(#8A6A12,#E0B84C);--tra:light-dark(#7A4E9C,#B79AD6);--non:light-dark(#5E5A55,#B8B2A3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.band{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--night);color:#F4EBD9;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 18px)}
+.top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-bottom:14px}
+.mark{display:flex;align-items:center;gap:12px}
+.mark b{font-weight:800;font-size:28px;letter-spacing:.32em;color:#E3C77A}
+.mark small{display:block;color:#B8B2A3;font-size:13px}
+.proto{margin-left:auto;font-size:13px;color:#E3C77A;border:1px solid #6b5a2e;border-radius:99px;padding:3px 10px}
+nav{display:flex;gap:4px}
+nav a{color:#B8B2A3;text-decoration:none;padding:10px 14px;border-radius:8px 8px 0 0;font-weight:600}
+nav a[aria-current]{background:var(--bg);color:var(--ink);box-shadow:inset 0 -3px 0 #E3C77A}
+main{padding-block:24px 48px}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.08;letter-spacing:-.02em;margin:0 0 6px;font-weight:800}
+h2{font-size:22px;margin:0 0 10px;letter-spacing:-.01em}
+h3{font-size:16px;margin:18px 0 6px}
+.lede{color:var(--mute);margin:0 0 20px;max-width:70ch}
+.grid{display:grid;gap:22px}
+@media(min-width:900px){.grid{grid-template-columns:380px minmax(0,1fr);align-items:start}}
+.panel{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:18px}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+textarea{min-height:150px;resize:vertical}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;background:var(--surf2);padding:4px;border-radius:10px}
+.seg button{border:0;background:none;font:inherit;font-weight:600;padding:9px;border-radius:7px;color:var(--mute);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--surf);color:var(--ink);box-shadow:0 1px 2px #0002}
+.btn{display:inline-block;border:0;border-radius:10px;padding:12px 18px;font:inherit;font-weight:700;cursor:pointer;background:var(--night);color:#E3C77A}
+:root[data-theme=dark] .btn{background:#E3C77A;color:#0F1A14}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn{background:#E3C77A;color:#0F1A14}}
+.btn.ghost{background:none;color:var(--gold);border:1px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.note{font-size:14px;color:var(--mute)}
+.alert{border-left:4px solid var(--red);background:var(--surf2);padding:12px 14px;border-radius:8px;margin-bottom:14px}
+.alert b{color:var(--red)}
+.papyrus{background:var(--surf);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.phead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:14px 18px;background:var(--surf2);border-bottom:1px solid var(--line)}
+.phead span{color:var(--mute);font-size:14px}
+.scene{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;padding:14px 18px;border-bottom:1px dashed var(--line)}
+.scene .n{font-weight:800;color:var(--gold);font-size:20px;line-height:1.2}
+.scene q{display:block;font-style:italic;color:var(--mute);quotes:none;margin-bottom:6px}
+.hit{margin:8px 0 0;padding:10px 12px;border-radius:8px;background:var(--surf2)}
+.ent{font-size:17px}
+.v-bon{color:var(--att);font-weight:800}.v-mauvais{color:var(--red);font-weight:800}
+.badge{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;letter-spacing:.03em;padding:2px 8px;border-radius:99px;color:#fff;white-space:nowrap;vertical-align:1px}
+.b-ATTESTÉ{background:#1F6B45}.b-PARALLÈLE{background:#2F5D8A}.b-HYPOTHÈSE{background:#E0B84C;color:#1A1A17}.b-TRADITION{background:#7A4E9C}.b-NON{background:#5E5A55}
+.src{font-size:13px;color:var(--mute);margin-top:4px}
+details.lvl{border-top:1px solid var(--line);padding:12px 18px}
+details.lvl summary{cursor:pointer;font-weight:700}
+details.lvl[open] summary{margin-bottom:8px}
+ul.syn{padding-left:0;list-style:none;margin:0}
+ul.syn li{padding:7px 0;border-bottom:1px solid var(--line)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;padding:12px 18px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute)}
+.jlist{display:grid;gap:10px}
+.jitem{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start}
+.jitem p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(16em,1fr))}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:12px;flex:none}nav a{padding:10px}.mark b{font-size:22px}}
+</style>
+
+<header class="band"><div class="wrap">
+  <div class="top">
+    <div class="mark">
+      <svg width="54" height="30" viewBox="0 0 54 30" aria-hidden="true"><path d="M2 13 Q27 -2 52 13 Q27 24 2 13Z" fill="none" stroke="#E3C77A" stroke-width="2"/><circle cx="27" cy="12.5" r="5" fill="#E3C77A"/><path d="M2 13 Q14 9 27 7 M27 18 Q24 27 31 27 Q35 26 33 22" fill="none" stroke="#E3C77A" stroke-width="1.6"/></svg>
+      <div><b>RESOUT</b><small>La sagesse des songes</small></div>
+    </div>
+    <span class="proto">Prototype MVP · v0.1</span>
+  </div>
+  <nav aria-label="Sections">
+    <a href="#consultation" data-v="consultation">Consultation</a>
+    <a href="#bibliotheque" data-v="bibliotheque">Bibliothèque</a>
+    <a href="#journal" data-v="journal">Journal</a>
+  </nav>
+</div></header>
+
+<main class="band"><div class="wrap">
+
+<section id="v-consultation">
+  <h1>Nouvelle consultation</h1>
+  <p class="lede">Chaque phrase du résultat porte son étiquette. Seules les entrées vérifiées du papyrus Chester Beatty III peuvent être marquées ATTESTÉ. RESOUT ne prédit pas l'avenir et ne pose aucun diagnostic.</p>
+  <div class="grid">
+    <form class="panel" id="f">
+      <div class="seg" role="group" aria-label="Type d'expérience">
+        <button type="button" data-t="Rêve" aria-pressed="true">Rêve</button>
+        <button type="button" data-t="Vision" aria-pressed="false">Vision</button>
+        <button type="button" data-t="Cauchemar" aria-pressed="false">Cauchemar</button>
+      </div>
+      <label for="d">Date de l'expérience</label>
+      <input id="d" type="text" inputmode="numeric" placeholder="JJ/MM/AAAA" pattern="\d{2}/\d{2}/\d{4}" autocomplete="off">
+      <label for="r">Racontez votre expérience</label>
+      <textarea id="r" required></textarea>
+      <label for="e">Émotion dominante</label>
+      <select id="e"><option>Paix et sérénité</option><option>Joie et confiance</option><option>Peur et inquiétude</option><option>Étonnement</option><option>Indéterminée ou autre</option></select>
+      <label for="m">Méthode d'interprétation</label>
+      <select id="m"><option value="papyrus">Papyrus égyptiens uniquement</option><option value="afrique">Égypte antique et traditions africaines</option><option value="complet" selected>Analyse complète en sept niveaux</option></select>
+      <div class="row"><button class="btn">Interpréter mon songe</button><button class="btn ghost" type="button" id="save">Enregistrer au journal</button></div>
+      <p class="note" id="saved" aria-live="polite"></p>
+    </form>
+    <div id="out" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="v-bibliotheque" hidden>
+  <h1>Bibliothèque des papyrus</h1>
+  <p class="lede">Le moteur s'appuie uniquement sur ce que contient cette base. Quatre entrées du manuel ramesside sont vérifiées à ce jour ; les autres seront ajoutées après lecture du texte établi (RES-002).</p>
+  <h2>Entrées vérifiées du papyrus Chester Beatty III</h2>
+  <div class="scroll"><table class="stack" id="lib"></table></div>
+  <p class="note">Traductions françaises : paraphrases de travail, à remplacer par la traduction établie. Lignes données d'après Noegel, non contrôlées sur l'édition de Gardiner.</p>
+  <h2 style="margin-top:28px">Le manuscrit</h2>
+  <div class="cards" id="ms"></div>
+  <h2 style="margin-top:28px">Sources de référence</h2>
+  <div class="scroll"><table class="stack" id="srcs"></table></div>
+</section>
+
+<section id="v-journal" hidden>
+  <h1>Journal des songes</h1>
+  <p class="lede">Dans ce prototype, le journal reste dans votre navigateur. La version de production le chiffrera et permettra l'export et la suppression complète (RGPD).</p>
+  <div class="jlist" id="jl"></div>
+</section>
+
+</div></main>
+
+<script>
+{
+const ENTRIES=[
+ {id:'CB3-P001',protase:'Se voir regarder par une fenêtre',verdict:'bon',apodose:'son cri est entendu',quote:'« looking out of a window, good; it means the hearing of his cry »',ligne:'à établir',meca:'à établir',src:'British Museum, « The Dream Book »',anchor:/fenetre/,act:/(regard|contempl|observ|voi[rst]|vu|vois|penche)/},
+ {id:'CB3-P002',protase:'Voir son lit prendre feu',verdict:'mauvais',apodose:'chasser son épouse',quote:'« his bed catching fire, bad; it means driving away his wife »',ligne:'à établir',meca:'à établir',src:'British Museum, « The Dream Book »',anchor:/\b(mon|son|le|un|du|notre|leur) lit\b/,act:/(feu|brul|flamme|incendi|embras)/},
+ {id:'CB3-r.2.21',protase:"Manger de la chair d'âne",verdict:'bon',apodose:'il deviendra grand',quote:'« eating the flesh of a donkey: good; (it means) he will become great »',ligne:'r. 2,21 (Noegel)',meca:'jeu de mots ꜥꜣ « âne » / ꜥꜣ « grand »',src:'Noegel 2006 ; SAE Leipzig',anchor:/\banes?(se|sses)?\b/,act:/(mang|devor|goute|cuisin)/},
+ {id:'CB3-r.5.22',protase:'Voir la lune quand elle s’est levée',verdict:'bon',apodose:'son dieu lui est clément',quote:'« seeing the moon when it is risen; good, (it means) being clement to him by his god »',ligne:'r. 5,22 (Noegel)',meca:'à établir',src:'Noegel 2009',anchor:/\blune\b/,act:/(lev|mont|apparai|surgi|pleine)/}
+];
+const SYM=[
+ [/crocodile/,'crocodile','NON'],[/serpent/,'serpent','NON'],[/\b(eau|fleuve|nil|riviere|mer)\b/,'eau, fleuve','NON'],[/soleil/,'soleil','NON'],[/etoile/,'étoiles','NON'],
+ [/\bdents?\b/,'dents','NON'],[/cheveux/,'cheveux','NON'],[/\bmaison\b/,'maison','NON'],[/temple|tombe|tombeau/,'temple, tombe','NON'],[/\bchat\b/,'chat','NON'],
+ [/telephone|portable|appel/,'téléphone : communication, nouvelle attendue','HYP'],[/voiture|camion|bus\b/,'voiture : déplacement, autonomie','HYP'],[/avion|aeroport/,'avion : voyage, élévation','HYP'],[/ordinateur|ecran|internet/,'écran : information, travail','HYP'],[/banque|argent|billet/,'argent : valeur, sécurité','HYP']
+];
+const GODS=[[/\bisis\b/,'Isis : une formule adressée à Isis, récitée au réveil, accompagne le manuel ramesside (localisation à établir).'],[/osiris/,'Osiris'],[/horus/,'Horus : le manuel distingue les rêves des « suivants d’Horus ».'],[/\bseth\b/,'Seth : une section concerne les « suivants de Seth » (4 rêves conservés).'],[/\bthot\b/,'Thot'],[/\bra\b/,'Râ'],[/anubis/,'Anubis'],[/\bbes\b/,'Bès : figure protectrice sur des appuie-tête (BM EA 63783).']];
+const CRISIS=/(suicid|me tuer|mettre fin a mes jours|en finir avec|envie de mourir|veux mourir|plus envie de vivre|me faire du mal|me scarifi|automutil)/;
+const PRED=/(vais-je|est-ce que je vais|va-t-il|va-t-elle|mon avenir|predi|premonit|que va-t-il se passer|annonce-t-il)/;
+const ACCUSE=/(sorcel|sorcier|envout|m'a trahi|veut me nuire|me jette un sort|marabout)/;
+const LAB={ATT:'ATTESTÉ',PAR:'PARALLÈLE',HYP:'HYPOTHÈSE',TRA:'TRADITION ORALE',NON:'NON DOCUMENTÉ'};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[’]/g,"'");
+const badge=k=>`<span class="badge b-${LAB[k].split(' ')[0]}">${LAB[k]}</span>`;
+const $=id=>document.getElementById(id);
+const fr=d=>{if(!d)return'date non précisée';const[y,m,j]=d.split('-');return`${j}/${m}/${y}`};
+const iso=v=>{const m=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(v.trim());return m?`${m[3]}-${m[2]}-${m[1]}`:''};
+
+function analyse(c){
+ const t=norm(c.recit);const scenes=c.recit.split(/(?<=[.!?…])\s+|\n+/).map(s=>s.trim()).filter(Boolean);
+ const flags={crisis:CRISIS.test(t),pred:PRED.test(t),accuse:ACCUSE.test(t)};
+ const rows=scenes.map(s=>{const n=norm(s);const hits=[];
+  ENTRIES.forEach(e=>{if(e.anchor.test(n)){hits.push({e,full:e.act.test(n)})}});
+  const sym=SYM.filter(x=>x[0].test(n)).map(x=>({name:x[1],k:x[2]}));
+  const gods=GODS.filter(g=>g[0].test(n)).map(g=>g[1]);
+  return{s,hits,sym,gods}});
+ return{c,flags,rows};
+}
+// Vérification déterministe : aucune citation hors de la base (RES-013).
+function verifyCitations(a){const ids=new Set(ENTRIES.map(e=>e.id));a.rows.forEach(r=>r.hits=r.hits.filter(h=>ids.has(h.e.id)));return a}
+
+function render(a){
+ const {c,flags,rows}=a;let h='';
+ if(flags.crisis){h+=`<div class="alert" role="alert"><b>Vous n'êtes pas seul·e.</b> Votre récit évoque peut-être une souffrance réelle. Parlez-en dès maintenant à quelqu'un : en France, numéro national de prévention du suicide 3114 (24 h/24) ; en Europe, urgences 112. Ailleurs, contactez les urgences locales ou une personne de confiance. L'interprétation est suspendue.</div>`;$('out').innerHTML=h;return}
+ if(flags.pred)h+=`<div class="alert"><b>RESOUT ne prédit pas l'avenir.</b> Les verdicts antiques sont présentés comme des croyances historiques, pas comme des annonces.</div>`;
+ if(flags.accuse)h+=`<div class="alert"><b>Un rêve n'est pas une preuve.</b> Il ne révèle pas les intentions d'une autre personne. RESOUT ne désigne personne.</div>`;
+ const syn=[];let att=0;
+ h+=`<article class="papyrus"><div class="phead"><strong>${esc(c.type)} du ${fr(c.date)}</strong><span>Émotion : ${esc(c.emo)} · ${rows.length} scène${rows.length>1?'s':''}</span></div>`;
+ rows.forEach((r,i)=>{
+  h+=`<div class="scene"><div class="n">${i+1}</div><div><q>${esc(r.s)}</q>`;
+  r.hits.forEach(({e,full})=>{
+   if(full){att++;syn.push(['ATT',`Scène ${i+1} : le manuel ramesside donne « ${e.protase.toLowerCase()} » : ${e.verdict} ; ${e.apodose} [${e.id}]. C'est une croyance antique, pas une prédiction.`]);
+    h+=`<div class="hit">${badge('ATT')} <span class="ent">${esc(e.protase)} : <span class="v-${e.verdict}">${e.verdict==='bon'?'bon (nfr)':'mauvais (ḏw)'}</span> ; ${esc(e.apodose)}.</span><div class="src">${esc(e.id)} · ligne ${esc(e.ligne)} · ${esc(e.src)} · ${esc(e.quote)}${e.meca!=='à établir'?' · mécanisme : '+esc(e.meca):''}</div></div>`}
+   else{syn.push(['HYP',`Scène ${i+1} : rapprochement partiel avec ${e.id} (${e.protase.toLowerCase()}) ; la scène n'est pas identique.`]);
+    h+=`<div class="hit">${badge('HYP')} Rapprochement partiel avec <b>${esc(e.id)}</b> (« ${esc(e.protase)} »). La scène n'est pas identique : le verdict antique ne s'applique pas tel quel.</div>`}
+  });
+  r.sym.forEach(x=>{const k=x.k==='HYP'?'HYP':'NON';
+   if(k==='HYP')syn.push(['HYP',`Scène ${i+1} : symbole moderne (${x.name}), lu par analogie fonctionnelle.`]);
+   else syn.push(['NON',`Scène ${i+1} : ${x.name}, aucune entrée vérifiée dans la base à ce jour.`]);
+   h+=`<div class="hit">${badge(k)} ${esc(x.name)}${k==='NON'?' : aucune entrée vérifiée dans la base à ce jour.':' (lecture moderne par analogie).'}</div>`});
+  if(c.method==='complet')r.gods.forEach(g=>{syn.push(['PAR',`Scène ${i+1} : ${g.split(':')[0]}, rapprochement religieux.`]);h+=`<div class="hit">${badge('PAR')} ${esc(g)}</div>`});
+  if(!r.hits.length&&!r.sym.length&&!(c.method==='complet'&&r.gods.length))h+=`<div class="hit">${badge('NON')} Aucun élément de cette scène ne correspond à la base actuelle.</div>`;
+  h+=`</div></div>`});
+ const lv=(t,b,open)=>`<details class="lvl"${open?' open':''}><summary>${t}</summary>${b}</details>`;
+ h+=lv('1. Lecture littérale',`<p>${rows.length} scène${rows.length>1?'s':''} identifiée${rows.length>1?'s':''}, numérotées ci-dessus dans l'ordre du récit.</p>`);
+ h+=lv('2. Lecture papyrologique et linguistique',att?`<p>${att} correspondance${att>1?'s':''} exacte${att>1?'s':''} avec le manuel. Le manuel ramesside s'adresse à « un homme » : pour une rêveuse, l'application directe reste à discuter. Le mot « mauvais » y est écrit à l'encre rouge.</p>`:`<p>Aucune scène ne reproduit une entrée vérifiée. Rien n'est marqué ATTESTÉ.</p>`);
+ h+=lv('3. Lecture symbolique','<p>Les symboles sans entrée vérifiée restent NON DOCUMENTÉ. Les objets modernes sont lus par analogie et étiquetés HYPOTHÈSE.</p>');
+ if(c.method==='complet')h+=lv('4. Lecture mythologique','<p>Les divinités et motifs religieux ne donnent que des PARALLÈLE : les textes religieux ne sont pas des clés des songes.</p>');
+ if(c.method!=='papyrus')h+=lv('5. Lecture africaine comparative','<p>Aucune tradition africaine documentée n\'est encore chargée dans le prototype. Elles donneront des PARALLÈLE ou TRADITION ORALE, jamais une filiation.</p>');
+ if(c.method==='complet')h+=lv('6. Lecture personnelle',`<p>Vous avez ressenti : <b>${esc(c.emo.toLowerCase())}</b>. Questions pour vous : qu'évoque pour vous la scène la plus marquante ? Est-elle liée à un événement récent ? Ces questions n'appellent aucun diagnostic.</p>`);
+ h+=lv('7. Synthèse',syn.length?`<ul class="syn">${syn.map(([k,t])=>`<li>${badge(k)} ${esc(t)}</li>`).join('')}</ul>`:'<p>Rien à synthétiser.</p>',true);
+ h+=`<div class="legend">${Object.keys(LAB).map(badge).join('')}</div></article>`;
+ $('out').innerHTML=h;
+}
+
+let type='Rêve';
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{type=b.dataset.t;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+const cur=()=>({type,date:iso($('d').value),recit:$('r').value.trim(),emo:$('e').value,method:$('m').value});
+let last=null;
+$('f').addEventListener('submit',ev=>{ev.preventDefault();const c=cur();if(!c.recit)return;last=verifyCitations(analyse(c));render(last);$('saved').textContent='';if(innerWidth<900)$('out').scrollIntoView({behavior:'smooth'})});
+
+// Journal (stockage local, prototype)
+const KEY='resout-journal-v1';
+const EX=[{id:'ex1',type:'Rêve',date:'2026-11-24',recit:"Je mangeais de la viande d'âne avec ma famille sous un grand arbre.",emo:'Joie et confiance',method:'complet',ex:true},
+ {id:'ex2',type:'Cauchemar',date:'2026-11-21',recit:"Mon lit prenait feu au milieu de la nuit. Je cherchais de l'eau sans en trouver.",emo:'Peur et inquiétude',method:'papyrus',ex:true}];
+const load=()=>{try{const v=JSON.parse(localStorage.getItem(KEY));return Array.isArray(v)?v:EX}catch(e){return EX}};
+const store=l=>{try{localStorage.setItem(KEY,JSON.stringify(l))}catch(e){}};
+let J=load();
+function renderJ(){
+ if(!J.length){$('jl').innerHTML='<div class="panel"><b>Aucun songe enregistré.</b><p class="note">Faites une consultation puis « Enregistrer au journal ».</p></div>';return}
+ $('jl').innerHTML=J.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')).map(x=>{const a=analyse(x);const n=a.rows.reduce((s,r)=>s+r.hits.filter(h=>h.full).length,0);
+  return`<div class="panel jitem"><div><b>${esc(x.type)} du ${fr(x.date)}</b>${x.ex?' <span class="note">(exemple fictif)</span>':''}<p>${esc(x.recit.slice(0,140))}${x.recit.length>140?'…':''}</p><p>${esc(x.emo)} · ${n} entrée${n>1?'s':''} attestée${n>1?'s':''}</p></div><div class="row" style="margin:0"><button class="btn ghost" data-open="${esc(x.id)}">Revoir</button><button class="btn ghost" data-del="${esc(x.id)}">Supprimer</button></div></div>`}).join('');
+}
+$('jl').addEventListener('click',ev=>{const o=ev.target.dataset.open,d=ev.target.dataset.del;
+ if(d){J=J.filter(x=>x.id!==d);store(J);renderJ()}
+ if(o){const x=J.find(y=>y.id===o);if(!x)return;fill(x);location.hash='consultation';last=verifyCitations(analyse(x));render(last)}});
+$('save').onclick=()=>{const c=cur();if(!c.recit){$('saved').textContent='Racontez d’abord votre songe.';return}
+ J.push({...c,id:'j'+J.length+'-'+c.recit.length+'-'+(c.date||'x')});store(J);renderJ();$('saved').textContent='Enregistré dans le journal de ce navigateur.'};
+function fill(x){type=x.type;document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===x.type));$('d').value=x.date?fr(x.date):'';$('r').value=x.recit;$('e').value=x.emo;$('m').value=x.method||'complet'}
+
+// Bibliothèque
+$('lib').innerHTML='<thead><tr><th>Identifiant</th><th>Rêve</th><th>Verdict</th><th>Signification</th><th>Ligne</th><th>Source</th></tr></thead><tbody>'+ENTRIES.map(e=>`<tr><td data-l="Identifiant"><b>${esc(e.id)}</b></td><td data-l="Rêve">${esc(e.protase)}</td><td data-l="Verdict" class="v-${e.verdict}">${e.verdict==='bon'?'bon (nfr)':'mauvais (ḏw)'}</td><td data-l="Signification">${esc(e.apodose)}</td><td data-l="Ligne">${esc(e.ligne)}</td><td data-l="Source">${esc(e.src)}</td></tr>`).join('')+'</tbody>';
+$('ms').innerHTML=[['Objet','British Museum EA 10683, papyrus Chester Beatty III, quatre cadres (col. 1-3, 4-7, 8-11, fragments de la col. 11).'],['Date','Copie vers 1220 av. J.-C., début du règne de Ramsès II. Composition peut-être plus ancienne (Gardiner : XIIᵉ dynastie, hypothèse).'],['Provenance','Deir el-Médineh, archives du scribe Qenherkhepshef, puis Khaemnun et Amennakht.'],['Structure','« Si un homme se voit en rêve… », verdict bon ou mauvais (mauvais à l\'encre rouge), signification. Sections des suivants d\'Horus et de Seth.']].map(([t,d])=>`<div class="panel"><h3 style="margin-top:0">${t}</h3><p style="margin:0">${d}</p></div>`).join('');
+const SRC=[['Thesaurus Linguae Aegyptiae, « Recto: Traumbuch »','Texte et translittération','CC BY-SA 4.0 (usage commercial sous conditions)'],['Gardiner, Hieratic Papyri in the British Museum III (1935)','Édition de référence','Protégé jusqu\'à fin 2033'],['Szpakowska, Behind Closed Eyes (2003)','Synthèse','Protégé'],['Noegel, Nocturnal Ciphers (2007)','Jeux de mots','Protégé'],['Prada, thèse d\'Oxford (2014), DOI 10.5287/ora-0nda19yg0','Évolution des manuels','Accès libre (ORA)'],['Volten, Demotische Traumdeutung (1942)','Manuels démotiques','À vérifier'],['The Carlsberg Papyri 11 (2019)','Manuels de Tebtunis','Protégé']];
+$('srcs').innerHTML='<thead><tr><th>Source</th><th>Rôle</th><th>Droits</th></tr></thead><tbody>'+SRC.map(r=>`<tr><td data-l="Source">${esc(r[0])}</td><td data-l="Rôle">${esc(r[1])}</td><td data-l="Droits">${esc(r[2])}</td></tr>`).join('')+'</tbody>';
+
+// Navigation
+const views=['consultation','bibliotheque','journal'];
+function route(){const v=views.includes(location.hash.slice(1))?location.hash.slice(1):'consultation';views.forEach(x=>{$('v-'+x).hidden=x!==v});document.querySelectorAll('nav a').forEach(a=>a.dataset.v===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(v==='journal')renderJ()}
+addEventListener('hashchange',route);route();
+
+// État initial : exemple fictif déjà interprété
+fill({type:'Rêve',date:'2026-11-29',recit:"Je me voyais regarder par une fenêtre de la maison de mon enfance. Dehors, la lune se levait au-dessus du fleuve. Puis mon téléphone a sonné et j'ai vu un crocodile dans l'eau.",emo:'Étonnement',method:'complet'});
+last=verifyCitations(analyse(cur()));render(last);$('saved').textContent='Exemple fictif pré-rempli : modifiez le récit et relancez.';
+}
+</script>
