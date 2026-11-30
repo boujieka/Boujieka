@@ -1,0 +1,298 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://resout.example/schemas/RES-002-entree.json",
+  "title": "RES-002 — Entrée du livre des rêves du papyrus Chester Beatty III",
+  "description": "Schéma d'une entrée de la base RESOUT pour le manuel ramesside (BM EA10683, recto). Version 0.1 — cadre d'édition, corpus partiel. Cohérent avec la section 5 de RES-002.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "version",
+    "manuscrit",
+    "colonne",
+    "ligne",
+    "localisation",
+    "section",
+    "traductions",
+    "scene",
+    "verdict",
+    "apodose",
+    "mecanisme_linguistique",
+    "certitude",
+    "statut_juridique",
+    "bibliographie",
+    "incertitudes",
+    "relectures"
+  ],
+  "properties": {
+    "id": {
+      "description": "CB3-r.colonne.ligne quand la ligne est lue dans une source ; CB3-Pnnn (provisoire) sinon.",
+      "type": "string",
+      "pattern": "^CB3-(r\\.(?:[1-9]|1[01])\\.[1-9][0-9]?|P[0-9]{3})$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+$"
+    },
+    "manuscrit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cote", "cadre", "face"],
+      "properties": {
+        "cote": {"const": "BM EA10683"},
+        "cadre": {
+          "description": "Cadre du British Museum : ,1 = col. 1-3 ; ,2 = col. 4-7 ; ,3 = col. 8-11 ; ,4 = fragments de la col. 11.",
+          "type": ["string", "null"],
+          "enum": [",1", ",2", ",3", ",4", null]
+        },
+        "face": {"type": "string", "enum": ["recto", "verso"]},
+        "tla_objet": {"type": ["string", "null"], "pattern": "^[A-Z0-9]{26}$"},
+        "tla_texte": {"type": ["string", "null"], "pattern": "^[A-Z0-9]{26}$"},
+        "tla_phrase": {"type": ["string", "null"]},
+        "trismegistos": {
+          "type": "array",
+          "items": {"type": "string", "pattern": "^[0-9]+$"}
+        }
+      }
+    },
+    "colonne": {
+      "type": ["integer", "null"],
+      "minimum": 1,
+      "maximum": 11
+    },
+    "ligne": {
+      "type": ["integer", "null"],
+      "minimum": 1
+    },
+    "localisation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["statut", "source"],
+      "properties": {
+        "statut": {"$ref": "#/$defs/statut"},
+        "source": {"type": ["string", "null"]}
+      }
+    },
+    "section": {
+      "type": "string",
+      "enum": ["suivants_horus", "suivants_seth", "formule_isis", "indeterminee"]
+    },
+    "texte_hieratique": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "planche": {"type": ["string", "null"], "description": "Référence de planche, par exemple Gardiner 1935, vol. II, pl. n."},
+        "image": {"type": ["string", "null"]},
+        "licence_image": {"type": ["string", "null"]}
+      }
+    },
+    "texte_hieroglyphique": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "mdc": {"type": ["string", "null"], "description": "Encodage Manuel de Codage."},
+        "unicode": {"type": ["string", "null"], "description": "Chaîne Unicode (blocs U+13000 et suivants)."},
+        "source": {"type": ["string", "null"]},
+        "licence": {"type": ["string", "null"]}
+      }
+    },
+    "translitteration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["texte", "convention", "source", "licence"],
+      "properties": {
+        "texte": {"type": ["string", "null"]},
+        "convention": {"type": "string"},
+        "source": {"type": ["string", "null"]},
+        "licence": {"type": ["string", "null"]}
+      }
+    },
+    "traductions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["langue", "texte", "type", "source", "licence", "citation_breve"],
+        "properties": {
+          "langue": {"type": "string", "enum": ["fr", "en", "de"]},
+          "texte": {"type": ["string", "null"]},
+          "type": {"type": "string", "enum": ["traduction_source", "traduction_resout", "paraphrase"]},
+          "source": {"type": "string", "minLength": 1},
+          "licence": {"type": "string", "minLength": 1},
+          "citation_breve": {"type": "boolean"}
+        }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["resume"],
+      "properties": {
+        "resume": {"type": ["string", "null"]},
+        "reveur": {"type": ["string", "null"]}
+      }
+    },
+    "symboles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["terme", "categorie"],
+        "properties": {
+          "terme": {"type": "string"},
+          "categorie": {
+            "type": "string",
+            "enum": ["objet", "animal", "action", "lieu", "personne", "divinite", "corps", "astre", "autre"]
+          }
+        }
+      }
+    },
+    "verdict": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["valeur", "terme_egyptien", "encre", "source"],
+      "properties": {
+        "valeur": {"type": "string", "enum": ["bon", "mauvais", "lacunaire", "indetermine"]},
+        "terme_egyptien": {"type": ["string", "null"], "enum": ["nfr", "ḏw", null]},
+        "encre": {"type": "string", "enum": ["noire", "rouge", "inconnue"]},
+        "source": {"type": ["string", "null"]}
+      }
+    },
+    "apodose": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["resume", "source"],
+      "properties": {
+        "resume": {"type": ["string", "null"]},
+        "source": {"type": ["string", "null"]}
+      }
+    },
+    "mecanisme_linguistique": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "source"],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "paronomase",
+            "allitération",
+            "antanaclase",
+            "translexical",
+            "association_sémantique",
+            "autre",
+            "aucun_documenté",
+            "à_établir"
+          ]
+        },
+        "description": {"type": ["string", "null"]},
+        "mots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["forme", "sens"],
+            "properties": {
+              "forme": {"type": "string"},
+              "sens": {"type": "string"}
+            }
+          }
+        },
+        "source": {"type": ["string", "null"]}
+      }
+    },
+    "rapprochements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["corpus", "reference", "etiquette", "source"],
+        "properties": {
+          "corpus": {"type": "string"},
+          "reference": {"type": "string"},
+          "etiquette": {"type": "string", "enum": ["ATTESTÉ", "PARALLÈLE", "HYPOTHÈSE", "TRADITION ORALE"]},
+          "source": {"type": "string"}
+        }
+      }
+    },
+    "certitude": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["statut", "source"],
+      "properties": {
+        "statut": {"$ref": "#/$defs/statut"},
+        "source": {"type": ["string", "null"]},
+        "note": {"type": ["string", "null"]}
+      },
+      "if": {"properties": {"statut": {"const": "vérifiée"}}},
+      "then": {"properties": {"source": {"type": "string", "minLength": 1}}}
+    },
+    "statut_juridique": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["texte_ancien", "translitteration", "traductions", "images", "autorisation_obtenue"],
+      "properties": {
+        "texte_ancien": {"type": "string"},
+        "translitteration": {"type": "string"},
+        "traductions": {"type": "string"},
+        "images": {"type": "string"},
+        "restrictions": {"type": ["string", "null"]},
+        "autorisation_obtenue": {"type": "boolean"}
+      }
+    },
+    "bibliographie": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["reference", "role"],
+        "properties": {
+          "reference": {"type": "string"},
+          "pages": {"type": ["string", "null"]},
+          "url": {"type": ["string", "null"], "format": "uri"},
+          "role": {"type": "string"}
+        }
+      }
+    },
+    "incertitudes": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "relectures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["role", "date", "decision"],
+        "properties": {
+          "etapes": {"type": "array", "items": {"type": "integer", "minimum": 1, "maximum": 10}},
+          "role": {"type": "string", "enum": ["R1", "R2", "arbitre"]},
+          "relecteur": {"type": ["string", "null"]},
+          "date": {"type": "string", "format": "date"},
+          "decision": {"type": "string", "enum": ["validée", "à corriger", "rejetée"]}
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "description": "Un identifiant définitif CB3-r.col.ligne exige une colonne et une ligne renseignées et une localisation vérifiée.",
+      "if": {"properties": {"id": {"pattern": "^CB3-r\\."}}},
+      "then": {
+        "properties": {
+          "colonne": {"type": "integer"},
+          "ligne": {"type": "integer"},
+          "localisation": {"properties": {"statut": {"const": "vérifiée"}}}
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "statut": {
+      "type": "string",
+      "enum": ["vérifiée", "à établir"]
+    }
+  }
+}
