@@ -646,11 +646,14 @@ addEventListener('pagehide',commitPend);
 
 /* ===== Mes données ===== */
 const today=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return`${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}`};
-function download(name,mime,text){const blob=new Blob([text],{type:mime});const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)}
-$('exp-json').onclick=()=>{commitPend();download(`resout-journal-${today()}.json`,'application/json',JSON.stringify(J,null,2));$('data-msg').textContent=`${J.length} ${plural(J.length,'songe exporté','songes exportés')} (JSON).`};
+let DL=null;try{window.claude&&window.claude.use&&window.claude.use('downloads').then(d=>{DL=d}).catch(()=>{})}catch(e){}
+// Dans la visionneuse Claude : capacité downloads (confirmation du lecteur). Ailleurs : lien Blob classique.
+function download(name,mime,text){if(DL)return DL.save({filename:name,data:text}).then(()=>true,e=>{$('data-msg').textContent=e&&e.code==='declined'?'Export annulé.':'Export impossible dans cette vue.';return false});
+ const blob=new Blob([text],{type:mime});const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);return Promise.resolve(true)}
+$('exp-json').onclick=()=>{commitPend();const n=J.length;download(`resout-journal-${today()}.json`,'application/json',JSON.stringify(J,null,2)).then(ok=>{if(ok)$('data-msg').textContent=`${n} ${plural(n,'songe exporté','songes exportés')} (JSON).`})};
 $('exp-txt').onclick=()=>{commitPend();const t=sorted(J).map(x=>{const a=verifyCitations(analyse(x));const ids=[];a.rows.forEach(r=>r.hits.forEach(h=>{if(h.full)ids.push(`${h.e.id} (${h.e.protase})`)}));
   return`Date : ${frDate(x.date)||'non précisée'}\nType : ${x.type}\nÉmotion : ${x.emo}\nRécit : ${x.recit}\nEntrées attestées : ${ids.length?ids.join(' ; '):'aucune'}`}).join('\n\n---\n\n');
- download(`resout-journal-${today()}.txt`,'text/plain;charset=utf-8',`RESOUT, journal des songes (export du ${frDate(today())})\n\n`+(t||'Journal vide.'));$('data-msg').textContent=`${J.length} ${plural(J.length,'songe exporté','songes exportés')} (texte).`};
+ const n=J.length;download(`resout-journal-${today()}.txt`,'text/plain;charset=utf-8',`RESOUT, journal des songes (export du ${frDate(today())})\n\n`+(t||'Journal vide.')).then(ok=>{if(ok)$('data-msg').textContent=`${n} ${plural(n,'songe exporté','songes exportés')} (texte).`})};
 $('imp-btn').onclick=()=>$('imp').click();
 $('imp').addEventListener('change',()=>{const f=$('imp').files&&$('imp').files[0];if(!f)return;const rd=new FileReader();
  rd.onload=()=>{let v;try{v=JSON.parse(String(rd.result))}catch(e){v=null}
