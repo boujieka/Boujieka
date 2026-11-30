@@ -1,0 +1,68 @@
+{
+"version": "1.0 — consolidation des deux passes de recherche",
+"date": "30 novembre 2026",
+"summary": [
+"Ce document dresse l'inventaire des documents existants, de l'Antiquité à aujourd'hui, utiles au développement de **RESOUT**, application d'interprétation des rêves fondée sur l'oniromancie de l'Égypte antique. Il couvre les manuels de rêves hiératiques et démotiques, les récits de songes, la magie et les textes funéraires, les traditions comparées (Mésopotamie, Grèce, Byzance, islam), les études égyptologiques, les traditions africaines documentées et les outils linguistiques, avec le statut juridique de chaque ressource.",
+"La collecte a été menée en deux passes par 16 agents de recherche : 9 pour l'inventaire initial, 7 pour combler les lacunes et fusionner les doublons. **Toute source marquée comme vérifiée a été confirmée en ligne pendant la collecte.** Le document n'a toutefois pas été relu par un égyptologue : il constitue une base de travail, pas une publication scientifique.",
+"Conclusion générale : le corpus est suffisant pour lancer RES-002 (corpus intégral du papyrus Chester Beatty III), grâce notamment à la notice du **Thesaurus Linguae Aegyptiae** qui transcrit et traduit le texte. Deux contraintes structurent cependant le projet : le **régime des licences**, qui exclut plusieurs ressources d'un usage commercial, et l'**absence de toute étude démontrant une filiation** entre l'oniromancie égyptienne et les traditions d'Afrique subsaharienne."
+],
+"key_findings": [
+"**Le chiffre de 226 entrées n'est pas fiable.** Les comptages publiés se contredisent (139/83/4, 143/91/4, 227, 108) et aucun n'a pu être lu dans une source primaire. Il faut recompter à partir de la notice TLA ou de l'édition de Gardiner (1935) avant toute communication.",
+"**Le texte du livre des rêves est accessible en ligne** : notice TLA « Recto: Traumbuch » (identifiant OOJE2N5KYNAZ5HEVCBHGI233J4, Brose et al., d'après Gardiner) et traduction allemande de la Saxon Academy (SAE Leipzig). Le papyrus se répartit en quatre cadres au British Museum : EA10683,1 (col. 1-3), ,2 (col. 4-7), ,3 (col. 8-11) et ,4 (fragments de la col. 11).",
+"**Faits confirmés** : copie vers 1220 av. J.-C. (British Museum), début du règne de Ramsès II ; le mot « mauvais » est écrit à l'encre rouge ; une section des « suivants de Seth » existe (4 rêves conservés) ; une formule à Isis récitée au réveil existe (colonnes 8-10, localisation exacte à lire dans Gardiner) ; Gardiner estime que la composition pourrait remonter à la XIIᵉ dynastie.",
+"**Exemple de l'âne à corriger** : « manger de la chair d'âne : bon ; il deviendra grand » (jeu de mots ꜥꜣ « âne » / ꜥꜣ « grand »), et non « être promu ».",
+"**Stèle de Bentresh** : le récit se situe sous Ramsès II, mais la stèle est une composition tardive (Basse Époque ou début de l'époque ptolémaïque). **Incubation** : attestée à l'époque ptolémaïque ; pour l'époque pharaonique, c'est une hypothèse.",
+"**Sources antiques ajoutées** : Setne II (BM EA 10822, rêve de Mehusekhe), Songe de Nectanébo (P. Leiden I 396 = UPZ I 81), journal de rêves de Ptolémaios (UPZ I 77), Hérodote II 139 et 141, Diodore I 25, Strabon XVII 1,17, Plutarque De Iside 28, Tacite Hist. IV 83-84, livres des rêves hiératiques tardifs de Berlin (Quack 2010) et manuels de Tebtunis (The Carlsberg Papyri 11, 2019).",
+"**Affirmations écartées** : aucun rêve n'est attesté dans le Mérikarê, le cycle de Pétoubastis ni la lettre P. Leiden I 371 ; aucun livre des rêves n'a été trouvé à Florence ; le papyrus Chester Beatty IV ne contient pas de texte sur les rêves.",
+"**Thèse de Luigi Prada** : non publiée en livre ; disponible en accès libre sur ORA (DOI 10.5287/ora-0nda19yg0). Le projet « Dr Freud along the Nile » (Uppsala, Riksbankens Jubileumsfond, SAB25-0102) prépare l'édition des livres des rêves démotiques inédits : c'est un partenaire scientifique naturel.",
+"**Traditions africaines** : des études solides existent (Fabian 1966 sur le Katanga, MacGaffey 1977, Devisch sur les Yaka, Droll 2023 sur le pentecôtisme, Jedrej et Shaw 1992). Mais aucune étude à comité de lecture ne porte sur les rêves dans le kimbanguisme ou chez les Luba, et **aucune ne démontre une filiation avec l'Égypte**. Le module 10 ne peut produire que des étiquettes PARALLÈLE ou TRADITION ORALE.",
+"**Vocabulaire** : la dérivation rswt « rêve » < rs « s'éveiller » est attestée (Zibelius-Chen). En lingala, ndoto « rêve » et kolota « rêver » ne sont confirmés que par des sources non académiques ; la racine proto-bantoue *-dóota est attestée (BLR3)."
+],
+"method": [
+"Huit agents ont chacun couvert un corpus, puis un agent critique a repéré les manques, les doublons et les entrées douteuses. Une deuxième passe de six agents a traité ces lacunes, et un dernier agent a fusionné les doublons et arbitré les contradictions entre agents.",
+"Chaque agent devait renvoyer des données structurées : titre, type, date antique, auteurs, lieu de conservation, URL, mode de vérification, statut juridique, utilité pour RESOUT et priorité. Les données brutes sont conservées dans le dépôt du projet (docs/resout/)."
+],
+"rules": [
+"Ne jamais inventer de source, d'URL, de date, de numéro d'inventaire ni de citation.",
+"Ne marquer une source « vérifiée » que si son existence a été confirmée par un outil pendant la collecte.",
+"Ne pas recopier de texte protégé : seulement indiquer où l'obtenir et son statut de droits.",
+"Privilégier les sources primaires et académiques ; exclure les sites ésotériques ; signaler la vulgarisation comme telle."
+],
+"limits": [
+"**Vérification parfois indirecte** : plusieurs sites étaient bloqués par le réseau de la session (TLA, Trismegistos, archive.org, SAE Leipzig). Ces sources ont été confirmées par des résultats de recherche explicites, sans lecture complète de la page.",
+"**Pas de lecture des ouvrages** : les éditions protégées (Gardiner, Volten, Szpakowska) n'ont pas été lues en entier. Les comptages, localisations et traductions exactes restent à contrôler en bibliothèque.",
+"**Couverture inégale** : les publications non numérisées et en langues autres que l'anglais, le français et l'allemand sont probablement sous-représentées.",
+"**Aucune relecture experte** : le document n'a pas été revu par un égyptologue, un papyrologue ou un juriste."
+],
+"rights_intro": "Le modèle économique de RESOUT dépend de ressources dont les licences diffèrent fortement. Le tableau ci-dessous résume les points établis par la collecte. **Toute conclusion « oui » doit être confirmée par écrit auprès du détenteur des droits avant commercialisation.**",
+"rights": [
+["Thesaurus Linguae Aegyptiae (données)", "CC BY-SA 4.0 (publications de données brutes et API)", "Oui, sous conditions", "Utiliser les exports et l'API, pas l'extraction du site. Le partage à l'identique s'applique aux données TLA modifiées, pas au code. Contact : BBAW, coordinateur D. A. Werning."],
+["Modèle de traduction « akhet » (dérivé du TLA)", "CC BY-NC-SA 4.0", "Non", "Ne pas intégrer dans l'offre payante."],
+["Papyri.info (DDbDP, HGV)", "CC BY 3.0", "Oui, avec attribution", "Utilisable pour les papyrus grecs et démotiques."],
+["Trismegistos", "Accès restreint (abonnement depuis 2020)", "Non sans accord", "Utiliser seulement comme référence (numéros TM)."],
+["Chicago Demotic Dictionary", "Tous droits réservés", "Non sans accord", "Consultation seulement."],
+["Corpus Ramses (Liège)", "Aucune licence publiée", "Non sans accord", "Accord de l'ULiège nécessaire."],
+["Images du British Museum", "CC BY-NC-SA 4.0 ; licence BM Images payante", "Non sans licence payante", "Demander un devis à BM Images pour les images du papyrus."],
+["Images du Louvre", "Images payantes (GrandPalaisRmn) ; entraînement d'IA générative interdit", "Non sans licence payante", "Seuls les textes des notices sont sous Licence Ouverte."],
+["Images du Metropolitan Museum (Open Access)", "CC0", "Oui", "Source prioritaire pour l'iconographie (objets marqués Open Access)."],
+["Wikimedia Commons", "Variable selon le fichier", "Selon le fichier", "Stèle du Songe (Lepsius 1849) : domaine public. Stèle de Bentresh : CC BY 3.0 ou CC BY-SA, attribution requise."],
+["Police Noto Sans Egyptian Hieroglyphs", "SIL Open Font License 1.1", "Oui", "Police recommandée pour l'application."],
+["JSesh (logiciel)", "CeCILL-C", "Oui, sous conditions", "Intégration possible ; les fichiers JSesh modifiés restent sous CeCILL-C."],
+["Polices JSesh (S. J.-P. Thomas)", "Licence propre", "À confirmer", "Demander une autorisation écrite, ou utiliser Noto."],
+["Traductions de Budge (m. 1934)", "Domaine public (UE)", "Oui", "Utilisable, mais traductions anciennes à manier avec prudence scientifique."],
+["Gardiner, Hieratic Papyri (1935)", "Protégé jusqu'à fin 2033", "Non sans accord", "Citer les références ; ne pas reproduire la traduction."],
+["Faulkner (m. 1982), Barguet (m. 2012), Mercer (m. 1969)", "Protégés jusqu'en 2052, 2082 et 2039", "Non sans accord", "La mention « domaine public » de sacred-texts pour Mercer est fausse dans l'UE."],
+["Krauss, traduction d'Artémidore (Vienne 1881)", "Domaine public (UE)", "Oui", "La révision de Kaiser (1965) reste protégée."],
+["Godley (Hérodote), Oldfather (Diodore), Taylor (Jamblique), Griffith (Setne II)", "Domaine public", "Oui", "Traductions anglaises utilisables pour les sources gréco-romaines."]
+],
+"recommendations": [
+"**Lancer RES-002 à partir de la notice TLA** (OOJE2N5KYNAZ5HEVCBHGI233J4), sous CC BY-SA 4.0, en demandant d'abord une confirmation écrite au TLA pour l'usage commercial.",
+"**Recompter les entrées** du livre des rêves (favorables, défavorables, section de Seth) et ne communiquer aucun chiffre avant ce recomptage.",
+"**Consulter en bibliothèque** Gardiner 1935, Volten 1942, Szpakowska 2003 et The Carlsberg Papyri 11 pour lever les points restés « nuancés » : localisation de la formule à Isis, section des rêves de femmes, comptages.",
+"**Contacter le projet « Dr Freud along the Nile »** (Luigi Prada, Uppsala) pour une relecture scientifique et un accès aux livres des rêves démotiques en cours d'édition.",
+"**Faire relire l'inventaire** par un égyptologue et un juriste spécialisé en propriété intellectuelle avant toute commercialisation.",
+"**Constituer l'iconographie** avec des sources réellement libres (Met en CC0, Lepsius, Wikimedia en domaine public) et budgéter des licences BM Images pour les vues du papyrus.",
+"**Encadrer le module des traditions africaines** : n'utiliser que les étiquettes PARALLÈLE ou TRADITION ORALE, et lancer une enquête de terrain documentée pour l'Afrique centrale, où la littérature sur le rêve reste mince.",
+"**Corriger le concept initial** : exemple de l'âne, datation de la stèle de Bentresh, statut de la thèse de Prada, incubation pharaonique classée HYPOTHÈSE."
+]
+}

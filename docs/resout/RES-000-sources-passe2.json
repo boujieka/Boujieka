@@ -1,0 +1,2000 @@
+{
+ "pass2": [
+  {
+   "label": "Chester Beatty III en détail",
+   "sources": [
+    {
+     "title": "Recto: Traumbuch (TLA, Text ID OOJE2N5KYNAZ5HEVCBHGI233J4), dans « Wissenschaftliche Texte > Mantische und divinatorische Texte > pChester Beatty III = pBM EA 10683 »",
+     "kind": "édition",
+     "corpus": "Manuels hiératiques / P. Chester Beatty III",
+     "url": "https://thesaurus-linguae-aegyptiae.de/text/OOJE2N5KYNAZ5HEVCBHGI233J4",
+     "verification": "Notice repérée deux fois par WebSearch dans cette session : sur le domaine TLA et sur son miroir tla.digital (https://tla.digital/text/OOJE2N5KYNAZ5HEVCBHGI233J4?page=6&lang=fr, ainsi qu'une page 14 en arabe). D'après les extraits, le texte est rédigé par Marc Brose, avec Lutz Popko, Svenja Damm et Peter Dils, et cite Gardiner 1935, vol. 1, p. 7-23 et vol. 2, pl. 5-8a et 12. La page n'a pas pu être ouverte : thesaurus-linguae-aegyptiae.de et tla.digital ne se résolvent pas dans la session.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "Données TLA sous CC BY-SA 4.0 (fact_check de la première passe). Licence de ce texte non relue directement.",
+     "relevance": "Notice de référence unique pour la translittération et la traduction allemande du recto (livre des rêves). Elle tranche la contradiction entre agents.",
+     "priority": "critique",
+     "authors_or_editors": "Marc Brose (avec L. Popko, S. Damm, P. Dils)",
+     "holding_or_publisher": "BBAW / SAW Leipzig, Thesaurus Linguae Aegyptiae",
+     "original_date": "règne de Ramsès II (copie)"
+    },
+    {
+     "title": "pChester Beatty III = pBM EA 10683 (TLA, Object ID QL5ZSZPL2VFOFBEI2IDSOEKBVI)",
+     "kind": "base de données",
+     "corpus": "Manuels hiératiques / P. Chester Beatty III",
+     "url": "https://thesaurus-linguae-aegyptiae.de/object/QL5ZSZPL2VFOFBEI2IDSOEKBVI",
+     "verification": "Vue par WebSearch dans cette session. Selon les extraits, le recto compte 11 colonnes et le verso 5 colonnes plus les restes d'une sixième. Le rouleau a été reconstitué par raccords (colonnes 5 à 11, et une partie des colonnes 1 à 5), 50 petits fragments restent non placés, et les dimensions sont de 35 × 172 cm. La notice décrit trois mains : le recto est d'un scribe inconnu, probablement du début du règne de Ramsès II. Page non ouverte (domaine bloqué).",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "CC BY-SA 4.0 (TLA), à confirmer sur la page.",
+     "relevance": "Notice d'objet parente des textes du recto et du verso. Elle donne la structure codicologique utile pour localiser les entrées.",
+     "priority": "élevée",
+     "holding_or_publisher": "Thesaurus Linguae Aegyptiae"
+    },
+    {
+     "title": "Papyrus Chester Beatty III rto (Papyrus London BM EA 10683 rto) — Science in Ancient Egypt (SAE)",
+     "kind": "traduction",
+     "corpus": "Manuels hiératiques / P. Chester Beatty III",
+     "url": "https://sae.saw-leipzig.de/de/dokumente/papyrus-london-bm-ea-10683-rto",
+     "verification": "Page vue deux fois dans les résultats WebSearch de cette session (lacune de la première passe : « page SAE introuvable »). D'après les extraits, c'est une traduction allemande du recto, avec l'entrée « manger de la chair d'âne : bon, il deviendra grand » et une formule finale récitée au réveil. L'hôte sae.saw-leipzig.de n'est pas joignable par WebFetch : contenu, traducteur et licence non lus.",
+     "verified": true,
+     "access": "inconnu",
+     "license_note": "Licence non lue. Le projet SAE dépend de la SAW Leipzig, comme le TLA, mais aucune licence n'a été vue.",
+     "relevance": "Traduction savante allemande en ligne du livre des rêves. Probablement la même base que le TLA. Source directe pour les points 1 et 3.",
+     "priority": "critique",
+     "holding_or_publisher": "Sächsische Akademie der Wissenschaften zu Leipzig"
+    },
+    {
+     "title": "British Museum EA10683,3 — papyrus Chester Beatty III, cadre 3",
+     "kind": "manuscrit/objet",
+     "corpus": "Manuels hiératiques / P. Chester Beatty III",
+     "url": "https://www.britishmuseum.org/collection/object/Y_EA10683-3",
+     "verification": "URL renvoyée par WebSearch dans cette session (titre « papyrus »). L'extrait de la notice dit : « Sheet 3 recto, columns 8-11: Hieratic dream book; verso, columns 4-5: Hieratic literary text written by Qenherkhepshef ». WebFetch renvoie une erreur HTTP 403 : page complète non lue.",
+     "verified": true,
+     "access": "inconnu",
+     "license_note": "Images BM généralement sous CC BY-NC-SA 4.0. Non vérifié pour cette notice.",
+     "relevance": "Cadre qui porte les colonnes 8 à 11 du recto. C'est là que se trouvent la fin de la section des « suivants d'Horus », la formule finale présumée et la section de Seth.",
+     "priority": "élevée",
+     "holding_or_publisher": "British Museum",
+     "original_date": "vers 1220 av. J.-C. (BM)"
+    },
+    {
+     "title": "British Museum EA10683,4 — papyrus Chester Beatty III, cadre 4 (47 fragments)",
+     "kind": "manuscrit/objet",
+     "corpus": "Manuels hiératiques / P. Chester Beatty III",
+     "url": "https://www.britishmuseum.org/collection/object/Y_EA10683-4",
+     "verification": "URL renvoyée par WebSearch dans cette session. L'extrait de la notice dit : « Frame 4 (forty-seven fragments) recto, column 11: Hieratic dream book; verso, column x+1: Hieratic literary text written by Qenherkhepshef ». WebFetch renvoie une erreur HTTP 403.",
+     "verified": true,
+     "access": "inconnu",
+     "license_note": "Non vérifiée.",
+     "relevance": "Fragments de la colonne 11 du recto (section de Seth, très lacunaire).",
+     "priority": "moyenne",
+     "holding_or_publisher": "British Museum"
+    },
+    {
+     "title": "J. F. Quack, « Demotische magische und divinatorische Texte », dans B. Janowski et G. Wilhelm (dir.), TUAT NF 4 : Omina, Orakel, Rituale und Beschwörungen, Gütersloh, 2008, p. 331-385",
+     "kind": "traduction",
+     "corpus": "Livres des rêves démotiques",
+     "url": "https://www.uni-heidelberg.de/fakultaeten/philosophie/zaw/aegy/institut/quack_publ.html",
+     "verification": "Référence (titre du chapitre, p. 331-385, éditeurs, 2008) donnée par l'extrait WebSearch qui renvoie à la liste des publications de Quack (Heidelberg). Page non ouverte : www.uni-heidelberg.de ne se résout pas. Le passage sur les livres des rêves (p. 359-361) avait déjà été repéré par la première passe via le TLA.",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "license_note": "Ouvrage commercial (Gütersloher Verlagshaus).",
+     "relevance": "Précise la référence de la traduction allemande de Quack : un chapitre DÉMOTIQUE, qui ne couvre donc pas le P. Chester Beatty III hiératique.",
+     "priority": "moyenne",
+     "authors_or_editors": "Joachim F. Quack ; dir. B. Janowski et G. Wilhelm",
+     "holding_or_publisher": "Gütersloher Verlagshaus",
+     "publication_year": "2008"
+    },
+    {
+     "title": "J. F. Quack, « Aus zwei spätzeitlichen Traumbüchern (Pap. Berlin P. 29009 und 23058) », dans H. Knuf, C. Leitz et D. von Recklinghausen (dir.), Honi soit qui mal y pense (OLA), 2010",
+     "kind": "étude secondaire",
+     "corpus": "Livres des rêves hiératiques tardifs",
+     "url": "http://archiv.ub.uni-heidelberg.de/propylaeumdok/2081/1/Quack_Aus_zwei_spaetzeitlichen_Traumbuechern_2010.pdf",
+     "verification": "Titre, éditeurs et PDF Propylaeum-DOK repérés par WebSearch dans cette session. La pagination diverge selon les sources : p. 99-110 et pl. 34-37 (cluster Asie-Europe de Heidelberg), ou p. 99-104 et pl. 34-35 (notice Elephantine SMB). PDF non ouvert : l'hôte archiv.ub.uni-heidelberg.de ne se résout pas.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "Dépôt Propylaeum-DOK. Licence du dépôt non lue.",
+     "relevance": "Comble la lacune « Quack 2010, späthieratische Traumbücher » : deux livres des rêves hiératiques tardifs de Berlin, comparables au P. Chester Beatty III.",
+     "priority": "élevée",
+     "authors_or_editors": "Joachim F. Quack",
+     "holding_or_publisher": "Peeters (Orientalia Lovaniensia Analecta)",
+     "publication_year": "2010"
+    },
+    {
+     "title": "L. Prada, « Dream books, ancient Egypt », The Encyclopedia of Ancient History (Wiley), DOI 10.1002/9781444338386.wbeah15116.pub2",
+     "kind": "étude secondaire",
+     "corpus": "Études modernes",
+     "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/9781444338386.wbeah15116.pub2",
+     "verification": "Titre « Dream books, ancient Egypt - Prada - Major Reference Works - Wiley Online Library » vu dans WebSearch. Le DOI .pub2 désigne une version révisée de la notice wbeah15116, dont la première version, « Dream books (Pharaonic Egypt) », est de Szpakowska (2012, d'après l'extrait). Page non ouverte : onlinelibrary.wiley.com ne se résout pas. Date de la révision non vue.",
+     "verified": true,
+     "access": "restreint / payant",
+     "license_note": "Ouvrage de référence payant.",
+     "relevance": "Version à jour de la notice encyclopédique. Elle corrige l'URL attendue de la notice Szpakowska signalée en lacune.",
+     "priority": "moyenne",
+     "authors_or_editors": "Luigi Prada",
+     "holding_or_publisher": "Wiley-Blackwell"
+    },
+    {
+     "title": "K. Szpakowska, « Dream Interpretation in the Ramesside Age », dans Ramesside Studies in Honour of K. A. Kitchen, 2011, p. 509-517",
+     "kind": "étude secondaire",
+     "corpus": "Études modernes / P. Chester Beatty III",
+     "url": "https://cronfa.swan.ac.uk/Record/cronfa661",
+     "verification": "Notice Cronfa (Swansea) vue dans WebSearch. Pagination 509-517 et résumé visibles dans l'extrait : l'article discute « the context and dating of the Ramesside Dream Book (Papyrus Chester Beatty III, rt. 1-11) ». Ce titre est déjà présent en double dans l'inventaire : l'entrée est complétée ici par la pagination.",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "relevance": "Discussion moderne de la datation (copie ramesside ou composition antérieure). Source pour le point 7.",
+     "priority": "élevée",
+     "authors_or_editors": "Kasia Szpakowska",
+     "holding_or_publisher": "Rutherford Press (Bolton)",
+     "publication_year": "2011"
+    },
+    {
+     "title": "A. H. Gardiner, Hieratic Papyri in the British Museum, Third Series: Chester Beatty Gift, vol. I (1935) — texte OCR sur Internet Archive",
+     "kind": "édition",
+     "corpus": "Manuels hiératiques / P. Chester Beatty III",
+     "url": "https://archive.org/stream/HIERATICPAPYRIIINTHEBRITISHMUSEUMI/HIERATIC%20PAPYRI%20I%20INTHE%20BRITISH%20MUSEUM_I_djvu.txt",
+     "verification": "URL du texte OCR vue plusieurs fois dans WebSearch. Les extraits rapportent que Gardiner qualifie le manuel de « possibly the earliest Dream-book in existence » qui « may well date back to the Twelfth Dynasty », et que la langue est du moyen égyptien avec une graphie du début de l'époque ramesside. archive.org est bloqué : page non ouverte.",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "license_note": "Gardiner est mort en 1963 (date de mémoire, non vérifiée en session). L'œuvre serait protégée dans l'UE jusqu'en 2033 inclus. La mise en ligne sur archive.org n'a pas d'autorisation connue : à utiliser pour vérifier seulement, sans reproduire le texte.",
+     "relevance": "Édition princeps. Source primaire pour les points 1, 2, 3 et 7.",
+     "priority": "critique",
+     "authors_or_editors": "Alan H. Gardiner",
+     "holding_or_publisher": "British Museum",
+     "publication_year": "1935"
+    },
+    {
+     "title": "A. L. Oppenheim, The Interpretation of Dreams in the Ancient Near East, with a Translation of an Assyrian Dream-Book, Transactions of the American Philosophical Society NS 46/3, 1956",
+     "kind": "étude secondaire",
+     "corpus": "Études modernes / comparatisme",
+     "url": "https://books.google.de/books/about/The_Interpretation_of_Dreams_in_the_Anci.html?id=amteT5_CwboC",
+     "verification": "Notice Google Books et référence TAPS 46/3 (1956) vues dans WebSearch. Un résultat secondaire lui attribue un comptage de « 143 bons et 91 mauvais présages » pour la section principale du manuel égyptien, plus 4 pour la section de Seth. Ce chiffre n'est pas confirmé dans l'ouvrage.",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "relevance": "Source possible d'un comptage publié des entrées (point 2). Le chiffre reste à vérifier dans le texte.",
+     "priority": "moyenne",
+     "authors_or_editors": "A. Leo Oppenheim",
+     "holding_or_publisher": "American Philosophical Society",
+     "publication_year": "1956"
+    }
+   ],
+   "fact_checks": [
+    {
+     "claim": "1) Une formule ou un rituel adressé à Isis contre le mauvais rêve figure dans le P. Chester Beatty III. Localisation (colonne et ligne) demandée.",
+     "verdict": "nuancé",
+     "evidence": "L'existence de la formule est soutenue par plusieurs sources concordantes, mais la localisation n'a pas pu être lue. Un blog (isiopolis.com) qui suit Gardiner donne l'incipit « Come to me, come to me, my mother Isis… », la rubrique « paroles dites par un homme qui s'éveille en sa place » et des offrandes : pain-pesen et herbes fraîches imprégnées de bière et d'encens (la myrrhe n'est pas confirmée). Un extrait de la page SAE Leipzig (traduction allemande du recto) mentionne aussi une formule finale récitée au réveil, l'identification du dormeur à Horus protégé par Isis. Aucune source vue ne donne la colonne et la ligne. Par la notice BM EA10683,3 (recto, colonnes 8-11), on peut seulement situer la formule à la fin de la section des « suivants d'Horus », donc dans les colonnes 8 à 10. La localisation « r. 10,10-19 », connue de mémoire, n'est PAS vérifiée. Les pages TLA et SAE, qui la donneraient, ne sont pas joignables dans la session.",
+     "source_url": "https://sae.saw-leipzig.de/de/dokumente/papyrus-london-bm-ea-10683-rto"
+    },
+    {
+     "claim": "2) Nombre d'entrées du livre des rêves (favorables et défavorables, section de Seth) selon Gardiner 1935, Szpakowska ou un autre comptage publié.",
+     "verdict": "non vérifiable",
+     "evidence": "Aucun comptage n'a été lu dans une source savante primaire pendant la session. Les résultats secondaires divergent. D'une part « 139 bons et 83 mauvais » (résumé d'Academia, et inventaire de la première passe : 226 = 139 + 83 + 4). D'autre part « 143 bons et 91 mauvais dans la section principale, et 4 dans la section de Seth », attribué à Oppenheim 1956 par un site non académique. Une autre source parle de « plus de deux cents » entrées, et un résumé évoque « 227 entries » sans lien clair avec ce papyrus. Le chiffre « 108 » circule sur des sites de vulgarisation sans source. L'écart vient sans doute du traitement des lignes lacunaires. Recommandation : garder ces chiffres comme HYPOTHÈSE et recompter sur la notice TLA OOJE2N5KYNAZ5HEVCBHGI233J4 dès que le domaine sera autorisé.",
+     "source_url": "https://books.google.de/books/about/The_Interpretation_of_Dreams_in_the_Anci.html?id=amteT5_CwboC"
+    },
+    {
+     "claim": "3) Formulation exacte de l'entrée de l'âne (r. 2,21 ?) selon une traduction savante.",
+     "verdict": "nuancé",
+     "evidence": "Deux traductions savantes concordent sur le sens. Selon l'extrait de WebSearch, Noegel (PDF sur faculty.washington.edu) donne « eating the flesh of a donkey: good; (it means) he will become great », avec un jeu de mots sur ꜥꜣ « âne » / ꜥꜣ « grand ». La traduction allemande SAE Leipzig donne, d'après l'extrait, « manger de la chair d'âne : bon (gut) ; il deviendra grand ». Une autre version, de source non identifiée, porte « his promotion ». La référence de ligne « r. 2,21 » vient de Noegel (première passe) et n'a pas été revue dans cette session. La formulation mot à mot n'a pas pu être lue : les pages SAE et TLA ne sont pas joignables.",
+     "source_url": "https://faculty.washington.edu/snoegel/PDFs/articles/Noegel%2045%20TGD%202006.pdf"
+    },
+    {
+     "claim": "4) Une notice TLA du RECTO existe : thesaurus-linguae-aegyptiae.de/text/OOJE2N5KYNAZ5HEVCBHGI233J4 (« Traumbuch »).",
+     "verdict": "confirmé",
+     "evidence": "WebSearch renvoie la notice « Recto: Traumbuch (Identifiant de texte OOJE2N5KYNAZ5HEVCBHGI233J4) » sur le miroir tla.digital, en français et en arabe (pages 6 et 14, ce qui suppose un texte de plusieurs pages de phrases). Le chemin indiqué est « Wissenschaftliche Texte > Mantische und divinatorische Texte > pChester Beatty III = pBM EA 10683 ». Les auteurs sont Marc Brose, avec L. Popko, S. Damm et P. Dils. L'édition citée est Gardiner 1935, vol. 1, p. 7-23 et pl. 5-8a et 12. L'objet parent est QL5ZSZPL2VFOFBEI2IDSOEKBVI. L'agent qui citait l'URL avait raison. L'autre agent n'avait trouvé que les notices du verso (OXI2EWMK6JBCVEB3D76O2LHBMA, 2PDWASQQQBG6NN7VU3SGCXF5EE). Contenu non ouvert (domaine bloqué).",
+     "source_url": "https://tla.digital/text/OOJE2N5KYNAZ5HEVCBHGI233J4?page=6&lang=fr"
+    },
+    {
+     "claim": "5) Notices du British Museum EA10683,3 et EA10683,4.",
+     "verdict": "confirmé",
+     "evidence": "Les deux URL sont renvoyées par WebSearch avec un extrait de notice. EA10683,3 : « Sheet 3 recto, columns 8-11: Hieratic dream book; verso, columns 4-5: Hieratic literary text written by Qenherkhepshef ». EA10683,4 : « Frame 4 (forty-seven fragments) recto, column 11: Hieratic dream book; verso, column x+1 ». La série complète se recoupe ainsi : ,1 = colonnes 1-3 du recto ; ,2 = colonnes 4-7 ; ,3 = colonnes 8-11 ; ,4 = fragments de la colonne 11. Les pages complètes renvoient une erreur HTTP 403 à WebFetch.",
+     "source_url": "https://www.britishmuseum.org/collection/object/Y_EA10683-4"
+    },
+    {
+     "claim": "6a) La traduction allemande de Quack dans TUAT inclut le livre des rêves du P. Chester Beatty III.",
+     "verdict": "infirmé",
+     "evidence": "La contribution de Quack à TUAT NF 4 (2008) s'intitule « Demotische magische und divinatorische Texte » (p. 331-385). Elle porte sur des textes DÉMOTIQUES, dont les livres des rêves de Carlsberg (p. 359-361, d'après le TLA). Aucune source vue n'indique qu'elle traduit le manuel hiératique ramesside. Réserve : la table complète de TUAT NF 4 n'a pas été lue, et une traduction du P. Chester Beatty III par un autre auteur dans ce volume ou dans un autre volume TUAT n'est pas exclue.",
+     "source_url": "https://www.uni-heidelberg.de/fakultaeten/philosophie/zaw/aegy/institut/quack_publ.html"
+    },
+    {
+     "claim": "6b) Lichtheim, Ancient Egyptian Literature, inclut une traduction du livre des rêves.",
+     "verdict": "non vérifiable",
+     "evidence": "Les tables des matières partielles d'AEL II (New Kingdom) vues dans les résultats (UC Press, JSTOR j.ctvqc6j1s, scan non autorisé) ne mentionnent pas le livre des rêves. Elles mentionnent les chants d'amour du Chester Beatty I, Ouenamon, les hymnes, etc. Aucune table complète n'a été lue : on ne peut pas affirmer formellement l'absence. Probablement absent, mais à confirmer sur une table complète (catalogue de bibliothèque, ou JSTOR si le domaine est autorisé).",
+     "source_url": "https://www.jstor.org/stable/j.ctvqc6j1s"
+    },
+    {
+     "claim": "7) Une composition du livre des rêves au Moyen Empire est défendue dans la littérature savante (qui, où).",
+     "verdict": "confirmé",
+     "evidence": "Gardiner 1935 (Hieratic Papyri in the British Museum, 3rd Series, vol. I, section sur le Dream-book) écrit, d'après les extraits OCR d'archive.org vus par WebSearch, que le texte « may well date back to the Twelfth Dynasty ». Il s'appuie sur la langue, du moyen égyptien, plus ancienne que la graphie, qui est celle du début de l'époque ramesside. La page exacte n'a pas été lue. Cette position est reprise par Britannica et par la BAR (première passe). Szpakowska 2011 (« Dream Interpretation in the Ramesside Age », p. 509-517) discute la datation, mais son résumé ne permet pas de dire si elle accepte ou rejette l'origine Moyen Empire. Quack 2010 n'a pas pu être lu sur ce point.",
+     "source_url": "https://archive.org/stream/HIERATICPAPYRIIINTHEBRITISHMUSEUMI/HIERATIC%20PAPYRI%20I%20INTHE%20BRITISH%20MUSEUM_I_djvu.txt"
+    }
+   ],
+   "gaps": [
+    "Localisation exacte (colonne et ligne) de la formule à Isis : à lire dans la notice TLA OOJE2N5KYNAZ5HEVCBHGI233J4 ou sur la page SAE. Hypothèse de mémoire NON vérifiée : r. 10,10-19.",
+    "Comptage des entrées (bonnes, mauvaises, section de Seth) : aucune source savante lue. Les chiffres 139/83, 143/91+4 et 226 restent à recompter sur le TLA ou dans Gardiner 1935.",
+    "Formulation mot à mot de l'entrée de l'âne et confirmation de la ligne r. 2,21 : non lues (TLA et SAE bloqués).",
+    "Position de Szpakowska 2011 et 2003 sur l'origine Moyen Empire : le texte de l'article n'a pas été lu.",
+    "Absence du livre des rêves dans Lichtheim AEL II : une table des matières complète reste à consulter.",
+    "Table complète de TUAT NF 4 : savoir si un autre chapitre traduit le P. Chester Beatty III.",
+    "Pagination exacte et numéro OLA de Quack 2010 (p. 99-104 ou 99-110).",
+    "Date de la révision de la notice Wiley par Prada (.pub2).",
+    "Hôtes à autoriser dans les réglages réseau de la session pour WebFetch : thesaurus-linguae-aegyptiae.de, tla.digital, sae.saw-leipzig.de, archive.org, archiv.ub.uni-heidelberg.de, www.uni-heidelberg.de, www.academia.edu, onlinelibrary.wiley.com, rsc.byu.edu. britishmuseum.org renvoie une erreur 403.",
+    "Les crédits Firecrawl sont épuisés : le message de l'outil indique que les crédits MCP quotidiens se rechargent dans environ 12 h 48 min (https://www.firecrawl.dev/billing/s/G6oTcfJYIOm1nDw4i4-O9cHaH3G_7eqIMgOKCTL2hyE)."
+   ]
+  },
+  {
+   "label": "Sources antiques manquantes",
+   "sources": [
+    {
+     "title": "Setne II (BM 10822) – notice d'objet TLA (deux identifiants d'objet) et textes Col. I-III, IV-V, VI-VII",
+     "kind": "base de données",
+     "corpus": "Récits démotiques (Setne II / Si-Osiris)",
+     "url": "https://thesaurus-linguae-aegyptiae.de/object/TFAOS52LW5A4NKBZKXXHMVN2V4",
+     "verification": "Résultats WebSearch : notices TLA « Setne II (BM 10822) » (objets TFAOS52LW5A4NKBZKXXHMVN2V4 et SM6PFKDQGFDA3AYO43M3F6JNKA ; textes 3EEMKXLZGRAY3ISA3WPBJ7JNV4, DL2C5H2YSZBNTP5OBAUQXV557A, AF2QTSAD4JEOJBFLKQQMQP2RXY). D'après l'extrait, la provenance est Gebelein, la datation hellénistique, et les comptes grecs au recto renvoient au règne de Claude. Page non ouverte : domaine bloqué.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "relevance": "Confirme le numéro BM 10822 de Setne II et fournit le texte démotique translittéré et traduit par colonnes.",
+     "priority": "critique",
+     "holding_or_publisher": "BBAW / Thesaurus Linguae Aegyptiae",
+     "license_note": "Licence TLA à confirmer (page Licenses non lue)"
+    },
+    {
+     "title": "Papyrus from the Setne Khaemwaset stories (British Museum, via Google Arts & Culture)",
+     "kind": "images/numérisation",
+     "corpus": "Récits démotiques (Setne II)",
+     "url": "https://artsandculture.google.com/asset/papyrus-from-the-setne-khaemwaset-stories/NQESS_AxVzFuzg",
+     "verification": "Résultats WebSearch : notice du British Museum indiquant que Setne II est au BM. Un premier résultat donnait le numéro d'enregistrement « .10822.2 », Assouan comme lieu de découverte et une datation romaine. Une seconde recherche n'a pas retrouvé le numéro dans le texte extrait. Page britishmuseum.org : HTTP 403.",
+     "verified": true,
+     "access": "inconnu",
+     "relevance": "Image et notice muséale de Setne II. Le numéro EA 10822 est corroboré, avec des divergences sur la provenance et la date.",
+     "priority": "élevée",
+     "holding_or_publisher": "British Museum"
+    },
+    {
+     "title": "F. Ll. Griffith, trad. anglaise des récits de Khamuas (Setne I et II), sur attalus.org",
+     "kind": "traduction",
+     "corpus": "Récits démotiques (Setne II)",
+     "url": "https://www.attalus.org/egypt/khamuas.html",
+     "verification": "Résultat WebSearch : la page présente la traduction de Griffith, cite le papyrus EA 10822 et le date de l'époque ptolémaïque. L'extrait mentionne le rêve de Mehusekhe (§ 8-1 à 8-3, 8-10). Page non ouverte : www.attalus.org est bloqué par le réseau de la session.",
+     "verified": true,
+     "access": "libre / domaine public",
+     "relevance": "Traduction ancienne (Griffith 1900, mort en 1934), en domaine public, de l'épisode du rêve d'incubation de Mehusekhe, qui annonce la naissance de Si-Osiris.",
+     "priority": "critique",
+     "authors_or_editors": "F. Ll. Griffith (trad.)",
+     "publication_year": "1900 (date de la traduction d'origine, non vérifiée en session)",
+     "license_note": "Traduction de Griffith en domaine public. Le statut de la mise en page d'attalus.org n'a pas été vérifié."
+    },
+    {
+     "title": "Herodotus, The Persian Wars, trad. A. D. Godley (Loeb 1920), II, 139-141, sur Perseids/Scaife CTS",
+     "kind": "traduction",
+     "corpus": "Sources grecques sur l'Égypte",
+     "url": "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/2.139.1-2.140.1",
+     "verification": "Résultats WebSearch : extraits de Godley pour II, 139 (« after seeing in a dream one who stood over him… » ; « troubled by what he saw in his dream, Sabacos departed ») et pour II, 141 (« the priest of Hephaestus whose name was Sethos »). Il existe aussi une URL pour II, 141.1-2 (cts.perseids.org/.../2.141.1-2.141.2). Page non ouverte : hôte bloqué.",
+     "verified": true,
+     "access": "libre / domaine public",
+     "relevance": "Songe de Sabacos (II, 139) et songe de Séthon (II, 141) : rêves royaux égyptiens chez Hérodote.",
+     "priority": "critique",
+     "authors_or_editors": "A. D. Godley",
+     "publication_year": "1920",
+     "license_note": "Godley est mort en 1925 : traduction en domaine public."
+    },
+    {
+     "title": "Herodotus The Persian Wars (Godley)/Book II – Wikisource",
+     "kind": "traduction",
+     "corpus": "Sources grecques sur l'Égypte",
+     "url": "https://en.wikisource.org/wiki/Herodotus_The_Persian_Wars_(Godley)/Book_II",
+     "verification": "URL apparue dans les résultats WebSearch. L'extrait lu ne va pas jusqu'aux chapitres 139-141. Page non ouverte : hôte bloqué.",
+     "verified": true,
+     "access": "libre / domaine public",
+     "relevance": "Autre accès en domaine public à Hérodote II, 139-141.",
+     "priority": "moyenne",
+     "authors_or_editors": "A. D. Godley"
+    },
+    {
+     "title": "S. West, « And it came to pass that Pharaoh dreamed: notes on Herodotus 2.139, 141 », Classical Quarterly",
+     "kind": "étude secondaire",
+     "corpus": "Sources grecques sur l'Égypte",
+     "url": "https://www.cambridge.org/core/journals/classical-quarterly/article/abs/and-it-came-to-pass-that-pharaoh-dreamed-notes-on-herodotus-2139-141/95D3AC1BF62D9C74C2B3B6E7A45C8494",
+     "verification": "Résultats WebSearch : notice Cambridge Core. L'autrice (Stephanie West) est donnée dans un résumé de recherche. L'année n'a pas été vue.",
+     "verified": true,
+     "access": "restreint / payant",
+     "relevance": "Commentaire spécialisé des deux rêves royaux d'Hérodote et de leur fond égyptien.",
+     "priority": "élevée",
+     "authors_or_editors": "Stephanie West",
+     "holding_or_publisher": "Cambridge University Press"
+    },
+    {
+     "title": "Diodorus Siculus, Library of History, Livre I (trad. C. H. Oldfather, Loeb 1933), LacusCurtius",
+     "kind": "traduction",
+     "corpus": "Sources grecques sur l'Égypte",
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/1A*.html",
+     "verification": "Résultats WebSearch : la page Thayer reproduit le volume I du Loeb (1933) et le déclare en domaine public. Son lien « next » mène à I, 30-41, ce qui suggère que I, 25 se trouve sur cette page, sans confirmation. Le texte de I, 25 n'a pas été lu : hôte bloqué.",
+     "verified": false,
+     "access": "libre / domaine public",
+     "relevance": "Diodore I, 25 : Isis guérit les malades dans leur sommeil (incubation). La traduction est en domaine public d'après Thayer (publication américaine de 1933 non renouvelée).",
+     "priority": "critique",
+     "authors_or_editors": "C. H. Oldfather",
+     "publication_year": "1933"
+    },
+    {
+     "title": "Strabon, Géographie XVII, 1, 17 (Canope, sanctuaire de Sarapis, incubation), trad. H. L. Jones (Loeb), LacusCurtius / textbase.scriptorium.ro",
+     "kind": "traduction",
+     "corpus": "Sources grecques sur l'Égypte",
+     "url": "https://textbase.scriptorium.ro/strabo/the_geography_of_strabo/book_xvii/chapter_i/17",
+     "verification": "Résultat WebSearch : extrait de XVII, 1, 17. Le temple de Sarapis à Canope est réputé pour ses guérisons, et des gens, y compris du plus haut rang, y dorment pour eux-mêmes ou pour d'autres. La page Thayer du livre XVII (17A*) a aussi été repérée, sans que la sous-page exacte soit confirmée.",
+     "verified": true,
+     "access": "libre / domaine public",
+     "relevance": "Témoignage direct de l'incubation à Canope.",
+     "priority": "élevée",
+     "authors_or_editors": "H. L. Jones (trad. Loeb) – attribution d'après la source Thayer, non vérifiée pour le site scriptorium"
+    },
+    {
+     "title": "Plutarque, De Iside et Osiride 28 (songe de Ptolémée Ier : la statue de Sinope / Sarapis), trad. F. C. Babbitt, Perseus",
+     "kind": "traduction",
+     "corpus": "Sources grecques sur l'Égypte",
+     "url": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0007.tlg089.perseus-eng3:28",
+     "verification": "Résultats WebSearch : extrait de Babbitt (« Ptolemy Soter saw in a dream the colossal statue of Pluto in Sinope… »), avec Timothée et Manéthon de Sebennytos. Les pages Thayer d'Isis and Osiris sont aussi apparues.",
+     "verified": true,
+     "access": "libre / domaine public",
+     "relevance": "Rêve royal fondateur du culte de Sarapis, interprété par des prêtres égyptiens.",
+     "priority": "élevée",
+     "authors_or_editors": "F. C. Babbitt",
+     "publication_year": "1936 (Loeb Moralia V, date non vérifiée en session)",
+     "license_note": "Babbitt est mort en 1935 (non vérifié) ; statut de domaine public à confirmer."
+    },
+    {
+     "title": "Tacite, Histoires IV, 83-84 (songe de Ptolémée, Sarapis), trad. C. H. Moore (Loeb), LacusCurtius",
+     "kind": "traduction",
+     "corpus": "Sources latines sur l'Égypte",
+     "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Tacitus/Histories/4D*.html",
+     "verification": "Résultats WebSearch : la page Thayer du livre IV et sacred-texts.com/cla/tac/h04080.htm décrivent la vision nocturne de Ptolémée, révélée aux prêtres égyptiens. Le découpage exact de la page 4D n'a pas été confirmé.",
+     "verified": true,
+     "access": "libre / domaine public",
+     "relevance": "Version latine du même rêve royal ; les prêtres égyptiens servent d'interprètes.",
+     "priority": "moyenne",
+     "authors_or_editors": "C. H. Moore (trad. Loeb) – attribution non vérifiée en session"
+    },
+    {
+     "title": "Jamblique, On the Mysteries of the Egyptians, Chaldeans, and Assyrians, trad. Thomas Taylor (1821 ; réimpr. 1895), Project Gutenberg n° 72815",
+     "kind": "traduction",
+     "corpus": "Sources grecques sur l'Égypte",
+     "url": "https://gutenberg.org/cache/epub/72815/pg72815-images.html",
+     "verification": "Résultats WebSearch : notice Gutenberg (eBook n° 72815, publié le 29/01/2024, fac-similé de l'édition de 1821) ; la Wellcome Collection conserve l'exemplaire original (Chiswick, Whittingham, 1821), sans restriction de droits. La présence du livre III (rêves divins) n'a pas été vérifiée dans le texte.",
+     "verified": true,
+     "access": "libre / domaine public",
+     "relevance": "De mysteriis III, 2-3 : théorie des songes envoyés par les dieux, attribuée à la sagesse égyptienne (Abammon).",
+     "priority": "moyenne",
+     "authors_or_editors": "Thomas Taylor",
+     "publication_year": "1821"
+    },
+    {
+     "title": "Le Songe de Nectanébo (version démotique, P. Carlsberg 562 ; K. Ryholt, ZPE 1998), traduction sur attalus.org",
+     "kind": "traduction",
+     "corpus": "Récits démotiques",
+     "url": "https://www.attalus.org/egypt/nectanebo.html",
+     "verification": "Résultats WebSearch : version démotique publiée par Ryholt (P. Carlsberg 562, ZPE 1998), fragments de Tebtynis vers 100 apr. J.-C. Une suite prophétique figure dans Ryholt 2012 (Narrative Literature from the Tebtunis Temple Library) ; une version grecque est connue. Page non ouverte.",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "relevance": "Rêve royal (Nectanébo II) dans la littérature démotique. Peut remplacer l'épisode onirique introuvable du cycle de Pétoubastis.",
+     "priority": "élevée",
+     "authors_or_editors": "K. Ryholt"
+    },
+    {
+     "title": "Cycle de Pétoubastis : épisode de Pétékhonsou et Serpot (P. Vienne D 6165), traduction sur attalus.org",
+     "kind": "traduction",
+     "corpus": "Récits démotiques (cycle de Pétoubastis)",
+     "url": "https://www.attalus.org/egypt/petekhons.html",
+     "verification": "Résultat WebSearch : traduction de l'épisode des Amazones (P. Vienne 6165). Aucun rêve n'est mentionné dans les extraits. La page cite les traductions françaises de Chauveau et Agut-Labordère. Page non ouverte.",
+     "verified": true,
+     "access": "inconnu",
+     "relevance": "Texte du cycle consulté pour un éventuel rêve ; aucun épisode onirique n'a été repéré.",
+     "priority": "faible"
+    },
+    {
+     "title": "Dream Stela of Tanwetamani : « Imperial Art: Duality on Tanwetamani's Dream Stela », Arts (MDPI) 13(4), 128",
+     "kind": "étude secondaire",
+     "corpus": "Stèles royales (Tanoutamon)",
+     "url": "https://mdpi.com/2076-0752/13/4/128",
+     "verification": "Résultat WebSearch : l'article cite Grimal 1981 (JE 48863-48866) et Jansen-Winkeln 2009. Page non ouverte : www.mdpi.com est bloqué. Auteur non vu.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "relevance": "Étude récente en accès ouvert de la stèle du Songe ; bibliographie d'édition.",
+     "priority": "élevée",
+     "publication_year": "2024 (déduite du volume 13, non vérifiée)"
+    },
+    {
+     "title": "« La Stele del Sogno di Tanutamon » (PDF, MediterraneoAntico, 2025)",
+     "kind": "étude secondaire",
+     "corpus": "Stèles royales (Tanoutamon)",
+     "url": "https://mediterraneoantico.it/wp-content/uploads/2025/06/La-Stele-del-Sogno-di-Tanutamon.pdf",
+     "verification": "Résultat WebSearch : d'après le résumé, la stèle (granit, environ 132 cm), d'abord au Caire sous JE 48863, se trouve aujourd'hui au Musée de Nubie d'Assouan.",
+     "verified": true,
+     "access": "inconnu",
+     "relevance": "Indique la localisation actuelle (Musée de Nubie, Assouan). Source de vulgarisation, à recouper avec une notice muséale.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "pLeiden I 371 = AMS 64 – notice d'objet TLA",
+     "kind": "base de données",
+     "corpus": "Lettres aux morts",
+     "url": "https://thesaurus-linguae-aegyptiae.de/object/YIRNJAFZ5ZE2PEBN6AQFFVDGXU",
+     "verification": "Résultats WebSearch : notice TLA (concordance AMS 64) avec bibliographie (Gardiner et Sethe 1928, pl. 7-8). Une thèse de Leiden la classe parmi les lettres de la XIXe dynastie, région memphite, destinées à « apaiser un esprit en colère ». Page non ouverte.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "relevance": "Notice de référence de la lettre au défunt de Leyde ; aucune mention de rêve n'a été confirmée.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "A. H. Gardiner et K. Sethe, Egyptian Letters to the Dead, mainly from the Old and Middle Kingdoms, Londres, EES, 1928",
+     "kind": "édition",
+     "corpus": "Lettres aux morts",
+     "url": "https://openlibrary.org/works/OL1433017W",
+     "verification": "Résultats WebSearch : notices Open Library, Zenon DAI, ARCE et TAMU. Le contenu inclut « The Leyden papyrus 371 ».",
+     "verified": true,
+     "access": "inconnu",
+     "relevance": "Édition princeps de P. Leiden I 371 et d'autres lettres aux morts.",
+     "priority": "élevée",
+     "authors_or_editors": "A. H. Gardiner, K. Sethe",
+     "publication_year": "1928",
+     "license_note": "Gardiner est mort en 1963 : l'ouvrage reste protégé dans l'UE jusqu'en 2033 (date de décès non vérifiée en session)."
+    },
+    {
+     "title": "Thèse de Leiden sur les lettres aux morts (« Only the dead can tell us… »)",
+     "kind": "étude secondaire",
+     "corpus": "Lettres aux morts",
+     "url": "https://scholarlypublications.universiteitleiden.nl/access/item%3A3766125/view",
+     "verification": "Résultats WebSearch : chapitres de la thèse en accès ouvert (items 3766124, 3766125, 3766128), avec un tableau citant P. Leiden I 371. Auteur et année non vus.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "relevance": "Étude récente, en accès libre, du corpus des lettres aux morts et de leur contexte.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "F. Hoffmann, chapitre sur la magie dans l'Égypte ancienne (2015), Propylaeum-DOK, citant Mérikarê E 136-137",
+     "kind": "étude secondaire",
+     "corpus": "Littérature sapientiale (Mérikarê)",
+     "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/5478/1/Hoffmann_Ancient_Egypt_2015.pdf",
+     "verification": "Résultat WebSearch : le chapitre cite Mérikarê E 136-137 : le Créateur a donné la magie (heka) pour écarter le coup des événements, et il veille sur eux. La mention d'un rêve n'apparaît pas dans l'extrait.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "relevance": "Localise le passage de Mérikarê (E 136-137) souvent rapproché des rêves (« veillant sur eux nuit et jour »).",
+     "priority": "moyenne",
+     "authors_or_editors": "Friedhelm Hoffmann",
+     "publication_year": "2015"
+    }
+   ],
+   "fact_checks": [
+    {
+     "claim": "Le papyrus de Setne II (Si-Osiris) porte le numéro British Museum EA 10822.",
+     "verdict": "confirmé",
+     "evidence": "Le TLA catalogue l'objet comme « Setne II (BM 10822) », avec trois textes par colonnes. attalus.org (Griffith) donne EA 10822. La notice BM sur Google Arts & Culture donne « .10822.2 ». D'autres sources citent une ancienne cote « BM 604 » (verso), non éclaircie. Provenance (Gebelein selon le TLA, Assouan selon le BM) et datation (hellénistique ou romaine, comptes grecs du règne de Claude au recto) divergent.",
+     "source_url": "https://thesaurus-linguae-aegyptiae.de/object/TFAOS52LW5A4NKBZKXXHMVN2V4"
+    },
+    {
+     "claim": "Setne II contient un épisode de rêve : Mehusekhe, épouse de Setne, reçoit en songe des instructions et conçoit Si-Osiris, dont le nom est aussi donné en rêve.",
+     "verdict": "confirmé",
+     "evidence": "Les résultats de recherche (Wikipedia, attalus.org § 8-1 à 8-3 et 8-10) décrivent un rêve où Mehusekhe reçoit l'ordre d'aller en un lieu précis une nuit donnée, avant de concevoir. L'enfant est nommé Si-Osiris sur instruction reçue en songe. Le texte est lacunaire. Le détail traditionnel (temple, plante de colocase ou melon) n'a pas été confirmé en session.",
+     "source_url": "https://www.attalus.org/egypt/khamuas.html"
+    },
+    {
+     "claim": "Hérodote II, 139 : Sabacos quitte l'Égypte après un songe où un personnage, debout au-dessus de lui, l'exhorte à rassembler et à couper en deux les prêtres d'Égypte.",
+     "verdict": "confirmé",
+     "evidence": "Extraits Godley (Perseids) : « after seeing in a dream one who stood over him and urged him to gather together all the Priests in Egypt » ; « troubled by what he saw in his dream, Sabacos departed from Egypt of his own accord ».",
+     "source_url": "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/2.139.1-2.140.1"
+    },
+    {
+     "claim": "Hérodote II, 141 : Séthon, prêtre d'Héphaïstos devenu roi, reçoit dans le temple un songe où le dieu lui promet son secours contre Sennachérib.",
+     "verdict": "nuancé",
+     "evidence": "Le contexte est confirmé (Séthon, prêtre d'Héphaïstos ; il se lamente dans le sanctuaire devant la statue du dieu ; l'article de S. West évoque « Sethos' dream (141) »). La formulation exacte du rêve (le dieu debout à ses côtés, la promesse d'aide) n'a pas été lue dans les extraits, car les pages sont bloquées.",
+     "source_url": "https://cts.perseids.org/read/greekLit/tlg0016/tlg001/perseus-eng2/2.141.1-2.141.2"
+    },
+    {
+     "claim": "Diodore I, 25 : Isis apparaît aux malades pendant leur sommeil et les guérit, ce qui témoigne de l'incubation.",
+     "verdict": "nuancé",
+     "evidence": "Plusieurs sources secondaires (Isiopolis ; un chapitre universitaire sur Isis et Sarapis : « Diodoros wrote that Isis showed herself to suppliants in their dreams ») confirment le contenu. Le texte d'Oldfather (LacusCurtius, Loeb 1933, domaine public) n'a pas pu être lu : penelope.uchicago.edu est bloqué. La formulation et la numérotation exactes restent à vérifier directement.",
+     "source_url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/1A*.html"
+    },
+    {
+     "claim": "Autres sources gréco-latines sur les rêves en Égypte : Strabon XVII, 1, 17 (incubation à Canope), Plutarque, De Iside 28, et Tacite, Hist. IV, 83-84 (songe de Ptolémée Ier sur Sarapis), Jamblique, De mysteriis III.",
+     "verdict": "confirmé",
+     "evidence": "Strabon : extrait confirmant qu'on dort au Sarapieion de Canope pour soi ou pour autrui. Plutarque 28 (Babbitt, Perseus) : « Ptolemy Soter saw in a dream the colossal statue of Pluto in Sinope ». Tacite IV, 83 : vision nocturne révélée aux prêtres égyptiens. Jamblique : traduction de Taylor (1821) sur Gutenberg n° 72815, mais le contenu du livre III n'a pas été vérifié dans le texte.",
+     "source_url": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0007.tlg089.perseus-eng3:28"
+    },
+    {
+     "claim": "L'Enseignement pour Mérikarê contient un passage sur les rêves.",
+     "verdict": "non vérifiable",
+     "evidence": "Le passage repéré (E 136-137 d'après Hoffmann 2015) dit que le Créateur a fait la magie (heka) comme arme pour écarter le coup des événements, en veillant nuit et jour. Aucun extrait n'y montre le mot « rêve » (rswt). Un lien avec les rêves peut venir de l'interprétation de certains traducteurs, mais aucune source ne l'a confirmé. Les traductions de Lichtheim (AEL I, p. 97-109) et de Quack ne sont pas en domaine public et n'ont pas été lues.",
+     "source_url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/5478/1/Hoffmann_Ancient_Egypt_2015.pdf"
+    },
+    {
+     "claim": "Le cycle de Pétoubastis contient un épisode de rêve.",
+     "verdict": "non vérifiable",
+     "evidence": "Aucun résultat ne mentionne de rêve dans le cycle (épisode de Pétékhonsou et Serpot, P. Vienne 6165 ; Lutte pour la cuirasse d'Inaros ; Lutte pour la prébende d'Amon). Comme rêve royal démotique bien attesté, on peut citer à la place le Songe de Nectanébo (P. Carlsberg 562, Ryholt 1998).",
+     "source_url": "https://www.attalus.org/egypt/petekhons.html"
+    },
+    {
+     "claim": "P. Leiden I 371 (lettre d'un veuf à sa femme défunte, XIXe dynastie) mentionne un rêve.",
+     "verdict": "non vérifiable",
+     "evidence": "Les sources confirment la notice TLA (AMS 64), l'édition de Gardiner et Sethe (1928, pl. 7-8), la date (XIXe dynastie), la région memphite et l'objet « apaiser un esprit en colère ». Aucune source vue ne relie la lettre à un rêve. Le nom « Ankhiry » n'a pas été confirmé. La lettre explicitement liée aux mauvais rêves trouvée est une autre : celle de Héni à son père défunt Merou.",
+     "source_url": "https://thesaurus-linguae-aegyptiae.de/object/YIRNJAFZ5ZE2PEBN6AQFFVDGXU"
+    },
+    {
+     "claim": "La stèle du Songe de Tanoutamon (Caire JE 48863) est aujourd'hui au Musée de Nubie d'Assouan.",
+     "verdict": "nuancé",
+     "evidence": "Une source italienne (MediterraneoAntico, 2025) indique que la stèle, autrefois au Caire sous JE 48863, est à présent au Musée de Nubie d'Assouan. Le numéro JE 48863 et l'origine (Gebel Barkal, découverte en 1862) sont corroborés par l'article de MDPI et d'autres sources. Aucune notice muséale officielle (Caire ou Assouan) n'a été trouvée : la localisation repose donc sur une seule source secondaire.",
+     "source_url": "https://mediterraneoantico.it/wp-content/uploads/2025/06/La-Stele-del-Sogno-di-Tanutamon.pdf"
+    },
+    {
+     "claim": "Il existe des traductions en domaine public en ligne pour ces textes.",
+     "verdict": "nuancé",
+     "evidence": "Hérodote (Godley 1920 : Perseids, Wikisource), Diodore (Oldfather 1933 : LacusCurtius), Strabon (Jones, Loeb), Tacite (Loeb), Jamblique (Taylor 1821 : Gutenberg) et Setne II (Griffith : attalus.org) : oui. Plutarque (Babbitt 1936) : statut UE à confirmer. Mérikarê, stèle de Tanoutamon et Pétoubastis : aucune traduction en domaine public vérifiée (les traductions anciennes de Breasted, Ancient Records IV, 1906, pour Tanoutamon n'ont pas été recherchées).",
+     "source_url": "https://en.wikisource.org/wiki/Herodotus_The_Persian_Wars_(Godley)/Book_II"
+    }
+   ],
+   "gaps": [
+    "Le réseau de la session bloque toutes les pages lues par WebFetch ou curl : www.attalus.org, www.mdpi.com, penelope.uchicago.edu (LacusCurtius), cts.perseids.org, en.wikisource.org, www.gutenberg.org ; britishmuseum.org renvoie HTTP 403. Toutes les vérifications reposent sur les extraits de WebSearch.",
+    "Texte exact de Diodore I, 25 (Oldfather) et formulation du songe de Séthon en Hérodote II, 141 : non lus directement.",
+    "Notice officielle du British Museum pour EA 10822 : non lue. Divergences non résolues sur la provenance (Gebelein ou Assouan), la datation (ptolémaïque, romaine ou règne de Claude) et l'ancienne cote « BM 604 ».",
+    "Détails de l'incubation de Mehusekhe dans Setne II (lieu, plante prescrite) : non confirmés.",
+    "Mérikarê : aucune source confirmant une mention explicite du rêve. Le seul passage repéré est E 136-137 sur la magie (heka).",
+    "Cycle de Pétoubastis : aucun épisode onirique identifié. Il faut dépouiller Ryholt 2012 ou Chauveau et Agut-Labordère.",
+    "P. Leiden I 371 : aucune mention de rêve confirmée ; le nom de la défunte n'a pas été vérifié.",
+    "Stèle de Tanoutamon : localisation au Musée de Nubie connue par une seule source secondaire. Aucune notice muséale ni traduction en domaine public (Breasted, Ancient Records IV, 1906) n'a été vérifiée.",
+    "Jamblique, De mysteriis III : présence et contenu du chapitre sur les songes non vérifiés dans le texte de Gutenberg.",
+    "Statut de domaine public de Babbitt (Plutarque, 1936) et des traductions Loeb de Strabon et de Tacite : dates de décès des traducteurs non vérifiées."
+   ]
+  },
+  {
+   "label": "Études et revérifications",
+   "sources": [
+    {
+     "title": "K. Zibelius-Chen, « Kategorien und Rolle des Traumes in Ägypten », Studien zur Altägyptischen Kultur 15 (1988), p. 277-293",
+     "kind": "étude secondaire",
+     "corpus": "Études modernes sur le rêve égyptien",
+     "url": "https://www.die-bibel.de/stichwort/39597/",
+     "authors_or_editors": "Karola Zibelius-Chen",
+     "holding_or_publisher": "Helmut Buske Verlag, Hambourg (revue SAK)",
+     "publication_year": "1988",
+     "verification": "WebSearch (session) : plusieurs bibliographies citent « SAK 15, 1988, S. 277–293 » : notice WiBiLex « Traum / Traumerzählung » (die-bibel.de, qui donne « SAÄK 15, 277-293 »), article BIFAO sur les noms de petits mammifères (journals.openedition.org/bifao/1166), article d'A. Effland sur Abydos (Academia). Aucune numérisation de l'article ni aucun DOI trouvés. Le volume 15 n'a pas de DOI connu. La page WiBiLex n'a pas été ouverte (WebFetch bloqué) : vérification faite sur les extraits de recherche.",
+     "verified": true,
+     "access": "restreint / payant",
+     "license_note": "Article sous droits (Buske). Aucune copie libre repérée.",
+     "relevance": "Étude de référence en allemand sur les catégories de rêves et leur rôle en Égypte. Elle traite aussi l'étymologie rsw.t < rs « s'éveiller » et la datation du livre des rêves.",
+     "priority": "élevée"
+    },
+    {
+     "title": "L. Prada, « Visions of Gods: P. Vienna D 6633–6636, a Fragmentary Pantheon in a Demotic Dream Book », dans A. Dodson, J. J. Johnston et W. Monkhouse (éd.), A Good Scribe and an Exceedingly Wise Man: Studies in Honour of W. J. Tait, Londres, Golden House Publications, 2014",
+     "kind": "édition",
+     "corpus": "Livres des rêves démotiques",
+     "url": "https://www.academia.edu/3719963/Visions_of_Gods_P_Vienna_D_6633_6636_a_Fragmentary_Pantheon_in_a_Demotic_Dream_Book",
+     "authors_or_editors": "Luigi Prada ; volume dirigé par A. Dodson, J. J. Johnston et W. Monkhouse",
+     "holding_or_publisher": "Golden House Publications, Londres ; papyrus à la Österreichische Nationalbibliothek, Vienne",
+     "publication_year": "2014",
+     "verification": "WebSearch (session) : la page Academia.edu porte le titre exact. Le volume Golden House de 2014 est confirmé par la page « bookshelf » de l'Université de Bristol et par la bibliographie Topoi (éditeurs Dodson, Johnston et Monkhouse). Le rattachement de l'article à ce volume vient de Google Scholar et de Dreams of Antiquity, d'après les extraits. Pagination NON confirmée (les sources divergent) et aucun DOI trouvé.",
+     "verified": true,
+     "access": "inconnu",
+     "license_note": "Article sous droits. Le PDF déposé sur Academia par l'auteur n'implique aucune licence ouverte.",
+     "relevance": "Seule section connue d'un livre des rêves égyptien consacrée aux rêves de divinités (IIe s. apr. J.-C.). Utile pour le module « rêves de dieux » de RESOUT.",
+     "priority": "élevée"
+    },
+    {
+     "title": "L. Prada, résumé de communication SCS sur un onirocriticon démotique inédit (P. Vienna D 6104, 6633-6636, 6644, 6668, avec des fragments à Berlin, Yale et Michigan)",
+     "kind": "étude secondaire",
+     "corpus": "Livres des rêves démotiques",
+     "url": "https://classicalstudies.org/annual-meeting/534prada",
+     "authors_or_editors": "Luigi Prada",
+     "holding_or_publisher": "Society for Classical Studies",
+     "verification": "WebSearch (session) : l'extrait du résumé liste les fragments de Vienne et d'autres collections. La page n'a pas été ouverte.",
+     "verified": true,
+     "access": "libre / domaine public",
+     "relevance": "Situe les fragments D 6633-6636 dans un manuel à plusieurs copies (IIe-IIIe s. apr. J.-C.), étudié au chapitre VII de la thèse d'Oxford de 2014.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "P. W. Pestman, « Who Were the Owners, in the “Community of Workmen”, of the Chester Beatty Papyri », dans R. J. Demarée et J. J. Janssen (éd.), Gleanings from Deir el-Medîna, Egyptologische Uitgaven 1, Leyde, 1982, p. 155-172",
+     "kind": "étude secondaire",
+     "corpus": "P. Chester Beatty III (livre des rêves ramesside)",
+     "url": "https://sae.saw-leipzig.de/en/assets/literatur/literaturliste_pchester_beatty_xiii.pdf",
+     "authors_or_editors": "P. W. Pestman",
+     "holding_or_publisher": "Nederlands Instituut voor het Nabije Oosten, Leyde",
+     "publication_year": "1982",
+     "verification": "WebSearch (session) : la référence complète (EU 1, Leyde 1982, 155-172) figure dans la bibliographie SAE de Chester Beatty XIII et dans une publication de Leyde. D'après un extrait de recherche, le TLA (objet pBM 10683) renvoie aux p. 159 et suivantes. Le British Museum ne le cite pas sur la notice vue.",
+     "verified": true,
+     "access": "restreint / payant",
+     "license_note": "Sous droits.",
+     "relevance": "Histoire des propriétaires de la bibliothèque de Qenherkhepeshef, contexte du P. Chester Beatty III.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "G. Pinch, Magic in Ancient Egypt, Londres, British Museum Press, 1994 (fig. 32 cité pour EA10683)",
+     "kind": "étude secondaire",
+     "corpus": "P. Chester Beatty III (livre des rêves ramesside)",
+     "url": "https://www.britishmuseum.org/collection/object/Y_EA10683-2",
+     "authors_or_editors": "Geraldine Pinch",
+     "holding_or_publisher": "British Museum Press",
+     "publication_year": "1994",
+     "verification": "WebSearch (session) : d'après l'extrait de recherche de la notice EA10683, le British Museum cite « G. Pinch, Magic in Ancient Egypt (London 1994), fig.32 ». La page n'a pas été ouverte (le BM renvoyait HTTP 403 lors de la première passe).",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "relevance": "Ouvrage de vulgarisation savante. Il reproduit le papyrus (fig. 32).",
+     "priority": "faible"
+    },
+    {
+     "title": "K.-Th. Zauzich, « Aus zwei demotischen Traumbüchern », Archiv für Papyrusforschung 27 (1980), p. 91-98, pl. 7-8",
+     "kind": "édition",
+     "corpus": "Livres des rêves démotiques",
+     "url": "https://thesaurus-linguae-aegyptiae.de/text/3TG64IKXH5EOHMQGMV7W5VD6MM",
+     "authors_or_editors": "Karl-Theodor Zauzich",
+     "holding_or_publisher": "B. G. Teubner (AfP) ; papyrus Berlin P 15683 et Jena 1209",
+     "publication_year": "1980",
+     "verification": "WebSearch (session) : la référence exacte « AfP 27 (1980) 91-98 » figure dans une bibliographie (obalkyknih.cz) et chez Quack 2010, « Präzision in der Prognose » (avec « T. 7-8 »). D'après l'extrait, la notice TLA de Berlin P 15683 renvoie à « Zauzich, AfP 27, 1980, 92ff. ». Le lien avec Jena 1209 n'est pas confirmé explicitement : il s'appuie sur le TLA et sur Attalus, qui associent les deux papyrus. Les pages TLA n'ont pas été ouvertes. L'AfP 27 n'a pas de DOI connu (les DOI De Gruyter de l'AfP commencent plus tard).",
+     "verified": true,
+     "access": "restreint / payant",
+     "relevance": "Première édition des deux livres des rêves démotiques de Berlin et d'Iéna.",
+     "priority": "élevée"
+    },
+    {
+     "title": "J. F. Quack et K. Ryholt, The Carlsberg Papyri 11: Demotic Literary Texts from Tebtunis and Beyond, CNI Publications 36, Copenhague, Museum Tusculanum Press, 2019 (chapitre « Manuals on Dream Interpretation », p. 185-241)",
+     "kind": "édition",
+     "corpus": "Livres des rêves démotiques (Tebtunis)",
+     "url": "https://researchprofiles.ku.dk/en/publications/demotic-literary-texts-form-tebtunis-and-beyond/",
+     "authors_or_editors": "Joachim Friedrich Quack et Kim Ryholt (la page de la série indique « edited by Kim Ryholt with contributions by J. F. Quack »)",
+     "holding_or_publisher": "Museum Tusculanum Press ; Papyrus Carlsberg Collection, Université de Copenhague",
+     "publication_year": "2019",
+     "verification": "WebSearch (session) : xiv + 535 p. et 55 planches, ISBN 978-87-635-2607-4 (d'après l'URL de la table des matières de l'ETH), d'après le portail KU, la notice DAI et le catalogue de Heidelberg. Le chapitre « Manuals on Dream Interpretation » (p. 185-241) n'est connu que par l'extrait de recherche. Le détail des numéros Carlsberg n'est pas lu (table des matières ETH bloquée). D'après l'extrait de recherche, Trismegistos TM 55964 (manuel onirique de Tebtunis) renvoie à ce volume et à Volten 1942.",
+     "verified": true,
+     "access": "restreint / payant",
+     "license_note": "Livre sous droits.",
+     "relevance": "Édition de référence des manuels oniriques démotiques de Tebtunis : source primaire essentielle pour RESOUT.",
+     "priority": "critique"
+    },
+    {
+     "title": "Table des matières de The Carlsberg Papyri 11 (ETH-Bibliothek)",
+     "kind": "autre",
+     "corpus": "Livres des rêves démotiques (Tebtunis)",
+     "url": "https://toc.library.ethz.ch/objects/pdf03/z01_978-87-635-2607-4_01.pdf",
+     "holding_or_publisher": "ETH-Bibliothek Zürich",
+     "verification": "URL vue dans les résultats WebSearch. L'ouverture a échoué (hôte non autorisé dans la session).",
+     "verified": false,
+     "access": "libre / domaine public",
+     "relevance": "Permet de relever les numéros d'inventaire des manuels oniriques du volume.",
+     "priority": "élevée"
+    },
+    {
+     "title": "J. F. Quack, article sur deux livres des rêves d'époque tardive (Pap. Berlin P. 29009 et 23058), dans le volume d'hommage à H.-J. Thissen, Honi soit qui mal y pense, Louvain, 2010, p. 99-110, pl. 34-37",
+     "kind": "édition",
+     "corpus": "Livres des rêves hiératiques tardifs",
+     "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/3246/1/Quack_Praezision_in_der_Prognose_2010.pdf",
+     "authors_or_editors": "Joachim Friedrich Quack",
+     "holding_or_publisher": "Peeters, Louvain (série OLA, numéro non vérifié)",
+     "publication_year": "2010",
+     "verification": "WebSearch (session) : un résultat indique que Quack a publié en 2010 deux livres des rêves tardifs (Pap. Berlin P. 29009 et 23058). D'après l'extrait, Quack, « Präzision in der Prognose » (2010) renvoie à son étude des livres des rêves hiératiques tardifs (p. 99-110, pl. 34-37). Le titre exact de l'article (« Aus zwei spätzeitlichen Traumbüchern » ?) et son insertion dans le volume Thissen NE SONT PAS confirmés. L'URL donnée est celle de l'article « Präzision », dont l'ouverture a échoué.",
+     "verified": false,
+     "access": "inconnu",
+     "relevance": "Première publication de livres des rêves hiératiques tardifs. Elle met à jour la mention « in Vorbereitung ».",
+     "priority": "élevée"
+    },
+    {
+     "title": "K. Ryholt (éd.), Hieratic Texts from Tebtunis, Including a Survey of Illustrated Papyri, The Carlsberg Papyri 15, Copenhague, Museum Tusculanum Press, 2020",
+     "kind": "édition",
+     "corpus": "Livres des rêves hiératiques tardifs",
+     "url": "https://heibib.ub.uni-heidelberg.de/search/Record/1688924701",
+     "authors_or_editors": "Kim Ryholt (éd.), avec J. F. Quack et d'autres contributeurs",
+     "holding_or_publisher": "Museum Tusculanum Press",
+     "publication_year": "2020",
+     "verification": "WebSearch (session) : catalogue de Heidelberg et AbeBooks (ISBN 978-87-635-4676-8). La description (hymnes, rituels de protection, récit mythologique, compositions savantes, documents) ne mentionne PAS de livre des rêves.",
+     "verified": true,
+     "access": "restreint / payant",
+     "relevance": "Volume où l'on pourrait attendre des manuels oniriques hiératiques de Tebtunis. Leur présence n'est pas confirmée.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "Thesaurus Linguae Aegyptiae, lemme rs.wt « rêve » (Lemma ID 96130)",
+     "kind": "outil linguistique",
+     "corpus": "Lexique égyptien",
+     "url": "https://thesaurus-linguae-aegyptiae.de/lemma/96130",
+     "holding_or_publisher": "BBAW / Sächsische Akademie (TLA)",
+     "verification": "URL vue dans les résultats WebSearch (titre « rs.wt (Lemma ID 96130) »). La page n'a pas été ouverte (domaine bloqué).",
+     "verified": false,
+     "access": "accès ouvert sous licence",
+     "relevance": "Entrée lexicale savante pour le mot « rêve ».",
+     "priority": "moyenne"
+    },
+    {
+     "title": "« The Verb rs and its Significance in the Ancient Egyptian Civilization », Luxor International Journal of Archaeological Studies",
+     "kind": "étude secondaire",
+     "corpus": "Lexique égyptien",
+     "url": "https://journals.ekb.eg/article_333335.html",
+     "holding_or_publisher": "Egyptian Knowledge Bank (EKB)",
+     "verification": "WebSearch (session) : d'après l'extrait (glose arabe), il décrit rs comme verbe bilitère signifiant « s'éveiller », attesté dès les Textes des Pyramides. Auteur et année non relevés.",
+     "verified": true,
+     "access": "libre / domaine public",
+     "relevance": "Étude du verbe rs, base de rswt.",
+     "priority": "faible"
+    },
+    {
+     "title": "N. Shupak, « A Fresh Look at the Dreams of the Officials and of Pharaoh in the Story of Joseph (Genesis 40-41) in the Light of Egyptian Dreams », JANES 30 (2006)",
+     "kind": "étude secondaire",
+     "corpus": "Réception biblique (Joseph, ḥarṭummîm)",
+     "url": "https://janes.jtsa.edu/volumes/30/1/article-8/",
+     "authors_or_editors": "Nili Shupak (Université de Haïfa)",
+     "holding_or_publisher": "Journal of the Ancient Near Eastern Society",
+     "publication_year": "2006",
+     "verification": "WebSearch (session) : page JANES, notice CRIS de Haïfa et page Scholastica (janes.scholasticahq.com/article/2453). Pagination non relevée. Le contenu sur ḥarṭummîm n'a pas été lu (PDF bloqué).",
+     "verified": true,
+     "access": "libre / domaine public",
+     "license_note": "Accès libre en ligne, licence non vérifiée.",
+     "relevance": "Comparaison des rêves de Joseph avec les rêves égyptiens, probablement avec une discussion des ḥarṭummîm.",
+     "priority": "élevée"
+    },
+    {
+     "title": "B. J. Noonan, Non-Semitic Loanwords in the Hebrew Bible: A Lexicon of Language Contact, LSAWS 14, University Park, Eisenbrauns, 2019",
+     "kind": "outil linguistique",
+     "corpus": "Réception biblique (ḥarṭummîm)",
+     "url": "https://www.degruyterbrill.com/document/doi/10.1515/9781646020416/html",
+     "authors_or_editors": "Benjamin J. Noonan",
+     "holding_or_publisher": "Eisenbrauns / Penn State University Press",
+     "publication_year": "2019",
+     "verification": "WebSearch (session) : DOI 10.1515/9781646020416 (De Gruyter Brill), ISBN 978-1-57506-774-2 (Eisenbrauns), 548 p. L'entrée ḥarṭōm n'a pas été consultée.",
+     "verified": true,
+     "access": "restreint / payant",
+     "relevance": "Lexique de référence des emprunts non sémitiques, dont ḥarṭōm.",
+     "priority": "élevée"
+    },
+    {
+     "title": "B. J. Noonan, « Egyptian Loanwords as Evidence for the Authenticity of the Exodus and Wilderness Traditions » (PDF, Bible and Interpretation)",
+     "kind": "étude secondaire",
+     "corpus": "Réception biblique (ḥarṭummîm)",
+     "url": "https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/docs/Noonan.pdf",
+     "authors_or_editors": "Benjamin J. Noonan",
+     "verification": "WebSearch (session) : d'après l'extrait du PDF, la liste donne « magician », de l'égyptien ḥr-tp (cf. ḥry-tp), avec 7 occurrences. Le volume d'origine (Hoffmeier et al., 2016 ?) n'est pas confirmé.",
+     "verified": true,
+     "access": "inconnu",
+     "relevance": "Attestation savante de l'étymologie ḥarṭōm < ḥry-tp.",
+     "priority": "moyenne"
+    }
+   ],
+   "fact_checks": [
+    {
+     "claim": "B. Zibelius-Chen, « Kategorien und Rolle des Traumes in Ägypten », SAK 15 (1988).",
+     "verdict": "confirmé",
+     "evidence": "Plusieurs bibliographies concordantes donnent SAK 15, 1988, p. 277-293 et le prénom Karola. Aucun DOI ni aucune URL d'éditeur pour l'article lui-même. La critique de la première passe (verified=false) peut être levée pour la référence, pas pour le contenu.",
+     "source_url": "https://www.die-bibel.de/stichwort/39597/"
+    },
+    {
+     "claim": "L. Prada, « Visions of gods ? » sur P. Vienna D 6633-6636.",
+     "verdict": "nuancé",
+     "evidence": "Titre exact : « Visions of Gods: P. Vienna D 6633–6636, a Fragmentary Pantheon in a Demotic Dream Book ». Le volume d'hommage à W. J. Tait (Golden House, Londres 2014, éd. Dodson, Johnston et Monkhouse) existe. Pagination non confirmée, aucun DOI. Corriger la référence de l'inventaire en conséquence.",
+     "source_url": "https://www.academia.edu/3719963/Visions_of_Gods_P_Vienna_D_6633_6636_a_Fragmentary_Pantheon_in_a_Demotic_Dream_Book"
+    },
+    {
+     "claim": "Pinch 1994 est cité par le British Museum pour EA10683.",
+     "verdict": "confirmé",
+     "evidence": "D'après l'extrait de recherche, la notice BM EA10683 cite « G. Pinch, Magic in Ancient Egypt (London 1994), fig.32 ».",
+     "source_url": "https://www.britishmuseum.org/collection/object/Y_EA10683-2"
+    },
+    {
+     "claim": "Pestman 1982 est cité par le British Museum pour EA10683.",
+     "verdict": "nuancé",
+     "evidence": "La référence existe : Pestman, « Who Were the Owners… of the Chester Beatty Papyri », Gleanings from Deir el-Medîna, EU 1, Leyde 1982, p. 155-172. Dans cette session, elle n'apparaît pas sur la notice BM vue, mais dans le TLA (pBM 10683, d'après un extrait de recherche) et dans la bibliographie SAE. Attribution au BM à corriger ou à vérifier.",
+     "source_url": "https://sae.saw-leipzig.de/en/assets/literatur/literaturliste_pchester_beatty_xiii.pdf"
+    },
+    {
+     "claim": "Kitchen, KRI IV p. 85 (texte de Merenptah sur un rêve).",
+     "verdict": "non vérifiable",
+     "evidence": "Aucune source vue ne cite KRI IV, 85. Le rêve de Merenptah (Ptah lui tendant une épée) se trouve dans la Grande inscription de Karnak, mais aucun renvoi KRI n'a été confirmé. Seul KRI IV, 12-19 (stèle d'Israël) est attesté par le guide EEF. La page 85 est donc douteuse. Il faut maintenir verified=false et la vérifier sur KRI IV ou RITA IV.",
+     "source_url": "https://www.egyptologyforum.org/EEFtexts.html"
+    },
+    {
+     "claim": "Zauzich, article sur les livres des rêves démotiques de Iéna et de Berlin.",
+     "verdict": "confirmé",
+     "evidence": "K.-Th. Zauzich, « Aus zwei demotischen Traumbüchern », AfP 27 (1980), p. 91-98, pl. 7-8. D'après un extrait de recherche, la notice TLA de Berlin P 15683 y renvoie (p. 92 et suiv.). L'association avec Jena 1209 est probable mais seulement indirecte. Aucun DOI.",
+     "source_url": "https://thesaurus-linguae-aegyptiae.de/text/3TG64IKXH5EOHMQGMV7W5VD6MM"
+    },
+    {
+     "claim": "The Carlsberg Papyri 11 (2019) contient des manuels oniriques de Tebtunis.",
+     "verdict": "confirmé",
+     "evidence": "Quack et Ryholt, CNI Publications 36, Museum Tusculanum Press 2019, xiv + 535 p. et 55 planches. Le chapitre « Manuals on Dream Interpretation » (p. 185-241) n'est connu que par l'extrait de recherche. D'après l'extrait, Trismegistos TM 55964 renvoie au volume. Les numéros d'inventaire Carlsberg ne sont pas relevés.",
+     "source_url": "https://researchprofiles.ku.dk/en/publications/demotic-literary-texts-form-tebtunis-and-beyond/"
+    },
+    {
+     "claim": "Les livres des rêves hiératiques tardifs (Quack et Ryholt) sont encore « en préparation ».",
+     "verdict": "nuancé",
+     "evidence": "Quack a publié dès 2010 deux livres des rêves tardifs (Pap. Berlin P. 29009 et 23058). D'après l'extrait de « Präzision », les p. 99-110 et pl. 34-37 sont citées. Il s'agit probablement du volume d'hommage à Thissen (Louvain 2010), mais le titre exact n'est pas confirmé. The Carlsberg Papyri 15 (2020, Hieratic Texts from Tebtunis) ne mentionne pas de livre des rêves dans sa description. L'édition d'éventuels manuels hiératiques de Tebtunis reste donc non confirmée.",
+     "source_url": "https://heibib.ub.uni-heidelberg.de/search/Record/1688924701"
+    },
+    {
+     "claim": "Le mot rswt « rêve » dérive de rs « s'éveiller » (Szpakowska ou dictionnaire savant).",
+     "verdict": "nuancé",
+     "evidence": "La dérivation est attestée par une source savante : d'après la notice WiBiLex, Zibelius-Chen écrit que « rsw.t wird von rs „erwachen“ gebildet ». Wiktionnaire donne rs + -wt, « éveil (dans le sommeil) ». Le lemme TLA 96130 existe mais n'a pas été lu. AUCUN passage de Szpakowska sur cette étymologie n'a été trouvé.",
+     "source_url": "https://www.die-bibel.de/stichwort/39597/"
+    },
+    {
+     "claim": "Le mot ḥarṭummîm dérive d'un titre égyptien (Shupak, Quack, Noonan, HALOT).",
+     "verdict": "nuancé",
+     "evidence": "Noonan dérive ḥarṭōm de l'égyptien ḥr-tp (cf. ḥry-tp, forme abrégée de ẖry-ḥb ḥry-tp, « chef des prêtres-lecteurs »). Il en traite aussi dans son lexique de 2019 (DOI 10.1515/9781646020416), entrée non lue. Une notice de l'ISAC (Scalf) parle d'emprunt abrégé du titre « chief lector priest ». Aucun passage de Quack ni de HALOT n'a été trouvé. L'article de Shupak (JANES 30, 2006) existe, mais son traitement du terme n'a pas été lu. Point de méthode : le titre ne désigne nulle part « magicien » en égyptien hiéroglyphique, selon Philologos dans le Forward, une source non savante.",
+     "source_url": "https://bibleinterp.arizona.edu/sites/bibleinterp.arizona.edu/files/docs/Noonan.pdf"
+    }
+   ],
+   "gaps": [
+    "Kitchen KRI IV p. 85 : aucun renvoi confirmé. La page du rêve de Merenptah dans KRI IV (Grande inscription de Karnak) reste à établir sur le volume imprimé ou sur RITA IV.",
+    "Prada, « Visions of Gods » : pagination dans le volume d'hommage à Tait (2014) non confirmée.",
+    "Carlsberg Papyri 11 : liste des numéros P. Carlsberg des manuels oniriques non relevée, car la table des matières (toc.library.ethz.ch) est bloquée.",
+    "Quack 2010 (Pap. Berlin P. 29009 et 23058) : titre exact, volume (hommage à Thissen, OLA ?) et pagination à confirmer. Statut des manuels hiératiques de Tebtunis annoncés avec Ryholt inconnu.",
+    "Szpakowska : aucune citation trouvée sur l'étymologie rswt < rs. Lemme TLA 96130 non lu.",
+    "HALOT et Quack sur ḥarṭummîm : aucune entrée lue. Le contenu de l'article de Shupak (JANES 30) sur ce terme n'est pas vérifié.",
+    "Pestman 1982 : son attribution à la notice du British Museum n'est pas confirmée (la référence vient du TLA et de SAE).",
+    "Hôtes bloqués pour WebFetch dans cette session : archiv.ub.uni-heidelberg.de, zenon.dainst.org, dreamsofantiquity.ku.de, pcarlsberg.ku.dk, www.mtp.dk, toc.library.ethz.ch, janes.scholasticahq.com, isac.uchicago.edu, www.goldenhp.co.uk. Toutes les vérifications reposent sur les extraits de WebSearch."
+   ]
+  },
+  {
+   "label": "Papyrus et identifiants",
+   "sources": [
+    {
+     "title": "UPZ I 77 = HGV 3468 = TM 3468 : « Traumaufzeichnungen des Ptolemaios » (journal de rêves de Ptolémaios, archives du Sérapéum de Memphis) – notice HGV papyri.info",
+     "kind": "base de données",
+     "corpus": "Archives de Ptolémaios, reclus (katochos) du Sérapéum de Memphis (UPZ I)",
+     "authors_or_editors": "U. Wilcken (éd. UPZ I, 1927) ; notice HGV/DDbDP",
+     "holding_or_publisher": "Papyri.info (HGV / DDbDP)",
+     "original_date": "rêves datés de 161 à 158 av. J.-C. (selon la traduction attalus.org, vue seulement en résultat de recherche)",
+     "url": "https://papyri.info/hgv/3468/source",
+     "verification": "Résultat WebSearch (cette session) : la notice HGV 3468 porte le titre « Traumaufzeichnungen des Ptolemaios » et la référence de publication UPZ vol. 1 n° 77 (identifiant DDbDP upz;1;77). Elle signale au verso UPZ I 31, et sur le même côté UPZ I 89 et 97. La notice Trismegistos 3468 est aussi apparue. La page elle-même n'a pas pu être ouverte : papyri.info ne se résout pas dans le réseau de la session.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "Métadonnées papyri.info sous licence CC BY (version exacte non revérifiée ici)",
+     "relevance": "Corrige l'incohérence de la première passe : HGV 3468 = TM 3468 = UPZ I 77 (journal de Ptolémaios), et non le Songe de Nectanébo (UPZ I 81).",
+     "priority": "critique"
+    },
+    {
+     "title": "Songe de Nectanébo, version grecque : P. Leiden I 396 (= UPZ I 81) – notice « Highlights » de la Papyrus Carlsberg Collection",
+     "kind": "étude secondaire",
+     "corpus": "Récits de songes royaux (Songe de Nectanébo)",
+     "authors_or_editors": "Papyrus Carlsberg Collection (Université de Copenhague)",
+     "holding_or_publisher": "Université de Copenhague ; papyrus grec conservé au Rijksmuseum van Oudheden, Leyde",
+     "original_date": "première moitié du IIe s. av. J.-C. (Carlsberg) ; 160-150 av. J.-C. (RMO via Google Arts & Culture) ; vers 150 av. J.-C. (attalus.org)",
+     "url": "https://pcarlsberg.ku.dk/highlights/nectanebosdream/",
+     "verification": "Résultats WebSearch (cette session) : la notice Carlsberg dit que la version grecque est conservée sur P. Leiden I 396, qu'elle appartenait aux archives du katochos Ptolémaios et de sa famille, et qu'elle a été découverte au Sérapéum vers 1820. Le lien UPZ 1.81 vient de la page attalus.org (vue seulement en résultat). Aucune source vue ne donne l'inventaire « 3962 ». Page non ouverte directement.",
+     "verified": true,
+     "access": "inconnu",
+     "relevance": "Inventaire de référence : P. Leiden I 396. L'inventaire « 3962 » n'est attesté nulle part et doit être retiré. Les fragments démotiques sont P. Carlsberg 562 et d'autres.",
+     "priority": "critique"
+    },
+    {
+     "title": "Article en polonais sur P. Leiden I 396 (Songe de Nectanébo) : traduction et commentaire, avec les quatre fragments démotiques",
+     "kind": "étude secondaire",
+     "corpus": "Récits de songes royaux (Songe de Nectanébo)",
+     "holding_or_publisher": "czasopisma.pan.pl (Académie polonaise des sciences)",
+     "url": "https://czasopisma.pan.pl/Content/130082",
+     "verification": "Résultat WebSearch (cette session) : l'article traduit et commente la version grecque (P. Leiden I 396) aux côtés de quatre fragments démotiques, trois de Carlsberg et un d'une collection PSI selon le résumé de recherche. Auteur, revue et année non relevés. Page non ouverte.",
+     "verified": false,
+     "access": "inconnu",
+     "relevance": "Peut confirmer l'inventaire et la date. Il signalerait aussi un fragment démotique du Songe de Nectanébo à Florence (PSI), à ne pas confondre avec un livre des rêves.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "K. Szpakowska, « Flesh for Fantasy: Reflections of Women in Two Ancient Egyptian Dream Books », dans Egyptian Stories: A British Egyptological Tribute to Alan B. Lloyd, Ugarit-Verlag, 2007, p. 393-404",
+     "kind": "étude secondaire",
+     "corpus": "Livres des rêves (Chester Beatty III et livres des rêves démotiques) : femmes et genre",
+     "authors_or_editors": "Kasia Szpakowska",
+     "holding_or_publisher": "Ugarit-Verlag (Münster) ; notice Cronfa, Swansea University",
+     "publication_year": "2007",
+     "url": "https://cronfa.swansea.ac.uk/Record/cronfa11771",
+     "verification": "Résultat WebSearch (cette session) : la notice Cronfa donne le titre, le volume, l'éditeur, l'année, les pages 393-404 et les mots-clés (gender, women, dream interpretation, sex). Le résumé est vide et la page n'a pas été ouverte.",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "license_note": "Chapitre publié en 2007, protégé",
+     "relevance": "C'est l'étude savante la plus directe sur la place des femmes dans les livres des rêves égyptiens. À consulter pour confirmer ou non l'existence d'une section entière sur les rêves des femmes dans P. Carlsberg XIII.",
+     "priority": "critique"
+    },
+    {
+     "title": "J. F. Quack, traduction des livres des rêves démotiques (Carlsberg 13), dans TUAT NF 4, p. 359-361 – référence citée par la notice TLA « Carlsberg 13 b »",
+     "kind": "traduction",
+     "corpus": "Livres des rêves démotiques (P. Carlsberg XIII)",
+     "authors_or_editors": "Joachim F. Quack",
+     "holding_or_publisher": "Texte aus der Umwelt des Alten Testaments, Neue Folge 4 (Gütersloher Verlagshaus)",
+     "url": "https://thesaurus-linguae-aegyptiae.de/text/QYKBXXQQRJAMJMYY5URMCFOVWM",
+     "verification": "Résultat WebSearch (cette session) : la bibliographie de la notice TLA citerait « Volten, Demotische Traumdeutung […], bes. 80-91 (Umschrift und Übersetzung) und Taf. 1-2 ; J. F. Quack, in: TUAT NF 4, 359-361 ». La page TLA n'a pas été ouverte (domaine bloqué) et l'année du volume TUAT n'a pas été vérifiée.",
+     "verified": false,
+     "access": "protégé par droit d auteur",
+     "relevance": "Donne la pagination de la traduction allemande de Quack, une lacune signalée par la première passe.",
+     "priority": "élevée"
+    },
+    {
+     "title": "Fiche d'archives « Mercer, Samuel Alfred Browne » – University of Toronto Archives (Discover Archives)",
+     "kind": "base de données",
+     "corpus": "Statut de droits : Mercer, The Pyramid Texts in Translation and Commentary (1952)",
+     "holding_or_publisher": "University of Toronto Archives",
+     "url": "https://discoverarchives.library.utoronto.ca/index.php/mercer-samuel-alfred-browne",
+     "verification": "Résultat WebSearch (cette session) : la fiche indique que Mercer est mort à Toronto le 10 janvier 1969 à 89 ans, et le dit né en 1879 à Bay Roberts (Terre-Neuve). Le dictionnaire de l'Église épiscopale donne la même date de décès, mais une naissance le 10 mai 1880 à Bristol. L'Online Books Page (Penn) donne 1880-1969. Page non ouverte (hôte bloqué).",
+     "verified": true,
+     "access": "libre / domaine public",
+     "relevance": "Confirme la date de décès (10 janvier 1969) par deux sources indépendantes. Elle fixe le statut de la traduction dans l'UE.",
+     "priority": "élevée"
+    },
+    {
+     "title": "An Episcopal Dictionary of the Church – « Mercer, Samuel Alfred Browne »",
+     "kind": "autre",
+     "corpus": "Statut de droits : Mercer 1952",
+     "holding_or_publisher": "The Episcopal Church",
+     "url": "https://www.episcopalchurch.org/glossary/mercer-samuel-alfred-browne/",
+     "verification": "Résultat WebSearch (cette session) : la notice donne la naissance le 10 mai 1880 à Bristol, la mort le 10 janvier 1969, et la retraite en 1946.",
+     "verified": true,
+     "access": "inconnu",
+     "relevance": "Deuxième source pour la date de décès de Mercer.",
+     "priority": "faible"
+    },
+    {
+     "title": "Freud, Die Traumdeutung – bibliographie (Classics in the History of Psychology, York University) : « Artemidoros of Daldis, Symbolik der Träume, trans. Friedr. S. Krauss, Vienna, 1881 »",
+     "kind": "autre",
+     "corpus": "Artémidore, traduction allemande de F. S. Krauss",
+     "authors_or_editors": "Bibliographie de Freud (éd. en ligne C. D. Green)",
+     "holding_or_publisher": "York University (Toronto)",
+     "original_date": "1881 (Vienne)",
+     "url": "https://www.yorku.ca/pclassic/Freud/Dreams/dreamsbib.htm",
+     "verification": "Résultat WebSearch (cette session) : l'extrait cite l'entrée « Symbolik der Traume, trans. Friedr. S. Krauss, Vienna, 1881 ». Éditeur non nommé. Page non ouverte (hôte bloqué).",
+     "verified": true,
+     "access": "libre / domaine public",
+     "relevance": "Situe la première édition de la traduction de Krauss à Vienne en 1881, d'après la bibliographie de Freud. Krauss est mort en 1938 : cette traduction est dans le domaine public UE.",
+     "priority": "moyenne"
+    }
+   ],
+   "fact_checks": [
+    {
+     "claim": "UPZ I 77 = HGV 3468 = TM 3468 (journal de rêves de Ptolémaios).",
+     "verdict": "confirmé",
+     "evidence": "Selon le résultat de recherche, la notice HGV 3468 s'intitule « Traumaufzeichnungen des Ptolemaios » et sa publication est UPZ 1, 77 (DDbDP upz;1;77). Trismegistos 3468 est apparu pour la même requête. Le soupçon de la première passe venait d'une recherche sur Nectanébo qui renvoyait HGV 3468 par simple proximité : c'est un faux positif. UPZ I 81 (Nectanébo) a un autre numéro HGV/TM, non relevé ici. La page n'a pas été ouverte (papyri.info bloqué).",
+     "source_url": "https://papyri.info/hgv/3468/source"
+    },
+    {
+     "claim": "Songe de Nectanébo, version grecque : inventaire P. Leiden I 396 (et non « 3962 »), = UPZ I 81.",
+     "verdict": "confirmé",
+     "evidence": "La Papyrus Carlsberg Collection et le résumé RMO (Google Arts & Culture) parlent de « P. Leiden I 396 ». Aucune source trouvée ne mentionne « 3962 », qui est très probablement une coquille (un chiffre ajouté). Le lien avec UPZ I 81 n'est vu que sur attalus.org (« UPZ 1.81 »), en résultat de recherche.",
+     "source_url": "https://pcarlsberg.ku.dk/highlights/nectanebosdream/"
+    },
+    {
+     "claim": "Date du P. Leiden I 396 (Songe de Nectanébo).",
+     "verdict": "nuancé",
+     "evidence": "Les sources divergent : 160-150 av. J.-C. pour le RMO (Google Arts & Culture), première moitié du IIe s. av. J.-C. pour Carlsberg, vers 150 av. J.-C. pour attalus.org. On peut retenir le milieu du IIe s. av. J.-C. (vers 160-150), à recouper avec la fiche HGV de UPZ I 81, non consultable ici. Le récit est situé sous Nectanébo II, et le papyrus a été découvert au Sérapéum vers 1820.",
+     "source_url": "https://artsandculture.google.com/asset/papyrus-dream-of-nectanebo/DgHIxdxsnlYaSg"
+    },
+    {
+     "claim": "P. Berlin P. 8769 : contenu (livre des rêves démotique) et date.",
+     "verdict": "nuancé",
+     "evidence": "Le contenu est confirmé : Prada, « Papyrus Berlin P. 8769: A New Look at the Text and the Reconstruction of a Lost Demotic Dream Book », dans V. M. Lepper (éd.), Forschung in der Papyrussammlung, Berlin 2012, p. 309-328 (table des matières lehmanns.ch, dreamsofantiquity). L'inventaire 8769 figure dans la liste Prada (SCS) des fragments d'un oneirocriticon démotique inédit, datés globalement de la fin du Ier au début du IIIe s. apr. J.-C. (fact-check antérieur). La date propre de P. 8769 n'est donnée par aucune source vue. Il ne faut pas lui attribuer la date de P. Berlin 15683 (IIe-IIIe s.), ni la provenance de Tebtynis.",
+     "source_url": "https://dreamsofantiquity.ku.de/id/eprint/71135"
+    },
+    {
+     "claim": "P. Carlsberg XIII contient une section consacrée aux rêves des femmes (source savante).",
+     "verdict": "nuancé",
+     "evidence": "Aucune source savante consultée ne nomme explicitement une « section des rêves de femmes ». L'entrée « If a woman dreams that a woman has intercourse with her… » n'est relayée que par Wikipédia (d'après Johnston 2010). La meilleure piste savante est Szpakowska, « Flesh for Fantasy: Reflections of Women in Two Ancient Egyptian Dream Books » (Egyptian Stories, 2007, p. 393-404 ; notice Cronfa), dont le contenu n'a pas été lu. La traduction de Quack se trouve dans TUAT NF 4, p. 359-361, selon la bibliographie TLA vue en résultat. Rien n'a été trouvé chez Prada ni Volten en ligne. Il faut lire Volten 1942 (p. 80-91), Quack (TUAT NF 4) ou Szpakowska 2007.",
+     "source_url": "https://cronfa.swansea.ac.uk/Record/cronfa11771"
+    },
+    {
+     "claim": "Il existe un livre des rêves conservé à Florence (PSI).",
+     "verdict": "non vérifiable",
+     "evidence": "Aucun livre des rêves PSI n'a été trouvé. Le DCLP (Duke) recense en grec PSI 7 760 (prophétie ou roman), PSI 3 158 (planètes) et PSI 10 1178 (hépatoscopie). Le seul oneirocriticon grec repéré est P. Oxy. 31 2607 (IIIe s., Oxyrhynque). En démotique, PSI Inv. D 88 est un texte ethnographique (Quack, Enchoria 32) et Florenz 8704 une question oraculaire (TLA). La liste Prada des fragments inédits ne cite aucun papyrus de Florence. Un article polonais mentionnerait un fragment démotique PSI du Songe de Nectanébo, ce qui est peut-être la source de la confusion. Il faut probablement retirer ce point, sauf référence précise.",
+     "source_url": "https://papyri-prod.lib.duke.edu/dclp/64294"
+    },
+    {
+     "claim": "Samuel A. B. Mercer est mort en 1969, donc sa traduction des Textes des Pyramides (1952) est protégée dans l'UE.",
+     "verdict": "confirmé",
+     "evidence": "Les University of Toronto Archives et le dictionnaire de l'Église épiscopale donnent tous deux le décès le 10 janvier 1969 à Toronto. L'Online Books Page (Penn) donne 1880-1969. Avec la règle UE de 70 ans post mortem, l'œuvre est protégée jusqu'au 31 décembre 2039. La mention « domaine public UE en 2022 » de sacred-texts est fausse. L'œuvre peut être dans le domaine public aux États-Unis faute de renouvellement, mais cela n'a pas été vérifié ici. La date de naissance diverge entre les sources (1879 ou 1880).",
+     "source_url": "https://www.episcopalchurch.org/glossary/mercer-samuel-alfred-browne/"
+    },
+    {
+     "claim": "La traduction allemande d'Artémidore par F. S. Krauss a paru pour la première fois en 1881.",
+     "verdict": "confirmé",
+     "evidence": "La bibliographie de Freud (Die Traumdeutung, éd. York University) cite « Symbolik der Träume, trans. Friedr. S. Krauss, Vienna, 1881 ». L'éditeur (on avance souvent Hartleben) n'est confirmé par aucune source vue, et aucune numérisation n'a été trouvée. Krauss est mort en 1938 : l'édition de 1881 est dans le domaine public UE, mais la révision de Kaiser (Schwabe, 1965) est protégée.",
+     "source_url": "https://www.yorku.ca/pclassic/Freud/Dreams/dreamsbib.htm"
+    }
+   ],
+   "gaps": [
+    "Aucune page n'a pu être ouverte avec WebFetch : papyri.info, attalus.org, yorku.ca, onlinebooks.library.upenn.edu et discoverarchives.library.utoronto.ca ne se résolvent pas dans le réseau de la session. Tout repose sur des résultats WebSearch. Il faut autoriser au moins papyri.info pour relire les fiches HGV de UPZ I 77 et UPZ I 81.",
+    "Numéros HGV et TM de UPZ I 81 (Songe de Nectanébo) : non relevés.",
+    "Date propre de P. Berlin P. 8769 et sa provenance : non trouvées. Il faut consulter Prada 2012 (Lepper éd.) ou la base Berliner Papyrusdatenbank.",
+    "Section « rêves des femmes » de P. Carlsberg XIII : non confirmée. Il faut lire Szpakowska 2007 (« Flesh for Fantasy »), Volten 1942 (p. 80-91) ou Quack, TUAT NF 4, p. 359-361. L'année du volume TUAT NF 4 n'a pas été vérifiée.",
+    "Livre des rêves de Florence (PSI) : aucun trouvé. Il faut vérifier l'origine de cette mention, peut-être une confusion avec le fragment démotique PSI du Songe de Nectanébo signalé dans l'article polonais (czasopisma.pan.pl/Content/130082), dont l'auteur et l'année n'ont pas été relevés.",
+    "Krauss 1881 : éditeur viennois (Hartleben ?) et numérisation libre non confirmés. La notice DDB/SLUB d'un Artemidor « Traum-Buch » n'a pas été identifiée comme celle de Krauss.",
+    "Statut de Mercer 1952 aux États-Unis (non-renouvellement du copyright) : non vérifié."
+   ]
+  },
+  {
+   "label": "Afrique centrale et lingala",
+   "sources": [
+    {
+     "title": "Dream and charisma: 'Theories of dreams' in the Jamaa-Movement (Congo), Anthropos 61, 1966, p. 544-560 (notice corrigée)",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale – Katanga (RDC), mouvement Jamaa",
+     "authors_or_editors": "Johannes Fabian",
+     "holding_or_publisher": "Anthropos (Anthropos-Institut)",
+     "publication_year": "1966",
+     "original_date": "n/a",
+     "url": "https://informahealthcare.com/doi/ref/10.1080/02757206.2010.500617",
+     "verification": "Référence (titre, vol. 61, p. 544-560) confirmée par deux sources indépendantes dans cette session : la liste de références d'un article de History and Anthropology (DOI 10.1080/02757206.2010.500617) et la page bibliographique de Fabian sur lpca.socsci.uva.nl (vue seulement dans un extrait de recherche, l'ouverture de la page est bloquée par le réseau). Aucune page de l'article lui-même ni de JSTOR n'a été trouvée.",
+     "verified": true,
+     "access": "restreint / payant",
+     "license_note": "Article de revue protégé. Disponibilité sur JSTOR non confirmée.",
+     "relevance": "Seule étude à comité de lecture repérée qui porte spécifiquement sur les théories du rêve dans un mouvement religieux de RDC (Jamaa, Katanga).",
+     "priority": "critique"
+    },
+    {
+     "title": "Cultural Roots of Kongo Prophetism, History of Religions 17(2), 1977 (notice corrigée)",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale – Kongo, prophétisme (kimbanguisme)",
+     "authors_or_editors": "Wyatt MacGaffey",
+     "holding_or_publisher": "History of Religions (University of Chicago Press)",
+     "publication_year": "1977",
+     "original_date": "n/a",
+     "url": "https://www.journals.uchicago.edu/doi/10.1086/462787",
+     "verification": "Les résultats de recherche donnent l'année 1977 et le vol. XVII, n° 2 d'après des citations ultérieures. La pagination exacte n'est pas confirmée (les citations donnent la p. 188 ou les p. 184-185).",
+     "verified": true,
+     "access": "restreint / payant",
+     "license_note": "Article protégé.",
+     "relevance": "Fondements culturels du prophétisme kongo, où visions et rêves servent à légitimer le prophète.",
+     "priority": "élevée"
+    },
+    {
+     "title": "Deep Thought: Structure and Intention in Kongo Prophetism, 1910-1921 (correction du titre du PDF CORE 213412817)",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale – Kongo, antécédents du kimbanguisme",
+     "authors_or_editors": "John M. Janzen",
+     "holding_or_publisher": "Probablement la revue Social Research (à confirmer). Copie sur core.ac.uk",
+     "publication_year": "",
+     "original_date": "n/a",
+     "url": "https://core.ac.uk/download/213412817.pdf",
+     "verification": "Un résultat de recherche décrit ce PDF comme « Deep Thought: Structure and Intention in Kongo Prophetism, 1910-1921 », tiré du mémoire de master de Janzen (Chicago, 1963). Ce n'est donc pas un « Essai sur le prophétisme kongo » en français. La revue et l'année ne sont pas confirmées, et le PDF ne peut pas être ouvert (core.ac.uk bloqué par le réseau).",
+     "verified": false,
+     "access": "inconnu",
+     "license_note": "Statut de droits à vérifier.",
+     "relevance": "Antécédents du messianisme kongo de 1921 ; contexte des visions de Kimbangu.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "La divination et ses sources primordiales en milieu yakaphone, Anthropologie et Sociétés 42(2-3), 2018, p. 247-269",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale – Yaka (sud-ouest de la RDC, Kinshasa)",
+     "authors_or_editors": "René Devisch",
+     "holding_or_publisher": "Anthropologie et Sociétés (Université Laval), Érudit",
+     "publication_year": "2018",
+     "original_date": "n/a",
+     "url": "https://www.erudit.org/fr/revues/as/2018-v42-n2-3-as04040/1052645ar.pdf",
+     "verification": "Notice et résumé Érudit vus dans les résultats (DOI 10.7202/1052645ar). D'après le résumé, le devin ou la devineresse discerne la cause du malheur « à travers son rêve chamanique ».",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "Diffusion Érudit ; texte protégé par le droit d'auteur.",
+     "relevance": "Étude à comité de lecture qui place le rêve du devin au cœur de la divination yaka (RDC).",
+     "priority": "critique"
+    },
+    {
+     "title": "Body and Affect in the Intercultural Encounter (2017)",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale – Yaka, Kinshasa",
+     "authors_or_editors": "René Devisch",
+     "holding_or_publisher": "Langaa RPCIG / African Studies Centre Leiden",
+     "publication_year": "2017",
+     "original_date": "n/a",
+     "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/68340",
+     "verification": "Notice du dépôt de Leiden vue dans les résultats. Terrain chez les Yaka (1972-1974) et à Kinshasa (1986-2003). Aucun chapitre consacré au rêve n'est confirmé.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "Dépôt institutionnel de Leiden ; licence à vérifier.",
+     "relevance": "Synthèse de Devisch sur la personne, la guérison et la sorcellerie yaka, utile pour situer le rêve.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "Ngoma: Discourses of Healing in Central and Southern Africa (1992)",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale et australe – guérison ngoma (dont le Kongo)",
+     "authors_or_editors": "John M. Janzen",
+     "holding_or_publisher": "University of California Press (Comparative Studies of Health Systems and Medical Care)",
+     "publication_year": "1992",
+     "original_date": "n/a",
+     "url": "https://publishing.cdlib.org/ucpressebooks/public/book/ngoma-discourses-of-healing-in-central-and-southern-africa.html",
+     "verification": "Livre et collection confirmés par la page UC Press E-Books (cdlib) et des catalogues. Le traitement du rêve dans la vocation des guérisseurs n'est pas confirmé.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "Lecture publique sur UC Press E-Books Collection ; ouvrage protégé.",
+     "relevance": "Étude comparative des cultes de guérison ngoma. On y attend des données sur l'appel par le rêve (à vérifier).",
+     "priority": "élevée"
+    },
+    {
+     "title": "Religion and Society in Central Africa: The BaKongo of Lower Zaire (1986)",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale – Kongo (Bas-Congo)",
+     "authors_or_editors": "Wyatt MacGaffey",
+     "holding_or_publisher": "University of Chicago Press",
+     "publication_year": "1986",
+     "original_date": "n/a",
+     "url": "https://scholarship.haverford.edu/anthropology_facpubs/175",
+     "verification": "Notices Haverford, BnF et TAMU, et compte rendu dans le Journal of African History (xi-295 p.). Aucun passage sur les rêves n'est confirmé.",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "license_note": "Ouvrage protégé.",
+     "relevance": "Cosmologie kongo (monde des morts, ancêtres, kindoki), cadre nécessaire pour interpréter les rêves kongo.",
+     "priority": "élevée"
+    },
+    {
+     "title": "Modern Kongo Prophets: Religion in a Plural Society (1983)",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale – Kongo, prophétisme, kimbanguisme",
+     "authors_or_editors": "Wyatt MacGaffey",
+     "holding_or_publisher": "Indiana University Press (African Systems of Thought)",
+     "publication_year": "1983",
+     "original_date": "n/a",
+     "url": "https://cambridge.org/core/journals/church-history/article/abs/modern-kongo-prophets-religion-in-a-plural-society-by-wyatt-macgaffey-african-systems-of-thought-series-bloomington-indiana-university-press-1983-xvi-285-pp-2250-cloth-1500-paper/5226F2D5EC23C7429D5BB5DC07DDA993",
+     "verification": "Comptes rendus dans Church History et le Journal of African History vus dans les résultats.",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "license_note": "Ouvrage protégé.",
+     "relevance": "Prophètes kongo contemporains ; visions et rêves comme source d'autorité religieuse.",
+     "priority": "élevée"
+    },
+    {
+     "title": "Death and the Invisible Powers: The World of Kongo Belief (1993)",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale – Kongo",
+     "authors_or_editors": "Simon Bockie",
+     "holding_or_publisher": "Indiana University Press",
+     "publication_year": "1993",
+     "original_date": "n/a",
+     "url": "https://libcat.library.tamu.edu/Record/in00001155840",
+     "verification": "Notice TAMU (xii-157 p.) et compte rendu de MacGaffey dans African Studies Review. Aucun passage sur les rêves n'est confirmé.",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "license_note": "Ouvrage protégé.",
+     "relevance": "Point de vue d'un auteur kongo sur la mort et les puissances invisibles, cadre de l'onirisme kongo.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "The Apocalyptic Interlude: Revealing Death in Kinshasa, African Studies Review 48(2), 2005, p. 11-32",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale – Kinshasa, imaginaire pentecôtiste",
+     "authors_or_editors": "Filip De Boeck",
+     "holding_or_publisher": "African Studies Review (Cambridge University Press)",
+     "publication_year": "2005",
+     "original_date": "n/a",
+     "url": "https://cambridge.org/core/journals/african-studies-review/article/apocalyptic-interlude-revealing-death-in-kinshasa/D9C0923241858E914C3E72C020E2D3D7",
+     "verification": "Cambridge Core, catalogue tchèque et Scilit dans les résultats (DOI 10.1353/arw.2005.0051, JSTOR 20065093).",
+     "verified": true,
+     "access": "restreint / payant",
+     "license_note": "Article protégé.",
+     "relevance": "Temporalité eschatologique de Kinshasa, contexte des rêves apocalyptiques étudiés par Pype.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "Le « deuxième monde » et les « enfants-sorciers » en République démocratique du Congo, Politique africaine 80, 2000, p. 32-57",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale – Kinshasa, sorcellerie, Églises de réveil",
+     "authors_or_editors": "Filip De Boeck, Jean-Pierre Jacquemin",
+     "holding_or_publisher": "Politique africaine (Karthala), Cairn",
+     "publication_year": "2000",
+     "original_date": "n/a",
+     "url": "https://congoforum.be/Upldocs/POLAF_080_0032 enfants sociers.pdf",
+     "verification": "Référence confirmée par les résultats de recherche. Le lien congoforum est une copie non officielle ; il faut préférer Cairn. Le rôle des rêves dans le « deuxième monde » n'est pas confirmé.",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "license_note": "La copie congoforum n'est pas un dépôt autorisé : citer la version Cairn.",
+     "relevance": "Concept de « deuxième monde » nocturne et invisible, essentiel pour comprendre les récits de rêves de sorcellerie à Kinshasa.",
+     "priority": "élevée"
+    },
+    {
+     "title": "The Making of the Pentecostal Melodrama: Religion, Media and Gender in Kinshasa (2012)",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale – Kinshasa, pentecôtisme, lingala",
+     "authors_or_editors": "Katrien Pype",
+     "holding_or_publisher": "Berghahn Books (Anthropology of Media, 6)",
+     "publication_year": "2012",
+     "original_date": "n/a",
+     "url": "https://berghahnbooks.com/title/PypeMaking",
+     "verification": "Page éditeur et compte rendu dans Africa vus dans les résultats (ISBN 978-0-85745-494-2). Aucun chapitre sur les rêves n'est confirmé.",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "license_note": "Ouvrage protégé.",
+     "relevance": "Monographie de référence sur l'imaginaire pentecôtiste kinois (visions, combat spirituel).",
+     "priority": "élevée"
+    },
+    {
+     "title": "Dreams and Visions in African Pentecostal Spirituality: The Sub-Saharan Horizon of the Pneumatological Imagination (Global Pentecostal and Charismatic Studies 45)",
+     "kind": "étude secondaire",
+     "corpus": "Églises pentecôtistes africaines (Afrique subsaharienne, Nigeria)",
+     "authors_or_editors": "Anna M. Droll",
+     "holding_or_publisher": "Brill",
+     "publication_year": "2023",
+     "original_date": "n/a",
+     "url": "https://www.relbib.de/Record/185835711X",
+     "verification": "Notices RelBib et ÖAW vues (DOI 10.1163/9789004541221, 242 p., daté 2023 et 2024). La table des matières comprend le contexte biblique et proche-oriental, les religions traditionnelles africaines (Akan, Diola) et les Églises indépendantes.",
+     "verified": true,
+     "access": "restreint / payant",
+     "license_note": "Ouvrage protégé.",
+     "relevance": "Synthèse académique la plus récente sur les rêves et les visions dans le pentecôtisme africain.",
+     "priority": "critique"
+    },
+    {
+     "title": "Dreams, Visions and the African Melodrama, PentecoStudies 21(1), 2022, p. 51-72",
+     "kind": "étude secondaire",
+     "corpus": "Pentecôtisme africain, films et rêves",
+     "authors_or_editors": "Anna M. Droll",
+     "holding_or_publisher": "PentecoStudies (Equinox)",
+     "publication_year": "2022",
+     "original_date": "n/a",
+     "url": "https://journal.equinoxpub.com/PENT/article/view/22455",
+     "verification": "Notice RelBib (DOI 10.1558/pent.22455) et page de la revue vues dans les résultats.",
+     "verified": true,
+     "access": "restreint / payant",
+     "license_note": "Article protégé.",
+     "relevance": "Lien entre les films pentecôtistes (dont ceux de Kinshasa étudiés par Pype) et l'expérience du rêve et de la vision.",
+     "priority": "élevée"
+    },
+    {
+     "title": "The significance of dreams and visions among members of the Baptist churches of Zambia (thèse, Édimbourg, 1994) ; publiée sous le titre Dreams in the African Church (Rodopi, Currents of Encounter 13, 1999)",
+     "kind": "étude secondaire",
+     "corpus": "Églises africaines (Zambie, Afrique centrale-australe)",
+     "authors_or_editors": "Nelson Osamu Hayashida",
+     "holding_or_publisher": "University of Edinburgh (ERA) ; Rodopi/Brill",
+     "publication_year": "1994 (thèse) ; 1999 (livre)",
+     "original_date": "n/a",
+     "url": "https://era.ed.ac.uk/handle/1842/30258",
+     "verification": "Notice ERA et notices du livre (ISBN 978-90-420-0596-9) vues. Selon le résumé, il s'agit du premier traitement systématique des rêves chrétiens africains, appuyé sur les dix observations de Daneel.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "La thèse est en libre accès sur ERA. Le livre est protégé.",
+     "relevance": "Étude empirique de l'interprétation des rêves dans une Église africaine, avec une comparaison entre Églises de mission et Églises indépendantes.",
+     "priority": "élevée"
+    },
+    {
+     "title": "Parcours visionnaires et passeurs de frontières, Anthropologie et Sociétés 27(1), 2003, p. 111-130",
+     "kind": "étude secondaire",
+     "corpus": "Religions prophétiques africaines (dont un témoignage recueilli à Brazzaville)",
+     "authors_or_editors": "André Mary",
+     "holding_or_publisher": "Anthropologie et Sociétés, Érudit",
+     "publication_year": "2003",
+     "original_date": "n/a",
+     "url": "https://erudit.org/fr/revues/as/2003-v27-n1-as553/007004ar.pdf",
+     "verification": "Notice Érudit (DOI 10.7202/007004ar) et résumé vus : « les visions et les songes encouragent et accompagnent les passages de frontières ».",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "Diffusion Érudit ; texte protégé.",
+     "relevance": "Rôle des songes dans la vocation des prophètes africains, avec un ancrage partiel au Congo-Brazzaville.",
+     "priority": "élevée"
+    },
+    {
+     "title": "Visionnaires et prophètes de l'Afrique contemporaine : tradition initiatique, culture de la transe et charisme de délivrance (2009)",
+     "kind": "étude secondaire",
+     "corpus": "Prophétismes africains (Afrique centrale et de l'Ouest)",
+     "authors_or_editors": "André Mary",
+     "holding_or_publisher": "Karthala (Religions contemporaines)",
+     "publication_year": "2009",
+     "original_date": "n/a",
+     "url": "https://difusion.ulb.ac.be/vufind/Record/ULB-DIPOT:oai:dipot.ulb.ac.be:2013/193942/Details",
+     "verification": "Compte rendu de J. Noret (Religion and Society, 2011) et fiche Academia vus dans les résultats.",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "license_note": "Ouvrage protégé.",
+     "relevance": "Expérience visionnaire chez les initiés, les convertis et les pasteurs guérisseurs.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "Thèse d'Anne Mélice sur le prophétisme kimbanguiste, l'hétérodoxie et la dissidence (Université de Liège, 2010-2011)",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale – kimbanguisme",
+     "authors_or_editors": "Anne Mélice",
+     "holding_or_publisher": "Université de Liège (ORBi)",
+     "publication_year": "2011",
+     "original_date": "n/a",
+     "url": "https://orbi.uliege.be/bitstream/2268/95534/3/R%c3%a9sum%c3%a9%20th%c3%a8se%20Anne%20M%c3%a9lice.pdf",
+     "verification": "Résumé et sommaire sur ORBi vus dans les résultats. Le titre exact n'a pas été relevé et la place des visions n'est pas confirmée.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "Dépôt ORBi ; droits de l'auteure.",
+     "relevance": "Thèse la plus proche d'une étude du prophétisme kimbanguiste ; il faut y chercher les rêves et les visions.",
+     "priority": "élevée"
+    },
+    {
+     "title": "Kimbanguism: An African Understanding of the Bible (2017)",
+     "kind": "étude secondaire",
+     "corpus": "Afrique centrale – kimbanguisme",
+     "authors_or_editors": "Aurélien Mokoko Gampiot",
+     "holding_or_publisher": "Penn State University Press",
+     "publication_year": "2017",
+     "original_date": "n/a",
+     "url": "https://library.oapen.org/bitstream/20.500.12657/31482/1/627658.pdf",
+     "verification": "Les résultats lient ce PDF OAPEN au livre et évoquent les visions de Kimbangu. L'identité exacte du PDF OAPEN avec ce livre n'a pas été confirmée.",
+     "verified": false,
+     "access": "inconnu",
+     "license_note": "Si c'est bien la version OAPEN, l'accès est ouvert : vérifier la licence.",
+     "relevance": "Visions de Simon Kimbangu et hymnes reçus en vision par des laïcs.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "Bantu Lexical Reconstructions 3 (BLR3), entrée 1145 *-dóota « rêver » et entrées 1147-1149 « rêve »",
+     "kind": "base de données",
+     "corpus": "Linguistique bantoue (dont le lingala et le kikongo)",
+     "authors_or_editors": "Bastin, Coupez, Mumba, Schadeberg (BLR3)",
+     "holding_or_publisher": "Musée royal de l'Afrique centrale (Tervuren)",
+     "publication_year": "2002",
+     "original_date": "n/a",
+     "url": "https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?SrcID=1145",
+     "verification": "Pages de résultats BLR3 vues dans la recherche. Wiktionnaire cite BLR3 1145 pour *-dóota « rêver ». La date 2002 de BLR3 est connue mais n'a pas été vérifiée dans cette session.",
+     "verified": true,
+     "access": "libre / domaine public",
+     "license_note": "Base de données en ligne gratuite du MRAC.",
+     "relevance": "Base académique de l'étymologie bantoue du rêve : le lingala -lota/ndoto et le kikongo -lota en dérivent.",
+     "priority": "élevée"
+    },
+    {
+     "title": "Dictionnaire lingala en ligne (lingala.be) : kolota « rêver, penser »",
+     "kind": "outil linguistique",
+     "corpus": "Lingala – vocabulaire du rêve",
+     "authors_or_editors": "lingala.be",
+     "holding_or_publisher": "dic.lingala.be",
+     "publication_year": "",
+     "original_date": "n/a",
+     "url": "https://dic.lingala.be/en/naloti",
+     "verification": "L'entrée « naloti » (forme de kolota) est glosée « dream, think » dans les résultats. Le nom ndoto (« rêve ») n'est attesté que par kaikki.org (extrait du Wiktionnaire). Ce ne sont pas des sources académiques.",
+     "verified": true,
+     "access": "inconnu",
+     "license_note": "Site non académique ; à remplacer par Dzokanga 1995 ou Meeuwis.",
+     "relevance": "Attestation provisoire de kolota et ndoto, à confirmer dans un dictionnaire académique.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "Dictionnaire kikongo-français (1936)",
+     "kind": "outil linguistique",
+     "corpus": "Kikongo – vocabulaire du rêve",
+     "authors_or_editors": "Karl Edvard Laman",
+     "holding_or_publisher": "Librairie Falk fils / Institut royal colonial belge, Bruxelles ; réimpressions Gregg",
+     "publication_year": "1936",
+     "original_date": "n/a",
+     "url": "https://glottolog.org/resource/reference/id/157048",
+     "verification": "Notice Glottolog (xciv-1183 p.) vue. Les entrées sur le rêve (ndozi, -lota) n'ont pas pu être consultées.",
+     "verified": true,
+     "access": "inconnu",
+     "license_note": "Statut de droits à vérifier selon la date de décès de Laman (1944).",
+     "relevance": "Dictionnaire de référence du kikongo. C'est là qu'il faut vérifier les termes du rêve.",
+     "priority": "élevée"
+    },
+    {
+     "title": "Comparing images, bodies, and ontologies in ancient Egypt and in Egyptology, Interdisciplinary Egyptology, numéro spécial 2, 2025",
+     "kind": "étude secondaire",
+     "corpus": "Méthodologie comparative Égypte / anthropologie",
+     "authors_or_editors": "Jordan Miller",
+     "holding_or_publisher": "Interdisciplinary Egyptology (Université de Vienne)",
+     "publication_year": "2025",
+     "original_date": "n/a",
+     "url": "https://journals.univie.ac.at/index.php/integ/article/view/7945",
+     "verification": "Page de l'article vue dans les résultats (19 décembre 2025, CC BY 4.0). L'article distingue la comparaison « latérale » de la comparaison « frontale » (d'après Candea).",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "CC BY 4.0.",
+     "relevance": "Cadre méthodologique récent pour comparer l'Égypte antique à d'autres cultures sans conclure à une filiation.",
+     "priority": "élevée"
+    },
+    {
+     "title": "Afrocentrismes : l'histoire des Africains entre Égypte et Amérique (2000)",
+     "kind": "étude secondaire",
+     "corpus": "Débat Égypte / Afrique noire (critique de la filiation)",
+     "authors_or_editors": "F.-X. Fauvelle-Aymar, J.-P. Chrétien, C.-H. Perrot (dir.)",
+     "holding_or_publisher": "Karthala",
+     "publication_year": "2000",
+     "original_date": "n/a",
+     "url": "https://catalog.princeton.edu/catalog/SCSB-3886033",
+     "verification": "Notice de Princeton (402 p.) et compte rendu dans le Journal of African History vus.",
+     "verified": true,
+     "access": "protégé par droit d auteur",
+     "license_note": "Ouvrage protégé.",
+     "relevance": "Critique académique des thèses de filiation Égypte–Afrique noire, utile pour encadrer toute comparaison.",
+     "priority": "élevée"
+    },
+    {
+     "title": "The case of kings as Tears of Rain (Nkoya, Zambia) / humankind as Tears of Re (Ancient Egypt): A test-case of African / Egyptian continuity in myth (communication, 2008, révisée en 2020)",
+     "kind": "étude secondaire",
+     "corpus": "Comparaison Égypte / Afrique centrale-australe (mythe)",
+     "authors_or_editors": "Wim van Binsbergen",
+     "holding_or_publisher": "quest-journal.net (communication non publiée en revue)",
+     "publication_year": "2008/2020",
+     "original_date": "n/a",
+     "url": "https://www.quest-journal.net/shikanda/topicalities/tears_of_ra%20_from_2008_ravenstein_paper_BEST_2020.pdf",
+     "verification": "PDF vu dans les résultats. Communication au colloque de mythologie comparée de Ravenstein (2008). Elle juge la position de Bernal surestimée. Ce n'est pas un texte à comité de lecture.",
+     "verified": true,
+     "access": "inconnu",
+     "license_note": "Droits de l'auteur.",
+     "relevance": "Exemple de test méthodique entre continuité et analogie Égypte–Afrique bantoue. Il ne porte pas sur le rêve.",
+     "priority": "faible"
+    },
+    {
+     "title": "« Mboka Mundele » : africanité, pluralisme religieux et militarisation des prophètes à Brazzaville et Kinshasa (2016)",
+     "kind": "étude secondaire",
+     "corpus": "Congo-Brazzaville et RDC – prophétismes, Églises de réveil",
+     "authors_or_editors": "Sarah Demart, Joseph Tonda",
+     "holding_or_publisher": "Probablement la revue Africa (Cambridge), d'après l'identifiant S0001972016000012 (à confirmer)",
+     "publication_year": "2016",
+     "original_date": "n/a",
+     "url": "https://static.cambridge.org/content/id/urn:cambridge.org:id:article:S0001972016000012/resource/name/S0001972016000012sup001.pdf",
+     "verification": "Titre, auteurs et année vus dans les résultats. La revue est déduite de l'identifiant Cambridge et n'est pas confirmée. Le traitement des rêves n'est pas confirmé.",
+     "verified": false,
+     "access": "restreint / payant",
+     "license_note": "Article protégé.",
+     "relevance": "Seule étude comparative récente Brazzaville-Kinshasa sur les prophètes repérée.",
+     "priority": "moyenne"
+    }
+   ],
+   "fact_checks": [
+    {
+     "claim": "Fabian, « Dream and charisma: 'Theories of dreams' in the Jamaa-Movement (Congo) », Anthropos 61, 1966, p. 544-560.",
+     "verdict": "confirmé",
+     "evidence": "La référence complète figure dans la liste de références d'un article de History and Anthropology (DOI 10.1080/02757206.2010.500617) et dans la bibliographie de Fabian (lpca.socsci.uva.nl, vue en extrait de recherche). L'article lui-même n'a pas été ouvert.",
+     "source_url": "https://informahealthcare.com/doi/ref/10.1080/02757206.2010.500617"
+    },
+    {
+     "claim": "MacGaffey, « Cultural Roots of Kongo Prophetism », History of Religions, 1977.",
+     "verdict": "confirmé",
+     "evidence": "Les résultats donnent l'année 1977 et le vol. XVII, n° 2 ; la pagination exacte n'est pas établie.",
+     "source_url": "https://www.journals.uchicago.edu/doi/10.1086/462787"
+    },
+    {
+     "claim": "L'année et le volume de Pype, « Dreaming the apocalypse », Paideuma.",
+     "verdict": "non vérifiable",
+     "evidence": "La page de la revue est inaccessible (journals.ub.uni-frankfurt.de est bloqué par le réseau de la session). La mention de copyright 2023 vient de la plateforme, ce n'est pas forcément la date de publication. Aucune recherche n'a donné le volume.",
+     "source_url": "https://journals.ub.uni-frankfurt.de/paideuma/index.php/paideuma/article/view/336"
+    },
+    {
+     "claim": "Le PDF CORE 213412817 est un « Essai sur le prophétisme kongo de 1910-1921 » de Janzen.",
+     "verdict": "nuancé",
+     "evidence": "Un résultat de recherche décrit ce PDF comme « Deep Thought: Structure and Intention in Kongo Prophetism, 1910-1921 », un texte en anglais tiré du mémoire de Janzen (Chicago, 1963). Le titre français de l'inventaire semble erroné. La revue et l'année restent à confirmer.",
+     "source_url": "https://core.ac.uk/download/213412817.pdf"
+    },
+    {
+     "claim": "Devisch montre que le rêve du devin est la source de la divination yaka (RDC).",
+     "verdict": "confirmé",
+     "evidence": "Résumé de Devisch 2018, Anthropologie et Sociétés 42(2-3) : le devin discerne la cause du malheur « à travers son rêve chamanique ».",
+     "source_url": "https://www.erudit.org/fr/revues/as/2018-v42-n2-3-as04040/1052645ar.pdf"
+    },
+    {
+     "claim": "Il existe une monographie académique récente sur les rêves et les visions dans le pentecôtisme africain.",
+     "verdict": "confirmé",
+     "evidence": "Droll, Dreams and Visions in African Pentecostal Spirituality, Brill, 2023 (GPCS 45, DOI 10.1163/9789004541221). Article associé : Droll 2022, PentecoStudies 21(1), p. 51-72.",
+     "source_url": "https://www.relbib.de/Record/185835711X"
+    },
+    {
+     "claim": "Il existe une étude systématique de l'interprétation des rêves dans une Église d'Afrique centrale-australe.",
+     "verdict": "confirmé",
+     "evidence": "Thèse de Hayashida (Édimbourg, 1994) sur les baptistes de Zambie, publiée chez Rodopi en 1999 ; elle s'appuie sur les observations de Daneel sur les Églises de mission et les Églises indépendantes.",
+     "source_url": "https://era.ed.ac.uk/handle/1842/30258"
+    },
+    {
+     "claim": "Il existe des études à comité de lecture sur les songes dans les religions prophétiques en lien avec le Congo-Brazzaville.",
+     "verdict": "nuancé",
+     "evidence": "Mary 2003 (Anthropologie et Sociétés 27(1), p. 111-130) traite des visions et des songes dans les parcours prophétiques, avec un témoignage recueilli à Brazzaville, mais l'article ne porte pas sur Brazzaville. Aucune étude centrée sur l'interprétation des rêves à Brazzaville n'a été trouvée.",
+     "source_url": "https://erudit.org/fr/revues/as/2003-v27-n1-as553/007004ar.pdf"
+    },
+    {
+     "claim": "Il existe une étude à comité de lecture centrée sur l'interprétation des rêves dans le kimbanguisme.",
+     "verdict": "non vérifiable",
+     "evidence": "Cette nouvelle passe n'en trouve toujours aucune. Les sources les plus proches sont la thèse de Mélice (Liège, prophétisme kimbanguiste), Mokoko Gampiot 2017 (visions de Kimbangu, hymnes reçus en vision) et MacGaffey 1977 et 1983.",
+     "source_url": "https://orbi.uliege.be/handle/2268/95526"
+    },
+    {
+     "claim": "Il existe une étude anthropologique centrée sur les rêves chez les Luba.",
+     "verdict": "non vérifiable",
+     "evidence": "Les recherches ne renvoient qu'à la divination luba (bilumbu, kashekesheke) et à une bibliographie luba-kasaï (Electronic Journal of Africana Bibliography, 2004). Aucune étude sur le rêve n'a été trouvée.",
+     "source_url": "https://journals.library.columbia.edu/index.php/ejab/article/view/6983"
+    },
+    {
+     "claim": "Le mot lingala pour « rêve » est ndoto et le verbe « rêver » est kolota.",
+     "verdict": "nuancé",
+     "evidence": "dic.lingala.be glose kolota par « dream, think » et kaikki.org (extrait du Wiktionnaire) glose ndoto par « dream ». Ces sources ne sont pas académiques. La forme tonale (ndɔ́tɔ ?) n'est pas confirmée. La racine se rattache au proto-bantou *-dóota (BLR3 1145).",
+     "source_url": "https://dic.lingala.be/en/naloti"
+    },
+    {
+     "claim": "Le mot kikongo pour « rêve » est ndozi et le verbe « rêver » est -lota.",
+     "verdict": "non vérifiable",
+     "evidence": "Aucune attestation de ndozi n'a été trouvée. CLICS donne ku(lota) « rêver » pour une variété notée « Kimbunga », dont l'appartenance au kikongo n'est pas établie. Le dictionnaire de Laman (1936) n'a pas pu être consulté.",
+     "source_url": "https://clics.clld.org/edges/2374-3302"
+    },
+    {
+     "claim": "Le proto-bantou reconstruit *-dóota « rêver ».",
+     "verdict": "confirmé",
+     "evidence": "Les entrées BLR3 (source 1145, entrées 1147-1149 « rêve ») et la page du Wiktionnaire qui cite BLR3 ont été vues dans les résultats.",
+     "source_url": "https://www.africamuseum.be/en/research/discover/human_sciences/culture_society/blr/results_any?SrcID=1145"
+    },
+    {
+     "claim": "Une étude académique compare explicitement l'oniromancie de l'Égypte antique et les traditions oniriques d'Afrique centrale.",
+     "verdict": "non vérifiable",
+     "evidence": "Aucune étude n'a été trouvée. Les travaux comparatifs repérés portent sur le théisme (Luyaluka 2015, Journal of Pan African Studies, revue militante), sur la royauté et le mythe (van Binsbergen 2008/2020, non publié en revue) ou sur la méthode (Miller 2025). Les thèses d'Obenga (1993) sur une origine linguistique commune sont critiquées comme afrocentristes. Fauvelle-Aymar et al. 2000 offre le cadre critique.",
+     "source_url": "https://journals.univie.ac.at/index.php/integ/article/view/7945"
+    },
+    {
+     "claim": "Une analogie entre symboles oniriques égyptiens et congolais suffit à établir une filiation.",
+     "verdict": "infirmé",
+     "evidence": "La littérature méthodologique distingue la comparaison latérale ou analogique de la démonstration d'une transmission (Miller 2025, d'après Candea). Van Binsbergen montre que des continuités supposées peuvent venir d'autres voies, comme une origine commune ou des influences indirectes. Aucune chaîne de transmission n'est documentée pour les manuels de rêves.",
+     "source_url": "https://journals.univie.ac.at/index.php/integ/article/view/7945"
+    }
+   ],
+   "gaps": [
+    "La lecture des pages est bloquée par le réseau de la session pour journals.ub.uni-frankfurt.de, core.ac.uk et lpca.socsci.uva.nl. Ces hôtes doivent être autorisés pour vérifier l'année et le volume de Pype (Paideuma) et le PDF Janzen sur CORE. Toutes les vérifications de cette passe reposent sur des extraits de WebSearch.",
+    "Aucune étude à comité de lecture centrée sur l'interprétation des rêves dans le kimbanguisme : il faut dépouiller la thèse de Mélice (ORBi) et Mokoko Gampiot 2017.",
+    "Aucune étude sur les rêves chez les Luba : chercher dans les travaux de Mary Nooter Roberts et Allen Roberts sur la divination luba, et dans la bibliographie luba-kasaï (EJAB 2004).",
+    "Aucune étude centrée sur l'interprétation des rêves au Congo-Brazzaville. Pistes : Tonda et Missié (dir.), Les Églises et la société congolaise d'aujourd'hui ; Demart et Tonda 2016, dont la revue est à confirmer.",
+    "Vocabulaire kikongo du rêve (ndozi, -lota) non attesté : il faut consulter Laman 1936 ou Bentley 1887. Pour le lingala, la forme tonale de ndoto est à vérifier dans Dzokanga 1995 ou chez Meeuwis.",
+    "Le contenu onirique de Janzen (Ngoma, 1992), MacGaffey (1986), Bockie (1993) et De Boeck et Jacquemin (2000) n'est pas confirmé : il faut consulter les index.",
+    "Aucune étude comparant explicitement l'oniromancie égyptienne et l'Afrique centrale n'a été trouvée. Cette absence est elle-même un résultat à consigner : toute rapprochement dans RESOUT doit être présenté comme une analogie, jamais comme une filiation.",
+    "Le traitement des rêves dans Fabian, Jamaa: A Charismatic Movement in Katanga (Northwestern UP, 1971) n'est pas vérifié."
+   ]
+  },
+  {
+   "label": "Licences et droits",
+   "sources": [
+    {
+     "title": "TLA – Licenses (page officielle des licences du Thesaurus Linguae Aegyptiae)",
+     "kind": "autre",
+     "corpus": "Cadre juridique / TLA",
+     "url": "https://thesaurus-linguae-aegyptiae.de/info/licenses",
+     "verification": "Page non lisible directement (thesaurus-linguae-aegyptiae.de ne se résout pas dans le réseau de la session). Contenu connu par un extrait de recherche WebSearch (mode étendu) pendant cette session : les données individuelles du site peuvent être copiées et citées pour la recherche académique, mais pas des sous-corpus entiers ni des ensembles de plus de 10 pages du site. Des publications de données brutes sous licence libre sont annoncées. Les droits sur le design du site sont réservés, et ceux sur la police UniHieroglyphica-PUA aussi pour l'instant.",
+     "verified": false,
+     "access": "inconnu",
+     "license_note": "Le site web lui-même n'est pas sous CC BY-SA. Seules les publications de données brutes (API Thesauri, jeux Hugging Face, page des données brutes de l'AAEW) le sont. Ne pas extraire en masse le site web pour une application commerciale. Passer par les publications de données brutes.",
+     "relevance": "Décisif : il distingue le site web (droits réservés au-delà d'un usage académique ponctuel) des publications de données brutes en CC BY-SA 4.0, seules utilisables commercialement.",
+     "priority": "critique"
+    },
+    {
+     "title": "TLA – Impressum / Published by (contact du projet)",
+     "kind": "autre",
+     "corpus": "Cadre juridique / TLA",
+     "url": "https://thesaurus-linguae-aegyptiae.de/legal/imprint?lang=en",
+     "verification": "Extrait WebSearch de cette session : éditeur BBAW, Jägerstraße 22/23, 10117 Berlin, tél. +49 (0)30 20370-0 ; bureau du projet Unter den Linden 8, 10117 Berlin ; coordinateur scientifique Dr. Daniel A. Werning. L'adresse e-mail n'apparaît pas dans l'extrait et n'est pas confirmée. Page non lue directement (hôte bloqué).",
+     "verified": false,
+     "access": "libre / domaine public",
+     "license_note": "Page d'information. Aucune licence ne s'applique à son contenu.",
+     "relevance": "Interlocuteur pour obtenir une confirmation écrite de l'usage commercial.",
+     "priority": "élevée"
+    },
+    {
+     "title": "papyri/idp.data – dépôt GitHub des données Papyri.info (DDbDP, HGV, APIS)",
+     "kind": "base de données",
+     "corpus": "Papyri grecs et démotiques / Papyri.info",
+     "url": "https://github.com/papyri/idp.data",
+     "verification": "Page lue avec WebFetch pendant cette session. Section LICENSE : « This data is made available under a Creative Commons Attribution 3.0 License », avec copyright et attribution aux projets respectifs.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "CC BY 3.0 (Unported). L'usage commercial est permis avec attribution aux projets respectifs (DDbDP, HGV, APIS).",
+     "relevance": "Fixe la version exacte de la CC BY qui couvre les données Papyri.info, notamment UPZ I 77.",
+     "priority": "élevée"
+    },
+    {
+     "title": "JSesh – README du dépôt rosmord/jsesh (licences du code et des polices)",
+     "kind": "outil linguistique",
+     "corpus": "Outils hiéroglyphiques",
+     "url": "https://github.com/rosmord/jsesh",
+     "verification": "README lu avec WebFetch (github.com et raw.githubusercontent.com) pendant cette session. Code sous CeCILL-C (« roughly equivalent to the LGPL »). Certains fichiers sont en CC0 ou CC BY-SA. signs_description.xml est en CC BY. namemdc.csv est en LGPL (M.-J. Nederhof). Les polices dessinées par Serge J.-P. Thomas ont une licence propre.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "Licence propre des polices de S. J.-P. Thomas : il est permis de les distribuer avec JSesh, de les utiliser quand JSesh sert de bibliothèque à un autre logiciel, de les utiliser pour des publications (papier, bases de données, sites web), et de modifier les signes sous les mêmes conditions. M. Thomas ne veut pas qu'elles servent dans d'autres traitements de texte hiéroglyphiques. Le texte n'exclut pas l'usage commercial mais ne l'autorise pas non plus explicitement : il faut demander confirmation.",
+     "relevance": "Corrige la première passe, qui donnait une licence GPLv3/LGPLv2. Précise les conditions d'usage des glyphes JSesh dans une application.",
+     "priority": "critique"
+    },
+    {
+     "title": "British Museum – Images and photography (service British Museum Images)",
+     "kind": "autre",
+     "corpus": "Cadre juridique / images",
+     "url": "https://www.britishmuseum.org/about_us/services/images_and_photography.aspx",
+     "verification": "WebFetch a renvoyé HTTP 403 et bmimages.com ne se résout pas. Contenu connu par les extraits WebSearch de cette session : les usages commerciaux passent par British Museum Images (bmimages.com, contact sales@bmimages.com). Les images gratuites sont en CC BY-NC-SA 4.0, jusqu'à 750 px (72 dpi), et réservées à un usage non commercial. Un usage à but non lucratif peut être jugé commercial par le Musée.",
+     "verified": false,
+     "access": "restreint / payant",
+     "license_note": "Licence commerciale payante, sur devis. Aucune grille tarifaire publique n'a été trouvée.",
+     "relevance": "Procédure à suivre pour utiliser une image du BM (par ex. P. Chester Beatty III, EA 10683) dans l'application payante.",
+     "priority": "élevée"
+    },
+    {
+     "title": "The Met – Image and Data Resources (politique Open Access, CC0)",
+     "kind": "autre",
+     "corpus": "Cadre juridique / images",
+     "url": "https://www.metmuseum.org/policies/image-resources",
+     "verification": "WebFetch a renvoyé HTTP 429. Contenu connu par un extrait WebSearch de cette session : les images d'œuvres du domaine public sont publiées en CC0, utilisables y compris à des fins commerciales. Les images Open Access portent l'icône « OA ». Les œuvres sous droits ou de statut incertain sont exclues et passent par Art Resource.",
+     "verified": false,
+     "access": "libre / domaine public",
+     "license_note": "CC0 pour les objets marqués OA. Aucune attribution n'est exigée, mais une citation est souhaitée.",
+     "relevance": "Page officielle de licence à citer pour toute image du Met dans l'application.",
+     "priority": "élevée"
+    },
+    {
+     "title": "Appuie-tête en bois, Moyen Empire, Thèbes, Assassif, tombe MMA 816 (Met 31.3.12)",
+     "kind": "manuscrit/objet",
+     "corpus": "Iconographie du sommeil / appuie-tête",
+     "url": "https://www.metmuseum.org/art/collection/search/544251",
+     "verification": "Extrait WebSearch de cette session : objet 31.3.12, vers 2030-1802 av. J.-C., Thèbes, Assassif, tombe MMA 816, Rogers Fund 1931. Un autre extrait de recherche le décrit comme Open Access. La page n'a pas été ouverte (HTTP 429). Il ne porte pas de figure de Bès.",
+     "verified": false,
+     "access": "libre / domaine public",
+     "license_note": "Probablement CC0 (OA). À vérifier sur la page de l'objet.",
+     "relevance": "Illustration possible d'un appuie-tête égyptien en CC0.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "Head from a Bes Jar (Met 329808)",
+     "kind": "manuscrit/objet",
+     "corpus": "Iconographie de Bès",
+     "url": "https://www.metmuseum.org/art/collection/search/329808",
+     "verification": "Extrait WebSearch de cette session : fragment en faïence, Basse Époque-époque ptolémaïque, salle 130. Il est explicitement marqué Open Access (« freely copy, modify and distribute this image, even for commercial purposes »). Numéro d'inventaire non confirmé et page non ouverte (HTTP 429).",
+     "verified": false,
+     "access": "libre / domaine public",
+     "license_note": "CC0 selon l'extrait de recherche.",
+     "relevance": "Image de Bès réutilisable commercialement. Le Met ne semble pas avoir d'appuie-tête à décor de Bès.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "Headrest with Bes-Image and Taweret (Brooklyn Museum, objet 117090)",
+     "kind": "manuscrit/objet",
+     "corpus": "Iconographie du sommeil / Bès",
+     "url": "https://www.brooklynmuseum.org/opencollection/objects/117090/Headrest_with_Bes-Image_and_Taweret",
+     "verification": "Repéré par WebSearch pendant cette session. Il y a aussi les objets 4039 (« Headrest with Two Images of the God Bes », 37.435E) et 117093 (« Headrest Decorated with Heads of the God Bes »). Le domaine brooklynmuseum.org est bloqué, donc la licence des images n'a pas été lue.",
+     "verified": false,
+     "access": "inconnu",
+     "license_note": "Licence des images inconnue. Le Brooklyn Museum attribue des licences objet par objet.",
+     "relevance": "Alternative au Met pour un appuie-tête orné de Bès. À vérifier.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "Fichier « Giseh Traumstele (Lepsius) 01.jpg » – Stèle du Songe d'après Lepsius, Denkmäler, 1849",
+     "kind": "images/numérisation",
+     "corpus": "Stèle du Songe (Thoutmosis IV)",
+     "url": "https://en.wikipedia.org/wiki/File:Giseh_Traumstele_(Lepsius)_01.jpg",
+     "verification": "Page de description lue avec WebFetch pendant cette session (miroir de la notice Commons sur en.wikipedia.org). Auteur : Carl Richard Lepsius. Source : Denkmaeler aus Aegypten und Aethiopien. Date : 1849. Statut : domaine public dans le pays d'origine, avec une étiquette de domaine public pour les États-Unis. L'URL Commons équivalente (commons.wikimedia.org/wiki/File:Giseh_Traumstele_(Lepsius)_01.jpg) n'a pas été ouverte (hôte bloqué).",
+     "verified": true,
+     "access": "libre / domaine public",
+     "license_note": "Domaine public (dessin de 1849). Usage commercial libre, sauf dans quelques pays à durée de protection longue mentionnés par la notice (Mexique, Jamaïque, Colombie, etc.).",
+     "relevance": "Seule image de la stèle du Songe en domaine public confirmée pendant cette passe.",
+     "priority": "élevée"
+    },
+    {
+     "title": "Fichier « Great Sphinx with Stelae.jpg » (photo de la stèle du Songe entre les pattes du Sphinx)",
+     "kind": "images/numérisation",
+     "corpus": "Stèle du Songe (Thoutmosis IV)",
+     "url": "https://en.wikipedia.org/wiki/File:Great_Sphinx_with_Stelae.jpg",
+     "verification": "Lu avec WebFetch pendant cette session : CC BY-SA 2.0 Generic, auteur Chanel Wheeler (Flickr), photo du 3 mars 2009.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "Ce n'est PAS du domaine public : CC BY-SA 2.0, avec attribution et partage à l'identique obligatoires.",
+     "relevance": "Sert à éviter une erreur : cette photo n'est pas libre de droits.",
+     "priority": "moyenne"
+    },
+    {
+     "title": "Fichier « Bakhtan stele Louvre.JPG » – stèle de Bentresh (Louvre C 284)",
+     "kind": "images/numérisation",
+     "corpus": "Stèle de Bentresh",
+     "url": "https://en.wikipedia.org/wiki/File:Bakhtan_stele_Louvre.JPG",
+     "verification": "Lu avec WebFetch pendant cette session : téléversé par Janmad le 5 décembre 2010, photo du 26 juillet 2009. Double licence CC BY 3.0 Unported et GFDL 1.2 ou ultérieure.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "CC BY 3.0 : usage commercial permis avec attribution (photographe Janmad, lien vers la licence). Ce n'est pas du domaine public. La datation indiquée par la notice (XXIe-XXIIe dynastie) diverge de celle du TLA (macédonienne/ptolémaïque).",
+     "relevance": "Meilleure option trouvée pour illustrer la stèle de Bentresh dans un cadre commercial.",
+     "priority": "élevée"
+    },
+    {
+     "title": "Fichier « Stele of the healing of Bakhtan-C 284-IMG 3868-gradient (cropped).jpg »",
+     "kind": "images/numérisation",
+     "corpus": "Stèle de Bentresh",
+     "url": "https://en.wikipedia.org/wiki/File:Stele_of_the_healing_of_Bakhtan-C_284-IMG_3868-gradient_(cropped).jpg",
+     "verification": "Lu avec WebFetch pendant cette session : photographe Rama (« Own work »), 12 juillet 2019. Licences au choix : CC BY-SA 2.0 France, CC BY-SA 3.0 France ou CeCILL. Les métadonnées indiquent le numéro E 13481 et la XXIe dynastie, ce qui ne concorde pas avec C 284 : la notice semble contenir une erreur.",
+     "verified": true,
+     "access": "accès ouvert sous licence",
+     "license_note": "CC BY-SA (partage à l'identique) ou CeCILL. Ce n'est pas du domaine public.",
+     "relevance": "Seconde image de la stèle de Bentresh. Ses métadonnées sont incohérentes.",
+     "priority": "faible"
+    }
+   ],
+   "fact_checks": [
+    {
+     "claim": "Les données du TLA (CC BY-SA 4.0) peuvent être utilisées dans une application commerciale.",
+     "verdict": "nuancé",
+     "evidence": "Les publications de données brutes et l'API Thesauri sont en CC BY-SA 4.0, une licence qui permet l'usage commercial. Selon un extrait de la page officielle « Licenses », le site web lui-même ne permet que la copie de données individuelles pour la recherche académique, et pas de sous-corpus entiers ni plus de 10 pages. Il faut donc utiliser les publications de données brutes, pas une extraction du site. La page n'a pas été lue en entier (hôte bloqué).",
+     "source_url": "https://thesaurus-linguae-aegyptiae.de/info/licenses"
+    },
+    {
+     "claim": "Le « share-alike » de la CC BY-SA 4.0 contamine toute la base dérivée et le code de l'application.",
+     "verdict": "nuancé",
+     "evidence": "Analyse fondée sur la CC BY-SA 4.0 (sections 3(b) et 4) et sur les extraits de recherche du wiki CC « 4.0/Sui generis database rights » ; le texte juridique n'a pas été lu directement (creativecommons.org bloqué). Le partage à l'identique s'applique au « matériel adapté », c'est-à-dire aux données TLA modifiées ou enrichies (traductions, annotations dérivées), qui doivent être redistribuées sous CC BY-SA 4.0 ou une licence compatible si elles sont partagées. Selon le droit sui generis des bases de données (UE), si la base de l'application intègre une part substantielle du contenu TLA, cette base devient du matériel adapté (section 4(b)), mais le reste du contenu n'est pas soumis au partage à l'identique. Le code de l'application n'est pas touché. Une collection où les données TLA restent séparables et attribuées limite l'effet du partage. Ce n'est pas un avis juridique.",
+     "source_url": "https://wiki.creativecommons.org/4.0/Sui_generis_database_rights"
+    },
+    {
+     "claim": "Contact officiel du projet TLA.",
+     "verdict": "nuancé",
+     "evidence": "Selon l'extrait de l'impressum : BBAW, Jägerstraße 22/23, 10117 Berlin, tél. +49 (0)30 20370-0 ; bureau du projet Unter den Linden 8 ; coordinateur Dr. Daniel A. Werning. L'adresse e-mail n'a pas été obtenue : l'extrait était vide et l'hôte est bloqué.",
+     "source_url": "https://thesaurus-linguae-aegyptiae.de/legal/imprint?lang=en"
+    },
+    {
+     "claim": "Le corpus Ramses (Liège) a une licence publiée.",
+     "verdict": "non vérifiable",
+     "evidence": "Aucune page de licence n'a été trouvée par WebSearch. ramses.ulg.ac.be et open-epihub.cnr.it ne se résolvent pas dans la session. Selon un extrait de recherche, la recherche avancée est réservée aux utilisateurs enregistrés. La mention de licence d'ORBi ne vise que les publications déposées, pas les données. En l'absence de licence, les droits sont réservés : un accord écrit de l'ULiège est nécessaire.",
+     "source_url": "https://ramses.ulg.ac.be/site/aboutRamses"
+    },
+    {
+     "claim": "Le code de JSesh est sous GPLv3 ou LGPLv2.",
+     "verdict": "infirmé",
+     "evidence": "Le README officiel indique que le code source est sous CeCILL-C (« roughly equivalent to the LGPL »), avec quelques fichiers en CC0 ou CC BY-SA, signs_description.xml en CC BY et namemdc.csv en LGPL. CeCILL-C permet l'intégration dans un logiciel propriétaire, mais les fichiers JSesh modifiés doivent rester sous CeCILL-C (lecture de la licence, à confirmer par un juriste).",
+     "source_url": "https://github.com/rosmord/jsesh"
+    },
+    {
+     "claim": "Les glyphes JSesh (polices de S. J.-P. Thomas) sont utilisables dans une application commerciale.",
+     "verdict": "nuancé",
+     "evidence": "Licence propre : la distribution avec JSesh est permise, ainsi que l'usage quand JSesh sert de bibliothèque, l'usage pour des publications (papier, bases de données, sites web) et la modification des signes sous les mêmes conditions. L'auteur refuse leur usage dans d'autres traitements de texte hiéroglyphiques. L'usage commercial n'est ni explicitement permis ni interdit. Le format exact (SVG/TTF, JSeshFont) n'a pas été confirmé (site jsesh.qenherkhopeshef.org bloqué). Il faut demander une confirmation écrite ou utiliser Noto Sans Egyptian Hieroglyphs (OFL).",
+     "source_url": "https://github.com/rosmord/jsesh"
+    },
+    {
+     "claim": "Les données Papyri.info sont sous CC BY 3.0.",
+     "verdict": "confirmé",
+     "evidence": "Dépôt officiel papyri/idp.data : « This data is made available under a Creative Commons Attribution 3.0 License ».",
+     "source_url": "https://github.com/papyri/idp.data"
+    },
+    {
+     "claim": "British Museum Images : procédure et tarifs d'une licence commerciale.",
+     "verdict": "nuancé",
+     "evidence": "Procédure confirmée par extraits de recherche : demande via bmimages.com ou sales@bmimages.com, avec une licence obligatoire pour tout usage commercial, même à but non lucratif. Les images gratuites en CC BY-NC-SA 4.0 sont exclues de tout usage commercial. Aucune grille tarifaire publique n'a été trouvée : le prix est fixé sur devis selon l'usage. bmimages.com est bloqué et britishmuseum.org renvoie une erreur 403.",
+     "source_url": "https://www.britishmuseum.org/about_us/services/images_and_photography.aspx"
+    },
+    {
+     "claim": "Le Met possède un appuie-tête orné de Bès en Open Access (CC0).",
+     "verdict": "non vérifiable",
+     "evidence": "Aucun appuie-tête à décor de Bès n'a été trouvé au Met par WebSearch, et les pages du Met ont renvoyé l'erreur 429. Candidats en CC0 : l'appuie-tête du Moyen Empire 31.3.12 (544251), présenté comme Open Access dans un extrait, et « Head from a Bes Jar » (329808), marqué Open Access. Les appuie-tête ornés de Bès repérés sont au Brooklyn Museum (117090, 4039 = 37.435E, 117093), au LACMA et au British Museum (EA 63783, Qenherkhepeshef, sous CC BY-NC-SA).",
+     "source_url": "https://www.metmuseum.org/policies/image-resources"
+    },
+    {
+     "claim": "Il existe sur Wikimedia Commons une image de la stèle du Songe en domaine public.",
+     "verdict": "confirmé",
+     "evidence": "« Giseh Traumstele (Lepsius) 01.jpg » (Lepsius, Denkmäler, 1849) est en domaine public avec une étiquette pour les États-Unis. En revanche, la photo « Great Sphinx with Stelae.jpg » est sous CC BY-SA 2.0.",
+     "source_url": "https://en.wikipedia.org/wiki/File:Giseh_Traumstele_(Lepsius)_01.jpg"
+    },
+    {
+     "claim": "Il existe sur Wikimedia Commons une image de la stèle de Bentresh en domaine public.",
+     "verdict": "infirmé",
+     "evidence": "Les deux fichiers trouvés ne sont pas en domaine public. « Bakhtan stele Louvre.JPG » est sous CC BY 3.0 et GFDL (Janmad). « Stele of the healing of Bakhtan-C 284-IMG 3868… » est sous CC BY-SA 2.0/3.0 FR ou CeCILL (Rama). Pour un usage commercial, CC BY 3.0 avec attribution suffit. Un fac-similé ancien en domaine public (par ex. une planche du XIXe siècle) reste à chercher.",
+     "source_url": "https://en.wikipedia.org/wiki/File:Bakhtan_stele_Louvre.JPG"
+    }
+   ],
+   "gaps": [
+    "Domaines bloqués dans le réseau de la session pendant cette passe : thesaurus-linguae-aegyptiae.de, ramses.ulg.ac.be, open-epihub.cnr.it, bmimages.com, commons.wikimedia.org, creativecommons.org, wiki.creativecommons.org, huggingface.co, brooklynmuseum.org, jsesh.qenherkhopeshef.org, mjn.host.cs.st-andrews.ac.uk, collectionapi.metmuseum.org et oraec.github.io. Le site metmuseum.org a renvoyé HTTP 429 et britishmuseum.org HTTP 403. L'API GitHub (gh) n'était pas autorisée pour les dépôts papyri et rosmord.",
+    "TLA : texte intégral de la page Licenses et adresse e-mail officielle du projet non lus. Il faut demander au BBAW une confirmation écrite de l'usage commercial des publications de données brutes en CC BY-SA 4.0 et de la forme d'attribution attendue.",
+    "Ramses (Liège) : aucune licence trouvée. Il faut contacter l'équipe Ramses (ULiège, Égyptologie) pour un accord écrit.",
+    "JSesh : format et licence exacte de JSeshFont (TTF) et des glyphes SVG non confirmés. Pas d'autorisation explicite d'usage commercial des polices de S. J.-P. Thomas.",
+    "British Museum Images : aucune grille tarifaire publique. Un devis doit être demandé à sales@bmimages.com.",
+    "Met : statut OA des objets 31.3.12 et 329808 à confirmer sur les pages des objets (icône OA). Aucun appuie-tête orné de Bès trouvé au Met. Licence des images du Brooklyn Museum (117090, 4039, 117093) non vérifiée.",
+    "Stèle de Bentresh : aucune image en domaine public trouvée. Il reste à chercher un fac-similé ancien libre de droits, ou à acheter une licence GrandPalaisRmn (Louvre).",
+    "Analyse du share-alike faite sans lecture directe du texte juridique CC BY-SA 4.0 (creativecommons.org bloqué) : à faire valider par un juriste."
+   ]
+  }
+ ],
+ "dedup": {
+  "merge_groups": [
+   {
+    "canonical_title": "A. H. Gardiner, Hieratic Papyri in the British Museum, Third Series: Chester Beatty Gift, 2 vol., Londres 1935",
+    "best_url": "https://library.britishmuseum.org/bib/204712",
+    "duplicate_titles": [
+     "A. H. Gardiner, Hieratic Papyri in the British Museum, Third Series: Chester Beatty Gift, vol. I (texte) et II (planches), Londres 1935 – Dream-book p. 9-27, pl. 5-12",
+     "A. H. Gardiner, Hieratic Papyri in the British Museum, Third Series: Chester Beatty Gift (1935)",
+     "Hieratic Papyri in the British Museum, Third Series: Chester Beatty Gift (2 vol.)",
+     "Hieratic Papyri in the British Museum, 3rd Series: Chester Beatty Gift"
+    ]
+   },
+   {
+    "canonical_title": "British Museum EA10683,1 – Papyrus Chester Beatty III, feuille 1 (recto col. 1-3, livre des rêves)",
+    "best_url": "https://www.britishmuseum.org/collection/object/Y_EA10683-1",
+    "duplicate_titles": [
+     "Papyrus Chester Beatty III, feuille 1 (EA10683,1) – recto col. 1-3 : livre des rêves hiératique ; verso col. 1-2 : texte littéraire de Qenherkhepshef",
+     "Papyrus Chester Beatty III (EA 10683), notice de collection"
+    ]
+   },
+   {
+    "canonical_title": "British Museum EA10683,2 – Papyrus Chester Beatty III, feuille 2 (recto col. 4-7, livre des rêves)",
+    "best_url": "https://www.britishmuseum.org/collection/object/Y_EA10683-2",
+    "duplicate_titles": [
+     "Papyrus Chester Beatty III, feuille 2 (EA10683,2) – recto col. 4-7 : livre des rêves ; verso col. 2-3",
+     "Papyrus Chester Beatty III (pBM EA 10683) – livre des rêves et rituel contre les mauvais rêves",
+     "British Museum – EA10683,2 (P. Chester Beatty III, Livre des rêves)"
+    ]
+   },
+   {
+    "canonical_title": "Notice TLA « pBM 10683 (Chester Beatty III, vso 1-3) »",
+    "best_url": "https://thesaurus-linguae-aegyptiae.de/object/OXI2EWMK6JBCVEB3D76O2LHBMA",
+    "duplicate_titles": [
+     "Notice TLA « pBM 10683 (Chester Beatty III, vso 1-3) »",
+     "TLA – objet pBM 10683 (Chester Beatty III, vso 1-3)"
+    ]
+   },
+   {
+    "canonical_title": "TLA – pChester Beatty IV (pBM EA 10684), notice objet",
+    "best_url": "https://thesaurus-linguae-aegyptiae.de/object/QLFZWTPLE5BD7DL6ZWL3WU3ZGM",
+    "duplicate_titles": [
+     "Papyrus Chester Beatty IV (pBM EA 10684) – hymnes et miscellanée scolaire",
+     "Thesaurus Linguae Aegyptiae (TLA)"
+    ]
+   },
+   {
+    "canonical_title": "K. Szpakowska, Behind Closed Eyes: Dreams and Nightmares in Ancient Egypt (Classical Press of Wales, 2003)",
+    "best_url": "https://classicalpressofwales.co.uk/closedeyes.htm",
+    "duplicate_titles": [
+     "K. Szpakowska, Behind Closed Eyes: Dreams and Nightmares in Ancient Egypt (Classical Press of Wales, 2003)",
+     "Behind Closed Eyes: Dreams and Nightmares in Ancient Egypt",
+     "K. Szpakowska, Behind Closed Eyes: Dreams and Nightmares in Ancient Egypt (2003)"
+    ]
+   },
+   {
+    "canonical_title": "K. Szpakowska, « Dream Interpretation in the Ramesside Age », dans Collier et Snape (éd.), Ramesside Studies in Honour of K. A. Kitchen (Bolton 2011), p. 509-517",
+    "best_url": "https://cronfa.swansea.ac.uk/Record/cronfa661",
+    "duplicate_titles": [
+     "K. Szpakowska, « Dream Interpretation in the Ramesside Age », dans M. Collier et S. Snape (éd.), Ramesside Studies in Honour of K. A. Kitchen (Bolton 2011), 509-517",
+     "Dream interpretation in the Ramesside Age (in : Ramesside Studies in Honour of K. A. Kitchen)"
+    ]
+   },
+   {
+    "canonical_title": "S. Noegel et K. Szpakowska, « 'Word Play' in the Ramesside Dream Manual », SAK 35 (2007), p. 193-212",
+    "best_url": "https://faculty.washington.edu/snoegel/PDFs/articles/Noegel%2052%20SAK%202007.pdf",
+    "duplicate_titles": [
+     "S. Noegel et K. Szpakowska, « 'Word Play' in the Ramesside Dream Manual », Studien zur Altägyptischen Kultur 35, 193-212",
+     "'Word Play' in the Ramesside Dream Manual"
+    ]
+   },
+   {
+    "canonical_title": "S. Noegel, article de 2006 sur les rêves et le jeu de mots (Noegel 45, TGD 2006)",
+    "best_url": "https://faculty.washington.edu/snoegel/PDFs/articles/Noegel%2045%20TGD%202006.pdf",
+    "duplicate_titles": [
+     "S. Noegel, article de 2006 sur les rêves et le jeu de mots (« Noegel 45 TGD 2006 »), citant l'entrée « manger de la chair d'âne » (r. 2,21)",
+     "Scott B. Noegel, articles sur l'oniromancie au Proche-Orient ancien (PDF sur le site de l'auteur, Univ. of Washington)"
+    ]
+   },
+   {
+    "canonical_title": "L. Prada, Dream Books in Ancient Egypt: The Evolution of a Genre from the New Kingdom to the Roman Period (thèse DPhil, Oxford, 2014)",
+    "best_url": "https://ora.ox.ac.uk/objects/uuid:13764580-b475-4a0a-9032-769147e0e841",
+    "duplicate_titles": [
+     "L. Prada, Dream Books in Ancient Egypt: The Evolution of a Genre from the New Kingdom to the Roman Period (thèse DPhil, Oxford, 2014)",
+     "Dream books in ancient Egypt: the evolution of a genre from the New Kingdom to the Roman period. With the edition of an unpublished demotic dream book (thèse DPhil)",
+     "Dream books in ancient Egypt (thèse DPhil, Oxford)",
+     "Dream Books in Ancient Egypt: The Evolution of a Genre from the New Kingdom to the Roman Period (thèse DPhil)"
+    ]
+   },
+   {
+    "canonical_title": "L. Prada, projet « Dr Freud along the Nile » (Riksbankens Jubileumsfond, 2025)",
+    "best_url": "https://www.rj.se/en/grants/2025/dr-freud-along-the-nile-constructing-an-archaeology-of-psychology-through-ancient-egyptian-dream-interpretation-and-its-dream-books-c.-1300-bce200-ce",
+    "duplicate_titles": [
+     "L. Prada, projet « Dr Freud along the Nile » (Riksbankens Jubileumsfond, 2025) sur les livres des rêves égyptiens, v. 1300 av. J.-C. – 200 apr. J.-C.",
+     "Dr Freud along the Nile: Constructing an archaeology of psychology through Ancient Egyptian dream interpretation and its dream books (c. 1300 BCE–200 CE)",
+     "Dr Freud along the Nile: constructing an archaeology of psychology through ancient Egyptian dream interpretation and its dream books (c. 1300 BCE-200 CE)"
+    ]
+   },
+   {
+    "canonical_title": "A. Volten, Demotische Traumdeutung (Pap. Carlsberg XIII und XIV verso), Analecta Aegyptiaca 3, Copenhague 1942",
+    "best_url": "https://oi-idb-static.uchicago.edu/multimedia/2480/voten_demotische_traumdeutung_1942.pdf",
+    "duplicate_titles": [
+     "A. Volten, Demotische Traumdeutung (Pap. Carlsberg XIII und XIV verso), Analecta Aegyptiaca 3, Copenhague, E. Munksgaard, 1942",
+     "Demotische Traumdeutung (Pap. Carlsberg XIII und XIV verso), Analecta Aegyptiaca 3",
+     "Demotische Traumdeutung (Pap. Carlsberg XIII und XIV verso)"
+    ]
+   },
+   {
+    "canonical_title": "Notices TLA Carlsberg 13 et 14 (livres des rêves démotiques, translittération et traduction)",
+    "best_url": "https://thesaurus-linguae-aegyptiae.de/text/QYKBXXQQRJAMJMYY5URMCFOVWM",
+    "duplicate_titles": [
+     "Notices TLA des textes démotiques « Carlsberg 13 b » et « Carlsberg 14 a » (livre des rêves)",
+     "Notices TLA Carlsberg 13 a / 13 b / 14 a (translittération et traduction)",
+     "TLA : Carlsberg 13 et 14 (textes démotiques d'oniromancie)"
+    ]
+   },
+   {
+    "canonical_title": "Attalus, « Egyptian Texts: Demotic Dreambooks » (traductions de G. Vittmann)",
+    "best_url": "https://www.attalus.org/egypt/dreambook.html",
+    "duplicate_titles": [
+     "Traductions de livres des rêves démotiques (G. Vittmann), Attalus « Egyptian Texts: Demotic Dreambooks »",
+     "Ancient Egyptian Dreambook (traduction en ligne du P. Chester Beatty III)"
+    ]
+   },
+   {
+    "canonical_title": "J. F. Quack et K. Ryholt, Demotic Literary Texts from Tebtunis and Beyond (The Carlsberg Papyri 11, CNI Publications 36), 2019",
+    "best_url": "https://heibib.ub.uni-heidelberg.de/search/Record/1565110781",
+    "duplicate_titles": [
+     "Demotic Literary Texts from Tebtunis and Beyond (The Carlsberg Papyri 11)",
+     "Demotic Literary Texts from Tebtunis and Beyond (The Carlsberg Papyri 11, CNI Publications 36)"
+    ]
+   },
+   {
+    "canonical_title": "Dreams of Antiquity 2.0 – base bibliographique en ligne (KU Eichstätt)",
+    "best_url": "https://dreamsofantiquity.ku.de/",
+    "duplicate_titles": [
+     "Dreams of Antiquity 2.0 – base bibliographique",
+     "Dreams of Antiquity 2.0 – base bibliographique en ligne sur les rêves et visions dans l'Antiquité",
+     "Dreams of Antiquity 2.0 : Bibliographische Online-Datenbank zu Träumen und Visionen in der Antike"
+    ]
+   },
+   {
+    "canonical_title": "G. Renberg, Where Dreams May Come: Incubation Sanctuaries in the Greco-Roman World (RGRW 184, Brill 2017)",
+    "best_url": "https://www.degruyterbrill.com/document/isbn/9789004330238/html",
+    "duplicate_titles": [
+     "Where Dreams May Come: Incubation Sanctuaries in the Greco-Roman World (RGRW)",
+     "Where Dreams May Come: Incubation Sanctuaries in the Greco-Roman World (RGRW 184)",
+     "Where Dreams May Come: Incubation Sanctuaries in the Greco-Roman World"
+    ]
+   },
+   {
+    "canonical_title": "S. B. Noegel, Nocturnal Ciphers: The Allusive Language of Dreams in the Ancient Near East (2007)",
+    "best_url": "https://faculty.washington.edu/snoegel/ciphers.html",
+    "duplicate_titles": [
+     "Nocturnal Ciphers: The Allusive Language of Dreams in the Ancient Near East"
+    ]
+   },
+   {
+    "canonical_title": "A. L. Oppenheim, The Interpretation of Dreams in the Ancient Near East. With a Translation of an Assyrian Dream-Book (1956 ; réimpr. Gorgias, intr. S. B. Noegel)",
+    "best_url": "https://oeaw.ac.at/resources/Record/9781463213480",
+    "duplicate_titles": [
+     "The Interpretation of Dreams in the Ancient Near East. With a Translation of an Assyrian Dream-Book",
+     "The Interpretation of Dreams in the Ancient Near East (réimpression en fac-similé, nouvelle introduction de S. B. Noegel)"
+    ]
+   },
+   {
+    "canonical_title": "J. Gee, « Dreams, and their Function in the Book of Mormon » (citant P. Setna II 1/14-2/15)",
+    "best_url": "https://www.sbl-site.org/assets/pdfs/Gee_Dreams.pdf",
+    "duplicate_titles": [
+     "Dreams, and their Function in the Book of Mormon (J. Gee) – citant P. Setna II 1/14-2/15",
+     "Dreams (article sur les messagers des rêves et l'envoi de rêves en Égypte)"
+    ]
+   },
+   {
+    "canonical_title": "TLA Thesauri API",
+    "best_url": "https://aaew.bbaw.de/digitale-angebote/apis/tla-thesauri",
+    "duplicate_titles": [
+     "TLA Thesauri API",
+     "api.thesaurus-linguae-aegyptiae.de (point d'accès API)"
+    ]
+   },
+   {
+    "canonical_title": "Noto Sans Egyptian Hieroglyphs (police OFL)",
+    "best_url": "https://fonts.google.com/specimen/Noto+Sans+Egyptian+Hieroglyphs/about",
+    "duplicate_titles": [
+     "Noto Sans Egyptian Hieroglyphs (Google Fonts)",
+     "notofonts/egyptian-hieroglyphs – releases GitHub"
+    ]
+   }
+  ],
+  "contradictions_resolved": [
+   "Rituel à Isis contre le mauvais rêve (P. Chester Beatty III), jugé nuancé : la formule existe (incipit « Come to me… my mother Isis », récitée au réveil). On peut seulement la situer dans les colonnes 8-10 du recto (notice BM EA10683,3). La référence « r. 10,10-19 » reste NON vérifiée.",
+   "Nombre d'entrées du livre des rêves, non vérifiable : les comptages 139/83 (+4 pour Seth, soit 226), 143/91/4, « 227 » et « 108 » se contredisent sans source primaire lue. On les garde comme hypothèses et on recompte sur la notice TLA OOJE2N5KYNAZ5HEVCBHGI233J4.",
+   "Entrée de l'âne, jugée nuancée : Noegel et la traduction SAE s'accordent sur « manger de la chair d'âne : bon, il deviendra grand » (jeu de mots ꜥꜣ « âne » / « grand »). La ligne r. 2,21 et le mot à mot ne sont pas revus.",
+   "Notice TLA du recto, confirmée : OOJE2N5KYNAZ5HEVCBHGI233J4 (« Traumbuch », Brose et al., d'après Gardiner 1935) existe. L'agent qui la citait avait raison contre celui qui n'avait trouvé que les notices du verso.",
+   "Notices BM EA10683,3 et ,4, confirmées : on reconstitue ainsi ,1 = col. 1-3, ,2 = col. 4-7, ,3 = col. 8-11 et ,4 = fragments de la col. 11.",
+   "TUAT de Quack et P. Chester Beatty III, infirmé : TUAT NF 4 (2008, p. 331-385) traite des textes DÉMOTIQUES (Carlsberg, p. 359-361), pas du manuel hiératique. Une traduction par un autre auteur reste possible.",
+   "Lichtheim AEL et livre des rêves, non vérifiable : les tables partielles d'AEL II ne le mentionnent pas. Il est probablement absent, à confirmer sur une table complète.",
+   "Datation au Moyen Empire, confirmée : Gardiner 1935 estime que le texte « may well date back to the Twelfth Dynasty » (langue en moyen égyptien). La position de Szpakowska 2011 n'est pas établie.",
+   "Setne II = BM EA 10822, confirmé. L'ancienne cote BM 604, la provenance (Gebelein ou Assouan) et la datation restent divergentes.",
+   "Rêve de Mehusekhe dans Setne II, confirmé : instruction reçue en songe, conception, nom de Si-Osiris donné en rêve. Le détail de la colocase ou du melon n'est pas confirmé.",
+   "Hérodote II, 139 (songe de Sabacos), confirmé par Godley. Hérodote II, 141 (Séthon), jugé nuancé : le contexte est confirmé, la formulation exacte du rêve n'a pas été lue.",
+   "Diodore I, 25 (Isis guérit en songe), jugé nuancé : confirmé par des sources secondaires seulement, le texte d'Oldfather n'a pas été lu.",
+   "Strabon XVII 1,17, Plutarque De Iside 28 et Tacite Hist. IV 83-84 : confirmés. Jamblique III n'est confirmé que pour l'existence de la traduction de Taylor, son contenu n'a pas été vérifié.",
+   "Mérikarê, rêve non vérifiable : le passage E 136-137 parle de la magie (heka), sans le mot rswt.",
+   "Cycle de Pétoubastis, rêve non vérifiable : aucun épisode onirique trouvé. Remplacer par le Songe de Nectanébo (P. Carlsberg 562).",
+   "P. Leiden I 371 et rêve, non vérifiable : aucun lien avec un rêve. La lettre liée aux mauvais rêves est celle de Héni à Merou.",
+   "Stèle de Tanoutamon (JE 48863) au Musée de Nubie d'Assouan, jugé nuancé : une seule source secondaire (MediterraneoAntico 2025), aucune notice muséale.",
+   "Traductions en domaine public : oui pour Hérodote, Diodore, Strabon, Tacite, Jamblique et Setne II. Statut UE de Plutarque (Babbitt) à confirmer. Aucune pour Mérikarê, Tanoutamon et Pétoubastis.",
+   "Zibelius-Chen, SAK 15 (1988), p. 277-293 : référence confirmée, le flag verified=false est levé pour la référence.",
+   "Prada, « Visions of Gods: P. Vienna D 6633–6636… » (hommage à Tait, 2014), jugé nuancé : le titre est corrigé, la pagination n'est pas confirmée.",
+   "Pinch 1994 cité par le BM (fig. 32) : confirmé. Pestman 1982 cité par le BM : nuancé, il est cité par le TLA et la SAE, pas par la notice BM vue, donc l'attribution est à corriger.",
+   "Kitchen KRI IV p. 85, non vérifiable : seul KRI IV 12-19 est attesté. On maintient verified=false.",
+   "Zauzich, AfP 27 (1980), p. 91-98 (Berlin P 15683, et probablement Iéna 1209) : confirmé.",
+   "Carlsberg Papyri 11 (2019), chapitre « Manuals on Dream Interpretation » p. 185-241 : confirmé. Les manuels hiératiques tardifs « en préparation » sont jugés nuancés : Quack a publié P. Berlin 29009 et 23058 dès 2010, mais aucun manuel hiératique de Tebtunis n'est confirmé.",
+   "Étymologie rswt < rs « s'éveiller », jugée nuancée : attestée par Zibelius-Chen (WiBiLex), aucun passage de Szpakowska trouvé.",
+   "ḥarṭummîm < ḥry-tp (chef des prêtres-lecteurs), jugé nuancé : appuyé par Noonan et Scalf, sans Quack ni HALOT. Le traitement de Shupak n'a pas été lu.",
+   "UPZ I 77 = HGV 3468 = TM 3468, confirmé : le soupçon de la première passe (lien avec Nectanébo) était un faux positif.",
+   "Songe de Nectanébo grec : inventaire P. Leiden I 396 (« 3962 » est une coquille), = UPZ I 81. Datation retenue : milieu du IIe s. av. J.-C. (v. 160-150).",
+   "P. Berlin P. 8769, jugé nuancé : livre des rêves démotique (Prada 2012, p. 309-328) confirmé. Ne pas lui appliquer la date ni la provenance de P. Berlin 15683.",
+   "Section des rêves de femmes dans P. Carlsberg XIII, jugé nuancé : aucune source savante lue ne la nomme. Vérifier Volten 1942, Quack (TUAT NF 4) ou Szpakowska 2007.",
+   "Livre des rêves PSI à Florence, non vérifiable : rien trouvé (le seul oneirocriticon grec est P. Oxy. 31 2607). Point à retirer.",
+   "Mercer (mort en 1969), Pyramid Texts 1952 : protégé dans l'UE jusqu'en 2039. La mention de sacred-texts « domaine public UE 2022 » est fausse.",
+   "Krauss, traduction d'Artémidore, Vienne 1881 : confirmé et dans le domaine public UE. La révision de Kaiser (1965) est protégée.",
+   "Fabian, Anthropos 61 (1966), p. 544-560 et MacGaffey, History of Religions 17(2), 1977 : confirmés. L'année et le volume de Pype (Paideuma) ne sont pas vérifiables.",
+   "PDF CORE 213412817, jugé nuancé : il s'agit de Janzen, « Deep Thought: Structure and Intention in Kongo Prophetism, 1910-1921 », en anglais. Le titre français de l'inventaire est erroné.",
+   "Afrique centrale : Devisch (rêve du devin yaka), Droll 2023 (Brill) et Hayashida (Zambie) sont confirmés. Brazzaville (Mary 2003) est nuancé. Aucune étude centrée sur les rêves dans le kimbanguisme ou chez les Luba n'a été trouvée.",
+   "Lexique : ndoto/kolota (lingala) jugé nuancé, sources non académiques. ndozi (kikongo) non vérifiable. Proto-bantou *-dóota confirmé (BLR3).",
+   "Comparaison Égypte et Afrique centrale : aucune étude comparative trouvée. L'idée qu'une analogie suffit à établir une filiation est infirmée (Miller 2025, van Binsbergen).",
+   "TLA CC BY-SA 4.0 en usage commercial, jugé nuancé : permis via les publications de données brutes et l'API, pas par extraction du site. Le partage à l'identique ne touche que le matériel adapté, pas le code de l'application (ce n'est pas un avis juridique).",
+   "Contact TLA, jugé nuancé : adresse BBAW et coordinateur D. A. Werning, e-mail non obtenu. Licence Ramses non vérifiable : droits réservés par défaut, accord de l'ULiège requis.",
+   "JSesh sous GPL ou LGPL, infirmé : le code est sous CeCILL-C. Polices JSesh en usage commercial, jugé nuancé : à confirmer par écrit, ou passer à Noto (OFL).",
+   "Papyri.info sous CC BY 3.0 : confirmé. BM Images : licence obligatoire et prix sur devis, aucune grille publique.",
+   "Appuie-tête de Bès au Met en CC0, non vérifiable : les candidats sont au Brooklyn Museum et au BM EA 63783.",
+   "Stèle du Songe sur Commons en domaine public : confirmé (Lepsius). Stèle de Bentresh en domaine public : infirmé, fichiers sous CC BY 3.0 ou CC BY-SA."
+  ]
+ }
+}
