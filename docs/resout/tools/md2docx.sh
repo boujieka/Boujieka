@@ -12,8 +12,10 @@ if [ ${#files[@]} -eq 0 ]; then
 fi
 for f in "${files[@]}"; do
   base=$(basename "$f" .md)
+  ref="$REF"
+  case "$base" in RES-014-*) ref=tools/reference-paysage.docx ;; esac   # tableaux larges
   pandoc "$f" -f markdown+pipe_tables+yaml_metadata_block -t docx \
-    --reference-doc="$REF" --toc --toc-depth=2 -M toc-title="Sommaire" \
+    --reference-doc="$ref" --toc --toc-depth=2 -M toc-title="Sommaire" \
     -o "$OUT/$base.docx"
   echo "ok $OUT/$base.docx"
 done

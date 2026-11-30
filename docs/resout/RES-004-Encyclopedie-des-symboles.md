@@ -252,7 +252,8 @@ Ces fiches existent parce que les utilisateurs les demanderont. Elles ne contien
 | ANI-005 | Chat | ANI | NON DOCUMENTÉ | À établir |
 | ANI-006 | Serpent (isolé, hors récit) | ANI | NON DOCUMENTÉ | À établir |
 | ELE-002 | Eau, fleuve | ELE | NON DOCUMENTÉ | À établir |
-| PHE-001 | Soleil, lune, étoiles | PHE | NON DOCUMENTÉ | À établir |
+| PHE-001 | Soleil, étoiles | PHE | NON DOCUMENTÉ | À établir |
+| PHE-002 | Lune (« voir la lune quand elle s'est levée ») | PHE | ATTESTÉ, à contrôler | Entrée CB3-r.5.22 : « bon ; son dieu lui est clément », d'après Noegel 2009, trouvée par recherche web et non encore contrôlée sur les planches de Gardiner ni sur le TLA [RES-002, section des entrées vérifiées] |
 | COR-001 | Dents, cheveux, mains | COR | NON DOCUMENTÉ | À établir |
 | LIE-001 | Maison, tombe, temple (hors récit) | LIE | NON DOCUMENTÉ | À établir |
 | OBJ-006 | Melon ou colocase (Setne II) | OBJ | NON DOCUMENTÉ | Le détail traditionnel de la plante dans le rêve de Mehusekhe n'est pas confirmé [RES-000 : contradiction résolue n° 9]. À établir |
