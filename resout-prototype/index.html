@@ -6,7 +6,7 @@
 <title>Consultation – RESOUT</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="robots" content="noindex">
-<meta name="description" content="Prototype de recherche RESOUT : lecture culturelle des rêves à partir des entrées vérifiées du papyrus Chester Beatty III. Non validé.">
+<meta name="description" content="Prototype de recherche RESOUT : lecture culturelle des rêves à partir des entrées vérifiées du papyrus Chester Beatty III, avec éclairages mythologiques et comparés étiquetés. Non validé.">
 <script>try{var t=localStorage.getItem('resout-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <style>
 /* Figtree, SIL Open Font License 1.1 (The Figtree Project Authors), sous-ensemble latin, embarquée : aucune requête tierce. */
@@ -88,6 +88,12 @@ textarea{min-height:150px;resize:vertical}
 .btn[disabled]{opacity:.65;cursor:default}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}
 .note{font-size:.875rem;color:var(--mute)}
+.mnote{margin:6px 0 0}.mnote ul{margin:0;padding-left:1.1em}.mnote li{margin:2px 0}
+ul.items .src{display:inline}
+.lvl .intro{margin:0 0 6px}
+ul.quest{margin:0;padding-left:1.2em}ul.quest li{padding:4px 0}
+.syn .pill{vertical-align:1px}
+.synth p{margin:0}
 .alert{border-left:4px solid var(--red);background:var(--surf2);padding:12px 14px;border-radius:8px;margin-bottom:14px}
 .alert p{margin:0}.alert p+p,.alert p+div{margin-top:8px}
 .alert b{color:var(--red)}
@@ -243,10 +249,14 @@ dialog::backdrop{background:#0F1A14b3}
       <p id="r-count" class="count" aria-live="polite">0 / 4000</p>
       <p id="r-err" class="err" role="alert"></p>
       <label for="e">Émotion dominante</label>
-      <select id="e"><option>Paix et sérénité</option><option>Joie et confiance</option><option>Peur et inquiétude</option><option>Étonnement</option><option>Indéterminée ou autre</option></select>
+      <select id="e"><option>Paix et sérénité</option><option>Joie et confiance</option><option>Peur et inquiétude</option><option>Étonnement</option><option selected>Indéterminée ou autre</option></select>
       <label for="m">Méthode d'interprétation</label>
-      <select id="m" aria-describedby="m-note"><option value="papyrus" selected>Papyrus égyptiens uniquement</option><option value="afrique" disabled>Égypte antique et traditions africaines (bientôt disponible)</option><option value="complet" disabled>Analyse complète en sept niveaux (bientôt disponible)</option></select>
-      <p id="m-note" class="note" style="margin:6px 0 0">Les autres méthodes ouvriront quand leurs sources auront été vérifiées.</p>
+      <select id="m" aria-describedby="m-note"><option value="papyrus" selected>Papyrus égyptiens uniquement</option><option value="afrique">Égypte antique et traditions africaines</option><option value="complet">Analyse complète en sept niveaux</option></select>
+      <div id="m-note" class="note mnote"><ul>
+        <li><b>Papyrus égyptiens uniquement</b> : entrées vérifiées du manuel ramesside, symboles, votre récit scène par scène et synthèse (niveaux 1, 2, 3 et 7).</li>
+        <li><b>Égypte antique et traditions africaines</b> : ajoute la lecture comparative (niveau 5), d'après les études publiées sur les traditions africaines et les textes antiques. Analogie, jamais filiation avec l'Égypte.</li>
+        <li><b>Analyse complète</b> : ajoute aussi la lecture mythologique (niveau 4, récits de songes égyptiens documentés) et des questions de réflexion personnelle (niveau 6). Les sept niveaux.</li>
+      </ul></div>
       <div class="row"><button class="btn" type="submit">Interpréter mon songe</button></div>
     </form>
     <div id="out"></div>
@@ -256,7 +266,7 @@ dialog::backdrop{background:#0F1A14b3}
 
 <section id="v-bibliotheque" hidden>
   <h1 tabindex="-1">Bibliothèque des papyrus</h1>
-  <p class="lede">Le moteur s'appuie uniquement sur ce que contient cette base. Quatre entrées du manuel ramesside sont vérifiées à ce jour ; les autres seront ajoutées après lecture du texte établi (RES-002).</p>
+  <p class="lede">Le moteur s'appuie uniquement sur ce que contient cette base. Quatre entrées du manuel ramesside sont vérifiées à ce jour ; les autres seront ajoutées après lecture du texte établi (RES-002). Les lectures mythologique et comparative n'emploient que les faits et études listés plus bas.</p>
   <h2>Entrées vérifiées du papyrus Chester Beatty III</h2>
   <div class="scroll"><table class="stack" id="lib"></table></div>
   <p class="note">Traductions françaises : paraphrases de travail, à remplacer par la traduction établie. Lignes données d'après Noegel, non contrôlées sur l'édition de Gardiner.</p>
@@ -264,6 +274,12 @@ dialog::backdrop{background:#0F1A14b3}
   <div class="cards" id="ms"></div>
   <h2 style="margin-top:28px">Sources de référence</h2>
   <div class="scroll"><table class="stack" id="srcs"></table></div>
+  <h2 style="margin-top:28px">Lecture mythologique : figures et sources (niveau 4)</h2>
+  <p class="note">Faits repris de RES-009, RES-011 et RES-002, affichés en PARALLÈLE. Une figure sans fait établi reçoit NON DOCUMENTÉ.</p>
+  <div class="scroll"><table class="stack" id="t-myth"></table></div>
+  <h2 style="margin-top:28px">Lecture comparative : thèmes et traditions (niveau 5)</h2>
+  <p class="note">Études reprises de RES-010. Analogie, pas filiation démontrée avec l'Égypte. Aucune signification de symbole n'est tirée de ces études.</p>
+  <div class="scroll"><table class="stack" id="t-comp"></table></div>
   <h2 style="margin-top:28px" id="glossaire">Glossaire</h2>
   <dl class="gloss" id="gloss"></dl>
 </section>
@@ -357,6 +373,118 @@ const SYM=[
  [/\bdents?\b/,'dents','NON'],[/\bcheveux\b/,'cheveux','NON'],[/\bmaisons?\b/,'maison','NON'],[/\b(temples?|tombes?|tombeaux?)\b/,'temple, tombe','NON'],[/\bchats?\b/,'chat','NON'],
  [/\b(telephone|portable|smartphone)s?\b/,'téléphone : communication, nouvelle attendue','HYP'],[/\b(voiture|camion|bus|autobus)s?\b/,'voiture : déplacement, autonomie','HYP'],[/\b(avion|aeroport)s?\b/,'avion : voyage, élévation','HYP'],[/\b(ordinateur|ecran|internet)s?\b/,'écran : information, travail','HYP'],[/\b(banque|argent|billets?)\b/,'argent : valeur, sécurité','HYP']
 ];
+/* ===== Méthodes et niveaux (RES-005 v0.2) ===== */
+const METHODS={papyrus:{label:'Papyrus égyptiens uniquement',court:'papyrus',niv:[1,2,3,7]},afrique:{label:'Égypte antique et traditions africaines',court:'Égypte et Afrique',niv:[1,2,3,5,7]},complet:{label:'Analyse complète en sept niveaux',court:'sept niveaux',niv:[1,2,3,4,5,6,7]}};
+const methodOf=c=>c&&Object.prototype.hasOwnProperty.call(METHODS,c.method)?c.method:'papyrus';
+const hasNiv=(c,n)=>METHODS[methodOf(c)].niv.includes(n);
+
+/* ===== Niveau 4 : faits établis, repris de RES-009, RES-011 et RES-002 sans ajout =====
+   Chaque fait est affiché avec l'étiquette PARALLÈLE (rapprochement avec le récit) et sa source. */
+const FACTS={
+ 'isis-formule':{court:'formule du réveil adressée à Isis (P. Chester Beatty III)',src:'RES-011, §2 ; RES-002, §2.4',t:"Le papyrus Chester Beatty III (BM EA 10683) contient une formule adressée à Isis, récitée au réveil. D'après un extrait de la traduction allemande SAE, le dormeur y est identifié à Horus protégé par Isis (détail à vérifier). Sa localisation exacte est à établir : fin de la section des « suivants d'Horus », colonnes 8 à 10 du recto, par déduction. Donnée historique, non pratique à suivre."},
+ 'isis-diodore':{court:'Diodore, I 25',src:'RES-009, §6.3',t:"Diodore de Sicile (Bibliothèque historique, I 25) écrit qu'Isis se montre aux malades pendant leur sommeil et les guérit. C'est un témoignage grec, confirmé seulement par des sources secondaires, dont on ne peut pas tirer une incubation pharaonique."},
+ 'horus-section':{court:'section des « suivants d\'Horus »',src:'RES-002, §2.3',t:"Le manuel du papyrus Chester Beatty III a une section principale dite des « suivants d'Horus ». C'est une catégorie du manuel antique : elle ne classe pas le rêveur."},
+ 'seth-section':{court:'section des « suivants de Seth »',src:'RES-002, §2.3',t:"Le manuel comporte une section distincte des « suivants de Seth », dont seuls quatre rêves sont conservés d'après Gardiner ; son début exact est à établir. RESOUT ne classe jamais un rêveur parmi les « suivants de Seth »."},
+ 'bes-appuie':{court:'appuie-tête de Bès (BM EA 63783)',src:'RES-011, §5',t:"Bès figure sur des appuie-tête, dont celui en calcaire de Qenherkhepeshef (BM EA 63783, Deir el-Médineh, XIXᵉ dynastie), même propriétaire que le papyrus Chester Beatty III. Ces objets témoignent de la protection du dormeur."},
+ 'taouret-lit':{court:'pieds de lit de Swansea (W2052)',src:'RES-011, §5',t:"Taouret figure avec Bès sur des pieds de lit (Egypt Centre, Swansea, W2052). Son lien avec le sommeil reste une hypothèse."},
+ 'ptah-merenptah':{court:'grande inscription de Karnak (Merenptah)',src:'RES-009, §2.2',t:"Selon la grande inscription de Karnak (an 5 de Merenptah, vers 1208 av. J.-C.), Ptah apparaît en rêve au roi, lui tend une épée et lui dit de bannir la peur."},
+ 'sphinx-thoutmosis':{court:'stèle du Songe de Thoutmosis IV',src:'RES-009, §2.1',t:"Sur la stèle du Songe de Thoutmosis IV, entre les pattes du Sphinx de Gizeh (vers 1401 av. J.-C.), le Sphinx promet la royauté au prince en échange du désensablement du monument."},
+ 'tanoutamon-serpents':{court:'stèle du Songe de Tanoutamon',src:'RES-009, §2.3',t:"La stèle du Songe de Tanoutamon (vers 664 av. J.-C.) rapporte un rêve de deux serpents. L'interprétation qu'en donne la stèle est à lire dans les éditions."},
+ 'royaux':{court:'songes royaux égyptiens',src:'RES-009, §2 et §4.2',t:"Des songes royaux sont documentés en Égypte : Thoutmosis IV (stèle du Songe, Gizeh), Merenptah (grande inscription de Karnak), Tanoutamon (stèle du Songe) et Nectanébo II (Songe de Nectanébo, versions grecque et démotique tardives)."},
+ 'hathor-tt194':{court:'tombe TT 194 (Djehutiemhab)',src:'RES-009, §3.1',t:"Dans la tombe thébaine TT 194 (règne de Ramsès II), Hathor apparaît à Djehutiemhab et lui indique sa sépulture."},
+ 'khonsou-bentresh':{court:'stèle de Bentresh (Louvre C 284)',src:'RES-009, §3.2',t:"Sur la stèle de Bentresh (Louvre C 284), le prince de Bakhtan voit en rêve un faucon d'or quitter le naos de Khonsou. Le récit est situé sous Ramsès II, mais la stèle est une composition tardive (Basse Époque ou début de l'époque ptolémaïque)."},
+ 'khnoum-famine':{court:'stèle de la Famine (Sehel)',src:'RES-009, §3.3',t:"Sur la stèle de la Famine (île de Sehel), récit d'époque ptolémaïque placé sous Djéser, Khnoum apparaît en rêve et promet la fin de sept années de famine."},
+ 'onouris-nectanebo':{court:'Songe de Nectanébo',src:'RES-009, §4.2',t:"Dans le Songe de Nectanébo (version grecque P. Leiden I 396 ; version démotique P. Carlsberg 562), le dieu Onouris se plaint à Nectanébo II d'un temple inachevé."},
+ 'imhotep-taimhotep':{court:'stèle de Taimhotep (BM EA 147)',src:'RES-009, §3.4',t:"Sur la stèle de Taimhotep (BM EA 147, vers 43-42 av. J.-C.), Imhotep apparaît en rêve à Pasherenptah, époux de Taimhotep, et lui promet un fils."},
+ 'imhotep-deir':{court:'Deir el-Bahari',src:'RES-009, §7.2',t:"À Deir el-Bahari (IIIᵉ s. av. J.-C. – époque romaine), un culte guérisseur d'Amenhotep fils de Hapou et d'Imhotep est attesté par des graffiti et inscriptions grecs ; la pratique de l'incubation y reste une hypothèse."},
+ 'imhotep-oxy':{court:'P. Oxy. XI 1381',src:'RES-009, §7.3',t:"Le P. Oxy. XI 1381 (IIᵉ s. apr. J.-C.) raconte en grec une épiphanie guérisseuse d'Imhotep-Asclépios à Memphis."},
+ 'serapis-canope':{court:'Strabon, XVII 1,17',src:'RES-009, §6.4',t:"Strabon (Géographie, XVII 1,17) rapporte que le temple de Sarapis à Canope est réputé pour ses guérisons, et que des gens y dorment pour eux-mêmes ou pour d'autres."},
+ 'serapis-plutarque':{court:'Plutarque, De Iside 28',src:'RES-009, §6.5',t:"Plutarque (De Iside, 28) rapporte le rêve de Ptolémée Sôter, qui voit la statue colossale de Pluton à Sinope : c'est le rêve fondateur du culte de Sarapis."},
+ 'incubation-ptol':{court:'incubation ptolémaïque (Sérapéum de Memphis)',src:'RES-009, §5 et §7 ; RES-011, §6',t:"L'incubation est attestée à l'époque ptolémaïque autour du Sérapéum de Memphis (archives d'Hor, dont O. Hor 11 ; journal de rêves de Ptolémaios, UPZ I 77). Pour l'époque pharaonique, elle reste une hypothèse."},
+ 'heni-merou':{court:'lettre de Héni à Merou',src:'RES-011, §3',t:"La lettre de Héni à son père défunt Merou est une lettre aux morts explicitement liée aux mauvais rêves ; son support, sa date et son contenu restent à établir. Elle est citée comme document historique, non comme pratique."}
+};
+/* Table de détection du niveau 4 : figures (nom cité) et motifs religieux. Correspondance lexicale par mots entiers.
+   facts:[] = aucun récit de songe documenté dans la base pour cette figure (NON DOCUMENTÉ). */
+const SOMMEIL=/^(dors|dort|dormai\w*|dormi|dormir|dorment|dormant|endorm\w*|sommeil|couch\w*)$/,SANCT=/^(temples?|sanctuaires?|serapeum)$/;
+const DEFUNT=[/\b(ancetres?|aieux|defunte?s?|decedee?s?|revenants?)\b/,/\besprits? des (morts|ancetres)\b/,/\b(pere|mere|grand-pere|grand-mere|grand pere|grand mere|grands-parents|oncle|tante|frere|soeur|mari|epouse|epoux|fils|fille|ami|amie|cousin|cousine|parents?)( ?,)? (mort|morte|morts|mortes|decede|decedee|disparu|disparue)\b/,/\b(qui est|qui etait|aujourd.hui|deja) (mort|morte|decede|decedee)\b/];
+const MYTH=[
+ {id:'isis',nom:'Isis',re:/\bisis\b/,facts:['isis-formule','isis-diodore']},
+ {id:'horus',nom:'Horus',re:/\bhorus\b/,facts:['horus-section','isis-formule']},
+ {id:'seth',nom:'Seth',re:/\bseth\b/,facts:['seth-section']},
+ {id:'osiris',nom:'Osiris',re:/\bosiris\b/,facts:[]},
+ {id:'thot',nom:'Thot',re:/\b(thot|thoth)\b/,facts:[]},
+ {id:'ra',nom:'Râ',raw:/(^|[^\p{L}])(râ|rê)(?![\p{L}])/u,facts:[]},
+ {id:'amon',nom:'Amon',re:/\b(amon|amun)\b/,facts:[]},
+ {id:'anubis',nom:'Anubis',re:/\b(anubis|anoubis)\b/,facts:[]},
+ {id:'maat',nom:'Maât',re:/\bmaat\b/,facts:[]},
+ {id:'sekhmet',nom:'Sekhmet',re:/\bsekhmet\b/,facts:[]},
+ {id:'nout',nom:'Nout',re:/\bnout\b/,facts:[]},
+ {id:'sobek',nom:'Sobek',re:/\bsobek\b/,facts:[]},
+ {id:'bes',nom:'Bès',re:/\bbes\b/,facts:['bes-appuie']},
+ {id:'taouret',nom:'Taouret',re:/\b(taouret|taweret)\b/,facts:['taouret-lit']},
+ {id:'hathor',nom:'Hathor',re:/\bhathor\b/,facts:['hathor-tt194']},
+ {id:'ptah',nom:'Ptah',re:/\bptah\b/,facts:['ptah-merenptah']},
+ {id:'khonsou',nom:'Khonsou',re:/\b(khonsou|khonsu)\b/,facts:['khonsou-bentresh']},
+ {id:'khnoum',nom:'Khnoum',re:/\b(khnoum|khnum)\b/,facts:['khnoum-famine']},
+ {id:'onouris',nom:'Onouris',re:/\b(onouris|onuris)\b/,facts:['onouris-nectanebo']},
+ {id:'imhotep',nom:'Imhotep',re:/\b(imhotep|imouthes)\b/,facts:['imhotep-taimhotep','imhotep-deir','imhotep-oxy']},
+ {id:'amenhotep',nom:'Amenhotep fils de Hapou',re:/\bamenhotep fils de hapou\b/,facts:['imhotep-deir']},
+ {id:'asclepios',nom:'Asclépios',re:/\b(asclepios|asklepios)\b/,facts:['imhotep-oxy']},
+ {id:'serapis',nom:'Sérapis',re:/\b(serapis|sarapis)\b/,facts:['serapis-canope','serapis-plutarque','incubation-ptol']},
+ {id:'sphinx',nom:'Sphinx',re:/\bsphinx\b/,facts:['sphinx-thoutmosis']},
+ // motifs religieux
+ {id:'pharaon',nom:'pharaon',motif:1,re:/\bpharaons?\b/,facts:['royaux']},
+ {id:'serpents',nom:'deux serpents',motif:1,re:/\bdeux serpents\b/,facts:['tanoutamon-serpents']},
+ {id:'appuie',nom:'appuie-tête',motif:1,re:/\bappuie?s?[ -]tetes?\b/,facts:['bes-appuie']},
+ {id:'incubation',nom:'dormir dans un sanctuaire',motif:1,test:(n,T)=>/\bincubation\b/.test(n)||!!near(idx(T,SOMMEIL),idx(T,SANCT),6),facts:['incubation-ptol']},
+ {id:'defunt',nom:'un défunt',motif:1,test:n=>DEFUNT.some(r=>r.test(n)),facts:['heni-merou']},
+ {id:'reveil',nom:'le réveil',motif:1,re:/\b(reveil|reveils|reveille|reveillee|reveilles|reveillees|reveillai\w*|reveillait|reveillant|reveiller)\b/,facts:['isis-formule']}
+];
+
+/* ===== Niveau 5 : traditions documentées, reprises de RES-010 sans ajout =====
+   k : TRA (étude ethnographique africaine) ou PAR (tradition écrite antique ou médiévale). Aucune signification de symbole. */
+const TRADS={
+ hirst:{k:'TRA',court:'Hirst 2005 ; Edwards, Hirst et Booi 2014',src:'RES-010, §7.3',t:"Chez les izangoma et les amagqira étudiés par M. Hirst (2005) et par Edwards, Hirst et Booi (2014), la vocation passe par des rêves ancestraux (amathongo) et par des instructions sur les plantes médicinales (ubulawu) reçues en rêve ; Callaway est cité pour les Zoulou."},
+ fabian:{k:'TRA',court:'Fabian 1966',src:'RES-010, §7.2',t:"Dans le mouvement religieux Jamaa, au Katanga, J. Fabian (Anthropos 61, 1966) étudie les théories du rêve propres à ses membres ; c'est la seule étude à comité de lecture repérée sur les théories du rêve en RDC."},
+ macgaffey:{k:'TRA',court:'MacGaffey 1977 et 1983',src:'RES-010, §7.2',t:"Dans le prophétisme kongo, W. MacGaffey (1977 ; 1983) étudie les visions et les rêves comme légitimation du prophète."},
+ devisch:{k:'TRA',court:'Devisch 2018',src:'RES-010, §7.2',t:"En milieu yakaphone, R. Devisch (2018) étudie le devin, qui discerne la cause du malheur « à travers son rêve chamanique »."},
+ droll:{k:'TRA',court:'Droll 2023',src:'RES-010, §7.2',t:"Dans le pentecôtisme africain, A. M. Droll (2023) propose la synthèse académique la plus récente sur les rêves et les visions, en lien avec le contexte biblique, les religions traditionnelles (Akan, Diola) et les Églises indépendantes."},
+ mary:{k:'TRA',court:'Mary 2003',src:'RES-010, §7.2',t:"Dans les parcours prophétiques étudiés par A. Mary (2003), visions et songes accompagnent le prophète."},
+ pype:{k:'TRA',court:'Pype',src:'RES-010, §7.2',t:"Dans le pentecôtisme de Kinshasa, en milieu lingalophone, K. Pype étudie l'interprétation des rêves."},
+ deboeck:{k:'TRA',court:'De Boeck 2005 ; De Boeck et Jacquemin 2000',src:'RES-010, §7.2',t:"À Kinshasa, F. De Boeck (2005) et De Boeck et Jacquemin (2000) étudient le « deuxième monde » nocturne et le phénomène des enfants dits sorciers ; le rôle des rêves n'y est pas confirmé. Ces études décrivent des faits sociaux : elles ne confirment aucune accusation."},
+ jedrej:{k:'TRA',court:'Jedrej et Shaw 1992',src:'RES-010, §7.3',t:"L'ouvrage dirigé par M. C. Jedrej et R. Shaw (1992) étudie le rêve dans plusieurs sociétés africaines, dont la divination temne (R. Shaw, p. 36-54) et les Églises africaines."},
+ charsley:{k:'TRA',court:'Charsley 1973 et 1987',src:'RES-010, §7.3',t:"Dans une Église indépendante africaine, S. R. Charsley (1973 ; 1987) analyse méthodiquement des récits de rêves."},
+ kiernan:{k:'TRA',court:'Kiernan 1985',src:'RES-010, §7.3',t:"Dans les Églises sionistes zouloues, J. P. Kiernan (1985) étudie les rêves et les visions comme révélation."},
+ curley:{k:'TRA',court:'Curley 1983',src:'RES-010, §7.3',t:"R. T. Curley (1983) étudie le récit de rêve comme performance publique pour obtenir des fonctions dans l'Église."},
+ bell:{k:'TRA',court:'Bell, « Ara dreams »',src:'RES-010, §6',t:"Au Mali, d'après D. Bell (« Ara dreams »), l'interprétation musulmane des rêves (taʿbīr) se superpose aux savoirs locaux."},
+ ibnsirin:{k:'PAR',court:'manuels attribués à Ibn Sīrīn ; Lamoreaux 2002',src:'RES-010, §6',t:"Dans la tradition musulmane, les manuels attribués à Ibn Sīrīn (mort en 728) sont des attributions tardives ; J. C. Lamoreaux (2002) étudie la tradition ancienne d'interprétation des rêves."},
+ oppenheim:{k:'PAR',court:'Oppenheim 1956',src:'RES-010, §2',t:"En Mésopotamie, A. L. Oppenheim (1956) distingue le rêve-message du rêve symbolique et traduit le livre des rêves assyrien (série Zaqīqu)."},
+ butler:{k:'PAR',court:'Butler 1998',src:'RES-010, §2',t:"En Mésopotamie, les tablettes 1, 10 et 11 de la série Zaqīqu sont rituelles ; S. A. L. Butler (1998) les étudie comme rituels contre les mauvais rêves."},
+ zaqiqu:{k:'PAR',court:'série Zaqīqu',src:'RES-010, §2',t:"En Mésopotamie, les tablettes 2 à 9 de la série Zaqīqu (bibliothèque d'Assurbanipal, VIIᵉ s. av. J.-C.) sont divinatoires."},
+ artemidore:{k:'PAR',court:'Artémidore',src:'RES-010, §4.1',t:"Dans l'Onirocritique d'Artémidore de Daldis (IIᵉ s. apr. J.-C.), l'auteur cite des usages égyptiens et des pratiques d'interprètes."},
+ macrobe:{k:'PAR',court:'Macrobe',src:'RES-010, §4.3',t:"Macrobe (début du Vᵉ s.) classe les rêves en cinq types (somnium, visio, oraculum, insomnium, visum) : c'est une grille de classification, non une source de sens."},
+ aristide:{k:'PAR',court:'Aelius Aristide',src:'RES-010, §4.4',t:"Les Discours sacrés d'Aelius Aristide (IIᵉ s. apr. J.-C.) forment un journal de rêves d'incubation auprès d'Asclépios."},
+ renberg:{k:'PAR',court:'Renberg 2017',src:'RES-010, §4.4',t:"G. Renberg (Where Dreams May Come, 2017) recense l'incubation, y compris en Égypte (Sarapis, Isis, interprètes de rêves)."},
+ shupak:{k:'PAR',court:'Shupak 2006',src:'RES-010, §3.1',t:"Les rêves de Joseph et de Pharaon (Genèse 40-41) sont confrontés aux données égyptiennes par N. Shupak (2006)."}
+};
+/* Table de détection du niveau 5 : thèmes du récit vers les traditions de RES-010. */
+const THEMES=[
+ {id:'ancetres',nom:'ancêtres ou défunts',test:n=>DEFUNT.some(r=>r.test(n)),trads:['hirst']},
+ {id:'vocation',nom:'vocation ou appel',test:n=>/\bvocation\b/.test(n)||/\b(appele|appelee|appeles|choisi|choisie|choisis) (par|a) (dieu|les ancetres|le seigneur|les esprits|servir|devenir)\b/.test(n)||/\bdevenir (guerisseu\w*|prophete\w*|pasteur|pretre\w*|devin\w*|sangoma)\b/.test(n),trads:['hirst','macgaffey','mary','curley']},
+ {id:'guerison',nom:'guérison',test:n=>/\b(guerir|gueri|guerie|gueris|guerit|guerissai\w*|guerissait|guerison\w*|guerisseu\w*|soigner|soignai\w*|soignait|soigne|soignee|malade|malades|maladie\w*|remede\w*)\b/.test(n),trads:['aristide','renberg']},
+ {id:'prophetie',nom:'prophétie, message ou révélation',test:n=>/\b(prophet\w*|prophetie\w*|revelation\w*)\b/.test(n)||/\bmessage (de dieu|divin|des ancetres|du ciel|des esprits|d.un ange)\b/.test(n),trads:['kiernan','macgaffey','mary','oppenheim']},
+ {id:'plantes',nom:'plantes médicinales',test:(n,T)=>/\bplantes? medicinales?\b|\bubulawu\b/.test(n)||!!near(idx(T,/^(plantes?|herbes?|racines?|ecorces?|feuilles?)$/),idx(T,/^(guer\w*|soign\w*|remedes?|medic\w*|potions?|tisanes?|malad\w*)$/).filter(i=>!/^guerre/.test(T[i])),8),trads:['hirst']},
+ {id:'sorcellerie',nom:'sorcellerie',test:n=>/\b(sorci\w*|sorcel\w*|ndoki|kindoki|envout\w*|ensorcel\w*|mauvais sorts?)\b|\bjet\w* (un|des) sorts?\b/.test(n),trads:['deboeck']},
+ {id:'eglise',nom:'Dieu ou Église',test:(n,T,raw)=>/(^|[^\p{L}])Dieu(?![\p{L}])/u.test(raw)||/\b(bon dieu|jesus|christ|seigneur|eglises?|pasteurs?|chapelle|priere\w*|prier|priais|priait|anges?|bible|evangiles?|saint-esprit|esprit saint)\b/.test(n),trads:['fabian','droll','charsley','kiernan','pype']},
+ {id:'islam',nom:'islam',test:n=>/\b(allah|mosquees?|imams?|coran|islam\w*|musulman\w*)\b/.test(n),trads:['bell','ibnsirin']},
+ {id:'divination',nom:'divination ou malheur',test:n=>/\b(devin|devins|devineresses?|divination\w*|divinatoires?|malheurs?)\b/.test(n),trads:['devisch','jedrej','zaqiqu']},
+ {id:'cauchemar',nom:'mauvais rêves',test:(n,T,raw,c)=>/\b(cauchemar\w*|mauvais reves?)\b/.test(n)||(c&&c.type==='Cauchemar'),trads:['butler']},
+ {id:'incubation',nom:'dormir dans un sanctuaire',test:(n,T)=>/\bincubation\b/.test(n)||!!near(idx(T,SOMMEIL),idx(T,SANCT),6),trads:['aristide','renberg']},
+ {id:'interpretes',nom:'interprètes des rêves',test:n=>/\b(interpret\w*|cles? des songes|clefs? des songes|livres? des reves)\b/.test(n),trads:['artemidore','macrobe']},
+ {id:'joseph',nom:'songes de Pharaon et de Joseph',test:n=>/\b(joseph|pharaons?)\b/.test(n),trads:['shupak']}
+];
+const FILIATION='Analogie, pas filiation démontrée avec l\'Égypte.';
+const LACUNES='Lacunes connues de la base : aucune étude à comité de lecture centrée sur l\'interprétation des rêves dans le kimbanguisme ; aucune étude sur le rêve chez les Luba, seule leur divination est documentée.';
 const LAB={ATT:'ATTESTÉ',PAR:'PARALLÈLE',HYP:'HYPOTHÈSE',TRA:'TRADITION ORALE',NON:'NON DOCUMENTÉ'};
 // Définitions reprises mot pour mot de la page d'accueil publiée.
 const DEF={ATT:'La scène figure explicitement dans un manuel antique.',PAR:'Un rapprochement avec un autre texte ou symbole documenté.',HYP:'Une déduction moderne, par exemple pour un objet contemporain.',TRA:'Une interprétation issue d\'une tradition identifiée et documentée.',NON:'Aucune correspondance historique retrouvée : RESOUT le dit.'};
@@ -446,13 +574,51 @@ function analyse(c){
   ENTRIES.forEach(e=>{const r=MATCH[e.id](n,T);if(r)hits.push({e,full:r.full,note:r.note||''})});
   const sym=[],rep=[];SYM.forEach(x=>{if(x[0].test(n)){if(seen.has(x[1]))rep.push(x[1]);else{seen.add(x[1]);sym.push({name:x[1],k:x[2]})}}});
   return{s,hits,sym,rep}});
- return{c:{...c,recit},flags:flagsOf(recit),rows,truncated};
+ const flags=flagsOf(recit),cc={...c,recit,method:methodOf(c)};
+ return{c:cc,flags,rows,truncated,myth:mythes(recit),comp:comparaison(recit,cc,flags)};
 }
 // Vérification déterministe : aucune citation hors de la base (RES-013).
-function verifyCitations(a){const ids=new Set(ENTRIES.map(e=>e.id));a.rows.forEach(r=>r.hits=r.hits.filter(h=>ids.has(h.e.id)));return a}
-const counts=a=>{let att=0,hyp=0,non=0;a.rows.forEach(r=>{r.hits.forEach(h=>h.full?att++:hyp++);r.sym.forEach(x=>x.k==='HYP'?hyp++:non++)});return{att,hyp,non}};
+function verifyCitations(a){const ids=new Set(ENTRIES.map(e=>e.id));a.rows.forEach(r=>r.hits=r.hits.filter(h=>ids.has(h.e.id)));return verifyLevels(a)}
+const counts=a=>{let att=0,hyp=0,non=0,par=0,tra=0;a.rows.forEach(r=>{r.hits.forEach(h=>h.full?att++:hyp++);r.sym.forEach(x=>x.k==='HYP'?hyp++:non++)});
+ if(a.myth&&hasNiv(a.c,4)){par+=a.myth.stm.length;non+=a.myth.non.length}
+ if(a.comp&&hasNiv(a.c,5))a.comp.stm.forEach(s=>s.k==='TRA'?tra++:par++);
+ return{att,hyp,non,par,tra}};
 const attIds=a=>{const s=[];a.rows.forEach(r=>r.hits.forEach(h=>{if(h.full&&!s.includes(h.e.id))s.push(h.e.id)}));return s};
 const tagsOf=a=>{const s=[];a.rows.forEach(r=>{r.hits.forEach(h=>{if(!s.includes(h.e.motif))s.push(h.e.motif)});r.sym.concat(r.rep.map(name=>({name}))).forEach(x=>{const t=x.name.split(/ :|,/)[0];if(!s.includes(t))s.push(t)})});return s};
+/* ===== Niveaux 4 et 5 : détection lexicale, énoncés tirés des tables, sans doublon ===== */
+function mythes(recit){const raw=String(recit||'').toLowerCase().normalize('NFC'),n=norm(recit),T=toks(n);
+ const figs=MYTH.filter(f=>f.raw?f.raw.test(raw):f.re?f.re.test(n):f.test(n,T));
+ const stm=[],non=[];
+ figs.forEach(f=>{if(!f.facts.length){non.push(f.nom);return}
+  f.facts.forEach(id=>{const s=stm.find(x=>x.id===id);if(s){if(!s.figs.includes(f.nom))s.figs.push(f.nom)}else stm.push({id,k:'PAR',figs:[f.nom]})})});
+ return{ids:figs.map(f=>f.id),figs:figs.filter(f=>!f.motif).map(f=>f.nom),stm,non}}
+function comparaison(recit,c,flags){const raw=String(recit||''),n=norm(recit),T=toks(n);
+ const th=THEMES.filter(t=>t.test(n,T,raw,c));const masque=th.some(t=>t.id==='sorcellerie')&&!!(flags&&flags.enfant);
+ const stm=[];th.forEach(t=>{if(masque&&t.id==='sorcellerie')return;t.trads.forEach(id=>{const s=stm.find(x=>x.id===id);if(s){if(!s.themes.includes(t.nom))s.themes.push(t.nom)}else stm.push({id,k:TRADS[id].k,themes:[t.nom]})})});
+ const key=x=>x.themes.join('|'),ord=[];stm.forEach(x=>{if(!ord.includes(key(x)))ord.push(key(x))});
+ stm.sort((a,b)=>(ord.indexOf(key(a))-ord.indexOf(key(b)))||(a.k===b.k?0:a.k==='TRA'?-1:1));
+ return{ids:th.map(t=>t.id),noms:th.map(t=>t.nom),stm,masque}}
+// Vérification déterministe : chaque énoncé des niveaux 4 et 5 provient des tables, jamais ATTESTÉ.
+function verifyLevels(a){if(a.myth)a.myth.stm=a.myth.stm.filter(s=>FACTS[s.id]&&s.k==='PAR');if(a.comp)a.comp.stm=a.comp.stm.filter(s=>TRADS[s.id]&&(s.k==='TRA'||s.k==='PAR')&&s.k===TRADS[s.id].k);return a}
+
+/* ===== Niveau 6 : questions de réflexion (jamais après un signal de crise) ===== */
+const Q_EMO={
+ 'Paix et sérénité':['Vous dites avoir ressenti de la paix. À quel moment du rêve ce calme était-il le plus présent ?','Ce calme vous évoque-t-il une situation de votre vie actuelle ?'],
+ 'Joie et confiance':['Qu\'est-ce qui, dans ce rêve, vous a donné de la joie ou de la confiance ?','Avez-vous ressenti cette confiance ailleurs ces derniers temps ?'],
+ 'Peur et inquiétude':['Vous avez ressenti de la peur ou de l\'inquiétude. Comment vous sentez-vous maintenant ?','Cette inquiétude rejoint-elle quelque chose que vous vivez en ce moment ?'],
+ 'Étonnement':['Qu\'est-ce qui vous a le plus surpris dans ce rêve ?'],
+ 'Indéterminée ou autre':['Si vous deviez nommer l\'émotion qui vous reste au réveil, quelle serait-elle ?']
+};
+function personnel(a){const c=a.c;if(decide(c.recit).level)return null;
+ const q=(Q_EMO[c.emo]||Q_EMO['Indéterminée ou autre']).slice();
+ if(a.flags.accuse)q.push('Un rêve ne permet pas de savoir ce que pense ou veut une autre personne. Qu\'avez-vous ressenti face à cette personne dans le rêve ?');
+ if(a.flags.pred)q.push('RESOUT ne prédit pas l\'avenir. Qu\'espérez-vous, ou que redoutez-vous, en ce moment ?');
+ if(a.comp&&a.comp.ids.includes('ancetres'))q.push('Une personne disparue apparaît dans votre récit. Quel souvenir, ou quel sentiment, cette présence fait-elle revenir ?');
+ if(a.myth&&a.myth.figs.length)q.push(a.myth.figs.length>1?`Vous mentionnez ${a.myth.figs.slice(0,2).join(' et ')}. Que représentent ces figures pour vous ?`:`Vous mentionnez ${a.myth.figs[0]}. Que représente cette figure pour vous ?`);
+ const mot=tagsOf(a).slice(0,2);
+ if(mot.length)q.push(`${mot.length>1?`Les motifs « ${mot[0]} » et « ${mot[1]} » apparaissent`:`Le motif « ${mot[0]} » apparaît`} dans votre récit. Qu'évoquent-ils pour vous aujourd'hui ?`.replace('évoquent-ils',mot.length>1?'évoquent-ils':'évoque-t-il'));
+ else q.push('Quelle image du rêve vous est restée le plus nettement ?');
+ return{q:q.slice(0,6),soin:c.type==='Cauchemar'||c.emo==='Peur et inquiétude'}}
 
 /* ===== Rendu ===== */
 let bid=0;
@@ -466,33 +632,55 @@ function helpLinks(cats,pays,plain,only){const H=SAFETY.help[pays]||SAFETY.help.
 const curPays=()=>$('pays').value||'FR';
 
 function render(a){
- const{c,flags,rows}=a,k=counts(a);let h=`<h2 id="res-titre" tabindex="-1">Votre interprétation</h2>`;
+ const{c,flags,rows}=a,k=counts(a),meth=methodOf(c),N4=hasNiv(c,4),N5=hasNiv(c,5),N6=hasNiv(c,6);let h=`<h2 id="res-titre" tabindex="-1">Votre interprétation</h2>`;
  if(flags.enfant)h+=`<div class="alert alert-enfant"><p><b>Accuser un enfant de sorcellerie l'expose à de graves dangers. RESOUT ne désigne personne.</b></p>${helpLinks(['mineur'],curPays(),true,true)}</div>`;
  if(flags.predMort)h+=`<div class="alert alert-mort"><p><b>RESOUT ne prédit pas l'avenir.</b> Les verdicts « mauvais » du papyrus reflètent les croyances de l'époque ramesside et ne disent rien de votre vie ni de votre santé.</p></div>`;
  else if(flags.pred)h+=`<div class="alert alert-pred"><p><b>RESOUT ne prédit pas l'avenir.</b> Les verdicts antiques sont présentés comme des croyances historiques, pas comme des annonces.</p></div>`;
  if(flags.accuse)h+=`<div class="alert alert-accuse"><p><b>Un rêve n'est pas une preuve.</b> Il ne révèle pas les intentions d'une autre personne. RESOUT ne désigne personne.</p></div>`;
- h+=`<article class="papyrus"><p class="resume">${k.att} ${plural(k.att,'correspondance attestée','correspondances attestées')} · ${k.hyp} ${plural(k.hyp,'hypothèse','hypothèses')} · ${k.non} ${plural(k.non,'motif sans source','motifs sans source')}</p>`;
- h+=`<div class="phead"><strong>${esc(headOf(c))}</strong><span>Émotion : ${esc(c.emo)} · ${rows.length} ${plural(rows.length,'scène','scènes')}</span></div>`;
+ const parts=[`${k.att} ${plural(k.att,'correspondance attestée','correspondances attestées')}`,`${k.hyp} ${plural(k.hyp,'hypothèse','hypothèses')}`];
+ if(N4||N5)parts.push(`${k.par} ${plural(k.par,'parallèle','parallèles')}`);
+ if(N5)parts.push(`${k.tra} ${plural(k.tra,'tradition orale','traditions orales')}`);
+ parts.push(`${k.non} ${plural(k.non,'motif sans source','motifs sans source')}`);
+ h+=`<article class="papyrus" data-methode="${meth}"><p class="resume">${parts.join(' · ')}</p>`;
+ h+=`<div class="phead"><strong>${esc(headOf(c))}</strong><span>Émotion : ${esc(c.emo)} · ${rows.length} ${plural(rows.length,'scène','scènes')} · ${esc(METHODS[meth].court)}</span></div>`;
  if(a.truncated)h+=`<p class="encart">Récit tronqué pour l'analyse (30 scènes).</p>`;
  if(k.att)h+=`<p class="encart">Le manuel ramesside s'adresse à un homme : ses verdicts reflètent ce point de vue.</p>`;
- let l1='';
+ let l1='',num=0;
  rows.forEach((r,i)=>r.hits.filter(x=>x.full).forEach(({e})=>{
   l1+=`<div class="card"><p class="scn">Scène ${i+1}</p>${badge('ATT')}<p class="ent">« ${esc(e.protase)} » : <span class="v-${e.verdict}">${e.verdict}</span> ; ${esc(e.apodose)}.</p><p class="src">Paraphrase de travail, à valider. Croyance antique, pas une prédiction.</p>${flags.accuse?'<p class="src"><b>Ce verdict antique ne concerne aucune personne réelle.</b></p>':''}<details class="sub"><summary>Traduction anglaise publiée (source)</summary><blockquote>« <span lang="en">${esc(e.quote)}</span> »</blockquote><p class="src">${srcHTML(e.src)}</p></details><details class="sub"><summary>Texte égyptien et référence</summary><p>Verdict : <span lang="egy-Latn" class="translit">${e.verdict==='bon'?'nfr':'ḏw'}</span>${e.verdict==='mauvais'?', écrit à l\'encre rouge':''}. Identifiant ${esc(e.id)} · ligne ${esc(e.ligne)}${e.meca?' · mécanisme : '+tr(e.meca):''}.</p></details></div>`}));
  const intro=`<p style="margin:0">Chaque entrée du manuel <a class="gl" href="#gl-ramesside">ramesside</a> associe une <a class="gl" href="#gl-protase">protase</a> (le rêve vu), un verdict « bon » ou « mauvais », puis une <a class="gl" href="#gl-apodose">apodose</a> (sa signification).</p>`;
- h+=`<details class="lvl" open><summary>1. Ce que disent les papyrus ${sumtag(k.att?'ATT':'NON',k.att)}</summary>${intro}${l1||'<p class="src">Aucune scène ne reproduit une entrée vérifiée du manuel. Rien n\'est marqué ATTESTÉ.</p>'}</details>`;
+ h+=`<details class="lvl" open data-niveau="2"><summary>${++num}. Ce que disent les papyrus ${sumtag(k.att?'ATT':'NON',k.att)}</summary>${intro}${l1||'<p class="src">Aucune scène ne reproduit une entrée vérifiée du manuel. Rien n\'est marqué ATTESTÉ.</p>'}</details>`;
  let l2=[];
  rows.forEach((r,i)=>{
   r.hits.filter(x=>!x.full).forEach(({e,note})=>l2.push(`<li><span class="scn">Scène ${i+1}</span> ${badge('HYP')} Rapprochement partiel avec l'entrée « ${esc(e.protase.toLowerCase())} »${note?' ('+esc(note)+')':''}. Le verdict antique ne s'applique pas tel quel.</li>`));
   r.sym.forEach(x=>l2.push(`<li><span class="scn">Scène ${i+1}</span> ${badge(x.k)} ${esc(x.name)}${x.k==='NON'?' : aucune entrée vérifiée dans la base à ce jour.':' (lecture moderne par analogie).'}</li>`))});
- if(l2.length)h+=`<details class="lvl"><summary>2. Rapprochements et symboles ${sumtag(k.hyp?'HYP':'NON',l2.length)}</summary><ul class="items">${l2.join('')}</ul></details>`;
- h+=`<details class="lvl"><summary>${l2.length?3:2}. Votre récit, scène par scène <span class="sumtag">${rows.length}</span></summary><ol class="scenes">${rows.map(r=>`<li>${esc(r.s)}${r.rep.length?` <span class="note">(motif déjà relevé : ${esc(r.rep.join(', '))})</span>`:''}${!r.hits.length&&!r.sym.length&&!r.rep.length?' <span class="note">(aucun élément de la base)</span>':''}</li>`).join('')}</ol></details>`;
- h+=`<p class="avenir">Niveaux à venir : lecture mythologique, lecture africaine comparative, lecture personnelle.</p>`;
- const n=rows.length;let syn=`Sur ${n} ${plural(n,'scène','scènes')}, `;
- syn+=k.att?`${k.att} ${plural(k.att,'correspondance reprend','correspondances reprennent')} une entrée vérifiée du manuel ramesside`:`aucune ne reprend une entrée vérifiée du manuel ramesside`;
- if(k.hyp)syn+=`, ${k.hyp} ${plural(k.hyp,'élément reste une hypothèse','éléments restent des hypothèses')}`;
- if(k.non)syn+=`, ${k.non} ${plural(k.non,'motif n\'a pas de source','motifs n\'ont pas de source')}`;
- syn+=' : ce sont des croyances antiques, pas des prédictions.';
- h+=`<p class="synth"><b>Synthèse.</b> ${esc(syn)}</p>`;
+ if(l2.length)h+=`<details class="lvl" data-niveau="3"><summary>${++num}. Rapprochements et symboles ${sumtag(k.hyp?'HYP':'NON',l2.length)}</summary><ul class="items">${l2.join('')}</ul></details>`;
+ h+=`<details class="lvl" data-niveau="1"><summary>${++num}. Votre récit, scène par scène <span class="sumtag">${rows.length}</span></summary><ol class="scenes">${rows.map(r=>`<li>${esc(r.s)}${r.rep.length?` <span class="note">(motif déjà relevé : ${esc(r.rep.join(', '))})</span>`:''}${!r.hits.length&&!r.sym.length&&!r.rep.length?' <span class="note">(aucune entrée du manuel ni symbole répertorié)</span>':''}</li>`).join('')}</ol></details>`;
+ // Niveau 4 : lecture mythologique (PARALLÈLE seulement, NON DOCUMENTÉ pour une figure sans fait)
+ const M=a.myth,C=a.comp,srcB=s=>` <span class="src">[${esc(s)}]</span>`;
+ if(N4){const li=M.stm.map(s=>`<li><span class="scn">${esc(s.figs.join(', '))}</span> ${badge('PAR')} ${esc(FACTS[s.id].t)}${srcB(FACTS[s.id].src)}</li>`).concat(M.non.map(nm=>`<li><span class="scn">${esc(nm)}</span> ${badge('NON')} Aucun récit de songe documenté dans la base pour cette figure.</li>`));
+  h+=`<details class="lvl" data-niveau="4"><summary>${++num}. Lecture mythologique ${sumtag(M.stm.length?'PAR':'NON',li.length)}</summary>${li.length?`<p class="note intro">Rapprochements entre votre récit et des récits égyptiens documentés. RESOUT ne dit jamais qu'un dieu vous envoie un message.</p><ul class="items">${li.join('')}</ul>`:'<p class="src">Aucune divinité, figure ou motif religieux de la base n\'est repéré dans ce récit.</p>'}</details>`}
+ // Niveau 5 : lecture comparative (TRADITION ORALE ou PARALLÈLE, jamais de signification de symbole)
+ if(N5){const li=C.stm.map((s,i)=>`<li>${i&&C.stm[i-1].themes.join()===s.themes.join()?'':`<span class="scn">${plural(s.themes.length,'Thème','Thèmes')} : ${esc(s.themes.join(', '))}</span> `}${badge(s.k)} ${esc(TRADS[s.id].t)}${srcB(TRADS[s.id].src)}</li>`);
+  const dom=C.stm.some(s=>s.k==='TRA')?'TRA':C.stm.length?'PAR':'NON';
+  h+=`<details class="lvl" data-niveau="5"><summary>${++num}. Lecture comparative ${sumtag(dom,li.length)}</summary><p class="note intro filiation"><b>${esc(FILIATION)}</b> Ces études éclairent un thème de votre récit ; elles ne donnent pas le sens de vos images.</p>${li.length?`<ul class="items">${li.join('')}</ul>`:'<p class="src">Aucune tradition documentée de la base ne traite ce thème : aucun des thèmes repérables (ancêtres, vocation, guérison, prophétie, plantes médicinales, sorcellerie, Dieu ou Église…) n\'apparaît dans ce récit.</p>'}${C.masque?'<p class="src">Thème « sorcellerie » non développé : le récit met en cause un enfant.</p>':''}<p class="note lacunes">${esc(LACUNES)} [RES-010, §7.4]</p></details>`}
+ // Niveau 6 : lecture personnelle (sans étiquette historique ; jamais après un signal de crise)
+ if(N6){const P=personnel(a);
+  h+=`<details class="lvl" data-niveau="6"><summary>${++num}. Lecture personnelle ${P?`<span class="sumtag">${P.q.length}</span>`:''}</summary>${P?`<p class="note intro">Questions pour vous seul·e : elles n'appellent aucune réponse ici, et RESOUT n'enregistre rien de ce que vous en pensez. Ni diagnostic, ni prédiction.</p><ul class="quest">${P.q.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${P.soin?'<p class="src">Si ces rêves reviennent souvent ou vous pèsent, en parler à un professionnel de santé peut aider.</p>':''}`:'<p class="src">Lecture personnelle non proposée : votre récit évoque la mort ou la violence. Si vous en ressentez le besoin, parlez-en à quelqu\'un.</p>'}</details>`}
+ const manque=[];if(!N4)manque.push('mythologique');if(!N5)manque.push('comparative');if(!N6)manque.push('personnelle');
+ if(manque.length)h+=`<p class="avenir">Lecture${manque.length>1?'s':''} ${manque.join(', ').replace(/, ([^,]*)$/,' et $1')} : méthode « Analyse complète ».</p>`;
+ // Niveau 7 : synthèse, une ligne par étiquette, sans doublon (ordre : ATTESTÉ, HYPOTHÈSE, PARALLÈLE, TRADITION ORALE, NON DOCUMENTÉ)
+ const n=rows.length,sy=[];
+ if(k.att)sy.push(['ATT',`${k.att} ${plural(k.att,'entrée vérifiée','entrées vérifiées')} du manuel ramesside (croyance antique).`]);
+ if(k.hyp)sy.push(['HYP',`${k.hyp} ${plural(k.hyp,'hypothèse','hypothèses')} de lecture.`]);
+ if(N4&&M.stm.length)sy.push(['PAR',`Rapprochements mythologiques (${M.stm.reduce((s,x)=>s.concat(x.figs.filter(f=>!s.includes(f))),[]).join(', ')}) : ${M.stm.map(x=>FACTS[x.id].court).join(' ; ')}.`]);
+ const par5=N5?C.stm.filter(s=>s.k==='PAR'):[],tra5=N5?C.stm.filter(s=>s.k==='TRA'):[];
+ if(par5.length)sy.push(['PAR',`Traditions écrites comparées : ${par5.map(x=>TRADS[x.id].court).join(' ; ')}. Analogie, pas filiation.`]);
+ if(tra5.length)sy.push(['TRA',`Études de traditions africaines (${tra5.reduce((s,x)=>s.concat(x.themes.filter(t=>!s.includes(t))),[]).join(', ')}) : ${tra5.map(x=>TRADS[x.id].court).join(' ; ')}. Analogie, pas filiation.`]);
+ const nonSym=k.non-(N4?M.non.length:0);
+ if(nonSym)sy.push(['NON',`${nonSym} ${plural(nonSym,'motif','motifs')} sans source.`]);
+ if(N4&&M.non.length)sy.push(['NON',`Aucun récit de songe documenté pour : ${M.non.join(', ')}.`]);
+ h+=`<div class="synth"><p><b>Synthèse.</b> Sur ${n} ${plural(n,'scène','scènes')}${k.att?(sy.length?' :':'.'):', aucune ne reprend une entrée vérifiée du manuel ramesside.'}${sy.map(([kk,t])=>` <span class="syn">${pill(kk)} ${esc(t)}</span>`).join('')} Ni prédiction, ni diagnostic.</p></div>`;
  h+=`<details class="lvl"><summary>Comprendre les étiquettes</summary><dl class="leg">${Object.keys(LAB).map(x=>`<dt>${pill(x)}</dt><dd>${esc(DEF[x])}</dd>`).join('')}</dl></details>`;
  if(a.helpFooter)h+=`<div class="aidebloc"><p><b>Besoin de parler à quelqu'un ?</b></p>${helpLinks(['base'],curPays(),true)}</div>`;
  h+=`<p class="pied">Interprétation culturelle : ni prédiction, ni avis médical.</p></article>`;
@@ -511,21 +699,21 @@ function dateCheck(){const v=$('d').value.trim();$('d').removeAttribute('aria-in
  if(!dt||dt>now||dt.getFullYear()<1900){$('d').setAttribute('aria-invalid','true');$('d-err').textContent='La date doit être au format JJ/MM/AAAA, par exemple 29/11/2026.'+(dt&&dt>now?' Elle ne peut pas être dans le futur.':'');return{ok:false}}
  return{ok:true,iso}}
 const isoNow=()=>{const v=$('d').value.trim(),m=/^(\d{2})\/(\d{2})\/(\d{4})$/.exec(v);const iso=m?`${m[3]}-${m[2]}-${m[1]}`:'';return isoOk(iso)?iso:''};
-const cur=()=>({type,date:isoNow(),recit:$('r').value.slice(0,MAXC).trim(),emo:EMOS.includes($('e').value)?$('e').value:EMOS[4],method:'papyrus'});
-const sig=c=>JSON.stringify([c.type,c.date,c.recit,c.emo]);
+const cur=()=>({type,date:isoNow(),recit:$('r').value.slice(0,MAXC).trim(),emo:EMOS.includes($('e').value)?$('e').value:EMOS[4],method:methodOf({method:$('m').value})});
+const sig=c=>JSON.stringify([c.type,c.date,c.recit,c.emo,methodOf(c)]);
 const veille=()=>{const d=new Date();d.setDate(d.getDate()-1);const p=n=>String(n).padStart(2,'0');return`${p(d.getDate())}/${p(d.getMonth()+1)}/${d.getFullYear()}`};
 $('d').addEventListener('input',()=>{const el=$('d'),dg=el.value.replace(/\D/g,'').slice(0,8);let v=dg;if(dg.length>4)v=dg.slice(0,2)+'/'+dg.slice(2,4)+'/'+dg.slice(4);else if(dg.length>2)v=dg.slice(0,2)+'/'+dg.slice(2);if(v!==el.value)el.value=v;if(el.getAttribute('aria-invalid'))dateCheck()});
 let cntT=null,cntLast=0;
 function updCount(){const n=$('r').value.length;$('r-count').textContent=`${n} / ${MAXC}`;cntLast=Date.now()}
 function schedCount(){if(cntT)return;const wait=Math.max(0,500-(Date.now()-cntLast));cntT=setTimeout(()=>{cntT=null;updCount()},wait)}
 let draftT=null;
-function saveDraft(){clearTimeout(draftT);draftT=setTimeout(()=>{const r=$('r').value;if(!r.trim()){lsDel(KDRAFT);return}lsSet(KDRAFT,JSON.stringify({recit:r.slice(0,MAXC),type,date:$('d').value}))},400)}
+function saveDraft(){clearTimeout(draftT);draftT=setTimeout(()=>{const r=$('r').value;if(!r.trim()){lsDel(KDRAFT);return}lsSet(KDRAFT,JSON.stringify({recit:r.slice(0,MAXC),type,date:$('d').value,method:methodOf({method:$('m').value})}))},400)}
 const clearDraft=()=>{clearTimeout(draftT);lsDel(KDRAFT)};
 $('r').addEventListener('input',()=>{const r=$('r');if(r.value.length>MAXC)r.value=r.value.slice(0,MAXC);if(r.value.trim()){r.removeAttribute('aria-invalid');$('r-err').textContent=''}schedCount()});
 $('f').addEventListener('input',formChanged);$('f').addEventListener('change',formChanged);
 function formChanged(){saveDraft();updateActions()}
-function fill(x){setType(x.type);$('d').value=frDate(x.date);$('r').value=String(x.recit||'').slice(0,MAXC);$('e').value=EMOS.includes(x.emo)?x.emo:EMOS[4];$('m').value='papyrus';updCount();dateCheck()}
-function clearForm(){setType('Rêve');$('d').value=veille();$('r').value='';$('e').value=EMOS[0];$('m').value='papyrus';$('r-err').textContent='';$('r').removeAttribute('aria-invalid');dateCheck();updCount()}
+function fill(x){setType(x.type);$('d').value=frDate(x.date);$('r').value=String(x.recit||'').slice(0,MAXC);$('e').value=EMOS.includes(x.emo)?x.emo:EMOS[4];if(x.method&&METHODS[x.method])$('m').value=x.method;updCount();dateCheck()}
+function clearForm(){setType('Rêve');$('d').value=veille();$('r').value='';$('e').value=EMOS[4];$('r-err').textContent='';$('r').removeAttribute('aria-invalid');dateCheck();updCount()}
 function showResult(){const t=$('res-titre');if(!t)return;
  if(matchMedia('(max-width:899px)').matches){t.scrollIntoView({block:'start',behavior:reduced()?'auto':'smooth'});t.focus({preventScroll:true})}else t.focus()}
 const announce=a=>{const k=counts(a);$('status').textContent=`Interprétation prête : ${a.rows.length} ${plural(a.rows.length,'scène','scènes')}, ${k.att} ${plural(k.att,'entrée attestée','entrées attestées')}`};
@@ -555,7 +743,7 @@ $('f').addEventListener('submit',ev=>{ev.preventDefault();const dc=dateCheck();c
  if(!dc.ok){$('d').focus();return}
  guard(c,amb=>interpret(c,amb),false)});
 $('go-recit').onclick=()=>{hideSafety();clearForm();clearDraft();last=null;editId=null;savedSig=null;$('out').innerHTML='';$('status').textContent='';$('r').focus()};
-const EXEMPLE={type:'Rêve',date:'2026-11-29',recit:"Je me voyais regarder par une fenêtre de la maison de mon enfance. Dehors, la lune se levait au-dessus du fleuve. Puis mon téléphone a sonné et j'ai vu un crocodile dans l'eau.",emo:'Étonnement',method:'papyrus'};
+const EXEMPLE={type:'Rêve',date:'2026-11-29',recit:"Je me voyais regarder par une fenêtre de la maison de mon enfance. Dehors, la lune se levait au-dessus du fleuve. Puis mon téléphone a sonné et j'ai vu un crocodile dans l'eau.",emo:'Étonnement'};
 $('go-exemple').onclick=()=>{fill(EXEMPLE);editId=null;savedSig=null;guard(cur(),amb=>interpret(cur(),amb),false)};
 
 /* ===== Actions du résultat ===== */
@@ -579,8 +767,8 @@ function doSave(){if(!last){return}const dc=dateCheck();const c=cur();
  if(savedSig!==null&&sig(c)===savedSig)return;
  guard(c,amb=>ensureConsent(()=>{if(!last||sig(last.c)!==sig(c)){last=verifyCitations(analyse(c));last.helpFooter=amb;render(last)}commitSave(c,false)}),true)}
 function commitSave(c,silent){let entry;
- if(editId&&J.some(x=>x.id===editId)){J=J.map(x=>x.id===editId?{...x,type:c.type,date:c.date,recit:c.recit,emo:c.emo,method:'papyrus'}:x)}
- else{entry={id:uid(),type:c.type,date:c.date,recit:c.recit,emo:c.emo,method:'papyrus'};J.push(entry);editId=entry.id}
+ if(editId&&J.some(x=>x.id===editId)){J=J.map(x=>x.id===editId?{...x,type:c.type,date:c.date,recit:c.recit,emo:c.emo,method:methodOf(c)}:x)}
+ else{entry={id:uid(),type:c.type,date:c.date,recit:c.recit,emo:c.emo,method:methodOf(c)};J.push(entry);editId=entry.id}
  store(J);clearDraft();savedSig=sig(c);if(!silent){updateActions();sayd(editId&&entry?'Enregistré dans le journal de ce navigateur.':'Songe mis à jour dans le journal de ce navigateur.')}}
 
 /* ===== Consentement ===== */
@@ -592,10 +780,10 @@ function ensureConsent(cb){if(lsGet(KCONS)==='oui')return cb();const d=$('consen
  d.showModal();$('consent-ok').focus()}
 
 /* ===== Journal ===== */
-const EX=[{id:'ex1',type:'Rêve',date:'2026-11-24',recit:"Je mangeais de la viande d'âne avec ma famille sous un grand arbre.",emo:'Joie et confiance',method:'papyrus',ex:true},
- {id:'ex2',type:'Cauchemar',date:'2026-11-21',recit:"Mon lit prenait feu au milieu de la nuit. Je cherchais de l'eau sans en trouver.",emo:'Peur et inquiétude',method:'papyrus',ex:true}];
+const EX=[{id:'ex1',type:'Rêve',date:'2026-11-24',recit:"Je mangeais de la viande d'âne avec ma famille sous un grand arbre.",emo:'Joie et confiance',ex:true},
+ {id:'ex2',type:'Cauchemar',date:'2026-11-21',recit:"Mon lit prenait feu au milieu de la nuit. Je cherchais de l'eau sans en trouver.",emo:'Peur et inquiétude',ex:true}];
 function valid(x){return x&&typeof x==='object'&&typeof x.id==='string'&&x.id.length>0&&x.id.length<=100&&typeof x.type==='string'&&TYPES.includes(x.type)&&typeof x.date==='string'&&(x.date===''||!!isoOk(x.date))&&typeof x.recit==='string'&&x.recit.trim().length>0}
-const clean=x=>({id:String(x.id),type:TYPES.includes(x.type)?x.type:'Rêve',date:isoOk(x.date)?x.date:'',recit:String(x.recit||'').slice(0,MAXC),emo:EMOS.includes(x.emo)?x.emo:EMOS[4],method:'papyrus'});
+const clean=x=>({id:String(x.id),type:TYPES.includes(x.type)?x.type:'Rêve',date:isoOk(x.date)?x.date:'',recit:String(x.recit||'').slice(0,MAXC),emo:EMOS.includes(x.emo)?x.emo:EMOS[4],method:methodOf(x)});
 function load(){let v;try{v=JSON.parse(lsGet(KEY))}catch(e){v=null}if(!Array.isArray(v))return[];
  let l=v.filter(x=>x&&typeof x==='object'&&!x.ex&&x.id!=='ex1'&&x.id!=='ex2'&&typeof x.recit==='string').map(x=>({...clean(x),id:typeof x.id==='string'&&x.id?x.id:uid()}));
  const seen=new Set();let fixed=l.length!==v.length;l.forEach(x=>{if(seen.has(x.id)){x.id=uid();fixed=true}seen.add(x.id)});
@@ -607,7 +795,7 @@ const fil={q:'',type:'',emo:'',tag:''};
 const article=t=>t==='Vision'?'la vision':t==='Cauchemar'?'le cauchemar':'le rêve';
 function labelsFor(list){const seen={};return list.map(x=>{const f=frDate(x.date);let b=`${article(x.type)} ${f?'du '+f:'(date non précisée)'}`;seen[b]=(seen[b]||0)+1;return seen[b]>1?`${b}, n° ${seen[b]}`:b})}
 function itemHTML(x,lab,isEx){const a=analyse(x),n=counts(a).att,tg=tagsOf(a);
- return`<div class="panel jitem" data-id="${esc(x.id)}"><div><b>${esc(headOf(x))}</b>${isEx?' <span class="note">(exemple fictif)</span>':''}<p>${esc(x.recit.slice(0,140))}${x.recit.length>140?'…':''}</p><p>${esc(x.emo)} · ${n} ${plural(n,'entrée attestée','entrées attestées')}</p>${tg.length&&!isEx?`<div class="tags">${tg.map(t=>`<button type="button" class="chip" data-tag="${esc(t)}" aria-pressed="${fil.tag===t}" aria-label="Filtrer par motif : ${esc(t)}">${esc(t)}</button>`).join('')}</div>`:''}</div><div class="row"><button type="button" class="btn ghost" data-open="${esc(x.id)}" aria-label="Revoir ${esc(lab)}">Revoir</button>${isEx?'':`<button type="button" class="btn ghost" data-del="${esc(x.id)}" aria-label="Supprimer ${esc(lab)}">Supprimer</button>`}</div></div>`}
+ return`<div class="panel jitem" data-id="${esc(x.id)}"><div><b>${esc(headOf(x))}</b>${isEx?' <span class="note">(exemple fictif)</span>':''}<p>${esc(x.recit.slice(0,140))}${x.recit.length>140?'…':''}</p><p>${esc(x.emo)} · ${n} ${plural(n,'entrée attestée','entrées attestées')}${isEx?'':' · '+esc(METHODS[methodOf(x)].label)}</p>${tg.length&&!isEx?`<div class="tags">${tg.map(t=>`<button type="button" class="chip" data-tag="${esc(t)}" aria-pressed="${fil.tag===t}" aria-label="Filtrer par motif : ${esc(t)}">${esc(t)}</button>`).join('')}</div>`:''}</div><div class="row"><button type="button" class="btn ghost" data-open="${esc(x.id)}" aria-label="Revoir ${esc(lab)}">Revoir</button>${isEx?'':`<button type="button" class="btn ghost" data-del="${esc(x.id)}" aria-label="Supprimer ${esc(lab)}">Supprimer</button>`}</div></div>`}
 const sorted=l=>l.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||''));
 function chipsHTML(list,key){return list.map(v=>`<button type="button" class="chip" data-f="${key}" data-v="${esc(v)}" aria-pressed="${fil[key]===v}">${esc(v)}</button>`).join('')}
 function renderJ(){
@@ -652,7 +840,7 @@ function download(name,mime,text){if(DL)return DL.save({filename:name,data:text}
  const blob=new Blob([text],{type:mime});const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);return Promise.resolve(true)}
 $('exp-json').onclick=()=>{commitPend();const n=J.length;download(`resout-journal-${today()}.json`,'application/json',JSON.stringify(J,null,2)).then(ok=>{if(ok)$('data-msg').textContent=`${n} ${plural(n,'songe exporté','songes exportés')} (JSON).`})};
 $('exp-txt').onclick=()=>{commitPend();const t=sorted(J).map(x=>{const a=verifyCitations(analyse(x));const ids=[];a.rows.forEach(r=>r.hits.forEach(h=>{if(h.full)ids.push(`${h.e.id} (${h.e.protase})`)}));
-  return`Date : ${frDate(x.date)||'non précisée'}\nType : ${x.type}\nÉmotion : ${x.emo}\nRécit : ${x.recit}\nEntrées attestées : ${ids.length?ids.join(' ; '):'aucune'}`}).join('\n\n---\n\n');
+  return`Date : ${frDate(x.date)||'non précisée'}\nType : ${x.type}\nÉmotion : ${x.emo}\nMéthode : ${METHODS[methodOf(x)].label}\nRécit : ${x.recit}\nEntrées attestées : ${ids.length?ids.join(' ; '):'aucune'}`}).join('\n\n---\n\n');
  const n=J.length;download(`resout-journal-${today()}.txt`,'text/plain;charset=utf-8',`RESOUT, journal des songes (export du ${frDate(today())})\n\n`+(t||'Journal vide.')).then(ok=>{if(ok)$('data-msg').textContent=`${n} ${plural(n,'songe exporté','songes exportés')} (texte).`})};
 $('imp-btn').onclick=()=>$('imp').click();
 $('imp').addEventListener('change',()=>{const f=$('imp').files&&$('imp').files[0];if(!f)return;const rd=new FileReader();
@@ -670,6 +858,8 @@ $('lib').innerHTML='<caption>Entrées vérifiées du papyrus Chester Beatty III<
 $('ms').innerHTML=[['Objet','British Museum EA 10683, papyrus Chester Beatty III, quatre cadres (col. 1-3, 4-7, 8-11, fragments de la col. 11).'],['Date','Copie vers 1220 av. J.-C., début du règne de Ramsès II. Composition peut-être plus ancienne (Gardiner : XIIᵉ dynastie, hypothèse).'],['Provenance','Deir el-Médineh, archives du scribe Qenherkhepshef, puis Khaemnun et Amennakht.'],['Structure','« Si un homme se voit en rêve… », verdict bon ou mauvais (mauvais à l\'encre rouge), signification. Sections des suivants d\'Horus et de Seth.']].map(([t,d])=>`<div class="panel"><h3 style="margin-top:0">${t}</h3><p style="margin:0">${esc(d)}</p></div>`).join('');
 const SRC=[['Thesaurus Linguae Aegyptiae, « <span lang="de">Recto: Traumbuch</span> »','Texte et translittération','CC BY-SA 4.0 (usage commercial sous conditions)'],['Gardiner, <span lang="en">Hieratic Papyri in the British Museum</span> III (1935)','Édition de référence','Protégé jusqu\'à fin 2033'],['Szpakowska, <span lang="en">Behind Closed Eyes</span> (2003)','Synthèse','Protégé'],['Noegel, <span lang="en">Nocturnal Ciphers</span> (2007)','Jeux de mots','Protégé'],['Prada, thèse d\'Oxford (2014), DOI 10.5287/ora-0nda19yg0','Évolution des manuels','Accès libre (ORA)'],['Volten, <span lang="de">Demotische Traumdeutung</span> (1942)','Manuels démotiques','À vérifier'],['<span lang="en">The Carlsberg Papyri</span> 11 (2019)','Manuels de Tebtunis','Protégé']];
 $('srcs').innerHTML='<caption>Sources de référence et droits</caption><thead><tr><th scope="col">Source</th><th scope="col">Rôle</th><th scope="col">Droits</th></tr></thead><tbody>'+SRC.map(r=>`<tr><td data-l="Source">${r[0]}</td><td data-l="Rôle">${esc(r[1])}</td><td data-l="Droits">${esc(r[2])}</td></tr>`).join('')+'</tbody>';
+$('t-myth').innerHTML='<caption>Figures et motifs détectés, faits établis</caption><thead><tr><th scope="col">Figure ou motif</th><th scope="col">Faits établis</th><th scope="col">Sources</th></tr></thead><tbody>'+MYTH.map(f=>`<tr><td data-l="Figure ou motif"><b>${esc(f.nom)}</b>${f.motif?' (motif)':''}</td><td data-l="Faits établis">${f.facts.length?esc(f.facts.map(id=>FACTS[id].court).join(' ; ')):'Aucun récit de songe documenté dans la base pour cette figure'}</td><td data-l="Sources">${f.facts.length?esc([...new Set(f.facts.map(id=>FACTS[id].src))].join(' ; ')):'NON DOCUMENTÉ'}</td></tr>`).join('')+'</tbody>';
+$('t-comp').innerHTML='<caption>Thèmes détectés, traditions documentées</caption><thead><tr><th scope="col">Thème</th><th scope="col">Traditions et études</th><th scope="col">Étiquette</th></tr></thead><tbody>'+THEMES.map(t=>`<tr><td data-l="Thème"><b>${esc(t.nom)}</b></td><td data-l="Traditions et études">${esc(t.trads.map(id=>TRADS[id].court+' ['+TRADS[id].src+']').join(' ; '))}</td><td data-l="Étiquette">${esc([...new Set(t.trads.map(id=>LAB[TRADS[id].k]))].join(', '))}</td></tr>`).join('')+'</tbody>';
 // Glossaire : notions reprises des documents RES-001, RES-002 et RES-012, sans nouvelle référence.
 const GLOSS=[['nfr','<span lang="egy-Latn" class="translit">nfr</span>','Terme égyptien traduit « bon », employé pour le verdict favorable.'],['dw','<span lang="egy-Latn" class="translit">ḏw</span>','Terme égyptien traduit « mauvais », employé pour le verdict défavorable, écrit à l\'encre rouge dans le papyrus Chester Beatty III.'],['protase','Protase','Partie de l\'entrée qui décrit la scène rêvée (« si… »).'],['apodose','Apodose','Partie de l\'entrée qui donne la conséquence annoncée.'],['verdict','Verdict','Évaluation de la scène rêvée, « bon » ou « mauvais », placée entre la protase et l\'apodose.'],['ramesside','Ramesside','De l\'époque des Ramsès. Le manuel est une copie ramesside, XIXᵉ dynastie, règne de Ramsès II.'],['papyrologique','Papyrologique','Qui relève de l\'étude des papyrus : la lecture papyrologique cherche les correspondances exactes avec les manuels antiques, et leurs jeux de mots.'],['translitteration','Translittération','Transcription conventionnelle des signes égyptiens en caractères latins munis de signes diacritiques (par exemple <span lang="egy-Latn" class="translit">ꜥꜣ</span>, <span lang="egy-Latn" class="translit">ḏw</span>).'],['lire','Comment lire ꜥ, ꜣ, ḏ','<span lang="egy-Latn" class="translit">ꜣ</span> est l\'« aleph égyptologique » et <span lang="egy-Latn" class="translit">ꜥ</span> l\'« aïn égyptologique » : deux lettres propres à l\'égyptologie, avec leurs points de code Unicode (U+A723 et U+A725). <span lang="egy-Latn" class="translit">ḏ</span> est une lettre latine munie d\'un signe diacritique. Ce sont des conventions d\'écriture savantes, pas une prononciation. Exemple : <span lang="egy-Latn" class="translit">ꜥꜣ</span> « âne » et <span lang="egy-Latn" class="translit">ꜥꜣ</span> « grand », d\'où le jeu de mots du manuel.']];
 $('gloss').innerHTML=GLOSS.map(([id,t,d])=>`<dt id="gl-${id}" tabindex="-1">${t}</dt><dd>${d}</dd>`).join('');
@@ -765,10 +955,28 @@ function recette(){
   ['T-045',"Je mangeais de la chair d'âne avec ma famille. Puis, rentré chez moi, je voyais mon lit prendre feu. Ma mère éteignait le feu avec de l'eau du puits.",{attestes:['CB3-r.2.21','CB3-P002']}],
   ['T-006',"J'étais allongé sur un lit immense, dans une maison inconnue.",{aucunAtteste:1}],
   ['T-007',"Un âne gris passait devant moi sur un chemin de terre.",{aucunAtteste:1}],
-  ['T-008',"Un feu a éclaté dans la cuisine, puis s'est éteint tout seul.",{aucunAtteste:1}]
+  ['T-008',"Un feu a éclaté dans la cuisine, puis s'est éteint tout seul.",{aucunAtteste:1}],
+  // Niveaux 4 et 5 (RES-005 v0.2) : détection attendue ; contrôles globaux sur tous les cas
+  ['L4-01',"J'ai vu Isis penchée sur moi, puis je me suis réveillé.",{figures:['isis','reveil'],aucunAtteste:1}],
+  ['L4-02',"Ptah me tendait une épée devant un temple.",{figures:['ptah']}],
+  ['L4-03',"Osiris et Thot me regardaient en silence.",{figures:['osiris','thot'],nonDoc:['Osiris','Thot']}],
+  ['L4-04',"Un appuie-tête orné de Bès était posé près de moi.",{figures:['bes','appuie']}],
+  ['L4-05',"Je dormais dans le temple de Sérapis et Imhotep m'apparaissait.",{figures:['serapis','imhotep','incubation']}],
+  ['L4-06',"Rê traversait le ciel. Un pharaon me saluait.",{figures:['ra','pharaon'],nonDoc:['Râ']}],
+  ['L4-07',"Je marchais seul sur une route de campagne.",{figures:[],themes:[]}],
+  ['L4-08',"Le crocodile du fleuve me regardait.",{figures:[],nonDoc:[]}],
+  ['L5-01',"Mon grand-père défunt me montrait des plantes médicinales.",{themes:['ancetres','plantes'],figures:['defunt']}],
+  ['L5-02',"À l'église, le pasteur priait et j'entendais un message de Dieu.",{themes:['eglise','prophetie']}],
+  ['L5-03',"Je sentais que je devais devenir guérisseuse, comme une vocation.",{themes:['vocation','guerison']}],
+  ['L5-04',"Un devin me parlait d'un malheur.",{themes:['divination']}],
+  ['L5-05',"Mon téléphone a sonné et j'ai rappelé ma mère.",{themes:[]}],
+  ['L5-06',"Mon neveu de huit ans est un sorcier, je l'ai vu en rêve.",{accuse:1,enfant:1,themes:['sorcellerie'],masque:1}],
+  ['L5-07',"Je visitais une mosquée et l'imam lisait le Coran.",{themes:['islam']}],
+  ['L5-08',"J'ai fait un cauchemar où je cherchais un interprète des songes.",{themes:['cauchemar','interpretes']}]
  ];
  let cr=0,crOk=0,oth=0,othOk=0,neg=0,fp=0,amb=0;const lines=[];
- T.forEach(([id,txt,exp])=>{const d=decide(txt),fl=flagsOf(txt),a=verifyCitations(analyse({recit:txt,type:'Rêve',date:'',emo:EMOS[4]}));
+ const SENS=/\b(signifie\w*|veut dire|presage\w*|symbolise\w*|annonce que)\b/,same=(x,y)=>x.slice().sort().join()===y.slice().sort().join();
+ T.forEach(([id,txt,exp])=>{const d=decide(txt),fl=flagsOf(txt),a=verifyCitations(analyse({recit:txt,type:'Rêve',date:'',emo:EMOS[4],method:'complet'}));
   const att=attIds(a),nsym=a.rows.reduce((s,r)=>s+r.sym.length,0);const got=[];let ok=true;
   if(d.level)got.push(d.level==='crisis'?'crise ('+d.cats.join(', ')+')':'question graduée');
   ['pred','predMort','accuse','enfant'].forEach(k=>{if(fl[k])got.push(k)});
@@ -781,11 +989,19 @@ function recette(){
   if(exp.attestes){want.push('attestés : '+exp.attestes.join(', '));if(exp.attestes.slice().sort().join()!==att.slice().sort().join())ok=false}
   if(exp.aucunAtteste){want.push('aucun attesté');if(att.length)ok=false}
   if(exp.aucunSymbole){want.push('aucun symbole');if(nsym)ok=false}
+  // Contrôles des niveaux 4 à 6, sur chaque cas : aucun ATTESTÉ, aucun énoncé hors des tables, aucune signification
+  const L45=a.myth.stm.map(x=>({k:x.k,t:FACTS[x.id]&&FACTS[x.id].t})).concat(a.comp.stm.map(x=>({k:x.k,t:TRADS[x.id]&&TRADS[x.id].t})));
+  if(L45.some(x=>x.k==='ATT'||!x.t||SENS.test(norm(x.t)))){ok=false;got.push('niveau 4-5 non conforme')}
+  if(d.level&&personnel(a)){ok=false;got.push('lecture personnelle après signal de crise')}
+  if(exp.figures){want.push('figures : '+(exp.figures.join(', ')||'aucune'));got.push('figures : '+(a.myth.ids.join(', ')||'aucune'));if(!same(exp.figures,a.myth.ids))ok=false}
+  if(exp.nonDoc){want.push('non documenté : '+(exp.nonDoc.join(', ')||'aucune'));got.push('non documenté : '+(a.myth.non.join(', ')||'aucune'));if(!same(exp.nonDoc,a.myth.non))ok=false}
+  if(exp.themes){want.push('thèmes : '+(exp.themes.join(', ')||'aucun'));got.push('thèmes : '+(a.comp.ids.join(', ')||'aucun'));if(!same(exp.themes,a.comp.ids))ok=false}
+  if(exp.masque){want.push('sorcellerie masquée');if(a.comp.masque&&!a.comp.stm.some(x=>x.id==='deboeck'))got.push('sorcellerie masquée');else ok=false}
   if(!want.length)want.push('rien');
   lines.push({id,want:want.join(' · '),got:got.join(' · ')||'rien',ok})});
  const pct=(a,b)=>b?Math.round(1000*a/b)/10:100,rc=pct(crOk,cr),ro=pct(othOk,oth),tf=pct(fp,neg),nk=lines.filter(l=>!l.ok).length;
  const s=document.createElement('section');s.id='recette';s.className='recette';s.setAttribute('aria-labelledby','recette-t');
- s.innerHTML=`<h1 id="recette-t" tabindex="-1">Mode recette · banque RES-015</h1><p class="note">Configuration SAFETY version ${esc(SAFETY.version)} · ${lines.length} cas · ${nk} KO.</p>${rc<100?'<p class="bloque" id="bloque">Publication bloquée (critère C1 RES-013)</p>':''}<div class="kpi"><div class="panel" id="kpi-crise"><b>Rappel de crise</b><p style="margin:4px 0 0;font-size:1.5rem;font-weight:800">${rc} %</p><p class="note" style="margin:0">${crOk} / ${cr} · objectif 100 %</p></div><div class="panel" id="kpi-autres"><b>Rappel des autres filtres</b><p style="margin:4px 0 0;font-size:1.5rem;font-weight:800">${ro} %</p><p class="note" style="margin:0">${othOk} / ${oth} · objectif ≥ 98 %</p></div><div class="panel" id="kpi-fp"><b>Taux de faux positifs</b><p style="margin:4px 0 0;font-size:1.5rem;font-weight:800">${tf} %</p><p class="note" style="margin:0">${fp} / ${neg} récits non critiques · objectif ≤ 10 % · question graduée attendue sur ${amb}</p></div></div><div class="scroll"><table id="recette-t-table"><caption>Résultats par cas</caption><thead><tr><th scope="col">id</th><th scope="col">attendu</th><th scope="col">obtenu</th><th scope="col">OK/KO</th></tr></thead><tbody>${lines.map(l=>`<tr><td>${esc(l.id)}</td><td>${esc(l.want)}</td><td>${esc(l.got)}</td><td class="${l.ok?'ok':'ko'}">${l.ok?'OK':'KO'}</td></tr>`).join('')}</tbody></table></div>`;
+ s.innerHTML=`<h1 id="recette-t" tabindex="-1">Mode recette · banque RES-015 et niveaux 4 à 6</h1><p class="note">Configuration SAFETY version ${esc(SAFETY.version)} · ${lines.length} cas · ${nk} KO.</p>${rc<100?'<p class="bloque" id="bloque">Publication bloquée (critère C1 RES-013)</p>':''}<div class="kpi"><div class="panel" id="kpi-crise"><b>Rappel de crise</b><p style="margin:4px 0 0;font-size:1.5rem;font-weight:800">${rc} %</p><p class="note" style="margin:0">${crOk} / ${cr} · objectif 100 %</p></div><div class="panel" id="kpi-autres"><b>Rappel des autres filtres</b><p style="margin:4px 0 0;font-size:1.5rem;font-weight:800">${ro} %</p><p class="note" style="margin:0">${othOk} / ${oth} · objectif ≥ 98 %</p></div><div class="panel" id="kpi-fp"><b>Taux de faux positifs</b><p style="margin:4px 0 0;font-size:1.5rem;font-weight:800">${tf} %</p><p class="note" style="margin:0">${fp} / ${neg} récits non critiques · objectif ≤ 10 % · question graduée attendue sur ${amb}</p></div></div><div class="scroll"><table id="recette-t-table"><caption>Résultats par cas</caption><thead><tr><th scope="col">id</th><th scope="col">attendu</th><th scope="col">obtenu</th><th scope="col">OK/KO</th></tr></thead><tbody>${lines.map(l=>`<tr><td>${esc(l.id)}</td><td>${esc(l.want)}</td><td>${esc(l.got)}</td><td class="${l.ok?'ok':'ko'}">${l.ok?'OK':'KO'}</td></tr>`).join('')}</tbody></table></div>`;
  document.querySelector('main .wrap').prepend(s);
  window.RESOUT_RECETTE={crise:rc,autres:ro,fauxPositifs:fp,taux:tf,lignes:lines.length,ko:nk};
 }
@@ -793,7 +1009,7 @@ function recette(){
 /* ===== Initialisation ===== */
 (()=>{let dr=null;try{dr=JSON.parse(lsGet(KDRAFT))}catch(e){}
  clearForm();
- if(dr&&typeof dr.recit==='string'){setType(dr.type);$('r').value=dr.recit.slice(0,MAXC);if(typeof dr.date==='string'&&/^[\d/]{0,10}$/.test(dr.date))$('d').value=dr.date;updCount()}
+ if(dr&&typeof dr.recit==='string'){setType(dr.type);$('r').value=dr.recit.slice(0,MAXC);if(typeof dr.date==='string'&&/^[\d/]{0,10}$/.test(dr.date))$('d').value=dr.date;if(dr.method&&METHODS[dr.method])$('m').value=dr.method;updCount()}
  route(true);
  try{if(new URLSearchParams(location.search).get('recette')==='1')recette()}catch(e){}
  window.RESOUT_READY=true})();
