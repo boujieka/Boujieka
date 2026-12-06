@@ -274,28 +274,26 @@ trépied, mais il ne filme pas.
 > 1925-26 de Frankfort est réelle ([F.] ; bible 01 §5) **V**.
 
 **Case 7** (grande case) — L'aube sur Abydos. Depuis l'arrière, le temple de Séthi Iᵉʳ se découpe à
-contre-jour ; la lumière dore ses murs de calcaire. En contrebas, l'eau de l'Osireion reflète le ciel.
-Petites silhouettes au bord. **[H]** décor
+contre-jour ; la lumière dore ses murs de calcaire ; en contrebas, l'eau de l'Osireion reflète le ciel.
+Au premier plan, Nefertari et Kerbu, côte à côte, le regard vers la lumière. Écho du Volume 1
+(ép. 12, planche 4, cases 6-7). **[H]** décor / **[F]** scène
 
 > Cartouche : Abydos. L'aube.
-
-> Note : l'Osireion est **derrière** le temple, à l'ouest ([F.] p. 9) **V** : depuis l'Osireion, le
-> temple est vers l'est. **Dessiner d'après photographies prises à l'aube** ; préférer la lumière sur
-> les murs au disque solaire.
-
-**Case 8** — Nefertari, à côté de Kerbu, regard vers la lumière. Écho du Volume 1.
-
 > **Nefertari** : Alors, Kerbu ? La question. Où commence ce qui n'a pas de commencement ?
 > **Kerbu** : Le commencement n'est pas un lieu qu'on découvre. C'est un lieu qu'on bâtit.
 > **Kerbu** : Pour que la lumière ait d'où repartir.
 > **Nefertari** : [S] ?
 > **Kerbu** : [S]. Mais celui-là, ils l'ont bâti en pierre.
 
+> Note décor : l'Osireion est **derrière** le temple, à l'ouest ([F.] p. 9) **V** : depuis l'Osireion,
+> le temple est vers l'est. **Dessiner d'après photographies prises à l'aube** ; préférer la lumière sur
+> les murs au disque solaire.
+
 > Statut : réponse **[S]**, conclusion du volume. Elle ne prétend pas dire ce que *voulait* Séthi Iᵉʳ :
 > elle s'appuie sur l'interprétation de Frankfort (butte primordiale) et sur Lacovara (style ancien
 > imité) ; les faits de construction sont **[H]**.
 
-**Case 9** (bandeau final) — Plan large : l'Osireion noyé dans la lumière du matin, l'eau immobile,
+**Case 8** (bandeau final) — Plan large : l'Osireion noyé dans la lumière du matin, l'eau immobile,
 les piliers reflétés ; les six personnages de dos, au bord. En surimpression légère, le disque de la
 porte B de KV9 (Volume 1) : scarabée et dieu à tête de bélier dans le même disque. **[H]** pour le
 disque, **[S]** pour la surimpression
@@ -309,9 +307,6 @@ disque, **[S]** pour la surimpression
 > Source : [DARNELL] p. 498, paraphrasant Roberson 2012 p. 148 (devise de la série, vérifiée au Volume 1)
 > **V**, notre traduction. Toujours garder la double attribution. Disque de la porte B : Volume 1 [TMP]
 > **V**.
-
-> Mise en page : si la planche ne peut contenir neuf cases, fusionner les cases 7 et 8 (le dialogue
-> au premier plan, l'aube au fond).
 
 ---
 
@@ -397,7 +392,7 @@ disque, **[S]** pour la surimpression
 - Tous les personnages anonymes des reconstitutions : voyageurs, sculpteurs, apprentis, scribes,
   dessinateurs, ouvriers, pèlerins, consultants de l'oracle. Les personnes réelles (Séthi Iᵉʳ,
   Mérenptah, Ikhernofret, Strabon, Murray, Naville, Frankfort, Omm Sety) sont montrées de dos ou d'après
-  des images sous licence, et ne prononcent pas de paroles inventées présentées comme authentiques.
+  des images sous licence ; toute parole qui leur est prêtée est fictive et signalée comme telle.
 - Tous les dialogues.
 
 **Bloc 3 — Ce qui est interprétation [S]**

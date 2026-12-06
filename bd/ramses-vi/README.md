@@ -21,3 +21,11 @@ Héros : **Dr Kerbu**, archéologue africain spécialiste des textes funéraires
 - **[S] Symbolisme / interprétation** : lecture philosophique, présentée comme telle.
 
 Statuts de vérification : **V** vérifié · **C** sources en désaccord · **N** non vérifié.
+
+## Volume 2 — *Le Livre noyé : Abydos, là où tout commence*
+
+| Fichier | Contenu |
+|---|---|
+| [`volume2/bible/`](volume2/bible/00_index.md) | Bible du Volume 2 : l'Osireion d'Abydos, référence sourcée, 12 épisodes planche par planche |
+| `volume2/01_…` à `volume2/13_…` | Prologue « La copie » et découpage case par case des 12 épisodes |
+| `volume2/*.docx` | Exports Word (bible, scénario) |
