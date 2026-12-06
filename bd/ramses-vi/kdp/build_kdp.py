@@ -285,6 +285,7 @@ def page_sommaire(c, page_no, entries):
     gold_rule(c, xc, top - 40, 120)
     y = top - 80
     x1, x2 = bx + 70, bx + bw - 70
+    step = min(30, (y - by - 14) / max(1, len(entries) - 1))
     for label, no in entries:
         c.setFont("Garamond", 13)
         c.setFillColor(CREAM)
@@ -297,7 +298,7 @@ def page_sommaire(c, page_no, entries):
         while dots_x < x2 - 22:
             c.drawString(dots_x, y, ".")
             dots_x += 5
-        y -= 30
+        y -= step
 
 
 def page_a_suivre(c, page_no, heading="À SUIVRE…"):
