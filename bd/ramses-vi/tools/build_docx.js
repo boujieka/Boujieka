@@ -42,6 +42,14 @@ const CONFIGS = {
       'bible/07_bibliographie.md',
     ],
   },
+  scenario2: {
+    out: 'volume2/Scenario_Volume_2_Les_Mysteres_du_tombeau_de_Ramses_VI.docx',
+    kicker: 'SCÉNARIO — VOLUME 2',
+    subtitle: 'Le Livre noyé — Abydos, là où tout commence',
+    note: 'Prologue et découpage case par case des 12 épisodes',
+    dir: 'volume2',
+    files: null,
+  },
   bible2: {
     out: 'volume2/Bible_Volume_2_Les_Mysteres_du_tombeau_de_Ramses_VI.docx',
     kicker: 'BIBLE — VOLUME 2',
@@ -296,7 +304,9 @@ function build(which) {
   const cfg = CONFIGS[which];
   let files = cfg.files;
   if (!files) {
-    files = fs.readdirSync(ROOT).filter(f => /^\d\d_.*\.md$/.test(f)).sort();
+    const base = cfg.dir || '';
+    files = fs.readdirSync(path.join(ROOT, base)).filter(f => /^\d\d_.*\.md$/.test(f)).sort()
+      .map(f => base ? `${base}/${f}` : f);
   }
   const pj = path.join(__dirname, `pages_${which}.json`);
   if (fs.existsSync(pj)) PAGES = JSON.parse(fs.readFileSync(pj, 'utf8'));
