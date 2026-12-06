@@ -9,3 +9,6 @@
 | 21_ep04_P4.png | 3de36289-11d6-4eb1-980a-5026d6117cb2 | en cours | |
 | 22_ep04_doc.png | 3e8f3794-1ad7-49ce-8d2a-0bf7cf418862 | en cours | |
 | 23_ep05_P1.png | 8eef9c92-a52b-4132-912c-030c1c30341b | en cours | |
+| 24_ep05_P2.png | c6e6391a-2b66-4c09-bddd-1002465e4b2f | en cours | |
+| 25_ep05_P3.png | 4a0c9e41-813d-4c60-ba18-70a9b55f3d86 | en cours | |
+| 26_ep05_P4.png | 10f9ec63-50a4-40e2-a4ac-f707c4e2eee9 | en cours | |
