@@ -108,7 +108,14 @@ def find_dot(a, W, H, yb):
         rows_ = np.where(br[:, i:j].any(1))[0]
         hh, ww = rows_[-1] - rows_[0] + 1, j - i
         # même zone sans critère de couleur : une lettre blanche du titre y apparaît haute
-        lr = np.where((lum[:, max(0, i - 2):j + 2] > 120).any(1))[0]
+        # la zone est étendue aux colonnes claires contiguës (pied du « L » rattaché à son jambage)
+        anyc = (lum > 120).any(0)
+        li, rj = max(0, i - 2), min(len(anyc), j + 2)
+        while li > 0 and anyc[li - 1]:
+            li -= 1
+        while rj < len(anyc) and anyc[rj]:
+            rj += 1
+        lr = np.where((lum[:, li:rj] > 120).any(1))[0]
         tall = len(lr) and (lr[-1] - lr[0] + 1) > 0.016 * H
         if 0.0025 * W <= ww <= 0.012 * W and hh <= 0.014 * H and 0.5 <= hh / ww <= 2.0 and not tall:
             best = (xa + i, xa + j - 1)                      # on garde le dernier point avant le titre
@@ -210,7 +217,7 @@ def process(src, dst, logo):
     zb = int(0.25 * W) if dot is None else za
     if zb > za:   # s'arrêter avant le jambage du « L » (trait clair haut d'au moins 1,6 % de H)
         band = out[int(0.2 * yb):int(0.85 * yb), za:zb]
-        lb = 0.3 * band[..., 0] + 0.59 * band[..., 1] + 0.11 * band[..., 2] > 150
+        lb = 0.3 * band[..., 0] + 0.59 * band[..., 1] + 0.11 * band[..., 2] > 120
         for xx in range(lb.shape[1]):
             col, run, best = lb[:, xx], 0, 0
             for v in col:
