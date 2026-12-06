@@ -85,3 +85,13 @@ Les éléments entre crochets sont à compléter : `[lien]`, `[prix]`, `[date]`.
 4. **Musique :** prendre une musique libre de droits ou sous licence. Ne pas utiliser de morceau du commerce sans licence.
 5. **Voix off :** une voix réelle ou une voix de synthèse (ElevenLabs, par exemple). Pour une voix de synthèse, vérifier que la licence couvre l'usage commercial.
 6. **Mentions finales :** `[prix]`, `[lien]` et `[date]` sont à compléter une fois l'intégrale publiée sur KDP. Ne pas annoncer « disponible » avant la mise en ligne.
+
+---
+
+## Vidéo produite (version A)
+
+- **Fichier :** `video/sortie/promo_integrale_60s.mp4` (60 s, 1920 × 1080, 25 i/s, H.264, son AAC, environ −16 LUFS).
+- **Voix off :** `video/audio/voix_off.mp3`, voix de synthèse française grave (39,8 s). Les phrases sont recalées sur la ligne de temps (tableau `VOIX` dans `montage.py`).
+- **Musique :** synthétisée par `video/musique.py` (aucun morceau sous droits). Elle baisse automatiquement sous la voix.
+- **Cases utilisées :** `video/plans.py`. Montage : `video/montage.py` (`--apercu` pour un rendu rapide en 960 × 540).
+- **Pour reconstruire :** `cd video && python3 musique.py && python3 montage.py`.
