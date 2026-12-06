@@ -1,9 +1,13 @@
-"""Assemble l'intérieur et la couverture KDP du Volume 1.
+"""Assemble l'intérieur et la couverture KDP d'un volume de la série.
 
 Format : broché KDP 8,25 x 6 po (paysage), couleur premium, avec fond perdu.
-Usage : python3 build_kdp.py            -> sortie/interieur.pdf + sortie/couverture.pdf + aperçus
+Usage : python3 build_kdp.py                 -> Volume 1 (ce dossier)
+        python3 build_kdp.py ../volume2/kdp  -> autre volume : manifest.txt, sources/, volume.json
+Sorties : <dossier>/sortie/interieur.pdf + couverture.pdf + aperçus
 """
+import json
 import re
+import sys
 from pathlib import Path
 
 from PIL import Image, ImageEnhance, ImageFilter
@@ -12,9 +16,11 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 
-HERE = Path(__file__).resolve().parent
-OUT = HERE / "sortie"
-CACHE = HERE / "build"
+HERE = Path(__file__).resolve().parent                    # polices et logos communs
+BASE = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else HERE   # dossier du volume
+OUT = BASE / "sortie"
+CACHE = BASE / "build"
+BRAND = HERE.parent / "brand"
 
 IN = 72.0
 TRIM_W, TRIM_H, BLEED = 8.25, 6.0, 0.125
@@ -32,7 +38,19 @@ pdfmetrics.registerFont(TTFont("Garamond", str(HERE / "fonts/EBGaramond.ttf")))
 pdfmetrics.registerFont(TTFont("GaramondIt", str(HERE / "fonts/EBGaramond-Italic.ttf")))
 
 TITLE = "Les Mystères du tombeau de Ramsès VI"
-SUBTITLE = "Le Livre de la Terre — Le secret de la renaissance solaire"
+VOL = {
+    "num": 1,
+    "sub1": "Le Livre de la Terre",
+    "sub2": "Le secret de la renaissance solaire",
+    "personnages": "le Dr Kerbu, Nefertari Hassan, Adel Mansour, Maya, Julien Marsac",
+    "historiques": None,
+    "fiction": "la mission scientifique et l'accès nocturne au tombeau",
+    "lecture_note": "Les salles du tombeau sont désignées par les lettres du Theban Mapping Project "
+                    "(de A, l'entrée, à K, au bout de l'axe).",
+}
+if (BASE / "volume.json").exists():
+    VOL.update(json.loads((BASE / "volume.json").read_text(encoding="utf8")))
+SUBTITLE = f"{VOL['sub1']} — {VOL['sub2']}"
 AUTHOR = "Emma B."
 MOTTO = ("« … comme si le dieu solaire allait d'un commencement à un autre sans jamais "
          "atteindre la “fin”. »")
@@ -57,7 +75,7 @@ def prepared(src: Path, target_w_in=7.0, dpi=300) -> Path:
 
 def read_manifest():
     pages = []
-    for line in (HERE / "manifest.txt").read_text(encoding="utf8").splitlines():
+    for line in (BASE / "manifest.txt").read_text(encoding="utf8").splitlines():
         line = line.strip()
         if not line or line.startswith("#"):
             continue
@@ -121,9 +139,53 @@ def gold_rule(c, x_center, y, half):
     c.line(x_center - half, y, x_center + half, y)
 
 
+def brand_asset(name, transparent_white=False):
+    """Logo de la marque, mis en cache ; option : blanc -> transparent (PNG)."""
+    CACHE.mkdir(exist_ok=True)
+    src = BRAND / name
+    dst = CACHE / (src.stem + ("_alpha.png" if transparent_white else ".png"))
+    if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
+        im = Image.open(src).convert("RGBA")
+        if transparent_white:
+            px = im.load()
+            for yy in range(im.height):
+                for xx in range(im.width):
+                    r, g, b, a = px[xx, yy]
+                    m = min(r, g, b)
+                    if m > 175:                     # fond blanc -> transparent, bord adouci
+                        px[xx, yy] = (r, g, b, max(0, min(255, round(255 * (232 - m) / 57))))
+            im = im.crop(im.getbbox())
+        im.save(dst)
+    return dst
+
+
+def signature(c, xc, y, h):
+    """Signature « Emma B. » (dorée), fond blanc rendu transparent, centrée en xc, base en y."""
+    if not (BRAND / "signature_emma_b.jpg").exists():
+        centered(c, f"{AUTHOR.upper()} PRÉSENTE", y + 14, "Cinzel", 11, GOLD, xc)
+        return
+    img = brand_asset("signature_emma_b.jpg", transparent_white=True)
+    w, hh = Image.open(img).size
+    dw = h * w / hh
+    c.drawImage(str(img), xc - dw / 2, y, dw, h, mask="auto")
+
+
+def logo_card(c, xc, yc, size):
+    """Logo Courant Continental sur une carte crème arrondie (le logo a un fond blanc)."""
+    if not (BRAND / "logo_courant_continental.jpg").exists():
+        return
+    img = brand_asset("logo_courant_continental.jpg")
+    pad = size * 0.06
+    c.setFillColor(HexColor("#ffffff"))
+    c.setStrokeColor(GOLD)
+    c.setLineWidth(0.6)
+    c.roundRect(xc - size / 2 - pad, yc - size / 2 - pad, size + 2 * pad, size + 2 * pad, 5, stroke=1, fill=1)
+    c.drawImage(str(img), xc - size / 2, yc - size / 2, size, size)
+
+
 def page_image(c, page_no, src):
     bx, by, bw, bh = content_box(page_no)
-    img = prepared(HERE / src)
+    img = prepared(BASE / src)
     w, h = Image.open(img).size
     s = min(bw / w, bh / h)
     dw, dh = w * s, h * s
@@ -139,15 +201,16 @@ def page_titre(c, page_no):
     bx, by, bw, bh = content_box(page_no)
     xc = bx + bw / 2
     top = by + bh
-    centered(c, f"{AUTHOR.upper()} PRÉSENTE", top - 30, "Cinzel", 11, GOLD, xc)
+    signature(c, xc, top - 48, 46)
     gold_rule(c, xc, top - 52, 150)
     centered(c, "LES MYSTÈRES DU", top - 105, "Cinzel", 26, GOLD, xc)
     centered(c, "TOMBEAU DE RAMSÈS VI", top - 148, "Cinzel", 36, GOLD, xc)
     gold_rule(c, xc, top - 172, 150)
-    centered(c, "Le Livre de la Terre", top - 205, "GaramondIt", 20, CREAM, xc)
-    centered(c, "Le secret de la renaissance solaire", top - 228, "GaramondIt", 15, CREAM, xc)
-    centered(c, "VOLUME 1", top - 275, "Cinzel", 14, GOLD, xc)
+    centered(c, VOL["sub1"], top - 205, "GaramondIt", 20, CREAM, xc)
+    centered(c, VOL["sub2"], top - 228, "GaramondIt", 15, CREAM, xc)
+    centered(c, f"VOLUME {VOL['num']}", top - 275, "Cinzel", 14, GOLD, xc)
     centered(c, "Une aventure archéologique du Dr Kerbu", by + 20, "Garamond", 12, MUTED, xc)
+    logo_card(c, bx + bw - 34, by + 34, 56)
 
 
 def page_mentions(c, page_no):
@@ -155,7 +218,7 @@ def page_mentions(c, page_no):
     x, w = bx + 20, bw - 40
     y = by + bh - 20
     blocks = [
-        ("Cinzel", 10, GOLD, f"{TITLE} — Volume 1"),
+        ("Cinzel", 10, GOLD, f"{TITLE} — Volume {VOL['num']}"),
         ("GaramondIt", 10, CREAM, SUBTITLE),
         None,
         ("Garamond", 9.5, CREAM, f"© 2026 {AUTHOR} Tous droits réservés."),
@@ -166,15 +229,17 @@ def page_mentions(c, page_no):
         ("Cinzel", 9, GOLD, "Avertissement"),
         ("Garamond", 9.5, CREAM,
          "Cette bande dessinée est une œuvre de fiction appuyée sur des sources historiques. Les "
-         "personnages contemporains (le Dr Kerbu, Nefertari Hassan, Adel Mansour, Maya, Julien Marsac), "
-         "la mission scientifique et l'accès nocturne au tombeau sont imaginaires ; toute ressemblance "
+         f"personnages contemporains ({VOL['personnages']}), "
+         f"{VOL['fiction']} sont imaginaires ; toute ressemblance "
          "avec des personnes existantes serait fortuite. Les reconstitutions de l'Antiquité et les "
          "scènes mythologiques sont des interprétations visuelles, et non des copies exactes des parois."),
+        *([("Garamond", 9.5, CREAM, VOL["historiques"])] if VOL["historiques"] else []),
         None,
         ("Garamond", 9.5, CREAM,
          "Les illustrations ont été réalisées à l'aide d'un outil de génération d'images par "
          f"intelligence artificielle, sous la direction éditoriale d'{AUTHOR}"),
     ]
+    logo_card(c, bx + bw - 52, by + 52, 92)
     for b in blocks:
         if b is None:
             y -= 12
@@ -209,8 +274,7 @@ def page_lecture(c, page_no):
     y = paragraph(c, "Les cases bordées d'un liseré doré sont des reconstitutions : le passé ou le "
                      "monde des dieux, tel que les images le racontent — pas un événement réel.",
                   bx + 30, y, bw - 60, "GaramondIt", 10.5)
-    paragraph(c, "Les salles du tombeau sont désignées par les lettres du Theban Mapping Project "
-                 "(de A, l'entrée, à K, au bout de l'axe).", bx + 30, y - 8, bw - 60, "GaramondIt", 10.5)
+    paragraph(c, VOL["lecture_note"], bx + 30, y - 8, bw - 60, "GaramondIt", 10.5)
 
 
 def page_sommaire(c, page_no, entries):
@@ -251,7 +315,7 @@ def page_a_suivre(c, page_no, heading="À SUIVRE…"):
 
 GENERATED = {"@titre": page_titre, "@mentions": page_mentions, "@lecture": page_lecture,
              "@a_suivre": page_a_suivre,
-             "@fin": lambda c, n: page_a_suivre(c, n, "FIN DU VOLUME 1")}
+             "@fin": lambda c, n: page_a_suivre(c, n, f"FIN DU VOLUME {VOL['num']}")}
 
 
 def build_interior():
@@ -259,7 +323,7 @@ def build_interior():
     entries = [(p["label"], i + 1) for i, p in enumerate(pages) if p["label"]]
     OUT.mkdir(exist_ok=True)
     c = canvas.Canvas(str(OUT / "interieur.pdf"), pagesize=(PAGE_W * IN, PAGE_H * IN), initialFontName="Garamond")
-    c.setTitle(f"{TITLE} — Volume 1")
+    c.setTitle(f"{TITLE} — Volume {VOL['num']}")
     c.setAuthor(AUTHOR)
     report = []
     for i, p in enumerate(pages, start=1):
@@ -333,7 +397,7 @@ def build_cover(npages, dpi=300):
     W = 2 * BLEED + 2 * TRIM_W + spine
     H = PAGE_H
     pw, ph = round((TRIM_W + BLEED) * dpi), round(H * dpi)
-    face, dos = HERE / "sources/couverture_face.png", HERE / "sources/couverture_dos.png"
+    face, dos = BASE / "sources/couverture_face.png", BASE / "sources/couverture_dos.png"
     if face.exists() and dos.exists():
         # couverture paysage définitive : chaque image remplit son panneau (fond perdu compris)
         def fill(path):
@@ -345,7 +409,7 @@ def build_cover(npages, dpi=300):
         back_img, front_img, back_box, front_box = fill(dos), fill(face), None, None
     else:
         # épreuve provisoire : illustration portrait centrée sur son propre fond flou
-        back, front = split_wrap(HERE / "sources/00_couverture_portrait_source.png")
+        back, front = split_wrap(BASE / "sources/00_couverture_portrait_source.png")
         back = erase_barcode(back)
         back_img, back_box = panel(back, round(BLEED * dpi), pw, ph, dpi)
         front_img, front_box = panel(front, 0, pw, ph, dpi)
@@ -357,7 +421,7 @@ def build_cover(npages, dpi=300):
     jpg = CACHE / "couverture.jpg"
     full.save(jpg, "JPEG", quality=94, subsampling=0, dpi=(dpi, dpi))
     c = canvas.Canvas(str(OUT / "couverture.pdf"), pagesize=(W * IN, H * IN), initialFontName="Garamond")
-    c.setTitle(f"{TITLE} — Volume 1 — couverture")
+    c.setTitle(f"{TITLE} — Volume {VOL['num']} — couverture")
     c.drawImage(str(jpg), 0, 0, W * IN, H * IN)
     # liserés dorés autour des illustrations nettes
     c.setStrokeColor(GOLD)
@@ -367,6 +431,22 @@ def build_cover(npages, dpi=300):
             continue
         x, y, w, h = box
         c.rect((off + x) / dpi * IN - 2, (ph - y - h) / dpi * IN - 2, w / dpi * IN + 4, h / dpi * IN + 4)
+    # quatrième de couverture : texte composé (volume.json « quatrieme »), logo en bas à gauche ;
+    # le coin inférieur droit (2 x 1,2 po) reste libre pour le code-barres ajouté par KDP
+    if VOL.get("quatrieme"):
+        x0 = (BLEED + 0.55) * IN
+        tw = (TRIM_W * 0.56) * IN
+        y = (H - 0.75) * IN
+        c.setFillColor(HexColor("#0a1124"))
+        c.setFillAlpha(0.62)
+        c.roundRect(x0 - 16, 1.05 * IN, tw + 32, y - 1.05 * IN + 20, 8, stroke=0, fill=1)
+        c.setFillAlpha(1)
+        first = True
+        for para in VOL["quatrieme"]:
+            font, size = ("GaramondIt", 13) if first else ("Garamond", 11.2)
+            y = paragraph(c, para, x0, y, tw, font, size, GOLD if first else CREAM) - 9
+            first = False
+        logo_card(c, (BLEED + 0.85) * IN, 0.62 * IN, 0.7 * IN)
     # dos : bleu nuit, deux filets ; texte seulement à partir de 79 pages (règle KDP)
     sx = (BLEED + TRIM_W) * IN
     c.setFillColor(NAVY_DARK)
@@ -377,7 +457,7 @@ def build_cover(npages, dpi=300):
         c.rotate(-90)
         c.setFont("Cinzel", min(8, spine * IN * 0.55))
         c.setFillColor(GOLD)
-        c.drawCentredString(0, 0, f"{TITLE.upper()} · 1")
+        c.drawCentredString(0, 0, f"{TITLE.upper()} · {VOL['num']}")
         c.restoreState()
     c.save()
     full.resize((full.width // 4, full.height // 4), Image.LANCZOS).save(OUT / "apercu_couverture.jpg", quality=88)
