@@ -5,6 +5,7 @@ Usage : python3 build_kdp.py                 -> Volume 1 (ce dossier)
         python3 build_kdp.py ../volume2/kdp  -> autre volume : manifest.txt, sources/, volume.json
 Sorties : <dossier>/sortie/interieur.pdf + couverture.pdf + aperçus
 """
+import hashlib
 import json
 import re
 import sys
@@ -51,6 +52,7 @@ VOL = {
 if (BASE / "volume.json").exists():
     VOL.update(json.loads((BASE / "volume.json").read_text(encoding="utf8")))
 SUBTITLE = f"{VOL['sub1']} — {VOL['sub2']}"
+VOL_LABEL = VOL.get("vol_label", f"Volume {VOL['num']}")        # « Volume 2 », « L'intégrale »
 AUTHOR = "Emma B."
 MOTTO = ("« … comme si le dieu solaire allait d'un commencement à un autre sans jamais "
          "atteindre la “fin”. »")
@@ -63,7 +65,8 @@ def prepared(src: Path, target_w_in=7.0, dpi=300) -> Path:
     """Agrandit l'image (Lanczos) pour atteindre 300 ppp à la taille imprimée, l'accentue légèrement ;
     JPEG haute qualité en cache. (Agrandir n'ajoute pas de détail : seule une source plus grande le fait.)"""
     CACHE.mkdir(exist_ok=True)
-    dst = CACHE / (src.stem + f"_{dpi}ppp.jpg")
+    tag = hashlib.md5(str(src.resolve()).encode()).hexdigest()[:6]   # deux volumes = mêmes noms de fichiers
+    dst = CACHE / (f"{src.stem}_{tag}_{dpi}ppp.jpg")
     if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
         im = Image.open(src).convert("RGB")
         scale = max(1.0, target_w_in * dpi / im.width)
@@ -194,7 +197,7 @@ def page_image(c, page_no, src):
     c.setStrokeColor(GOLD)
     c.setLineWidth(0.6)
     c.rect(x - 2, y - 2, dw + 4, dh + 4, stroke=1, fill=0)
-    return 1448 / (dw / IN)          # résolution réelle de la source (ppp)
+    return Image.open(BASE / src).width / (dw / IN)     # résolution réelle de la source (ppp)
 
 
 def page_titre(c, page_no):
@@ -208,17 +211,17 @@ def page_titre(c, page_no):
     gold_rule(c, xc, top - 172, 150)
     centered(c, VOL["sub1"], top - 205, "GaramondIt", 20, CREAM, xc)
     centered(c, VOL["sub2"], top - 228, "GaramondIt", 15, CREAM, xc)
-    centered(c, f"VOLUME {VOL['num']}", top - 275, "Cinzel", 14, GOLD, xc)
+    centered(c, VOL_LABEL.upper(), top - 275, "Cinzel", 14, GOLD, xc)
     centered(c, "Une aventure archéologique du Dr Kerbu", by + 20, "Garamond", 12, MUTED, xc)
     logo_card(c, bx + bw - 34, by + 34, 56)
 
 
 def page_mentions(c, page_no):
     bx, by, bw, bh = content_box(page_no)
-    x, w = bx + 20, bw - 40
+    x, w = bx + 20, bw - 40 - 120          # colonne de texte : la carte du logo occupe le coin bas droit
     y = by + bh - 20
     blocks = [
-        ("Cinzel", 10, GOLD, f"{TITLE} — Volume {VOL['num']}"),
+        ("Cinzel", 10, GOLD, f"{TITLE} — {VOL_LABEL}"),
         ("GaramondIt", 10, CREAM, SUBTITLE),
         None,
         ("Garamond", 9.5, CREAM, f"© 2026 {AUTHOR} Tous droits réservés."),
@@ -277,28 +280,100 @@ def page_lecture(c, page_no):
     paragraph(c, VOL["lecture_note"], bx + 30, y - 8, bw - 60, "GaramondIt", 10.5)
 
 
+def toc_line(c, x1, x2, y, label, no, size):
+    c.setFont("Garamond", size)
+    c.setFillColor(CREAM)
+    c.drawString(x1, y, label)
+    c.drawRightString(x2, y, str(no))
+    lw = pdfmetrics.stringWidth(label, "Garamond", size)
+    nw = pdfmetrics.stringWidth(str(no), "Garamond", size)
+    c.setFillColor(MUTED)
+    dots_x = x1 + lw + 6
+    while dots_x < x2 - nw - 6:
+        c.drawString(dots_x, y, ".")
+        dots_x += size * 0.38
+
+
 def page_sommaire(c, page_no, entries):
+    """entries : (libellé, page, groupe) ; plusieurs groupes (intégrale) -> une colonne par volume."""
     bx, by, bw, bh = content_box(page_no)
     xc = bx + bw / 2
     top = by + bh
     centered(c, "SOMMAIRE", top - 26, "Cinzel", 16, GOLD, xc)
     gold_rule(c, xc, top - 40, 120)
-    y = top - 80
-    x1, x2 = bx + 70, bx + bw - 70
-    step = min(30, (y - by - 14) / max(1, len(entries) - 1))
-    for label, no in entries:
-        c.setFont("Garamond", 13)
-        c.setFillColor(CREAM)
-        c.drawString(x1, y, label)
-        c.drawRightString(x2, y, str(no))
-        lw = pdfmetrics.stringWidth(label, "Garamond", 13)
-        c.setFillColor(MUTED)
-        c.setFont("Garamond", 13)
-        dots_x = x1 + lw + 8
-        while dots_x < x2 - 22:
-            c.drawString(dots_x, y, ".")
-            dots_x += 5
-        y -= step
+    groups = []
+    for label, no, grp in entries:
+        if not groups or groups[-1][0] != grp:
+            groups.append((grp, []))
+        groups[-1][1].append((label, no))
+    if len(groups) == 1:
+        y = top - 80
+        x1, x2 = bx + 70, bx + bw - 70
+        items = groups[0][1]
+        step = min(30, (y - by - 14) / max(1, len(items) - 1))
+        for label, no in items:
+            toc_line(c, x1, x2, y, label, no, 13)
+            y -= step
+        return
+    col_w = (bw - 40) / len(groups)
+    for k, (grp, items) in enumerate(groups):
+        x1 = bx + 10 + k * (col_w + 20)
+        x2 = x1 + col_w - 10
+        y = top - 70
+        head = items[0] if grp else None
+        if grp:                                   # 1er élément = l'ouverture du volume
+            label, no = items[0]
+            c.setFont("Cinzel", 11)
+            c.setFillColor(GOLD)
+            c.drawString(x1, y, grp["titre"].upper())
+            c.drawRightString(x2, y, str(no))
+            y -= 15
+            c.setFont("GaramondIt", 11)
+            c.setFillColor(CREAM)
+            c.drawString(x1, y, grp["sous_titre"])
+            y -= 20
+            items = items[1:]
+        step = min(22, (y - by - 8) / max(1, len(items) - 1))
+        for label, no in items:
+            short = label.split(" — ", 1)
+            txt = label if pdfmetrics.stringWidth(label, "Garamond", 10.5) < col_w - 40 else short[0] + " — " + short[1][:28] + "…"
+            toc_line(c, x1, x2, y, txt, no, 10.5)
+            y -= step
+
+
+def page_volume(c, page_no, grp):
+    """Page d'ouverture d'un volume dans l'intégrale : sa couverture et son titre."""
+    bx, by, bw, bh = content_box(page_no)
+    xc = bx + bw / 2
+    top = by + bh
+    art = grp.get("image")
+    tx = xc
+    if art and (BASE / art).exists():
+        img = prepared(BASE / art, target_w_in=4.2)
+        w, h = Image.open(img).size
+        dh = bh - 40
+        dw = dh * w / h
+        if dw > bw * 0.58:
+            dw = bw * 0.58
+            dh = dw * h / w
+        x = bx + 10
+        y = by + (bh - dh) / 2
+        c.drawImage(str(img), x, y, dw, dh)
+        c.setStrokeColor(GOLD)
+        c.setLineWidth(0.8)
+        c.rect(x - 2, y - 2, dw + 4, dh + 4, stroke=1, fill=0)
+        tx = x + dw + (bx + bw - (x + dw)) / 2
+    yc = by + bh / 2
+    centered(c, grp["titre"].upper(), yc + 52, "Cinzel", 26, GOLD, tx)
+    gold_rule(c, tx, yc + 36, 80)
+    y = yc + 8
+    half = (bx + bw - tx) * 2 - 30 if art else bw - 120
+    for line in wrap(grp["sous_titre"], "GaramondIt", 18, half):
+        centered(c, line, y, "GaramondIt", 18, CREAM, tx)
+        y -= 23
+    for line in wrap(grp.get("sous_titre2", ""), "GaramondIt", 13, half):
+        centered(c, line, y - 2, "GaramondIt", 13, MUTED, tx)
+        y -= 18
 
 
 def page_a_suivre(c, page_no, heading="À SUIVRE…"):
@@ -316,21 +391,30 @@ def page_a_suivre(c, page_no, heading="À SUIVRE…"):
 
 GENERATED = {"@titre": page_titre, "@mentions": page_mentions, "@lecture": page_lecture,
              "@a_suivre": page_a_suivre,
-             "@fin": lambda c, n: page_a_suivre(c, n, f"FIN DU VOLUME {VOL['num']}")}
+             "@fin": lambda c, n: page_a_suivre(c, n, VOL.get("fin", f"FIN DU VOLUME {VOL['num']}"))}
 
 
 def build_interior():
     pages = read_manifest()
-    entries = [(p["label"], i + 1) for i, p in enumerate(pages) if p["label"]]
+    vols = {str(v["num"]): v for v in VOL.get("volumes", [])}
+    entries, grp = [], None
+    for i, p in enumerate(pages):
+        if p["src"].startswith("@volume"):
+            grp = vols[p["src"].split()[1]]
+            entries.append((grp["titre"], i + 1, grp))
+        elif p["label"]:
+            entries.append((p["label"], i + 1, grp))
     OUT.mkdir(exist_ok=True)
     c = canvas.Canvas(str(OUT / "interieur.pdf"), pagesize=(PAGE_W * IN, PAGE_H * IN), initialFontName="Garamond")
-    c.setTitle(f"{TITLE} — Volume {VOL['num']}")
+    c.setTitle(f"{TITLE} — {VOL_LABEL}")
     c.setAuthor(AUTHOR)
     report = []
     for i, p in enumerate(pages, start=1):
         background(c)
         if p["src"] == "@sommaire":
             page_sommaire(c, i, entries)
+        elif p["src"].startswith("@volume"):
+            page_volume(c, i, vols[p["src"].split()[1]])
         elif p["src"] in GENERATED:
             GENERATED[p["src"]](c, i)
         else:
@@ -429,7 +513,7 @@ def build_cover(npages, dpi=300):
     jpg = CACHE / "couverture.jpg"
     full.save(jpg, "JPEG", quality=94, subsampling=0, dpi=(dpi, dpi))
     c = canvas.Canvas(str(OUT / "couverture.pdf"), pagesize=(W * IN, H * IN), initialFontName="Garamond")
-    c.setTitle(f"{TITLE} — Volume {VOL['num']} — couverture")
+    c.setTitle(f"{TITLE} — {VOL_LABEL} — couverture")
     c.drawImage(str(jpg), 0, 0, W * IN, H * IN)
     # liserés dorés autour des illustrations nettes
     c.setStrokeColor(GOLD)
@@ -466,7 +550,7 @@ def build_cover(npages, dpi=300):
         c.rotate(-90)
         c.setFont("Cinzel", min(8, spine * IN * 0.55))
         c.setFillColor(GOLD)
-        c.drawCentredString(0, 0, f"{TITLE.upper()} · {VOL['num']}")
+        c.drawCentredString(0, 0, VOL.get("dos", f"{TITLE.upper()} · {VOL['num']}"))
         c.restoreState()
     c.save()
     full.resize((full.width // 4, full.height // 4), Image.LANCZOS).save(OUT / "apercu_couverture.jpg", quality=88)

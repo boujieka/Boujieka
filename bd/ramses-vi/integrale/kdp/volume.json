@@ -1,0 +1,35 @@
+{
+  "num": "1-2",
+  "vol_label": "L'intégrale",
+  "sub1": "Le Livre de la Terre · Le Livre noyé",
+  "sub2": "Volumes 1 et 2",
+  "fin": "FIN",
+  "dos": "LES MYSTÈRES DU TOMBEAU DE RAMSÈS VI · L'INTÉGRALE",
+  "personnages": "le Dr Kerbu, Nefertari Hassan, Adel Mansour, Maya, Julien Marsac, Hany et son grand-père",
+  "fiction": "la mission scientifique dans le tombeau KV9, la campagne de pompage de l'Osireion et l'accès de l'équipe aux deux monuments",
+  "historiques": "Les personnes réelles évoquées (Strabon, Margaret Murray, Édouard Naville, Henri Frankfort et son équipe, Dorothy Eady dite Omm Sety, et les chercheurs cités) le sont d'après leurs écrits publiés ; les paroles qu'elles prononcent dans les scènes de reconstitution sont imaginées.",
+  "lecture_note": "Volume 1 : les salles du tombeau sont désignées par les lettres du Theban Mapping Project (de A, l'entrée, à K, au bout de l'axe). Volume 2 : les salles de l'Osireion sont décrites d'après le rapport de fouilles de Henri Frankfort (1933). Les citations traduites de l'anglais portent la mention « notre traduction ».",
+  "volumes": [
+    {
+      "num": 1,
+      "titre": "Volume 1",
+      "sous_titre": "Le Livre de la Terre",
+      "sous_titre2": "Le secret de la renaissance solaire",
+      "image": "sources/v1_face.png"
+    },
+    {
+      "num": 2,
+      "titre": "Volume 2",
+      "sous_titre": "Le Livre noyé",
+      "sous_titre2": "Abydos, là où tout commence",
+      "image": "../../volume2/kdp/sources/couverture_face.png"
+    }
+  ],
+  "quatrieme": [
+    "De la Vallée des Rois à Abydos.",
+    "Dans le tombeau de Ramsès VI, le Livre de la Terre raconte comment le Soleil traversait les profondeurs avant de renaître. Le Dr Kerbu, l'égyptologue Nefertari Hassan, le professeur Adel Mansour et Maya y descendent pour apprendre à lire ses images.",
+    "Puis la piste les mène derrière le temple de Séthi Iᵉʳ, dans l'Osireion noyé, où subsiste la plus ancienne version étendue connue du même livre. Le tombeau de Ramsès VI était-il la copie de ce lieu ?",
+    "Les deux volumes réunis : une enquête où chaque fait est sourcé, chaque invention signalée, chaque symbole présenté comme tel."
+  ],
+  "cover_pad": 0.045
+}

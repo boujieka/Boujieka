@@ -1,0 +1,132 @@
+# Intégrale (volumes 1 et 2). Les planches sont lues dans les dossiers de chaque volume.
+@titre
+@mentions
+@lecture
+@sommaire
+@volume 1
+../../kdp/sources/01_prologue_P1.png | Prologue — Celui qui descend dans la Terre
+../../kdp/sources/02_prologue_P2.png
+../../kdp/sources/03_ep01_P1.png | Épisode 1 — La porte de KV9
+../../kdp/sources/04_ep01_P2.png
+../../kdp/sources/05_ep01_P3.png
+../../kdp/sources/06_ep01_P4.png
+../../kdp/sources/07_ep01_doc.png
+../../kdp/sources/08_ep02_P1.png | Épisode 2 — Le plafond des étoiles
+../../kdp/sources/09_ep02_P2.png
+../../kdp/sources/10_ep02_P3.png
+../../kdp/sources/11_ep02_P4.png
+../../kdp/sources/12_ep02_doc.png
+../../kdp/sources/13_ep03_P1.png | Épisode 3 — Le livre sans commencement
+../../kdp/sources/14_ep03_P2.png
+../../kdp/sources/15_ep03_P3.png
+../../kdp/sources/16_ep03_P4.png
+../../kdp/sources/17_ep03_doc.png
+../../kdp/sources/18_ep04_P1.png | Épisode 4 — Les deux horizons d'Aker
+../../kdp/sources/19_ep04_P2.png
+../../kdp/sources/20_ep04_P3.png
+../../kdp/sources/21_ep04_P4.png
+../../kdp/sources/22_ep04_doc.png
+../../kdp/sources/23_ep05_P1.png | Épisode 5 — Le corps d'Osiris
+../../kdp/sources/24_ep05_P2.png
+../../kdp/sources/25_ep05_P3.png
+../../kdp/sources/26_ep05_P4.png
+../../kdp/sources/35_ep05_doc.png
+../../kdp/sources/27_ep06_P1.png | Épisode 6 — La naissance du disque solaire
+../../kdp/sources/28_ep06_P2.png
+../../kdp/sources/29_ep06_P3.png
+../../kdp/sources/30_ep06_P4.png
+../../kdp/sources/31_ep06_doc.png
+../../kdp/sources/32_ep07_P1.png | Épisode 7 — Les puissances souterraines
+../../kdp/sources/33_ep07_P2.png
+../../kdp/sources/34_ep07_P3.png
+../../kdp/sources/36_ep07_P4.png
+../../kdp/sources/37_ep07_doc.png
+../../kdp/sources/38_ep08_P1.png | Épisode 8 — Le secret de Tatenen
+../../kdp/sources/39_ep08_P2.png
+../../kdp/sources/40_ep08_P3.png
+../../kdp/sources/41_ep08_P4.png
+../../kdp/sources/42_ep08_doc.png
+../../kdp/sources/43_ep09_P1.png | Épisode 9 — La chambre du silence
+../../kdp/sources/44_ep09_P2.png
+../../kdp/sources/45_ep09_P3.png
+../../kdp/sources/46_ep09_P4.png
+../../kdp/sources/47_ep09_doc.png
+../../kdp/sources/48_ep10_P1.png | Épisode 10 — Les quatre divisions
+../../kdp/sources/49_ep10_P2.png
+../../kdp/sources/50_ep10_P3.png
+../../kdp/sources/51_ep10_P4.png
+../../kdp/sources/52_ep10_doc.png
+../../kdp/sources/53_ep11_P1.png | Épisode 11 — La nuit avant l'aube
+../../kdp/sources/54_ep11_P2.png
+../../kdp/sources/55_ep11_P3.png
+../../kdp/sources/56_ep11_P4.png
+../../kdp/sources/57_ep11_doc.png
+../../kdp/sources/58_ep12_P1.png | Épisode 12 — Le Soleil renaît
+../../kdp/sources/59_ep12_P2.png
+../../kdp/sources/60_ep12_P3.png
+../../kdp/sources/61_ep12_P4.png
+../../kdp/sources/62_ep12_doc.png
+@volume 2
+../../volume2/kdp/sources/01_prologue_P1.png | Prologue — La copie
+../../volume2/kdp/sources/02_prologue_P2.png
+../../volume2/kdp/sources/03_ep01_P1.png | Épisode 1 — Le puits de Strabon
+../../volume2/kdp/sources/04_ep01_P2.png
+../../volume2/kdp/sources/05_ep01_P3.png
+../../volume2/kdp/sources/06_ep01_P4.png
+../../volume2/kdp/sources/07_ep01_doc.png
+../../volume2/kdp/sources/08_ep02_P1.png | Épisode 2 — La liste des rois
+../../volume2/kdp/sources/09_ep02_P2.png
+../../volume2/kdp/sources/10_ep02_P3.png
+../../volume2/kdp/sources/11_ep02_P4.png
+../../volume2/kdp/sources/12_ep02_doc.png
+../../volume2/kdp/sources/13_ep03_P1.png | Épisode 3 — Le couloir des deux livres
+../../volume2/kdp/sources/14_ep03_P2.png
+../../volume2/kdp/sources/15_ep03_P3.png
+../../volume2/kdp/sources/16_ep03_P4.png
+../../volume2/kdp/sources/17_ep03_doc.png
+../../volume2/kdp/sources/18_ep04_P1.png | Épisode 4 — L'île au milieu des eaux
+../../volume2/kdp/sources/19_ep04_P2.png
+../../volume2/kdp/sources/20_ep04_P3.png
+../../volume2/kdp/sources/21_ep04_P4.png
+../../volume2/kdp/sources/22_ep04_doc.png
+../../volume2/kdp/sources/23_ep05_P1.png | Épisode 5 — Plus vieux que l'Égypte ?
+../../volume2/kdp/sources/24_ep05_P2.png
+../../volume2/kdp/sources/25_ep05_P3.png
+../../volume2/kdp/sources/26_ep05_P4.png
+../../volume2/kdp/sources/27_ep05_doc.png
+../../volume2/kdp/sources/28_ep06_P1.png | Épisode 6 — Les cercles sur la pierre
+../../volume2/kdp/sources/29_ep06_P2.png
+../../volume2/kdp/sources/30_ep06_P3.png
+../../volume2/kdp/sources/31_ep06_P4.png
+../../volume2/kdp/sources/32_ep06_doc.png
+../../volume2/kdp/sources/33_ep07_P1.png | Épisode 7 — Le chemin d'Osiris
+../../volume2/kdp/sources/34_ep07_P2.png
+../../volume2/kdp/sources/35_ep07_P3.png
+../../volume2/kdp/sources/36_ep07_P4.png
+../../volume2/kdp/sources/37_ep07_doc.png
+../../volume2/kdp/sources/38_ep08_P1.png | Épisode 8 — Le ciel de Séthi
+../../volume2/kdp/sources/39_ep08_P2.png
+../../volume2/kdp/sources/40_ep08_P3.png
+../../volume2/kdp/sources/41_ep08_P4.png
+../../volume2/kdp/sources/42_ep08_doc.png
+../../volume2/kdp/sources/43_ep09_P1.png | Épisode 9 — Le livre noyé
+../../volume2/kdp/sources/44_ep09_P2.png
+../../volume2/kdp/sources/45_ep09_P3.png
+../../volume2/kdp/sources/46_ep09_P4.png
+../../volume2/kdp/sources/47_ep09_doc.png
+../../volume2/kdp/sources/48_ep10_P1.png | Épisode 10 — La copie et le modèle
+../../volume2/kdp/sources/49_ep10_P2.png
+../../volume2/kdp/sources/50_ep10_P3.png
+../../volume2/kdp/sources/51_ep10_P4.png
+../../volume2/kdp/sources/52_ep10_doc.png
+../../volume2/kdp/sources/53_ep11_P1.png | Épisode 11 — La gardienne du temple
+../../volume2/kdp/sources/54_ep11_P2.png
+../../volume2/kdp/sources/55_ep11_P3.png
+../../volume2/kdp/sources/56_ep11_P4.png
+../../volume2/kdp/sources/57_ep11_doc.png
+../../volume2/kdp/sources/58_ep12_P1.png | Épisode 12 — Là où tout commence
+../../volume2/kdp/sources/59_ep12_P2.png
+../../volume2/kdp/sources/60_ep12_P3.png
+../../volume2/kdp/sources/61_ep12_P4.png
+../../volume2/kdp/sources/62_ep12_doc.png
+@fin
