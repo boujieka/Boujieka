@@ -232,12 +232,13 @@ tapageur. **[F]**
 
 > **Marsac** : Titre provisoire : « L'Osireion, plus vieux que l'Égypte ». Une construction d'avant les
 > pharaons. Des blocs de géants. Une civilisation perdue !
-> **Maya** : Strabon disait déjà « des géants ». Il y a deux mille ans. Ça ne prouve rien.
+> **Maya** : Strabon s'émerveillait déjà de ces monolithes, il y a deux mille ans. Ça ne prouve pas leur
+> âge.
 
 > Source : la thèse d'une construction plus ancienne que Séthi Iᵉʳ remonte à Naville (1914, « IVᵉ
 > dynastie ») et a été popularisée par G. Hancock (1995) — bible V2 04 **V**. Elle sera réfutée avec
 > preuves (épisodes 2, 3 et 5). Le film de Marsac est **[F]**. Strabon ne parle pas de « géants » mais de
-> monolithes d'une taille extraordinaire : Maya résume — garder sa réplique comme **paraphrase**.
+> monolithes d'une taille extraordinaire : la réplique de Maya reste une **paraphrase**, sans guillemets.
 
 **Case 4** — Mansour, calme, s'appuie sur sa canne.
 
