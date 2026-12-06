@@ -400,13 +400,19 @@ def build_cover(npages, dpi=300):
     face, dos = BASE / "sources/couverture_face.png", BASE / "sources/couverture_dos.png"
     if face.exists() and dos.exists():
         # couverture paysage définitive : chaque image remplit son panneau (fond perdu compris)
-        def fill(path):
+        def fill(path, pad=0.0):
             im = Image.open(path).convert("RGB")
+            if pad:   # marge de sécurité : l'image nette est réduite sur un fond flou d'elle-même
+                bgd = im.resize(im.size, Image.LANCZOS).filter(ImageFilter.GaussianBlur(40))
+                bgd = ImageEnhance.Brightness(bgd).enhance(0.55)
+                small = im.resize((round(im.width * (1 - 2 * pad)), round(im.height * (1 - 2 * pad))), Image.LANCZOS)
+                bgd.paste(small, ((im.width - small.width) // 2, (im.height - small.height) // 2))
+                im = bgd
             s = max(pw / im.width, ph / im.height)
             im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
             return im.crop(((im.width - pw) // 2, (im.height - ph) // 2,
                             (im.width - pw) // 2 + pw, (im.height - ph) // 2 + ph))
-        back_img, front_img, back_box, front_box = fill(dos), fill(face), None, None
+        back_img, front_img, back_box, front_box = fill(dos), fill(face, VOL.get("cover_pad", 0.0)), None, None
     else:
         # épreuve provisoire : illustration portrait centrée sur son propre fond flou
         back, front = split_wrap(BASE / "sources/00_couverture_portrait_source.png")
@@ -418,6 +424,7 @@ def build_cover(npages, dpi=300):
     fx = round((BLEED + TRIM_W + spine) * dpi)
     full.paste(front_img, (fx, 0))
     OUT.mkdir(exist_ok=True)
+    CACHE.mkdir(exist_ok=True)
     jpg = CACHE / "couverture.jpg"
     full.save(jpg, "JPEG", quality=94, subsampling=0, dpi=(dpi, dpi))
     c = canvas.Canvas(str(OUT / "couverture.pdf"), pagesize=(W * IN, H * IN), initialFontName="Garamond")
@@ -437,13 +444,14 @@ def build_cover(npages, dpi=300):
         x0 = (BLEED + 0.55) * IN
         tw = (TRIM_W * 0.56) * IN
         y = (H - 0.75) * IN
+        styles = [("GaramondIt", 15)] + [("Garamond", 12.6)] * (len(VOL["quatrieme"]) - 1)
+        h_txt = sum(len(wrap(t, f, z, tw)) * z * 1.3 + 9 for t, (f, z) in zip(VOL["quatrieme"], styles))
         c.setFillColor(HexColor("#0a1124"))
-        c.setFillAlpha(0.62)
-        c.roundRect(x0 - 16, 1.05 * IN, tw + 32, y - 1.05 * IN + 20, 8, stroke=0, fill=1)
+        c.setFillAlpha(0.66)
+        c.roundRect(x0 - 18, y - h_txt + 4, tw + 36, h_txt + 14, 8, stroke=0, fill=1)
         c.setFillAlpha(1)
         first = True
-        for para in VOL["quatrieme"]:
-            font, size = ("GaramondIt", 13) if first else ("Garamond", 11.2)
+        for para, (font, size) in zip(VOL["quatrieme"], styles):
             y = paragraph(c, para, x0, y, tw, font, size, GOLD if first else CREAM) - 9
             first = False
         logo_card(c, (BLEED + 0.85) * IN, 0.62 * IN, 0.7 * IN)
