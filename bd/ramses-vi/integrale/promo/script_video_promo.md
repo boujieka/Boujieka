@@ -88,10 +88,16 @@ Les éléments entre crochets sont à compléter : `[lien]`, `[prix]`, `[date]`.
 
 ---
 
-## Vidéo produite (version A)
+## Vidéos produites
 
-- **Fichier :** `video/sortie/promo_integrale_60s.mp4` (60 s, 1920 × 1080, 25 i/s, H.264, son AAC, environ −16 LUFS).
-- **Voix off :** `video/audio/voix_off.mp3`, voix de synthèse française grave (39,8 s). Les phrases sont recalées sur la ligne de temps (tableau `VOIX` dans `montage.py`).
-- **Musique :** synthétisée par `video/musique.py` (aucun morceau sous droits). Elle baisse automatiquement sous la voix.
-- **Cases utilisées :** `video/plans.py`. Montage : `video/montage.py` (`--apercu` pour un rendu rapide en 960 × 540).
-- **Pour reconstruire :** `cd video && python3 musique.py && python3 montage.py`.
+| Plateforme | Fichier | Format | Miniature / couverture |
+|---|---|---|---|
+| YouTube | `video/sortie/promo_integrale_youtube.mp4` | 1920 × 1080 (16:9), 60 s | `video/sortie/vignette_youtube.png` (1280 × 720) |
+| TikTok | `video/sortie/promo_integrale_tiktok.mp4` | 1080 × 1920 (9:16), 60 s | `video/sortie/vignette_tiktok.png` (1080 × 1920) |
+
+- **Ouverture (0–2,5 s) :** une image titre avec la couverture de l'intégrale et « Les deux volumes réunis ». C'est la même image que la miniature. Elle est nette dès la première image, sans fondu depuis le noir.
+- **Filigrane :** « @courant continentale » (constante `WATERMARK` dans `montage.py`). Il est placé en bas à droite sur YouTube, et en haut à gauche sur TikTok pour éviter l'interface de l'application.
+- **Couverture :** pendant le zoom, l'image reste calée en haut, pour que le titre (et l'accent de MYSTÈRES) ne soit jamais rogné.
+- **Voix off :** `video/audio/voix_off.mp3`, voix de synthèse française grave (39,8 s). Les phrases sont recalées sur la ligne de temps (tableau `VOIX` dans `montage.py`, décalé de 1,5 s pour l'ouverture).
+- **Musique :** synthétisée par `video/musique.py` (aucun morceau sous droits). Elle baisse automatiquement sous la voix. Le son final est à −16 LUFS.
+- **Pour reconstruire :** `cd video && python3 musique.py && python3 montage.py youtube && python3 montage.py tiktok` (`--apercu` pour un rendu rapide).

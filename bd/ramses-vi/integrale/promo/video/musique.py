@@ -13,6 +13,7 @@ import numpy as np
 SR = 44100
 DUR = 60.0
 OUT = Path(__file__).parent / "audio" / "musique.wav"
+O = 1.5          # décalage : image d'ouverture de la vidéo (0-2,5 s) avant le premier plan
 rng = np.random.default_rng(7)
 t = np.arange(int(SR * DUR)) / SR
 
@@ -20,7 +21,7 @@ t = np.arange(int(SR * DUR)) / SR
 def env(points):
     """Enveloppe linéaire par morceaux : [(temps, valeur), ...]."""
     xs, ys = zip(*points)
-    return np.interp(t, xs, ys)
+    return np.interp(t, [x + O for x in xs], ys)
 
 
 def lowpass(x, a):
@@ -47,7 +48,7 @@ def pad(freqs, amp_env, detune=0.15):
 D2, A2, D3, F3, Fs3, A3, D4 = 73.42, 110.0, 146.83, 174.61, 185.0, 220.0, 293.66
 
 # nappe mineure (0-40 s), puis majeure (39-60 s)
-minor = pad([D2, A2, D3, F3], env([(0, 0), (4, 0.55), (34, 0.7), (39, 0.8), (41, 0.0), (60, 0)]))
+minor = pad([D2, A2, D3, F3], env([(-O, 0.35), (4, 0.55), (34, 0.7), (39, 0.8), (41, 0.0), (60, 0)]))
 major = pad([D2, A2, D3, Fs3, A3, D4], env([(0, 0), (38.5, 0), (40, 0.85), (52, 0.7), (57, 0.5), (60, 0)]))
 
 # souffle / vent : bruit filtré
@@ -71,8 +72,9 @@ def drum(at, gain=1.0, f0=58.0):
 
 hits = list(np.arange(2.4, 33.9, 2.4))                    # pouls lent
 hits += list(np.arange(34.0, 39.0, 0.625))               # montage rapide
-drums = drum(hits, 0.9) + drum([39.0], 1.6, 45.0)        # coup final à l'aube
-drums += drum([45.0, 52.5], 1.0, 50.0)                    # couverture, carte finale
+hits = [h + O for h in hits] + [0.25]                   # coup d'ouverture sur l'image titre
+drums = drum(hits, 0.9) + drum([39.0 + O], 1.6, 45.0)        # coup final à l'aube
+drums += drum([45.0 + O, 52.5 + O], 1.0, 50.0)                    # couverture, carte finale
 
 # goutte d'eau (Abydos)
 def drop(at):
@@ -84,8 +86,8 @@ def drop(at):
     return s
 
 
-mix = 0.55 * minor + 0.55 * major + 0.25 * wind + shimmer + 0.5 * drums + drop(22.6)
-mix *= env([(0, 0), (1.5, 1), (58, 1), (60, 0)])
+mix = 0.55 * minor + 0.55 * major + 0.25 * wind + shimmer + 0.5 * drums + drop(22.6 + O)
+mix *= np.interp(t, [0, 0.2, 58.5, 60], [0, 1, 1, 0])
 mix /= np.max(np.abs(mix)) * 1.12
 
 # léger élargissement stéréo
