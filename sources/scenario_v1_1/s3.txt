@@ -64,7 +64,7 @@ C2 | Gros plan | D
 LEG : Un cercueil est dessiné sous la lettre.
 C3 | Insert, deux étiquettes | D
 > Deux étiquettes posées sur l’objet.
-LEG : Lettre de Teti-aa (Miniaci 2016) à Meniupu (Troche 2018). À vérifier dans l’édition.
+LEG : Teti-a, fils de Neni, déclare que Meniupu, un fugitif, a été enterré par sa mère Teti : il réclame son héritage. Plus un acte qu’une lettre. [Schiavo 2024]
 C4 | Plan rapproché, Néo | D
 > Néo coche une case de son tableau.
 LEG : Sujet : un héritage.
@@ -173,10 +173,11 @@ C1 | Plan d’ensemble | D
 CART-D : Brooklyn Museum, papyrus 37.1799 E, en hiératique dit « anormal ». Basse Époque, entre 664 et 525 av. J.-C. [notice du musée]
 C2 | Gros plan | D
 > Une ligne du texte, mise en valeur.
-CIT : « …récite-la devant lui, à la tombe de Tenhem. » [Troche 2018]
+LEG : Iretiru écrit à Tenehem, sans doute son mari défunt, contre les vols de Nes-her, fils de Hersaiset. [Jasnow et Vittmann 1992-1993, d’après Schiavo 2024]
+CIT : « …récite-la devant lui, à la tombe de Tenehem. » [Troche 2018 ; Schiavo 2024]
 C3 | Plan moyen, restitution | H
 > Un homme lit à voix haute devant l’entrée d’une tombe.
-CART-H : Restitution.
+CART-H : Restitution. Le verso confie la lecture à Hersaiset, fils de Tenehem. [Schiavo 2024]
 C4 | Plan rapproché, Mariam | D
 > Mariam, visio.
 MARIAM : Voilà la preuve qu’au moins une lettre devait être lue à voix haute devant la tombe.
