@@ -125,7 +125,7 @@ def _check_and_trim(wav, sr, text):
     target = _norm(text)
     acc = ''; best = (0.0, None)
     for w in words:
-        acc += _norm(w.word)
+        acc += _norm(spell_out(w.word))
         r = difflib.SequenceMatcher(None, acc, target).ratio()
         if r > best[0]:
             best = (r, w.end)
