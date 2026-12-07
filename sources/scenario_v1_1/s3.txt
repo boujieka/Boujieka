@@ -23,7 +23,7 @@ C2 | Gros plan | D
 CIT : « Ô Mereri, né de Merti ! » [Troche 2018]
 C3 | Plan rapproché, Néo (visio) | D
 > Néo lit la notice.
-NÉO : Ici, c’est l’inverse de Chepsi : le destinataire est le fils de la personne qui écrit.
+NÉO : Ici, c’est l’inverse de Chepsi : c’est une mère, Merti, qui écrit à son fils mort. [Piankoff et Clère 1934]
 C4 | Cartouche | D
 > Fond de papier.
 CART-D : Le Louvre date ce bol de la Première Période intermédiaire (vers 2250–2045 av. J.-C.) ; Troche (2018), du Moyen Empire.
@@ -33,7 +33,7 @@ C1 | Plan moyen, case sombre | D
 > Une silhouette menaçante, sans visage, pointe le doigt.
 CIT : « Il m’a dit : “Je t’accuserai, toi et tes enfants.” » [Troche 2018]
 C2 | Plan rapproché | F
-> La personne qui écrit, inquiète. Visage dans l’ombre.
+> Merti, la mère qui écrit, inquiète. Visage dans l’ombre.
 C3 | Case symbolique, fond sombre | D
 > Une silhouette dorée se tient sur un seuil lumineux.
 CIT : « Porte plainte contre cela ! Car tu es au lieu de la justification. » [Troche 2018]

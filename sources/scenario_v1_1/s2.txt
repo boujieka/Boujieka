@@ -348,6 +348,7 @@ C2 | Insert | D
 LEG : Un support de jarre : un anneau de céramique qui maintient un vase au fond arrondi.
 C3 | Gros plan | D
 > L’écriture hiératique qui court sur la surface.
+LEG : Il écrit à son père. Sa grand-mère, « ta mère », est seulement mentionnée : elle doit plaider pour lui dans l’au-delà. [Gardiner 1930]
 C4 | Plan rapproché, Mariam (visio) | D
 > Mariam, en visio depuis son bureau.
 MARIAM : Encore un fils qui écrit à son père mort. Mais il ne demande pas des champs.
