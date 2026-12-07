@@ -3,7 +3,8 @@
 
 python3 bd/video/motion/render.py P        # prologue
 python3 bd/video/motion/render.py I II ... # chapitres
-Variables : VOICES (dossier des voix Piper), OUT (dossier de sortie), WORK.
+Variables : VOICES (dossier des voix Piper), OUT (dossier de sortie), WORK,
+TTS_ENGINE=chatterbox (voix expressives, contrôle par reconnaissance vocale), SUFFIX.
 """
 import json, os, re, subprocess, sys, wave, hashlib
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -61,13 +62,117 @@ def speakable(t):
     for a, b in rep.items():
         t = t.replace(a, b)
     t = re.sub(r'\bn° ?', 'numéro ', t)
+    if ENGINE == 'chatterbox':
+        t = spell_out(t)
     return re.sub(r'\s+', ' ', t).strip()
+
+
+def spell_out(t):
+    """Chatterbox lit mal chiffres et lettres isolées : on les écrit en toutes lettres."""
+    from num2words import num2words
+    w = lambda n: num2words(int(n), lang='fr')
+    t = re.sub(r'\b([DHF])\b(?=\s*[,:)])', lambda m: {'D': 'Dé', 'H': 'Ache', 'F': 'Èfe'}[m[1]], t)
+    t = re.sub(r'(?<=\d)\s?(km|m|kg|g)\b(?=[\s,.;:)]|$)',
+               lambda m: ' ' + {'km': 'kilomètres', 'm': 'mètres', 'kg': 'kilos', 'g': 'grammes'}[m[1]], t)
+    t = re.sub(r'(\d+),(\d+)', lambda m: f'{w(m[1])} virgule {w(m[2])}', t)
+    t = re.sub(r'(\d+)\.(?=\d)', r'\1 point ', t)  # numéros d'inventaire : 47.1000
+    t = re.sub(r'([A-Z]{2,4})(?=\d)', r'\1 ', t)
+    t = re.sub(r'\b(?!ISAC\b)([A-Z]{2,4})\b', lambda m: ' '.join(m[1]), t)  # sigles épelés
+    t = t.replace('<', '').replace('>', '').replace('“', '').replace('”', '')
+    t = re.sub(r'(\d)\s(?=\d{3}\b)', r'\1', t)  # 4 000 -> 4000
+    rom = lambda r: sum({'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100}[c] * (-1 if i + 1 < len(r) and
+                    {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100}[c] < {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100}[r[i + 1]] else 1)
+                    for i, c in enumerate(r))
+    t = re.sub(r'\b([IVXLC]+)(e|er)\b', lambda m: num2words(rom(m[1]), lang='fr', to='ordinal'), t)
+    t = re.sub(r'\b(\d+)(e|er|ère)\b', lambda m: num2words(int(m[1]), lang='fr', to='ordinal'), t)
+    t = re.sub(r'\d+', lambda m: w(m[0]), t)
+    return t
 
 
 _voices = {}
 
 
-def tts(text, spec, out):
+ENGINE = os.environ.get('TTS_ENGINE', 'piper')  # piper | chatterbox
+# Chatterbox (MIT) : jeu plus expressif. Chaque rôle garde le timbre de sa voix
+# Piper (clip de référence) ; « exaggeration » règle l'intensité du jeu.
+CBX_EXAG = {'NARRATEUR': 0.55, 'LECTEUR': 0.4, 'AMANI': 0.65, 'MARIAM': 0.5,
+            'NÉO': 0.6, 'NAYA': 0.5}
+REF_LINE = ("Écoute bien. Cette histoire commence dans une maison de Bangangté, "
+            "devant une vieille boîte en métal, et elle traverse quatre mille ans.")
+_cbx = {}
+
+
+def _norm(s):
+    import unicodedata
+    s = unicodedata.normalize('NFD', s.lower())
+    s = ''.join(ch for ch in s if unicodedata.category(ch) != 'Mn')
+    return re.sub(r'[^a-z0-9]+', '', s)
+
+
+def _asr():
+    if 'asr' not in _cbx:
+        from faster_whisper import WhisperModel
+        _cbx['asr'] = WhisperModel('small', device='cpu', compute_type='int8')
+    return _cbx['asr']
+
+
+def _check_and_trim(wav, sr, text):
+    """Renvoie (score, échantillon de fin) : on coupe après le dernier mot attendu."""
+    import difflib, numpy as np, scipy.signal as ss
+    a = ss.resample_poly(wav, 16000, sr).astype(np.float32)
+    segs, _ = _asr().transcribe(a, language='fr', word_timestamps=True, beam_size=1)
+    words = [w for s in segs for w in (s.words or [])]
+    target = _norm(text)
+    acc = ''; best = (0.0, None)
+    for w in words:
+        acc += _norm(w.word)
+        r = difflib.SequenceMatcher(None, acc, target).ratio()
+        if r > best[0]:
+            best = (r, w.end)
+    if best[1] is None:
+        return 0.0, len(wav)
+    return best[0], min(len(wav), int((best[1] + 0.18) * sr))
+
+
+def tts_cbx(text, role, spec, out):
+    import numpy as np, soundfile as sf, torch
+    ref = os.path.join(WORK, f'ref_{_norm(role)}.wav')
+    if not os.path.exists(ref):
+        tts_piper(REF_LINE, spec, ref)
+    if 'm' not in _cbx:
+        torch.set_num_threads(int(os.environ.get('CBX_THREADS', '4')))
+        from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+        _cbx['m'] = ChatterboxMultilingualTTS.from_pretrained(device='cpu')
+    m = _cbx['m']; best = None
+    for seed in (1, 2, 3):
+        torch.manual_seed(seed)
+        w = m.generate(text, language_id='fr', audio_prompt_path=ref,
+                       exaggeration=CBX_EXAG.get(role, 0.5), cfg_weight=0.45, temperature=0.75)
+        w = w.squeeze().numpy()
+        score, end = _check_and_trim(w, m.sr, text)
+        if best is None or score > best[0]:
+            best = (score, w[:end])
+        if score >= 0.9:
+            break
+    if best[0] < 0.75:  # diction non fiable : on garde Piper pour cette réplique
+        print(f'  [cbx->piper] {best[0]:.2f} {text[:60]}', flush=True)
+        return tts_piper(text, spec, out)
+    raw = out + '.raw.wav'
+    sf.write(raw, best[1], m.sr)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw, '-af',
+                    'aresample=48000,loudnorm=I=-18:TP=-2', '-ac', '1', out], check=True)
+    os.remove(raw)
+
+
+def tts(text, spec, out, role=''):
+    if os.path.exists(out):
+        return
+    if ENGINE == 'chatterbox':
+        return tts_cbx(text, role, spec, out)
+    return tts_piper(text, spec, out)
+
+
+def tts_piper(text, spec, out):
     if os.path.exists(out):
         return
     from piper import PiperVoice, SynthesisConfig
@@ -326,7 +431,7 @@ def episode(ch, idx):
                 if not say:
                     continue
                 wav = os.path.join(W, f'{cid}_{i}.wav')
-                tts(say, spec, wav)
+                tts(say, spec, wav, role)
                 dd = dur(wav); parts.append(wav)
                 shown = re.sub(r'\s+', ' ', tx['texte']).strip()
                 who = '' if role in ('NARRATEUR', 'LECTEUR') else role + ' : '
@@ -344,11 +449,11 @@ def episode(ch, idx):
     last = ch == 'E'
     card([('À nous de garder les noms.' if last else 'À suivre', F('MW-BoldItalic', 110), (255, 255, 255)),
           ('Les sources de chaque case sont dans l’album.', F('MW-Italic', 50), GOLD)], cf,
-         sub='Voix de synthèse (Piper) · images : planches de l’album')
+         sub=('Voix de synthèse (Chatterbox, Resemble AI, licence MIT)' if ENGINE == 'chatterbox' else 'Voix de synthèse (Piper)') + ' · images : planches de l’album')
     v = os.path.join(W, 'end.mp4'); render_shot(cf, None, 5, v, zoom=0.02); add(v, 5)
     lst = os.path.join(W, 'list.txt')
     open(lst, 'w').write(''.join(f"file '{c}'\n" for c in clips))
-    name = f"BANA_Motion_Comic_Ep{idx:02d}_{LABEL(ch).replace(' ', '_').replace('É', 'E')}"
+    name = f"BANA_Motion_Comic_Ep{idx:02d}_{LABEL(ch).replace(' ', '_').replace('É', 'E')}" + os.environ.get('SUFFIX', '')
     out = os.path.join(OUT, name + '.mp4')
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', '-movflags', '+faststart', out], check=True)
     with open(os.path.join(OUT, name + '.srt'), 'w') as f:
