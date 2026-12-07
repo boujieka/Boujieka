@@ -160,6 +160,7 @@ add(SEC('00', 'VERSION', 'Ce que changent les versions 3.1 à 3.3'),
     ['Corpus', 'Concordance établie avec Gardiner et Sethe, Wente, Donnat, Miniaci, Troche et Hsieh (A24). Hors catalogue : ostracon de Horhotep, Caire JE 49911 (Hsieh) ; support Berlin ÄM 22574 (Gardiner et Sethe ; Hsieh).'],
     ['Anthropologie C01 à C08', 'Contenus sourcés ajoutés ; le Code de déontologie de l’ICOM révisé le 25 juin 2026 remplace celui de 2004 comme texte de référence (C08).'],
     ['Production', 'Inventaire des droits d’image par musée (partie 20).'],
+    ['Dossiers T01, T09, T11, T15, T16', 'Géographie, prt-ḫrw (« sortie à la voix », Herbin 2019), héritage et sépulture (Lippert 2013), chronologie de travail, ouvriers de Qaou (Horn 2024) : enrichis à partir d’articles lus en texte intégral.'],
     ['Scénario', 'Corrections appliquées dans le scénario V1.1 (partie 21).']
   ]),
   H2('Ce qui n’a pas pu être vérifié en V3.3'),
@@ -181,7 +182,7 @@ add(SEC('00', 'VERSION', 'Ce que changent les versions 3.1 à 3.3'),
     ['Figurine Berlin 14517', 'Confirmée par la notice : souhait qu’une naissance soit accordée à sa fille Seh ; h. 11,7 cm ; XIe dynastie.'],
     ['Wente 1990 sans pagination', 'Chapitre XII « Letters to the Dead and to Gods », p. 210-220 ; éd. E. S. Meltzer, Writings from the Ancient World 1.'],
     ['Nyord 2021 : « titre à vérifier »', '« The Letter to Nebetitef on Her First Intermediate Period Stela in the Michael C. Carlos Museum », JEA 107, 3-19, DOI 10.1177/03075133211035402.'],
-    ['T04 à T08 : « définitions de départ »', 'Réécrits d’après l’UCLA Encyclopedia of Egyptology (Janák, Riggs, Vittmann, Stadler, Hays, Lazaridis, Schiavo) et Ritner 1993. L’étymologie « sortie de la voix » pour prt-ḫrw, non trouvée dans une source savante, est retirée.'],
+    ['T04 à T08 : « définitions de départ »', 'Réécrits d’après l’UCLA Encyclopedia of Egyptology (Janák, Riggs, Vittmann, Stadler, Hays, Lazaridis, Schiavo) et Ritner 1993. L’étymologie « sortie de la voix » pour prt-ḫrw est retirée (en V3.3 : forme savante « sortie à la voix », Herbin 2019).'],
     ['C01 à C06 : « pas de bibliographie »', 'Bibliographie de départ vérifiée pour C01 à C07, avec une mise en garde par référence (partie 17).'],
     ['Bibliographie de travail', 'Titres complets, éditeurs scientifiques, collections et DOI ajoutés ou corrigés (partie 21) ; Miniaci 2014 est éditeur (« a cura di ») du volume.']
   ]),
@@ -487,16 +488,16 @@ add(SEC('16', 'DOSSIERS', 'La pensée funéraire, les rites et le droit'),
   dossier('T01', 'Le Nil et les nécropoles', '165-166', [
     table([2300, W - 2300], [
       ['Lieu', 'Ce qu’on y situe'],
-      ['Qaou (Antaeopolis)', 'Moyenne-Haute-Égypte, au sud d’Assiout. Cimetière sud ; tombe 7695.'],
-      ['Hou (Diospolis Parva)', 'Haute-Égypte ; cimetière Y ; bol UC16244.'],
+      ['Qaou (Antaeopolis)', 'Tjebu, capitale du 10e nome de Haute-Égypte, rive est, à environ 45 km au sud d’Assiout ; nécropole de la Première Période intermédiaire particulièrement riche (Grajetzki 2012). Cimetière sud ; tombe 7695.'],
+      ['Hou (Diospolis Parva)', 'Hiw, rive ouest, à environ 50 km au sud d’Abydos ; fouillée par Petrie en 1898-1899 (Hikade 2010). Cimetière Y ; bol UC16244.'],
       ['Saqqara', 'Nécropole memphite ; mastaba de Seankhenptah (lin) ; bol CG 25375.'],
-      ['Naga ed-Deir', 'Rive est ; cimetières N 3500 et N 3737 ; stèle de Nebetitef selon Emory.'],
+      ['Naga ed-Deir', 'Rive est, à environ 20 km au nord d’Abydos ; fouilles Reisner de 1901-1904 (Vanthuyne 2023, BIFAO 123). Cimetières N 3500 et N 3737 ; stèle de Nebetitef selon Emory.'],
       ['Assiout', 'Tombe de Sedekh, mentionnée par P. Berlin 10482, non localisée.'],
       ['Qoubbet el-Hawa (Assouan)', 'Tombes rupestres ; tombe 30b.'],
-      ['Deir el-Médineh', 'Village des artisans de la nécropole thébaine ; ostracon Louvre 698.']
+      ['Deir el-Médineh', 'Village des bâtisseurs des tombes royales, « Place de Vérité » ; occupé de Thoutmosis Ier à Ramsès XI (Toivari-Viitala 2011). Ostracon Louvre N 698.']
     ]),
     'Distinguer le lieu de découverte du lieu de conservation : Londres, Paris, Berlin, Boston, Chicago, Oxford, Leyde, New York, Atlanta, Le Caire.'
-  ], 'Miniaci 2016 ; Troche 2018 ; notices des musées.'),
+  ], 'Grajetzki 2012 ; Hikade 2010 ; Toivari-Viitala 2011 ; Vanthuyne 2023 ; Miniaci 2016 ; Troche 2018 ; notices des musées.'),
   dossier('T02', 'Apprendre à lire le hiératique', '167-168', [
     'Le hiératique est l’écriture cursive dérivée des hiéroglyphes, tracée à l’encre au calame. La plupart des lettres sont en hiératique, en spirale ou en colonnes sur les bols ; les figurines portent des hiéroglyphes ; le papyrus de Brooklyn est en hiératique anormal, forme tardive de Haute-Égypte (Troche 2018).',
     'Chaîne de lecture : signe, transcription hiéroglyphique, translittération (ꜣ, ꜥ, ḥ, ḫ, š…), traduction. Une lacune se note […] ; une lecture incertaine (?). Exercice : le mot de Qaou lu « cachot (?) » ou « forteresse ».'
@@ -533,14 +534,15 @@ add(SEC('16', 'DOSSIERS', 'La pensée funéraire, les rites et le droit'),
     'La veuve de Hou affirme la justesse de sa voix ; l’auteur du bol du Louvre rappelle au mort qu’il est « au lieu de la justification ». Distinguer le jugement funéraire du litige familial. Le sortilège 38 des Textes des Sarcophages met en scène un père défunt jaloux qui menace son fils, d’après Willems (Schiavo 2026) : les morts peuvent aussi être une menace.'
   ], 'Lazaridis 2024 ; Hays 2010 ; Stadler 2008 ; Schiavo 2026.'),
   dossier('T09', 'Offrandes et libations', '181-182', [
-    'La formule d’offrande (« offrande que donne le roi… ») et l’offrande invocatoire (prt-ḫrw, offrande assurée par la formule récitée) assurent pain, bière et viande au défunt. Le bol lui-même est une offrande ; on suppose qu’il contenait eau, bière ou nourriture, mais aucune analyse ne l’a confirmé (Troche 2018). Les sept cailles de Chepsi sont un don rappelé, pas une offrande funéraire.'
+    'La formule d’offrande (« offrande que donne le roi… ») et l’offrande invocatoire (prt-ḫrw : « voice offerings » chez Troche 2018 ; littéralement « sortie à la voix » chez Herbin 2019, 182) assurent pain, bière et viande au défunt. Le bol lui-même est une offrande ; on suppose qu’il contenait eau, bière ou nourriture, mais aucune analyse ne l’a confirmé (Troche 2018). Les sept cailles de Chepsi sont un don rappelé, pas une offrande funéraire.'
   ], 'Troche 2018 ; UCL.'),
   dossier('T10', 'Obligations et réciprocité', '183-184', [
     'Les vivants assurent le culte ; en retour, le mort protège et intervient. ARCE parle de « contrat social de l’au-delà ». C’est une lecture savante, utile mais moderne : ne pas en faire une règle universelle ni un terme égyptien. Les « appels aux vivants » montrent la relation inverse : le mort demande aux passants de réciter une offrande (Shubert 2007, 192 textes, cité par Schiavo 2026).'
   ], 'ARCE ; Troche 2018 ; Schiavo 2026.'),
   dossier('T11', 'Héritage et arbitrage', '185-186', [
-    'Héritage et biens : bol de Qaou (intérieur), lin du Caire, coupe d’Oxford, papyrus Brooklyn. Le mort est sollicité parce qu’il est à l’origine de l’héritage (Troche 2018). Ne pas généraliser ces cas à tout le droit égyptien.'
-  ], 'Troche 2018 ; Miniaci 2016.'),
+    'Héritage et biens : bol de Qaou (intérieur), lin du Caire, coupe d’Oxford, papyrus Brooklyn. Le mort est sollicité parce qu’il est à l’origine de l’héritage (Troche 2018). Ne pas généraliser ces cas à tout le droit égyptien.',
+    'Le fils aîné hérite et doit enterrer son père, sur le modèle d’Horus et d’Osiris ; une loi plus tardive dit « The property is given to the one who buries ». L’acte jmt-pr transmet des biens, mais sa nature exacte (vente, transfert de droits ou testament) est discutée (Lippert 2013). La coupe d’Oxford illustre ce lien entre sépulture et héritage.'
+  ], 'Troche 2018 ; Miniaci 2016 ; Lippert 2013 ; Schiavo 2024.'),
   dossier('T12', 'Protection, fécondité et rêves', '187-188', [
     'Protection et maladie : bol de Hou, bol du Caire, N 3500, papyrus à Meru, stèle de Nebetitef, bol de Berlin, bol du Louvre, Leyde, Ahmès-Sapaïr. Fécondité : Chicago, Berlin 10482, figurines du Louvre et de Berlin. La lettre à Meru et la stèle de Nebetitef attestent l’attente d’un rêve (incubation). Le résultat de ces demandes nous est inconnu.'
   ], 'Troche 2018 ; notice d’Emory.'),
@@ -567,11 +569,12 @@ add(SEC('16', 'DOSSIERS', 'La pensée funéraire, les rites et le droit'),
       ['Troisième Période intermédiaire', '0', 'Aucun objet'],
       ['Basse Époque', '1', 'Papyrus Brooklyn 37.1799 E']
     ]),
-    NOTE('Les dates absolues varient selon les chronologies : toujours citer la source.')
+    NOTE('Les dates absolues varient selon les chronologies : toujours citer la source. Chronologie de travail : Première Période intermédiaire vers 2160-2055, Moyen Empire vers 2055-1650 av. J.-C. (Shaw 2003, d’après le tableau de l’Egypt Exploration Society, livre non lu) ; variante : Hornung, Krauss et Warburton 2006.')
   ], 'Troche 2018, d’après Donnat 2014.'),
   dossier('T16', 'De la mémoire à l’histoire', '195-196', [
-    'Les archéologues conservent les noms par l’inventaire et la publication ; les familles par la parole et les objets. Les deux mémoires ont leurs règles et leurs silences. Planche 110 : le mur des noms anciens, et la ligne pour ceux dont le nom ne nous est pas parvenu, ouvriers de 1924 compris.'
-  ], 'Scénario, chapitre VIII ; protocole de la partie 17.')
+    'Les archéologues conservent les noms par l’inventaire et la publication ; les familles par la parole et les objets. Les deux mémoires ont leurs règles et leurs silences. Planche 110 : le mur des noms anciens, et la ligne pour ceux dont le nom ne nous est pas parvenu, ouvriers de 1924 compris.',
+    'À Qaou, le rapport de Brunton ne nomme qu’un seul Égyptien, le chef d’équipe (reïs) Ali es-Suefi ; les noms des ouvriers qui ont dégagé la tombe 7695 ne sont pas connus (Horn 2024). Beaucoup d’ouvriers qualifiés venaient de Quft, formés par Petrie à Coptos en 1893-1894 (Sheppard 2021).'
+  ], 'Horn 2024 ; Sheppard 2021 ; scénario, chapitre VIII ; protocole de la partie 17.')
 );
 
 // ----- Bibliographie anthropologique vérifiée par agent (V3.2) -----
@@ -714,7 +717,7 @@ const LEX = [
   ['Paléographie', 'Étude des formes d’écriture, utilisée pour dater.'],
   ['Première Période intermédiaire', 'Entre Ancien et Moyen Empire, pouvoir plus régional ; pic des lettres aux morts.'],
   ['Provenance', 'Histoire d’un objet, de sa découverte à sa collection actuelle.'],
-  ['prt-ḫrw', 'Offrande invocatoire, assurée par la formule récitée.'],
+  ['prt-ḫrw', 'Offrande invocatoire ; littéralement « sortie à la voix » (Herbin 2019). La forme « sortie de la voix » ne se trouve que dans des ouvrages de vulgarisation.'],
   ['Ren (rn)', 'Nom ; on vit tant qu’il est prononcé (Vittmann 2013).'],
   ['Shout (šwt)', 'Ombre.'],
   ['smr wꜥty', '« Compagnon unique », titre honorifique (Nefersefkhi).'],
@@ -852,12 +855,17 @@ const BIB = [
   'Goldwasser, O., 1995. « On the Conception of the Poetic Form: A Love Letter to a Departed Wife. Ostracon Louvre 698 ». _Israel Oriental Studies_ 15, 57-69.',
   'Gunn, B., 1930. Compte rendu de Gardiner et Sethe 1928. _JEA_ 16, 147-155. DOI 10.1177/030751333001600120.',
   'Harrington, N., 2013. _Living with the Dead: Ancestor Worship and Mortuary Ritual in Ancient Egypt_. Oxford, Oxbow (Studies in Funerary Archaeology 6).',
+  'Grajetzki, W., 2012. « Qau el-Kebir ». _UCLA Encyclopedia of Egyptology_. DOI 10.5070/G9.4547.',
   'Hays, H. M., 2010. « Funerary Rituals (Pharaonic Period) ». _UCLA Encyclopedia of Egyptology_. https://escholarship.org/uc/item/1r32g9zn',
+  'Herbin, F. R., 2019. « Une introduction à la “formule pour présenter les offrandes” ». _ENiM_ 12, 181-200.',
+  'Hikade, Th., 2010. « Hiw (Predynastic) ». _UCLA Encyclopedia of Egyptology_. DOI 10.5070/G9.4006.',
+  'Horn, M., 2024. « Writing Archaeological Labour at Qau, Egypt, in the 1920s ». _Bulletin of the History of Archaeology_ 34 (1), 9. DOI 10.5334/bha-704.',
   'Hsieh, J., 2022 [2021]. _Ancient Egyptian Letters to the Dead: The Realm of the Dead through the Voice of the Living_. Leyde/Boston, Brill (Harvard Egyptological Studies 15). ISBN 978-90-04-47231-0.',
   'Janák, J., 2013. « Akh ». _UCLA Encyclopedia of Egyptology_. https://escholarship.org/uc/item/7255p86v',
   'Janák, J., 2016. « Ba ». _UCLA Encyclopedia of Egyptology_. https://escholarship.org/uc/item/9tf6x6xp',
   'Jasnow, R. et G. Vittmann, 1992-1993. « An Abnormal Hieratic Letter to the Dead (P. Brooklyn 37.1799 E) ». _Enchoria_ 19/20, 23-43, pl. 2-3.',
   'Lazaridis, N., 2024. « Ethics ». _UCLA Encyclopedia of Egyptology_. DOI 10.5070/G9.4323.',
+  'Lippert, S., 2013. « Inheritance ». _UCLA Encyclopedia of Egyptology_. DOI 10.5070/G9.4713.',
   'Miniaci, G. (éd.), 2014. _Lettere ai morti nell’Egitto antico e altre storie di fantasmi_. Brescia, Paideia (Testi del Vicino Oriente antico 1/8).',
   'Miniaci, G., 2016. « Reuniting Philology and Archaeology: The “emic” and “etic” in the Letter of the Dead Qau Bowl UC16163 and its Context ». _ZÄS_ 143, 88-105. DOI 10.1515/zaes-2016-0007.',
   'Moreno García, J. C., 2010. « Oracles, Ancestor Cults and Letters to the Dead: The Involvement of the Dead in the Public and Private Family Affairs in Pharaonic Egypt ». In A. Storch (éd.), _Perception of the Invisible_. Cologne, Köppe (SUGIA 21), 133-153.',
@@ -871,12 +879,15 @@ const BIB = [
   'Schiavo, R., 2026. « Ancestor Veneration ». _UCLA Encyclopedia of Egyptology_. DOI 10.5070/G9.4681.',
   'Schiavo, R., 2024. _Only the Dead can Tell Us: On Ancestor Worship, Law, Social Status, and Gender Norms in Ancient Egypt_. Thèse de doctorat, Université de Leyde. https://hdl.handle.net/1887/3766117',
   'Schott, S., 1930. « Die Bitte um ein Kind auf einer Grabfigur des frühen Mittleren Reiches ». _JEA_ 16, 23, pl. X, 4. DOI 10.1177/030751333001600106.',
+  'Sheppard, K., 2021. « British Egyptology (1882-1914) ». _UCLA Encyclopedia of Egyptology_. DOI 10.5070/G9.3911.',
   'Simpson, W. K., 1966. « The Letter to the Dead from the Tomb of Meru (N 3737) at Nag‘ ed-Deir ». _JEA_ 52, 39-52. DOI 10.1177/030751336605200107.',
   'Simpson, W. K., 1970. « A Late Old Kingdom Letter to the Dead from Nag‘ ed-Deir N 3500 ». _JEA_ 56, 58-64. DOI 10.1177/030751337005600106.',
   'Stadler, M. A., 2008. « Judgment after Death (Negative Confession) ». _UCLA Encyclopedia of Egyptology_. https://escholarship.org/uc/item/07s1t6kj',
-  'Troche, J., 2018. « Letters to the Dead ». In J. Dieleman et W. Wendrich (éd.), _UCLA Encyclopedia of Egyptology_. https://escholarship.org/uc/item/6bh8w50t',
+  'Troche, J., 2018. « Letters to the Dead ». In J. Dieleman et W. Wendrich (éd.), _UCLA Encyclopedia of Egyptology_. DOI 10.5070/G9.3890. https://escholarship.org/uc/item/6bh8w50t',
   'Troche, J., 2021. _Death, Power, and Apotheosis in Ancient Egypt: The Old and Middle Kingdoms_. Ithaca, Cornell University Press.',
+  'Toivari-Viitala, J., 2011. « Deir el-Medina (Development) ». _UCLA Encyclopedia of Egyptology_. DOI 10.5070/G9.4022.',
   'Troy, L., 2015. « How to Treat a Lady: Reflections on the “Notorious” P. Leiden I 371 ». In R. Nyord et K. Ryholt (éd.), _Lotus and Laurel_. Copenhague, Museum Tusculanum (CNI Publications 39), 403-418 (pagination à vérifier).',
+  'Vanthuyne, B., 2023. « Reisner and Mace’s Excavations of Naga ed-Deir Cemeteries N500-N900, N1500, N3000 and N3500 Reconsidered ». _BIFAO_ 123, 539-572.',
   'Verhoeven, U., 2003. « Post ins Jenseits: Formular und Funktion altägyptischer Briefe an Tote ». In A. Wagner (éd.), _Bote und Brief_. Francfort, Peter Lang, 31-51.',
   'Vittmann, G., 2013. « Personal Names: Function and Significance ». _UCLA Encyclopedia of Egyptology_. https://escholarship.org/uc/item/7t12z11t',
   'Wente, E. F., 1975-1976. « A Misplaced Letter to the Dead ». _OLP_ 6/7, 595-600.',
