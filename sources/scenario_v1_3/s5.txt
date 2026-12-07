@@ -1,0 +1,28 @@
+## E | Épilogue | E01-E02
+
+### E01 | Les ouvriers de Qaou
+C1 | Plan d’ensemble | D/H
+> Retour au plateau de Qaou en 1924, au soir. Les ouvriers rangent les outils ; des silhouettes de dos, sans visages identifiables.
+CART-D : Le rapport de Brunton ne nomme qu’un seul Égyptien, le chef d’équipe (reïs) Ali es-Suefi. [Horn 2024]
+C2 | Plan moyen | H
+> Un ouvrier pose le dernier panier près de la caisse aux carnets. Son visage reste dans l’ombre.
+CART-H : Restitution : aucun portrait de ces ouvriers n’est connu.
+C3 | Insert | F
+> Le carnet vert d’Amani, ouvert sur une page blanche où elle a écrit : « Et ceux de 1924 ».
+C4 | Plan large, crépuscule | F
+> Le plateau vide, la lumière qui baisse sur le Nil au loin.
+RECIT : Ils ont rendu ces lettres au monde. Nous ne savons pas leurs noms.
+
+### E02 | Ce qui suit
+C1 | Plan moyen | F
+> Bangangté. Amani à une table, entourée de livres, de photocopies et de son carnet.
+AMANI : Le récit s’arrête ici. L’enquête, non.
+C2 | Insert | F
+> Le carnet ouvert sur un sommaire écrit à la main : Les lettres. La pensée égyptienne. Les mémoires africaines.
+CART-F : Les pages suivantes : anthologie (A01-A24), dossiers thématiques (T01-T16), dossiers comparatifs (C01-C08).
+C3 | Plan rapproché, Amani | F
+> Amani sourit, le crayon entre les dents.
+AMANI : Les sources sont à la fin. Vérifiez-moi.
+C4 | Plan d’ensemble | F
+> Le carnet vert posé sur la table, ouvert, au soleil.
+CART-F : Fin du récit. Début de l’encyclopédie.

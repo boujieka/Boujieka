@@ -1,0 +1,29 @@
+## P | Prologue | P01-P02
+
+### P01 | Qaou, 1924
+C1 | Plan d’ensemble, plongée | D
+> Un plateau désertique en bordure des cultures. Des dizaines d’ouvriers égyptiens dégagent des puits de tombes ; paniers de déblais, cordes, carnets de fouille posés sur une caisse. Aucun visage n’est mis en avant.
+CART-D : Qaou, Haute-Égypte, 1924. Fouilles dirigées par Guy Brunton. [Brunton 1927]
+C2 | Coupe documentaire | D
+> Coupe schématique d’une tombe à puits peu profond : une petite chambre au sud, un homme seul allongé. Trois pots devant le visage, un bol derrière la tête.
+LEG : Tombe 7695 : un puits d’environ 3,5 m, une chambre, un seul corps. [Brunton 1927, cité par Miniaci 2016]
+C3 | Gros plan | D/H
+> Deux mains d’ouvrier dégagent un bol rouge de la terre. On ne voit pas l’écriture : le bol est tourné, sa face inscrite dans l’ombre.
+CART-H : Le geste est restitué ; le bol, lui, est documenté.
+C4 | Plan rapproché | D
+> Le bol posé dans un panier garni de paille, une étiquette de fouille attachée, sans texte lisible.
+CART-D : Les noms des ouvriers qui ont dégagé la tombe 7695 ne sont pas connus. [Horn 2024]
+
+### P02 | Mode d’emploi
+C1 | Plan moyen | F
+> Bangangté, aujourd’hui. Amani assise sous le manguier, le carnet vert ouvert sur les genoux. Elle regarde le lecteur.
+AMANI : Avant de commencer, il faut que je vous explique mes couleurs.
+C2 | Insert, page du carnet | F
+> Une page du carnet avec trois pastilles : ocre, bleu, vert. À côté de chacune, un mot écrit à la main.
+AMANI (off) : D, c’est ce qui est documenté : un objet, un texte, une fouille. H, c’est une hypothèse de chercheur ou une restitution. F, c’est notre histoire à nous, la fiction.
+C3 | Plan rapproché, Amani | F
+> Amani tapote le carnet avec son crayon.
+AMANI : Chaque case de ce livre porte une de ces lettres. Si vous doutez, regardez la lettre.
+C4 | Plan large | F
+> Amani referme le carnet. Derrière elle, les collines du plateau.
+RECIT : Et à la fin, il y a l’encyclopédie : tout ce qu’on sait, et tout ce qu’on ne sait pas.

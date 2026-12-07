@@ -1,0 +1,7370 @@
+[
+ {
+  "id": "P01",
+  "titre": "Qaou, 1924",
+  "chapitre": "P",
+  "chapitre_titre": "Prologue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble, plongée",
+    "statut": "D",
+    "desc": [
+     "Un plateau désertique en bordure des cultures. Des dizaines d’ouvriers égyptiens dégagent des puits de tombes ; paniers de déblais, cordes, carnets de fouille posés sur une caisse. Aucun visage n’est mis en avant."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Qaou, Haute-Égypte, 1924. Fouilles dirigées par Guy Brunton. [Brunton 1927]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Coupe documentaire",
+    "statut": "D",
+    "desc": [
+     "Coupe schématique d’une tombe à puits peu profond : une petite chambre au sud, un homme seul allongé. Trois pots devant le visage, un bol derrière la tête."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Tombe 7695 : un puits d’environ 3,5 m, une chambre, un seul corps. [Brunton 1927, cité par Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Gros plan",
+    "statut": "D/H",
+    "desc": [
+     "Deux mains d’ouvrier dégagent un bol rouge de la terre. On ne voit pas l’écriture : le bol est tourné, sa face inscrite dans l’ombre."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Le geste est restitué ; le bol, lui, est documenté."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché",
+    "statut": "D",
+    "desc": [
+     "Le bol posé dans un panier garni de paille, une étiquette de fouille attachée, sans texte lisible."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Les noms des ouvriers qui ont dégagé la tombe 7695 ne sont pas connus. [Horn 2024]"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "P02",
+  "titre": "Mode d’emploi",
+  "chapitre": "P",
+  "chapitre_titre": "Prologue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Bangangté, aujourd’hui. Amani assise sous le manguier, le carnet vert ouvert sur les genoux. Elle regarde le lecteur."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Avant de commencer, il faut que je vous explique mes couleurs."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert, page du carnet",
+    "statut": "F",
+    "desc": [
+     "Une page du carnet avec trois pastilles : ocre, bleu, vert. À côté de chacune, un mot écrit à la main."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI (off)",
+      "texte": "D, c’est ce qui est documenté : un objet, un texte, une fouille. H, c’est une hypothèse de chercheur ou une restitution. F, c’est notre histoire à nous, la fiction."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani tapote le carnet avec son crayon."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Chaque case de ce livre porte une de ces lettres. Si vous doutez, regardez la lettre."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan large",
+    "statut": "F",
+    "desc": [
+     "Amani referme le carnet. Derrière elle, les collines du plateau."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Et à la fin, il y a l’encyclopédie : tout ce qu’on sait, et tout ce qu’on ne sait pas."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "001",
+  "titre": "La photographie",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan large, plongée légère",
+    "statut": "F",
+    "desc": [
+     "Bangangté, saison sèche, matin. Une cour de concession, murs de brique, un manguier. Sur une natte, Amani (16 ans) et Tante Naya trient une vieille boîte en métal pleine de photographies."
+    ],
+    "textes": [
+     {
+      "qui": "CART-F",
+      "texte": "Bangangté, Ouest-Cameroun. Aujourd’hui."
+     },
+     {
+      "qui": "NAYA",
+      "texte": "Doucement. Le papier est plus vieux que toi."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan",
+    "statut": "F",
+    "desc": [
+     "Les doigts d’Amani tiennent un portrait noir et blanc aux bords dentelés : un homme en boubou, assis, regard droit. Au dos (insert), un nom manuscrit dont la moitié s’est effacée. La main d’Amani en cache le reste au lecteur."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Il y a un nom derrière. Je n’arrive pas à le lire."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Naya",
+    "statut": "F",
+    "desc": [
+     "Naya prend la photo. Elle ne sourit pas tout de suite. Le temps s’arrête : pas de décor, fond uni ocre."
+    ],
+    "textes": [
+     {
+      "qui": "NAYA",
+      "texte": "Ton arrière-grand-père. Son nom, on le prononce encore. Le reste s’efface, si personne ne s’en occupe."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Amani ouvre un carnet neuf à couverture verte et recopie les lettres encore visibles. Naya la regarde faire."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Ce matin-là, je me suis demandé ce qu’on doit à ceux qui sont partis."
+     },
+     {
+      "qui": "RECIT",
+      "texte": "Et ce qu’on peut encore attendre d’eux."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "002",
+  "titre": "Le nom et le souvenir",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan large",
+    "statut": "F",
+    "desc": [
+     "Midi. Repas familial dans la cour : oncles, cousines, enfants. Plats partagés, chaises dépareillées. Rien de rituel n’est montré."
+    ],
+    "textes": [
+     {
+      "qui": "ONCLE",
+      "texte": "Amani ! Tu as encore ton carnet ? Tu vas nous mettre dans un livre ?"
+     },
+     {
+      "qui": "COUSINE",
+      "texte": "Elle va finir professeure."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen, à l’écart",
+    "statut": "F",
+    "desc": [
+     "Sous le manguier, Naya et Amani, assiettes sur les genoux."
+    ],
+    "textes": [
+     {
+      "qui": "NAYA",
+      "texte": "Chaque famille a ses usages. Ce que je peux te dire, je te le dirai. Le reste ne m’appartient pas."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani hésite, la fourchette suspendue."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Tata… est-ce qu’on peut encore leur demander quelque chose ? Aux morts ?"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan large, contre-champ sur les collines",
+    "statut": "F",
+    "desc": [
+     "Naya sourit sans répondre. Derrière elles, les collines vertes du plateau."
+    ],
+    "textes": [
+     {
+      "qui": "NAYA",
+      "texte": "D’autres se sont posé cette question bien avant nous. Va voir comment ils ont fait."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "003",
+  "titre": "Le message de Néo",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, écran de téléphone",
+    "statut": "F",
+    "desc": [
+     "Le soir. Amani en appel vidéo. À l’écran, Néo (19 ans), cousin d’Amani, dans une bibliothèque londonienne, casque autour du cou."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Tu tombes bien. Je bosse sur un truc fou pour mon cours d’histoire."
+     },
+     {
+      "qui": "AMANI",
+      "texte": "Plus fou que tes mémoires sur les ponts romains ?"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert, écran",
+    "statut": "D",
+    "desc": [
+     "Néo partage une photographie : un bol rouge couvert d’écriture noire, avec crédit lisible en bas."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Bol de Qaou. Petrie Museum, UCL, UC16163. [Crédit photographique à obtenir]"
+     },
+     {
+      "qui": "NÉO",
+      "texte": "Des Égyptiens écrivaient sur des bols comme celui-là. À leurs parents morts."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Gros plan, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani se rapproche de l’écran."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Des lettres ? À des morts ?"
+     },
+     {
+      "qui": "NÉO (off)",
+      "texte": "Pour leur demander de l’aide."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen, Néo",
+    "statut": "D",
+    "desc": [
+     "Néo brandit un vieux livre relié, titre anglais lisible."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Gardiner et Sethe, 1928. C’est eux qui ont inventé le nom : « lettres aux morts »."
+     },
+     {
+      "qui": "NÉO",
+      "texte": "Viens à Londres. Je te montre les vrais."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "004",
+  "titre": "Le départ",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plongée, valise",
+    "statut": "F",
+    "desc": [
+     "Une valise ouverte sur un lit. Amani glisse la photographie entre deux pages du carnet vert."
+    ],
+    "textes": [
+     {
+      "qui": "SON",
+      "texte": "Zzzip."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen, seuil",
+    "statut": "F",
+    "desc": [
+     "À l’aube, au portail. Naya ajuste le foulard d’Amani."
+    ],
+    "textes": [
+     {
+      "qui": "NAYA",
+      "texte": "Écoute avant d’écrire."
+     },
+     {
+      "qui": "AMANI",
+      "texte": "Et après ?"
+     },
+     {
+      "qui": "NAYA",
+      "texte": "Après, écris ce que tu as entendu. Pas ce que tu voulais entendre."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Insert, carnet",
+    "statut": "F",
+    "desc": [
+     "Une double page du carnet : carte à main levée, trois points reliés en pointillés (Bangangté, l’Égypte, Londres)."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Trois lieux. Une seule question."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Case pleine largeur",
+    "statut": "F",
+    "desc": [
+     "Titre de l’album sur un fond ocre, avec le bol stylisé et le carnet ouvert."
+    ],
+    "textes": [
+     {
+      "qui": "TITRE",
+      "texte": "BANA ! LES PISTEURS DU TEMPS"
+     },
+     {
+      "qui": "TITRE",
+      "texte": "LES LETTRES AUX ANCÊTRES"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "005",
+  "titre": "La vitrine",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan large, extérieur",
+    "statut": "D",
+    "desc": [
+     "Londres, ciel gris. Entrée du Petrie Museum, dessinée d’après repérage photographique daté."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Londres. Petrie Museum of Egyptian Archaeology, University College London."
+     },
+     {
+      "qui": "NÉO",
+      "texte": "Bienvenue chez Flinders Petrie."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan d’ensemble, intérieur",
+    "statut": "D",
+    "desc": [
+     "Rangées de vitrines anciennes, serrées, étiquettes jaunies. Amani lève la tête, impressionnée."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Une grande partie de ce que tu vois vient des fouilles de Petrie et de ses équipes, il y a un siècle."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Une femme d’une cinquantaine d’années, lunettes relevées sur le front, s’approche : Dr Mariam, égyptologue indépendante, amie du professeur de Néo."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Vous êtes les Pisteurs ? Néo m’a prévenue. Vous venez pour les bols."
+     },
+     {
+      "qui": "MARIAM",
+      "texte": "Regardez d’abord. Lire viendra après."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, reflet",
+    "statut": "F",
+    "desc": [
+     "Amani devant une vitrine. Son reflet se superpose à un bol de terre rouge."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI (pensée)",
+      "texte": "Une écuelle. Juste une écuelle…"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "006",
+  "titre": "Deux bols",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble, salle d’étude",
+    "statut": "D",
+    "desc": [
+     "Une salle d’étude. Sur une table recouverte de mousse grise, deux bols : UC16163 (Qaou) et UC16244 (Hou). Mariam porte des gants de nitrile."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Deux bols. Deux familles. Deux cimetières de Haute-Égypte."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert, règle graduée",
+    "statut": "D",
+    "desc": [
+     "Une règle de conservateur posée près du bol de Qaou."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Qaou : 6 cm de haut, 19,5 cm de diamètre. [Miniaci 2016]"
+     },
+     {
+      "qui": "NÉO",
+      "texte": "Il tiendrait dans mes deux mains."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani penchée",
+    "statut": "D",
+    "desc": [
+     "Amani tourne la tête pour voir l’extérieur du bol."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Celui-là est écrit dedans… et dehors aussi."
+     },
+     {
+      "qui": "MARIAM",
+      "texte": "Bien vu. C’est important. Garde-le en tête."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Gros plan, étiquette",
+    "statut": "D",
+    "desc": [
+     "Néo déchiffre une petite étiquette d’inventaire."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "« Letter to the dead. » Lettre au mort."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "007",
+  "titre": "L’encre et le temps",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Très gros plan",
+    "statut": "D/H",
+    "desc": [
+     "L’encre noire, craquelée, sur la céramique rouge."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "De l’encre noire sur un bol rouge. Le rouge revient souvent dans les objets rituels."
+     },
+     {
+      "qui": "MARIAM",
+      "texte": "Mais attention : « souvent » ne veut pas dire « toujours »."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert en deux parties",
+    "statut": "D",
+    "desc": [
+     "À gauche, un signe en écriture hiératique, cursive. À droite, son équivalent hiéroglyphique tiré d’une édition moderne. Flèche entre les deux."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "C’est du hiératique, l’écriture rapide des scribes. Les beaux hiéroglyphes de nos livres sont une transcription moderne."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Schéma",
+    "statut": "D",
+    "desc": [
+     "Le bol vu de dessus et de côté : 10 colonnes à l’intérieur, 5 à l’extérieur."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "10 colonnes dedans, 5 dehors. [Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Amani commence à dessiner un signe dans son carnet. Mariam pose doucement la main sur la page."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "On ne recopie pas un signe qu’on n’a pas su lire. Sinon, on fabrique des faux sans le vouloir."
+     },
+     {
+      "qui": "AMANI",
+      "texte": "D’accord. Je dessine le bol, alors."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "008",
+  "titre": "Trois messages",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Schéma sur le carnet",
+    "statut": "D",
+    "desc": [
+     "Dessin d’Amani : l’intérieur du bol, une flèche de « Chepsi » vers « Iinekhenmout, son père »."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Lettre 1 : intérieur du bol de Qaou."
+     },
+     {
+      "qui": "MARIAM (off)",
+      "texte": "Un fils, Chepsi, écrit à son père."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Schéma",
+    "statut": "D",
+    "desc": [
+     "L’extérieur du bol, une flèche de « Chepsi » vers « Iy, sa mère »."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Lettre 2 : extérieur du bol de Qaou."
+     },
+     {
+      "qui": "MARIAM (off)",
+      "texte": "Puis, au dos, à sa mère."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Schéma",
+    "statut": "D",
+    "desc": [
+     "Le bol de Hou : une flèche d’« une veuve » vers « Nefersefkhi, son époux »."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Lettre 3 : bol de Hou."
+     },
+     {
+      "qui": "MARIAM (off)",
+      "texte": "Ici, une veuve écrit à son mari."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Néo et Amani",
+    "statut": "D/F",
+    "desc": [
+     "Les trois flèches du carnet aboutissent à un grand point d’interrogation."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Et les réponses ?"
+     },
+     {
+      "qui": "MARIAM (off)",
+      "texte": "On n’en a aucune."
+     },
+     {
+      "qui": "NÉO",
+      "texte": "Donc on n’entend que la moitié de la conversation."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "009",
+  "titre": "Lire sans deviner",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Mariam ouvre côte à côte un gros volume relié (Gardiner & Sethe 1928) et une tablette affichant la traduction en ligne de l’UCL."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Une traduction, c’est une suite de décisions. Deux savants sérieux peuvent ne pas décider pareil."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert, deux étiquettes",
+    "statut": "D",
+    "desc": [
+     "Un même mot du bol de Qaou, avec deux étiquettes : « cachot (?) » d’après l’UCL, « forteresse » d’après Miniaci (2016)."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Un même passage, deux lectures."
+     },
+     {
+      "qui": "NÉO",
+      "texte": "Cachot ou forteresse ? Ça change tout."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Insert, translittération",
+    "statut": "D/F",
+    "desc": [
+     "Une ligne de translittération où une lacune est marquée par […]."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Ces crochets disent : ici, l’objet est abîmé. On ne sait pas."
+     },
+     {
+      "qui": "MARIAM",
+      "texte": "C’est l’honnêteté du traducteur."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Gros plan, carnet",
+    "statut": "F",
+    "desc": [
+     "Amani trace trois colonnes : D, H, F."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "D pour document. H pour hypothèse. F pour fiction."
+     },
+     {
+      "qui": "AMANI",
+      "texte": "Je ne les mélange plus."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "010",
+  "titre": "Une dispute",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, Mariam",
+    "statut": "D",
+    "desc": [
+     "Mariam lit la tablette."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Chepsi rappelle à son père une phrase qu’il lui aurait dite…"
+     },
+     {
+      "qui": "CIT",
+      "texte": "« Tous mes biens sont confiés à mon fils Chepsi, avec mes champs. » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert, carnet de Néo",
+    "statut": "F",
+    "desc": [
+     "Néo griffonne des parcelles et un point d’interrogation."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Il y a un conflit sur l’héritage. Mais pourquoi écrire à un mort ? Il n’y avait pas de tribunal ?"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "H",
+    "desc": [
+     "Mariam, pensive."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Il y avait sans doute d’autres recours. Mais c’est son père qui lui avait donné ces biens."
+     },
+     {
+      "qui": "MARIAM",
+      "texte": "Qui mieux que lui pouvait le défendre ?"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Fondu enchaîné",
+    "statut": "F",
+    "desc": [
+     "La surface rouge du bol se change en berge de terre ocre, le reflet du néon devient un soleil."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Alors j’ai essayé d’imaginer Chepsi."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "011",
+  "titre": "Au bord du Nil",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "H",
+    "desc": [
+     "Paysage restitué : le Nil, des champs inondés en carrés, des digues, et à l’horizon la ligne pâle du désert."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Qaou, fin du IIIe millénaire av. J.-C. (datation discutée). Restitution."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan large",
+    "statut": "H",
+    "desc": [
+     "Un village de maisons en brique crue, toits plats, fumée."
+    ],
+    "textes": [
+     {
+      "qui": "SON",
+      "texte": "Mêêê… (chèvres)"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen",
+    "statut": "H/F",
+    "desc": [
+     "Chepsi, la trentaine, pagne de lin court, travaille un canal d’irrigation avec une houe de bois."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Chepsi : personnage attesté. Son visage et ses vêtements sont restitués."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan large, dos de Chepsi",
+    "statut": "F",
+    "desc": [
+     "Chepsi s’arrête et regarde vers la lisière du désert, où se trouve la nécropole."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Là-bas, sur le sable, il y avait ses morts."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "012",
+  "titre": "Le repas",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, couleurs adoucies (souvenir)",
+    "statut": "D",
+    "desc": [
+     "Souvenir : Iinekhenmout, homme âgé, porte une patte avant de bœuf."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Souvenir évoqué dans la lettre de Chepsi."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Chepsi arrive avec un autre homme, Nouaef, dont on ne sait presque rien."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Nouaef. Son rôle n’est pas expliqué dans la lettre."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Iinekhenmout",
+    "statut": "D",
+    "desc": [
+     "Le père ouvre les bras."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Soyez les bienvenus, tous les deux. Asseyez-vous, mangez de la viande ! » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Le souvenir se referme comme un rideau",
+    "statut": "D/H",
+    "desc": [
+     "Le bord de l’image se dissout en grain de papier."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Le lieu de ce repas est incertain : « cachot » ? « forteresse » ?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "013",
+  "titre": "L’absence",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, couleurs normales",
+    "statut": "F",
+    "desc": [
+     "Présent de Chepsi. La même natte, la même lampe. Une place vide."
+    ],
+    "textes": [
+     {
+      "qui": "SON",
+      "texte": "Tac… (un bol posé)"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan large",
+    "statut": "F",
+    "desc": [
+     "Chepsi devant ses champs au coucher du soleil."
+    ],
+    "textes": [
+     {
+      "qui": "CHEPSI (pensée)",
+      "texte": "Il l’avait dit. Devant témoins."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan d’ensemble",
+    "statut": "F",
+    "desc": [
+     "Au loin, une silhouette tend un cordeau entre deux piquets. On ne voit pas son visage."
+    ],
+    "textes": [
+     {
+      "qui": "CART-F",
+      "texte": "Scène inventée."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Gros plan",
+    "statut": "F",
+    "desc": [
+     "Le visage inquiet de Chepsi."
+    ],
+    "textes": [
+     {
+      "qui": "CHEPSI",
+      "texte": "Père…"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "014",
+  "titre": "Le premier indice",
+  "chapitre": "I",
+  "chapitre_titre": "La question qui traverse le temps",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan rapproché, retour à Londres",
+    "statut": "D/F",
+    "desc": [
+     "Mariam pose un dossier cartonné sur la table : « Qau 7695 »."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Attends. Le bol est adressé au père et à la mère."
+     },
+     {
+      "qui": "NÉO",
+      "texte": "Deux destinataires."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert, plan de tombe",
+    "statut": "D",
+    "desc": [
+     "Une coupe de tombe tirée des archives de fouille : un puits, une petite chambre, un seul corps allongé."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Mais on n’a trouvé qu’un seul corps dans cette tombe. Un homme."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani regarde le bol, puis le dessin."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Alors… à qui l’avait-on confié ?"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Gros plan, numéro d’inventaire",
+    "statut": "D",
+    "desc": [
+     "Silence. Le numéro UC16163 à l’encre blanche sur la terre rouge."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Qaou, tombe 7695. La question reste ouverte."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "015",
+  "titre": "La terre",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan large",
+    "statut": "H/F",
+    "desc": [
+     "Qaou. Chepsi longe la limite d’un champ avec un voisin âgé (personnage fictif)."
+    ],
+    "textes": [
+     {
+      "qui": "CHEPSI",
+      "texte": "Ce champ, mon père l’a dit devant témoins : il est à moi."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "H",
+    "desc": [
+     "Piquets et cordeau tendu marquent une limite de parcelle."
+    ],
+    "textes": [
+     {
+      "qui": "VOISIN (off)",
+      "texte": "Les témoins aussi meurent, Chepsi."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, le voisin",
+    "statut": "F",
+    "desc": [
+     "Le voisin hausse les épaules."
+    ],
+    "textes": [
+     {
+      "qui": "VOISIN",
+      "texte": "Et les morts ne labourent plus."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Gros plan, poing",
+    "statut": "F",
+    "desc": [
+     "Le poing de Chepsi se serre sur le manche de sa houe."
+    ],
+    "textes": [
+     {
+      "qui": "CHEPSI",
+      "texte": "Les morts ne labourent pas. Mais ils jugent."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "016",
+  "titre": "Les biens du père",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, souvenir",
+    "statut": "D",
+    "desc": [
+     "Iinekhenmout, assis sous un auvent, parle à Chepsi, plus jeune."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Tous mes biens sont confiés à mon fils Chepsi, avec mes champs. » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché",
+    "statut": "H",
+    "desc": [
+     "Le jeune Chepsi baisse les yeux, ému."
+    ],
+    "textes": [
+     {
+      "qui": "CHEPSI (jeune)",
+      "texte": "Je ne t’oublierai pas, père."
+     },
+     {
+      "qui": "CART-H",
+      "texte": "Réplique inventée."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Cartouche documentaire seul",
+    "statut": "D",
+    "desc": [
+     "Fond de papier ancien."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Cette phrase du père, c’est Chepsi qui la rapporte. Nous n’avons pas d’autre témoin."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Retour au présent de Chepsi",
+    "statut": "F",
+    "desc": [
+     "Chepsi au milieu du champ, seul."
+    ],
+    "textes": [
+     {
+      "qui": "SON",
+      "texte": "Fffff… (le vent)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "017",
+  "titre": "Le frère",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan large",
+    "statut": "H",
+    "desc": [
+     "Une enceinte de brique au bord du désert. Sobekhotep, frère de Chepsi, y est en service."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Selon une lecture proposée par G. Miniaci (2016), Sobekhotep vivait dans une « forteresse ». Hypothèse."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "H/F",
+    "desc": [
+     "Les deux frères se saluent, mains sur les épaules. Aucune tension montrée."
+    ],
+    "textes": [
+     {
+      "qui": "SOBEKHOTEP",
+      "texte": "Tu es venu de loin."
+     },
+     {
+      "qui": "CHEPSI",
+      "texte": "Père voulait nous voir tous les deux."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Chepsi",
+    "statut": "F",
+    "desc": [
+     "Chepsi regarde son frère s’éloigner vers son poste."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Cartouche de méthode",
+    "statut": "D",
+    "desc": [
+     "Fond uni."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Les lettres ne disent rien du caractère de Sobekhotep. Nous ne lui prêtons aucune intention."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "018",
+  "titre": "La nouvelle",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan large",
+    "statut": "F",
+    "desc": [
+     "Un messager (fictif), couvert de poussière, entre dans le village."
+    ],
+    "textes": [
+     {
+      "qui": "SON",
+      "texte": "Tap tap tap…"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "La famille rassemblée. Une femme se couvre le visage."
+    ],
+    "textes": [
+     {
+      "qui": "MESSAGER",
+      "texte": "Sobekhotep est mort. Là-bas, loin d’ici."
+     },
+     {
+      "qui": "CART-D",
+      "texte": "Chepsi écrit qu’il a ramené son frère « d’une autre ville »."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché",
+    "statut": "F",
+    "desc": [
+     "Chepsi se lève."
+    ],
+    "textes": [
+     {
+      "qui": "CHEPSI",
+      "texte": "Je vais le chercher. Il reposera ici, avec les siens."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan large, aube",
+    "statut": "F",
+    "desc": [
+     "Chepsi part à pied vers le fleuve, dans la lumière rose."
+    ],
+    "textes": []
+   }
+  ]
+ },
+ {
+  "id": "019",
+  "titre": "Le voyage du corps",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan large",
+    "statut": "H",
+    "desc": [
+     "Une barque sur le Nil. Un corps enveloppé de nattes est allongé à l’avant."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "La lettre ne décrit pas le transport. Restitution prudente."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Chepsi veille, assis près du corps."
+    ],
+    "textes": [
+     {
+      "qui": "CHEPSI",
+      "texte": "Encore deux jours, frère."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan d’ensemble",
+    "statut": "H",
+    "desc": [
+     "La barque accoste à Qaou. Des proches attendent sur la berge."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Gros plan, mains de Chepsi",
+    "statut": "D/F",
+    "desc": [
+     "Les mains de Chepsi, abîmées par la rame."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Ce qu’il a fait pour son frère, il le rappellera deux fois. À son père et à sa mère."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "020",
+  "titre": "La dette",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Chepsi devant une réserve : sacs, jarres."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« …alors que trente mesures d’orge raffinée lui étaient dues sur un prêt… » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Un ballot de vêtements noué."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Un ballot de vêtements."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Insert, nature morte",
+    "statut": "D",
+    "desc": [
+     "Six petits sacs d’orge fine, une pelote de lin, une coupe."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Six mesures d’orge fine, une pelote (?) de lin, une coupe."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Chepsi épuisé",
+    "statut": "D",
+    "desc": [
+     "Chepsi assis par terre, dos contre une jarre."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« J’ai fait pour lui ce qui n’était pas dû. » [UCL]"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "021",
+  "titre": "Le linceul",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Des pièces de lin blanc pliées en pile."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« …et je lui ai donné un linceul. » [UCL, lettre à la mère]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen, pudique",
+    "statut": "H",
+    "desc": [
+     "Des femmes de la famille préparent le corps derrière un rideau. On ne voit que des silhouettes et le tissu."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Aucun détail d’embaumement : la lettre n’en dit rien."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché",
+    "statut": "F",
+    "desc": [
+     "Chepsi, seul, assis dehors, la tête dans les mains."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Insert",
+    "statut": "H",
+    "desc": [
+     "Une lampe à huile de terre cuite, flamme droite."
+    ],
+    "textes": [
+     {
+      "qui": "SON",
+      "texte": "…"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "022",
+  "titre": "L’inhumation",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "H",
+    "desc": [
+     "Une petite procession avance sur le sable de la nécropole."
+    ],
+    "textes": [
+     {
+      "qui": "SON",
+      "texte": "Ouuuh… (pleureuses, à distance)"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan en coupe",
+    "statut": "D",
+    "desc": [
+     "On descend le corps dans un puits peu profond vers une chambre latérale."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Je l’ai placé dans sa ville, parmi ses morts, hommes et femmes. » [UCL, lettre à la mère]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché",
+    "statut": "H",
+    "desc": [
+     "Un homme ferme l’entrée de la chambre avec un muret de briques crues."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Restitution d’après les tombes à puits de Qaou."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plongée sur le puits",
+    "statut": "F",
+    "desc": [
+     "Chepsi au bord du puits, son ombre tombe dedans."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Retenez ce geste : un frère, un puits, un muret."
+     },
+     {
+      "qui": "RECIT",
+      "texte": "Il reviendra."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "023",
+  "titre": "Henou, fils de Sher",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Gros plan, fac-similé",
+    "statut": "D",
+    "desc": [
+     "Le nom « Henou, fils de Sher » en hiératique (d’après un fac-similé validé uniquement)."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Henou, fils de Sher : un nom qui apparaît dans la lettre au père."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Demi-case gauche, couleurs froides",
+    "statut": "D",
+    "desc": [
+     "Lecture A, illustrée par une silhouette qui s’éloigne vers le désert."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Lecture A (traduction UCL) : Henou « a été emporté ». Il est désormais « avec toi, dans la même ville » : chez les morts."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Demi-case droite, couleurs chaudes",
+    "statut": "D",
+    "desc": [
+     "Lecture B, illustrée par une silhouette qui plante un piquet dans le champ de Chepsi."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Lecture B (Miniaci 2016) : Henou cherche à s’emparer des biens de Chepsi."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen, Néo et Mariam (Londres)",
+    "statut": "F",
+    "desc": [
+     "Retour au présent, une case brève."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Il est mort ou il est voleur ?"
+     },
+     {
+      "qui": "MARIAM",
+      "texte": "Le texte nous laisse le choix. Notre album le laissera aussi."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "024",
+  "titre": "La ville des morts",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Case symbolique, fond sombre #24343A, traits or",
+    "statut": "D/H",
+    "desc": [
+     "Une cité de silhouettes dorées. Des scribes assis tiennent des palettes."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Tu dois aller en jugement avec lui maintenant, puisque tes scribes sont avec toi, dans la même ville. » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Même univers",
+    "statut": "H",
+    "desc": [
+     "Iinekhenmout, de dos, avance parmi les silhouettes."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Image symbolique. Elle traduit une croyance, pas une vision de l’au-delà."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Retour au réel",
+    "statut": "D",
+    "desc": [
+     "Le bol posé sur la mousse grise, à Londres."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "D",
+    "desc": [
+     "Mariam enlève ses gants."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Pour Chepsi, les morts avaient leurs tribunaux et leurs scribes. Un procès pouvait continuer de l’autre côté."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "025",
+  "titre": "Qui écrit ?",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "H",
+    "desc": [
+     "Chepsi assis face à un scribe (fictif) en tailleur, palette sur les genoux."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "A-t-il écrit lui-même ou dicté à un scribe ? On l’ignore."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "H",
+    "desc": [
+     "Le calame de jonc, le godet d’encre noire, la palette de bois."
+    ],
+    "textes": [
+     {
+      "qui": "SON",
+      "texte": "Scritch…"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché",
+    "statut": "D",
+    "desc": [
+     "Le scribe trace la première colonne à l’intérieur du bol rouge."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« C’est Chepsi qui parle à son père Iinekhenmout. » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen",
+    "statut": "H",
+    "desc": [
+     "Chepsi récite à voix haute pendant que le scribe écrit."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Les lettres étaient probablement dites à voix haute avant d’être déposées. [Troche 2018]"
+     },
+     {
+      "qui": "CHEPSI",
+      "texte": "…Est-ce que je dois être maltraité devant toi ?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "026",
+  "titre": "La mère et les cailles",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, souvenir aux tons chauds",
+    "statut": "D",
+    "desc": [
+     "Iy, âgée, assise à l’ombre d’une palissade."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Apporte-moi des cailles, que je les mange. » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Chepsi revient en tenant des oiseaux par les pattes."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Sept cailles."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Iy",
+    "statut": "H",
+    "desc": [
+     "Iy sourit à son fils."
+    ],
+    "textes": [
+     {
+      "qui": "IY",
+      "texte": "Tu n’as jamais oublié."
+     },
+     {
+      "qui": "CART-H",
+      "texte": "Réplique inventée."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché",
+    "statut": "D",
+    "desc": [
+     "Le scribe a retourné le bol et écrit à l’extérieur."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« C’est Chepsi qui parle à sa mère Iy. » [UCL]"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "027",
+  "titre": "Qui versera l’eau ?",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Restitution : Chepsi verse de l’eau d’une cruche devant une petite stèle de tombe."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Qui donc versera l’eau pour toi ? » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan",
+    "statut": "H",
+    "desc": [
+     "Le filet d’eau tombe sur le sable et s’y enfonce."
+    ],
+    "textes": [
+     {
+      "qui": "SON",
+      "texte": "Floc…"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam (Londres)",
+    "statut": "D/H",
+    "desc": [
+     "Mariam, avec un demi-sourire."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "C’est poli, mais c’est une menace. Si tu ne m’aides pas, qui s’occupera de ton culte ?"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Insert, carnet",
+    "statut": "F",
+    "desc": [
+     "Amani écrit un mot en majuscules : « CONTRAT »."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Offrandes contre protection."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "028",
+  "titre": "À l’extérieur",
+  "chapitre": "II",
+  "chapitre_titre": "Chepsi et la dette des vivants",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Gros plan, extérieur du bol",
+    "statut": "D",
+    "desc": [
+     "Les cinq colonnes de la face extérieure."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Chepsi s’adresse à Iy, sa mère."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Vignette",
+    "statut": "D",
+    "desc": [
+     "Rappel des sept cailles."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Est-ce que je dois être maltraité devant toi, alors que les enfants sont mécontents de ton fils ? » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Chepsi",
+    "statut": "D",
+    "desc": [
+     "Chepsi, la voix tendue."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Puisses-tu juger entre moi et Sobekhotep ! » [UCL]"
+     },
+     {
+      "qui": "CART-D",
+      "texte": "Pour la première fois, le frère est nommé."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan large, le bol achevé",
+    "statut": "D",
+    "desc": [
+     "Le bol posé, l’encre qui sèche."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Faire le mal est pénible pour les dieux ! » [UCL]"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "029",
+  "titre": "Le deuxième bol",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, Londres",
+    "statut": "D",
+    "desc": [
+     "Mariam fait glisser vers les Pisteurs le second bol, UC16244."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Hou. Petrie Museum, UC16244."
+     },
+     {
+      "qui": "MARIAM",
+      "texte": "Changement de famille."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Mariam lit",
+    "statut": "D",
+    "desc": [
+     "Mariam suit la première ligne du doigt, sans toucher le bol."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Une sœur parle à son frère. » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani est surprise."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Une lettre entre frère et sœur ?"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Mariam sourit."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "En égyptien, « sœur » et « frère » peuvent aussi vouloir dire « épouse » et « mari ». Ici, c’est une veuve qui écrit à son mari."
+     },
+     {
+      "qui": "NÉO",
+      "texte": "Comme dans les chansons d’amour."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "030",
+  "titre": "Hou",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "D/H",
+    "desc": [
+     "Paysage de Hou : une courbe du Nil, des falaises, des champs."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Hou (Diospolis Parva pour les Grecs). Le bol provient du cimetière Y. [Miniaci 2016] Restitution."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan large",
+    "statut": "H",
+    "desc": [
+     "Une maison modeste en brique crue, une cour, un métier à tisser."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen",
+    "statut": "D/F",
+    "desc": [
+     "Une femme d’une quarantaine d’années coiffe une adolescente."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "La mère et la fille sont attestées par la lettre, mais leurs noms ne nous sont pas parvenus. Visages inventés."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, lumière du soir",
+    "statut": "F",
+    "desc": [
+     "La fille pose sa tête sur l’épaule de sa mère."
+    ],
+    "textes": [
+     {
+      "qui": "FILLE",
+      "texte": "Il me manque."
+     },
+     {
+      "qui": "MÈRE",
+      "texte": "À moi aussi."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "031",
+  "titre": "Le compagnon unique",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, souvenir",
+    "statut": "D",
+    "desc": [
+     "Un homme mûr, Nefersefkhi, droit, une canne à la main."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Nefersefkhi, « compagnon unique » (smr wꜥty)."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Case documentaire",
+    "statut": "D",
+    "desc": [
+     "Sur fond de papier, une canne et un sceau stylisés."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Ce titre de cour existe sous l’Ancien Empire. À la Première Période intermédiaire, il est porté par un cercle plus large de notables. [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen, souvenir",
+    "statut": "F",
+    "desc": [
+     "La famille réunie autour d’un repas : le père, la mère, la fille enfant."
+    ],
+    "textes": [
+     {
+      "qui": "NEFERSEFKHI",
+      "texte": "Mange, ma fille. Tu grandiras plus vite que le blé."
+     },
+     {
+      "qui": "CART-F",
+      "texte": "Scène inventée."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Présent",
+    "statut": "F",
+    "desc": [
+     "La même natte. Une place vide."
+    ],
+    "textes": []
+   }
+  ]
+ },
+ {
+  "id": "032",
+  "titre": "Une détresse sans nom",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, intérieur sombre",
+    "statut": "D",
+    "desc": [
+     "La fille, recroquevillée sur une natte, les yeux ouverts."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "La lettre ne dit pas de quoi souffre la fille."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché",
+    "statut": "F",
+    "desc": [
+     "La mère au chevet, un linge humide à la main."
+    ],
+    "textes": [
+     {
+      "qui": "MÈRE",
+      "texte": "Bois un peu."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Une voisine apporte une jarre d’eau et du pain."
+    ],
+    "textes": [
+     {
+      "qui": "VOISINE",
+      "texte": "J’ai prévenu la sage-femme. Elle passera demain."
+     },
+     {
+      "qui": "CART-F",
+      "texte": "Les soins des vivants continuent."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan large, dos de la mère",
+    "statut": "F",
+    "desc": [
+     "Sur le seuil, la mère regarde vers les tombes au bord du désert."
+    ],
+    "textes": [
+     {
+      "qui": "MÈRE (pensée)",
+      "texte": "Tu nous as laissées seules."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "033",
+  "titre": "« Je n’ai rien pris »",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "La mère se tient devant des coffres en bois."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Je n’ai rien fait contre lui. Je n’ai pas consommé ses biens. » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "Un coffre ouvert, presque vide."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Il n’a rien donné à ma fille. » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam (Londres)",
+    "statut": "D",
+    "desc": [
+     "Mariam lève l’index."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "« Il »… qui est « il » ? Un autre mort ? Un parent ? Le texte ne le précise pas."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Néo ouvre la bouche, puis la referme."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "On ne comble pas ce vide. On le montre."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "034",
+  "titre": "Une voix de femme",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "H",
+    "desc": [
+     "La mère assise devant un scribe. Ou peut-être écrit-elle elle-même : la case est volontairement ambiguë."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "A-t-elle écrit de sa main ou fait appel à un scribe ? On l’ignore."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Le bol rouge, intérieur encore vide."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Insert",
+    "statut": "H",
+    "desc": [
+     "L’encre noire où l’on trempe un calame."
+    ],
+    "textes": [
+     {
+      "qui": "SON",
+      "texte": "Tic."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, la mère",
+    "statut": "D",
+    "desc": [
+     "Le profil de la mère, les yeux fermés, en train de dicter."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Ce que nous savons d’elle tient en quelques colonnes."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "035",
+  "titre": "Le grand cri",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Gros plan, visage de la mère",
+    "statut": "D",
+    "desc": [
+     "Le visage de la mère, bouche ouverte, sans son visible."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Grand cri de détresse ! » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché",
+    "statut": "D",
+    "desc": [
+     "Elle baisse les yeux."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« À qui un cri de détresse est-il utile ? » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan d’ensemble",
+    "statut": "F",
+    "desc": [
+     "La maison dans la nuit, une seule lampe allumée."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Plan large",
+    "statut": "F",
+    "desc": [
+     "La pièce vide. Aucune apparition."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Personne ne répond. Le cri reste dans le bol."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "036",
+  "titre": "L’offrande et la garde",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "La mère dépose du pain et une coupe d’eau devant une niche."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« On fait des offrandes de la voix à l’esprit, en échange de sa garde sur celui qui est sur terre. » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Schéma sur le carnet",
+    "statut": "D",
+    "desc": [
+     "Une flèche « offrandes » va des vivants vers le mort, une flèche « protection » revient du mort vers les vivants."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Un contrat entre vivants et morts. [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani recopie la phrase lentement."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Elle lui rappelle ses obligations."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "F",
+    "desc": [
+     "Néo croise les bras."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Donnant-donnant. Même au-delà de la mort."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "037",
+  "titre": "Le jugement",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Case symbolique, fond sombre",
+    "statut": "D/H",
+    "desc": [
+     "Une balance stylisée dorée, sans divinité représentée."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Fais ton compte avec celui qui me fait du mal. » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, la mère",
+    "statut": "D",
+    "desc": [
+     "La mère se redresse."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Car ma voix est juste contre tout mort et toute morte… » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "La fille endormie, protégée par l’ombre de la mère."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« …qui fait ces choses contre ma fille. » [UCL]"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Retour à Londres",
+    "statut": "D",
+    "desc": [
+     "Le bol de Hou sur la mousse."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "« Juste de voix » : une expression qui revient dans les textes funéraires."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "038",
+  "titre": "Vraie de voix",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Mariam montre la fin du texte sur la tablette."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Elle termine sur cette affirmation."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "D",
+    "desc": [
+     "Mariam résume."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Elle dit que sa cause est juste."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani fronce les sourcils."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Alors ça prouve que quelqu’un a fait du mal à sa fille ?"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "F",
+    "desc": [
+     "Mariam secoue doucement la tête."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Ça nous dit ce qu’elle croyait et ce qu’elle demandait. Pas ce qui s’est réellement passé."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "039",
+  "titre": "Une servante malade",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Vignette d’objet",
+    "statut": "D",
+    "desc": [
+     "Un autre bol, photographié (vignette avec crédit)."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Bol du Caire, CG 25375. Moyen Empire."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen, restitution",
+    "statut": "D",
+    "desc": [
+     "Une femme, Dedi, écrit, ou fait écrire, à un défunt."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Dedi demande au prêtre défunt Intef de protéger Imau, une servante malade. [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Imau, alitée, fiévreuse. Visage inventé."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "D",
+    "desc": [
+     "Mariam lit la synthèse."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Ici, le mal est attribué à des forces invisibles. On demande au mort de « la sauver »."
+     },
+     {
+      "qui": "NÉO",
+      "texte": "Le mort, comme garde du corps."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "040",
+  "titre": "Saqqara",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "D",
+    "desc": [
+     "Le plateau de Saqqara, sable et pyramide à degrés au loin, d’après références photographiques."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Provenance du bol du Caire : Saqqara. [Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan large",
+    "statut": "H",
+    "desc": [
+     "Des mastabas, tombes rectangulaires, en arrière-plan."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Restitution."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Insert, carte",
+    "statut": "D",
+    "desc": [
+     "Carte de l’Égypte : Saqqara au nord ; Qaou et Hou au sud."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen, Néo au stylo",
+    "statut": "D",
+    "desc": [
+     "Néo ajoute un point sur la carte du carnet."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Ce n’est pas une habitude d’un seul village. On la retrouve à des centaines de kilomètres."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "041",
+  "titre": "Naga ed-Deir, N 3500",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Vignette d’objet",
+    "statut": "D",
+    "desc": [
+     "Un fragment de papyrus."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Papyrus de Naga ed-Deir N 3500. Boston, MFA 47.1705. Fin de l’Ancien Empire."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan d’ensemble, sépia",
+    "statut": "D",
+    "desc": [
+     "Fouilleurs du début du XXe siècle dans un cimetière en pente."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Trouvé dans le cimetière N 3500 ou à proximité. La tombe exacte n’a pas pu être identifiée. [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Insert, deux étiquettes",
+    "statut": "D/H",
+    "desc": [
+     "Deux étiquettes posées côte à côte sur le papyrus."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Destinataires ? « Pepyseneb et Hetepnebi » (Troche 2018) ou « Pepyseneb, fils de Hetepnebi » (Miniaci 2016)."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "D/H",
+    "desc": [
+     "Mariam, résignée."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "C’était peut-être une trouvaille de surface. Le contexte est perdu, et une partie de l’histoire avec lui."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "042",
+  "titre": "Trois demandes",
+  "chapitre": "III",
+  "chapitre_titre": "La mère de Hou",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Insert, carnet",
+    "statut": "D",
+    "desc": [
+     "Amani a dessiné un tableau à trois colonnes."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Héritage. Protection ou maladie. Naissance."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "F",
+    "desc": [
+     "Trois petits pictogrammes de sa main : un champ, un lit, un berceau."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani relit."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Ils ne demandent pas des miracles. Ils demandent qu’on s’occupe de la famille."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen, Mariam",
+    "statut": "D",
+    "desc": [
+     "Mariam acquiesce."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Et ils s’adressent à des morts récents, des gens qu’ils avaient connus. Des proches qui avaient encore des devoirs."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "043",
+  "titre": "Londres, 1914",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, sépia",
+    "statut": "D",
+    "desc": [
+     "Un bureau encombré. Deux hommes penchés sur une bande de lin inscrite. Visages d’après photographies publiées et autorisées."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Londres, 1914. Alan Gardiner et Kurt Sethe étudient ensemble un texte écrit sur du lin. [Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan, sépia",
+    "statut": "D",
+    "desc": [
+     "Le lin, l’écriture noire."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen, sépia",
+    "statut": "D",
+    "desc": [
+     "Des photographies et des fiches s’accumulent sur le bureau."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Ils rassemblent d’autres documents de la même famille et inventent la catégorie « Letters to the Dead »."
+     },
+     {
+      "qui": "CART-D",
+      "texte": "Dialogue non représenté : nous n’avons pas leurs paroles."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Insert, couverture de livre",
+    "statut": "D",
+    "desc": [
+     "Le volume de 1928."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Egyptian Letters to the Dead, 1928 : sept lettres éditées. [Troche 2018]"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "044",
+  "titre": "La lettre sur lin",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Vignette d’objet",
+    "statut": "D",
+    "desc": [
+     "La bande de lin, avec crédit photographique."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Le Caire, JE 25975. Fin de l’Ancien Empire."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen, restitution",
+    "statut": "D",
+    "desc": [
+     "Une femme et un jeune homme, Irti et son fils Iy, face à un scribe."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Irti et Iy écrivent à Seankhenptah. [Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan d’ensemble",
+    "statut": "D",
+    "desc": [
+     "Un mastaba de Saqqara."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Le lin a été trouvé dans le mastaba de Seankhenptah lui-même."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "D",
+    "desc": [
+     "Néo consulte ses notes."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Le sujet : un héritage. [Troche 2018]"
+     },
+     {
+      "qui": "NÉO",
+      "texte": "Comme Chepsi. Encore des biens à défendre."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "045",
+  "titre": "Le tissu qui touche le corps",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Des bandelettes de lin pliées."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM (off)",
+      "texte": "Le lin enveloppait les défunts."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen, restitution",
+    "statut": "H",
+    "desc": [
+     "Des tisserandes à un métier horizontal."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Restitution."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "H",
+    "desc": [
+     "Mariam, prudente."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Certains chercheurs pensent que ce contact avec le corps rendait le support plus efficace. C’est une hypothèse."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani touche le bord de son propre foulard."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI (pensée)",
+      "texte": "Un tissu garde quelque chose de ceux qui l’ont porté."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "046",
+  "titre": "Naga ed-Deir",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "D",
+    "desc": [
+     "Des falaises calcaires au-dessus de la rive est du Nil."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Naga ed-Deir, Haute-Égypte."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan large, sépia",
+    "statut": "H",
+    "desc": [
+     "Un camp de fouille du début du XXe siècle : tentes, paniers, ouvriers."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Restitution."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Insert, plan schématique",
+    "statut": "D",
+    "desc": [
+     "Deux zones marquées : N 3500 et N 3737."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "D",
+    "desc": [
+     "Néo trace un cercle."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Deux lettres sorties du même cimetière. On tient quelque chose."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "047",
+  "titre": "La tombe de Meru",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan large, restitution",
+    "statut": "D",
+    "desc": [
+     "La cour d’une tombe de notable."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Papyrus adressé à Meru. Boston, MFA 38.2121."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Coupe de puits",
+    "statut": "D",
+    "desc": [
+     "Un puits dans la cour, avec deux inhumations."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Le papyrus a été trouvé dans ce puits, qui contenait deux inhumations peut-être ajoutées plus tard. [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Un homme, Heni, écrit sur un papyrus."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Lettre de Heni à Meru. [Miniaci 2016]"
+     },
+     {
+      "qui": "CART-D",
+      "texte": "Meru portait les titres de « prince », de « comte » et de « supérieur des prêtres »."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "H",
+    "desc": [
+     "Mariam réfléchit à voix haute."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "On a peut-être profité d’une tombe ouverte pour glisser la lettre au plus près de Meru."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "048",
+  "titre": "Le rêve",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, nuit",
+    "statut": "D",
+    "desc": [
+     "Un dormeur sur une natte, une lampe éteinte."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Au moins deux lettres parlent de rêves. [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Case abstraite",
+    "statut": "H",
+    "desc": [
+     "Un halo doré, flou, sans figure reconnaissable."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Image symbolique."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam (Londres)",
+    "statut": "D",
+    "desc": [
+     "Mariam explique."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "On appelle cela l’incubation : dormir pour recevoir un signe."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen, Amani et Mariam",
+    "statut": "F",
+    "desc": [
+     "Amani, sceptique et curieuse."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Et ça marchait ?"
+     },
+     {
+      "qui": "MARIAM",
+      "texte": "On sait ce qu’ils espéraient. Pas ce qu’ils ont vu."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "049",
+  "titre": "La stèle de Nebetitef",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "D",
+    "desc": [
+     "Atlanta, une salle de musée. Une petite stèle peinte dans une vitrine."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Michael C. Carlos Museum, Atlanta. Stèle 2014.033.001. Calcaire peint, 26,4 × 14 cm. Vers 2118-1980 av. J.-C."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan, recto",
+    "statut": "D",
+    "desc": [
+     "Une femme debout tient le signe de vie (ankh) et porte un lotus à son nez."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Insert, formule",
+    "statut": "D",
+    "desc": [
+     "Les bords de la stèle, couverts de colonnes."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« …un millier de pains, de bières, de bœufs, de gazelles et de volailles. » [notice du musée]"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "D",
+    "desc": [
+     "Néo lit la notice sur son téléphone."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "« Nebetitef, née d’Inetkaou. » La stèle est à son nom."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "050",
+  "titre": "Au revers",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Gros plan, verso",
+    "statut": "D",
+    "desc": [
+     "Le dos de la stèle : deux textes peints."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM (off)",
+      "texte": "Et au dos, une lettre."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen, restitution",
+    "statut": "D",
+    "desc": [
+     "Une silhouette (sans visage) écrit au revers de la stèle."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Merirtyfy demande à Nebetitef de la guérir et d’apparaître en rêve, « combattant pour moi ». [notice du musée]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Cartouche seul",
+    "statut": "D/H",
+    "desc": [
+     "Une silhouette de femme, sans visage, et deux étiquettes : « fille ou sœur ? » et « seconde épouse de Khuaw ? »."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Merirtyfy est une femme. Sa fille ou sa sœur, selon Nyord (2021) et le musée ; la seconde épouse de Khuaw, selon Donnat (2014) et Schiavo (2024). Wente y voyait un veuf."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "D",
+    "desc": [
+     "Amani note dans son carnet."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "En échange, la lettre promet de nouvelles offrandes."
+     },
+     {
+      "qui": "AMANI",
+      "texte": "Toujours le contrat."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "051",
+  "titre": "La lettre de Khuaw",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Gros plan, texte court",
+    "statut": "D",
+    "desc": [
+     "Une colonne plus courte au verso."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Khuaw lui demande de combattre pour son épouse et ses enfants. Le mot qui le lie à Nebetitef peut se lire « sa sœur » ou « son épouse ». [notice du musée ; Schiavo 2024]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Silhouette d’un homme et de sa famille."
+    ],
+    "textes": [
+     {
+      "qui": "CART-F",
+      "texte": "Silhouettes inventées."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam (visio)",
+    "statut": "H",
+    "desc": [
+     "Mariam en visioconférence."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "La stèle devient un point de contact. On écrit sur l’objet qui porte déjà son image."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani pose sa main sur la photographie glissée dans son carnet."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI (pensée)",
+      "texte": "Une image qui porte un nom…"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "052",
+  "titre": "Un objet sans fouille",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Insert, fiche de provenance",
+    "statut": "D",
+    "desc": [
+     "Un écran affiche la notice du musée."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Marché de l’art du Caire, 1958. Collection Harer. Musée d’Emory, 2014. [notice du musée]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "D",
+    "desc": [
+     "Néo plisse les yeux."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Donc personne ne l’a sortie de terre devant témoins."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "D",
+    "desc": [
+     "Mariam lit."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "La notice dit « probablement Naga ed-Deir ». Probablement."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Insert, carnet",
+    "statut": "F",
+    "desc": [
+     "Amani écrit et souligne deux fois."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "« Provenance ≠ certitude. »"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "053",
+  "titre": "Le support de jarre de Chicago",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "D",
+    "desc": [
+     "Chicago, une vitrine. Un support de jarre cylindrique en céramique."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Chicago, ISAC Museum, E13945. Acheté au Caire en 1929, publié par Gardiner en 1930."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "La forme du support, vue de profil."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Un support de jarre : un anneau de céramique qui maintient un vase au fond arrondi."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "L’écriture hiératique qui court sur la surface."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Il écrit à son père. Sa grand-mère, « ta mère », est seulement mentionnée : elle doit plaider pour lui dans l’au-delà. [Gardiner 1930]"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam (visio)",
+    "statut": "D",
+    "desc": [
+     "Mariam, en visio depuis son bureau."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Encore un fils qui écrit à son père mort. Mais il ne demande pas des champs."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "054",
+  "titre": "Un fils pour la lignée",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, restitution",
+    "statut": "D",
+    "desc": [
+     "Un jeune homme agenouillé devant une tombe."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Puisses-tu faire qu’un enfant mâle et sain me naisse. » [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Son épouse, debout derrière lui."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Il demande aussi un second enfant pour « ta fille », c’est-à-dire son épouse."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan large",
+    "statut": "D",
+    "desc": [
+     "Deux silhouettes de servantes au fond de la cour, sans visage."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Et la protection de son épouse contre deux servantes. [ARCE]"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "H",
+    "desc": [
+     "Amani réfléchit."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Une descendance, c’est aussi quelqu’un pour continuer le culte."
+     },
+     {
+      "qui": "MARIAM (off)",
+      "texte": "C’est une interprétation. Mais elle se défend."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "055",
+  "titre": "Papyrus et figurines",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Vignette",
+    "statut": "D/H",
+    "desc": [
+     "Deux papyrus côte à côte, l’un presque effacé."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Papyrus de Berlin 10481 et 10482, adressés à Sedekh, enterré à Assiout. Pour Regulski, 10482 serait une dédicace, et 10481, très lacunaire, la lettre elle-même. [Schiavo 2024 ; Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Vignette",
+    "statut": "D",
+    "desc": [
+     "Une figurine féminine."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Figurine du Louvre E 8000 : une demande de naissance, selon Desroches-Noblecourt (1953). La notice du musée n’en parle pas."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Vignette",
+    "statut": "D",
+    "desc": [
+     "Une autre figurine."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Figurine de Berlin 14517 : le souhait qu’une naissance soit accordée à sa fille Seh. [notice du musée ; Schott 1930]"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen, Néo",
+    "statut": "D",
+    "desc": [
+     "Néo, perplexe."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Celles-là ne ressemblent même pas à des lettres."
+     },
+     {
+      "qui": "MARIAM (off)",
+      "texte": "Exactement. C’est pour ça qu’on se dispute pour savoir lesquelles compter."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "056",
+  "titre": "Les matières",
+  "chapitre": "IV",
+  "chapitre_titre": "Le lin, le papyrus, la pierre",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Planche-inventaire",
+    "statut": "D",
+    "desc": [
+     "Toutes les vignettes rangées comme dans un herbier : céramique, lin, papyrus, pierre, figurines."
+    ],
+    "textes": []
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "D",
+    "desc": [
+     "Mariam fait le bilan."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Le bol est le support le plus fréquent."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "D",
+    "desc": [
+     "Elle continue."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Comme pour les lettres de tous les jours : de la poterie et du papyrus."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Transition",
+    "statut": "F",
+    "desc": [
+     "Un rouleau de papyrus se déroule et devient une frise du temps qui file vers la droite."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Et puis le temps a passé. Mille ans."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "057",
+  "titre": "Le bol de Berlin",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Vignette d’objet",
+    "statut": "D",
+    "desc": [
+     "Un bol rouge, avec crédit photographique."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Berlin 22573. Première Période intermédiaire. [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "Sur le bol, une petite figure féminine peinte, assise."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Une femme assise est dessinée sur le bol."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Deux silhouettes anonymes : un homme penché vers l’image d’une femme."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Un mari, dont on ignore le nom, écrit à son épouse, dont on ignore aussi le nom."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "H",
+    "desc": [
+     "Mariam, visio."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "L’image représente peut-être la destinataire elle-même. Comme une adresse dessinée."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "058",
+  "titre": "Le bol du Louvre",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "D",
+    "desc": [
+     "L’écran de Néo affiche la fiche d’inventaire du bol."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Paris, musée du Louvre, E 6134. Hiératique. Exposition actuelle non vérifiée."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "Les premiers signes, mis en valeur."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Ô Mereri, né de Merti ! » [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Néo (visio)",
+    "statut": "D",
+    "desc": [
+     "Néo lit la notice."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Ici, c’est l’inverse de Chepsi : c’est une mère, Merti, qui écrit à son fils mort. [Piankoff et Clère 1934]"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Cartouche",
+    "statut": "D",
+    "desc": [
+     "Fond de papier."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Le Louvre date ce bol de la Première Période intermédiaire (vers 2250-2045 av. J.-C.) ; Troche (2018), du Moyen Empire."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "059",
+  "titre": "L’accusation",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, case sombre",
+    "statut": "D",
+    "desc": [
+     "Une silhouette menaçante, sans visage, pointe le doigt."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Il m’a dit : “Je t’accuserai, toi et tes enfants.” » [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché",
+    "statut": "F",
+    "desc": [
+     "Merti, la mère qui écrit, inquiète. Visage dans l’ombre."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Case symbolique, fond sombre",
+    "statut": "D",
+    "desc": [
+     "Une silhouette dorée se tient sur un seuil lumineux."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Porte plainte contre cela ! Car tu es au lieu de la justification. » [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Le début du texte, la salutation."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Qu’Osiris-Khentyimentyou te donne des millions d’années… » [Troche 2018]"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "060",
+  "titre": "Écrire dehors",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "L’intérieur du bol, couvert de peinture rouge."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "L’intérieur est peint en rouge. La lettre est donc écrite à l’extérieur. [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert, comparaison",
+    "statut": "D",
+    "desc": [
+     "Côte à côte, le bol du Louvre et le bol de Qaou."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "H",
+    "desc": [
+     "Mariam compte sur ses doigts."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Dedans ou dehors ? Contrainte pratique, goût du scribe, ou rang du destinataire ? Les trois sont possibles."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "F",
+    "desc": [
+     "Néo griffonne."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Chez Chepsi, le père est dedans, la mère dehors."
+     },
+     {
+      "qui": "AMANI (off)",
+      "texte": "Je l’avais remarqué !"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "061",
+  "titre": "La coupe d’Oxford",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Vignette",
+    "statut": "D",
+    "desc": [
+     "Une coupe étroite."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Oxford, Pitt Rivers Museum, 1887.27.1. Deuxième Période intermédiaire ou Nouvel Empire. [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "Un cercueil dessiné sous le texte."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Un cercueil est dessiné sous l’inscription."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Insert, deux étiquettes",
+    "statut": "D",
+    "desc": [
+     "Deux étiquettes posées sur l’objet."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Teti-a, fils de Neni, déclare que Meniupu, un fugitif, a été enterré par sa mère Teti : il réclame son héritage. Plus un acte qu’une lettre. [Schiavo 2024]"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "D",
+    "desc": [
+     "Néo coche une case de son tableau."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Sujet : un héritage."
+     },
+     {
+      "qui": "NÉO",
+      "texte": "Colonne « champ »."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "062",
+  "titre": "Le Nouvel Empire",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Frise",
+    "statut": "D",
+    "desc": [
+     "Une frise chronologique avance. Des pastilles colorées marquent les lettres connues."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Douze lettres pour la Première Période intermédiaire et le Moyen Empire ; quatre seulement ensuite. [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "D",
+    "desc": [
+     "Mariam, visio."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "La pratique semble devenir plus rare."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "F",
+    "desc": [
+     "Néo, intrigué."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Ils ont arrêté d’écrire aux morts ?"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "H",
+    "desc": [
+     "Mariam nuance."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Ou ils l’ont fait autrement : stèles votives, prières aux dieux locaux, lettres aux dieux. C’est une hypothèse."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "063",
+  "titre": "Le papyrus de Leyde",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "D",
+    "desc": [
+     "Leyde, une salle de musée. Un long papyrus sous verre."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Leyde, papyrus I 371. Nouvel Empire, époque ramesside."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "La première ligne."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« À l’esprit akh efficace, Ankhiry. » [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen, restitution",
+    "statut": "D",
+    "desc": [
+     "Un homme d’âge mûr, seul, à sa table."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Un mari devenu veuf écrit à sa femme."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "H",
+    "desc": [
+     "Mariam, visio."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "L’une des lettres aux morts les plus longues et les plus commentées."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "064",
+  "titre": "Trois ans",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "D*",
+    "desc": [
+     "L’homme dans une maison silencieuse."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Il écrit environ trois ans après la mort de sa femme."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen, souvenir aux tons chauds",
+    "statut": "D*",
+    "desc": [
+     "Restitution : il veille une femme malade."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Il rappelle ce qu’il a fait pour elle."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan large",
+    "statut": "D*",
+    "desc": [
+     "Une ombre sur le mur, sans figure."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Il se plaint de ce qu’elle lui ferait subir."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Cartouche",
+    "statut": "D",
+    "desc": [
+     "Fond de papier."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Les détails de cette lettre doivent être vérifiés dans l’édition avant toute citation."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "065",
+  "titre": "Une autre lecture",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Insert, article",
+    "statut": "D",
+    "desc": [
+     "Un article à l’écran."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "L. Troy, « How to treat a lady », 2015."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "H",
+    "desc": [
+     "Mariam explique."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "On l’a longtemps lue comme une lettre de chagrin. D’autres y voient surtout une plaidoirie : il se défend."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani, songeuse."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Une lettre peut être les deux. On peut avoir de la peine et vouloir avoir raison."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "F",
+    "desc": [
+     "Néo sourit."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Ça, c’est la phrase la plus vraie du carnet."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "066",
+  "titre": "Deir el-Médineh",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble, restitution",
+    "statut": "D",
+    "desc": [
+     "Un village de maisons serrées, dans un vallon, à Thèbes-Ouest."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Deir el-Médineh, le village des artisans des tombes royales."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Un homme, Butehamon, écrit sur un éclat de calcaire (ostracon)."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Ostracon Louvre N 698. Butehamon ne s’adresse pas directement à son épouse Ikhtay (« Akhtay » sur la notice du Louvre), mais au « noble cercueil » où elle repose. [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché",
+    "statut": "H",
+    "desc": [
+     "Un cercueil peint, dans la pénombre."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Restitution."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "D/H",
+    "desc": [
+     "Mariam, visio."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Le cercueil devient un messager."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "067",
+  "titre": "Le cercueil intermédiaire",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Le cercueil, avec une lumière douce."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Selon Cooney (2007), un objet chargé par les rites peut servir de canal entre les vivants et les morts."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Rappel",
+    "statut": "D",
+    "desc": [
+     "Le cercueil dessiné sur la coupe d’Oxford."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani touche la photographie dans son carnet."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Comme une photo qu’on garde ?"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "F",
+    "desc": [
+     "Mariam sourit."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Prudence avec les comparaisons. Mais la question est bonne. Garde-la pour Bangangté."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "068",
+  "titre": "La statue d’Ahmès-Sapaïr",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Vignette",
+    "statut": "D",
+    "desc": [
+     "Une statue de jeune prince, au Louvre."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Louvre E 15682. Statue assise d’Ahmès-Sapaïr, 1 m de haut. Début du Nouvel Empire."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "L’inscription hiéroglyphique."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Une demande d’aide ou de protection. [Troche 2018 ; Barbotin 2005]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "H",
+    "desc": [
+     "Mariam, visio."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Cette fois, on ne s’adresse pas à un parent proche, mais à un prince. C’est un cas limite."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Cartouche",
+    "statut": "D",
+    "desc": [
+     "Fond de papier."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "La notice du musée nomme Iâhmès, fils aîné du roi, sans parler de lettre. Le contenu de l’inscription doit encore être vérifié dans l’édition."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "069",
+  "titre": "La dernière lettre",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "D",
+    "desc": [
+     "New York, une réserve du Brooklyn Museum. Un papyrus sous verre."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Brooklyn Museum, papyrus 37.1799 E, en hiératique dit « anormal ». Basse Époque, entre 664 et 525 av. J.-C. [notice du musée]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "Une ligne du texte, mise en valeur."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Iretiru écrit à Tenehem, sans doute son mari défunt, contre les vols de Nes-her, fils de Hersaiset. [Jasnow et Vittmann 1992-1993, d’après Schiavo 2024]"
+     },
+     {
+      "qui": "CIT",
+      "texte": "« …récite-la devant lui, à la tombe de Tenehem. » [Troche 2018 ; Schiavo 2024]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen, restitution",
+    "statut": "H",
+    "desc": [
+     "Un homme lit à voix haute devant l’entrée d’une tombe."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Restitution. Le verso confie la lecture à Hersaiset, fils de Tenehem. [Schiavo 2024]"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "D",
+    "desc": [
+     "Mariam, visio."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Voilà la preuve qu’au moins une lettre devait être lue à voix haute devant la tombe."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "070",
+  "titre": "Le silence",
+  "chapitre": "V",
+  "chapitre_titre": "L’époux et le silence",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "D",
+    "desc": [
+     "Sur une grande table, toutes les vignettes des objets vus depuis le chapitre I."
+    ],
+    "textes": []
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani, les bras croisés."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Et les réponses ? Il n’y a jamais de réponse ?"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "D",
+    "desc": [
+     "Mariam, en visio."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Aucune lettre écrite par un mort à un vivant. C’est une correspondance à sens unique."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan large, case vide",
+    "statut": "F",
+    "desc": [
+     "La table, les objets, personne. Une lampe s’éteint."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Le silence fait partie du dossier."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "071",
+  "titre": "Le terrain de 1924",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble, sépia",
+    "statut": "D",
+    "desc": [
+     "Le cimetière sud de Qaou : des ouvriers égyptiens portent des paniers, un Européen prend des notes."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "1924. Noel Wheeler fouille le cimetière sud de Qaou pour Flinders Petrie. [Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen, sépia",
+    "statut": "D",
+    "desc": [
+     "Une tente, des registres, des fiches."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Chaque tombe reçoit un numéro commençant par 7."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen, sépia",
+    "statut": "D",
+    "desc": [
+     "Des ouvriers creusent, dessinés avec dignité et individualité."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Les noms des ouvriers ne figurent pas dans nos sources. Leur travail, si."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plongée, sépia",
+    "statut": "H",
+    "desc": [
+     "On dégage l’ouverture d’un puits."
+    ],
+    "textes": [
+     {
+      "qui": "SON",
+      "texte": "Tchak… tchak…"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "072",
+  "titre": "La tombe 7695",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Coupe technique",
+    "statut": "D",
+    "desc": [
+     "Un puits peu profond (environ 3,5 m) et une chambre au sud."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "« Chambre au sud, non perturbée. » [Brunton 1927, cité par Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plongée",
+    "statut": "D",
+    "desc": [
+     "Le défunt, allongé sur le côté."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Un homme, les pieds croisés, les mains le long du corps, le visage vers l’est."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Trois pots de terre."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Trois pots dans l’angle nord-est, devant le visage."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "Le bol rouge, posé derrière le crâne."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Derrière la tête, un bol de terre rouge couvert de hiératique, dedans et dehors."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "073",
+  "titre": "Une chambre étroite",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Coupe cotée",
+    "statut": "D",
+    "desc": [
+     "Les dimensions de la chambre, dessinées sur la coupe."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Environ 229 × 53 cm, et 81 cm de haut. [fiche de tombe, d’après Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert, lettre manuscrite, sépia",
+    "statut": "D",
+    "desc": [
+     "Une lettre de Brunton à Gardiner."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Elle ne peut pas avoir été prévue pour une seconde inhumation (celle de l’épouse). » [Brunton, cité par Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen, Londres",
+    "statut": "F",
+    "desc": [
+     "Néo écarte les bras pour mesurer 53 cm."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Ça ? Même pas la place pour deux."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Cartouche",
+    "statut": "D",
+    "desc": [
+     "Fond de papier."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "L’UCL place les pots « devant la tête », Brunton « dans l’angle nord-est » : c’est le même endroit, car la tête est au nord et le visage tourné vers l’est. [fiche de tombe, Miniaci 2016]"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "074",
+  "titre": "Le mur de briques",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan rapproché, sépia",
+    "statut": "D",
+    "desc": [
+     "Un muret de briques crues devant la chambre."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Le muret n’a pas été noté comme intact au moment de la découverte. » [Brunton 1927]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, sépia",
+    "statut": "D",
+    "desc": [
+     "Brunton, de dos, devant le puits."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Mais il semble peu probable que le puits ait été vidé et le mur cassé puis réparé. » [Brunton 1927]"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "D",
+    "desc": [
+     "Mariam, à Londres."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Même les archives hésitent. Mais tout indique que personne n’est revenu dans cette tombe."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Insert, carnet",
+    "statut": "F",
+    "desc": [
+     "Amani écrit : « intact ? » puis ajoute : « très probablement »."
+    ],
+    "textes": []
+   }
+  ]
+ },
+ {
+  "id": "075",
+  "titre": "1927-1928",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Insert, livre",
+    "statut": "D",
+    "desc": [
+     "La couverture de Qau and Badari I (Brunton, 1927)."
+    ],
+    "textes": []
+   },
+   {
+    "k": 2,
+    "cadre": "Insert, livre",
+    "statut": "D",
+    "desc": [
+     "La couverture d’Egyptian Letters to the Dead (Gardiner & Sethe, 1928)."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Case divisée",
+    "statut": "D",
+    "desc": [
+     "À gauche, une pelle (l’archéologie) ; à droite, une oreille (la philologie)."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Ce que l’on voit, ce que l’on entend. [Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "D/F",
+    "desc": [
+     "Néo pose les deux livres l’un sur l’autre."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Le fouilleur dit : un seul homme. Le texte dit : un père et une mère. Il faut faire parler les deux ensemble."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "076",
+  "titre": "Hypothèse 1 : le père",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Silhouette du défunt de la tombe, avec une étiquette « père ? »."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« …un homme que nous devons supposer être le père. » [Gardiner & Sethe 1928, cité par Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan large",
+    "statut": "D",
+    "desc": [
+     "Une seconde tombe, lointaine, avec une étiquette « mère ? »."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Dans cette lecture, la mère serait morte avant et enterrée ailleurs."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen",
+    "statut": "H",
+    "desc": [
+     "Chepsi dépose le bol dans la tombe de son père, juste avant de la fermer."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Restitution selon l’hypothèse 1."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Cartouche",
+    "statut": "H",
+    "desc": [
+     "Une pastille numérotée."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Hypothèse 1 (1928) : l’homme de la tombe est le père."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "077",
+  "titre": "Hypothèse 2 : la tombe ouverte",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "H",
+    "desc": [
+     "Une tombe ouverte pour un enterrement. Quelqu’un y glisse une lettre au passage."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Une tombe ouverte était peut-être simplement une occasion de déposer une lettre. [Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Rappel, vignette",
+    "statut": "D",
+    "desc": [
+     "Le puits de Meru (planche 047)."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "H",
+    "desc": [
+     "Mariam, à Londres."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Enterrer la lettre lui donnait peut-être une double existence : ici, et dans l’au-delà. Peu importait alors qui était le voisin."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Cartouche",
+    "statut": "H",
+    "desc": [
+     "Une pastille numérotée."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Hypothèse 2 (2018) : la tombe n’est pas forcément celle d’un destinataire."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "078",
+  "titre": "Ce que disent les autres tombes",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Tableau",
+    "statut": "D",
+    "desc": [
+     "Le tableau de Miniaci 2016, redessiné : sept lettres trouvées en contexte précis."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Deux correspondances certaines entre le nom du mort enterré et le destinataire : Seankhenptah et Meru."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "La stèle de Nebetitef ajoutée au tableau."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Une troisième correspondance probable : Nebetitef."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "La ligne « Qaou » surlignée en rouge."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Une seule discordance connue : Qaou."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "D",
+    "desc": [
+     "Néo, triomphant."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "La règle, c’est la tombe du destinataire. Qaou est l’exception. Donc il y a une raison."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "079",
+  "titre": "Relire une ligne",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Gros plan, fac-similé",
+    "statut": "D",
+    "desc": [
+     "Une ligne hiératique de l’intérieur du bol."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Sylvie Donnat propose de corriger une ligne : « mon frère <Sobek>hotep »."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Tableau",
+    "statut": "D",
+    "desc": [
+     "Deux lectures côte à côte."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "UCL : « là où était Hetepou, fils de Sen ». Donnat et Miniaci : « là où était mon frère <Sobek>hotep »."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "D",
+    "desc": [
+     "Mariam tape sur la table."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Corriger quelques signes, et toute l’histoire bascule."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "H",
+    "desc": [
+     "Amani, illuminée."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Alors… le repas du souvenir avait lieu chez le frère ? Dans sa forteresse ?"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "080",
+  "titre": "Et si c’était le frère ?",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "D",
+    "desc": [
+     "Néo compte sur ses doigts."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Le frère est le dernier à être mort dans cette histoire. C’est même Chepsi qui l’a enterré."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Mariam fait glisser l’article de 2016 sur la table."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "G. Miniaci, ZÄS 143, 2016."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "H",
+    "desc": [
+     "Amani, à voix basse."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Le bol aurait été posé derrière la tête de Sobekhotep ?"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "H",
+    "desc": [
+     "Mariam, sérieuse."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "C’est une proposition argumentée. Pas une identification certaine. Aucun nom n’a été retrouvé dans la tombe."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "081",
+  "titre": "Le frère négligent",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, case sombre",
+    "statut": "D",
+    "desc": [
+     "Sobekhotep en silhouette, sans visage, détourné."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Selon Miniaci, Sobekhotep ne serait pas un mort dangereux, mais un mort négligent. [Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Henou en silhouette, au loin, près du champ."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "La vraie cause de la plainte serait Henou."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Chepsi",
+    "statut": "H",
+    "desc": [
+     "Chepsi, amer, devant le puits refermé."
+    ],
+    "textes": [
+     {
+      "qui": "CHEPSI",
+      "texte": "Je t’ai ramené, je t’ai enseveli. Et toi, de là-bas, tu ne fais rien pour moi."
+     },
+     {
+      "qui": "CART-H",
+      "texte": "Paraphrase de la lecture de Miniaci."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Cartouche",
+    "statut": "H",
+    "desc": [
+     "Une pastille numérotée."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Hypothèse 3 (2016) : l’homme de la tombe est le frère, Sobekhotep."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "082",
+  "titre": "Pourquoi écrire aux parents ?",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Schéma",
+    "statut": "H",
+    "desc": [
+     "Des flèches : Chepsi → les parents → Sobekhotep."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Selon Miniaci, Chepsi écrit à ses parents pour pousser son frère à l’aider. [Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "H",
+    "desc": [
+     "Mariam explique."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Les parents seraient le public. Le vrai destinataire, celui qu’on veut faire réagir, serait le frère."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "F",
+    "desc": [
+     "Néo éclate de rire."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Comme quand on met ses parents en copie d’un message à son frère !"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Mariam rit aussi. Amani note la phrase."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Je te la vole pour mon prochain cours."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "083",
+  "titre": "Ce que le sol tait",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Tableau",
+    "statut": "D",
+    "desc": [
+     "Les trois hypothèses à égalité, chacune avec sa date."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "1. Le père (1928). 2. Une tombe ouverte (2018). 3. Le frère (2016)."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "La coupe de la tombe, le crâne sans nom."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Aucun nom n’a été retrouvé avec le défunt."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Insert, carnet",
+    "statut": "F",
+    "desc": [
+     "Amani raye sa première note (« le père ») et écrit : « trois réponses possibles »."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "F",
+    "desc": [
+     "Mariam, doucement."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Une enquête honnête peut se terminer sur trois réponses. C’est déjà beaucoup plus qu’au départ."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "084",
+  "titre": "Le bol demeure",
+  "chapitre": "VI",
+  "chapitre_titre": "La tombe au seul occupant",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "La face intérieure du bol."
+    ],
+    "textes": []
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "La face extérieure."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen",
+    "statut": "D/F",
+    "desc": [
+     "Le bol seul sur la mousse grise. Les Pisteurs sont sortis du cadre."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Quatre mille ans plus tard, il garde toujours son secret."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Transition",
+    "statut": "F",
+    "desc": [
+     "Dans la vitre de la salle, le reflet des nuages gris devient le ciel de Bangangté."
+    ],
+    "textes": []
+   }
+  ]
+ },
+ {
+  "id": "085",
+  "titre": "Retour",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "F",
+    "desc": [
+     "Bangangté sous une pluie fine. Une moto-taxi dépose Amani devant la concession."
+    ],
+    "textes": [
+     {
+      "qui": "CART-F",
+      "texte": "Bangangté. Trois semaines plus tard."
+     },
+     {
+      "qui": "SON",
+      "texte": "Vrrr…"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Naya attend au portail, un pagne sur la tête contre la pluie."
+    ],
+    "textes": [
+     {
+      "qui": "NAYA",
+      "texte": "Tu as maigri. Londres ne nourrit pas."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché",
+    "statut": "F",
+    "desc": [
+     "Elles s’embrassent."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Tata, j’ai tellement de choses à te raconter."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Insert",
+    "statut": "F",
+    "desc": [
+     "Le carnet vert, gonflé, plein de pages ajoutées et de coins cornés."
+    ],
+    "textes": []
+   }
+  ]
+ },
+ {
+  "id": "086",
+  "titre": "Le récit",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, veillée",
+    "statut": "F",
+    "desc": [
+     "Le soir, autour d’une lampe. Amani parle, Naya écoute, des cousins s’approchent."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Il y avait un homme, Chepsi…"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Vignettes en mosaïque",
+    "statut": "D",
+    "desc": [
+     "Rappels dessinés : le bol de Qaou, les sept cailles, la veuve de Hou, la stèle de Nebetitef."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Naya",
+    "statut": "F",
+    "desc": [
+     "Naya, attentive, les mains jointes."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Naya",
+    "statut": "F",
+    "desc": [
+     "Naya parle lentement."
+    ],
+    "textes": [
+     {
+      "qui": "NAYA",
+      "texte": "Ils écrivaient à des morts qu’ils avaient connus. Des visages, pas des légendes."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "087",
+  "titre": "Ce que Naya peut dire",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble, de loin",
+    "statut": "F",
+    "desc": [
+     "Un coin de la concession, entre des arbres, montré de loin et flou."
+    ],
+    "textes": [
+     {
+      "qui": "CART-F",
+      "texte": "Ce lieu n’est représenté qu’avec l’accord de la famille consultée. Sinon, le décor est inventé."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Naya",
+    "statut": "F",
+    "desc": [
+     "Naya regarde dans cette direction sans la désigner."
+    ],
+    "textes": [
+     {
+      "qui": "NAYA",
+      "texte": "Ici, il y a des choses qu’on montre, et d’autres qu’on garde pour la famille."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani range son crayon dans la spirale du carnet."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Je ne dessinerai que ce que tu me dis de dessiner."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan large",
+    "statut": "F",
+    "desc": [
+     "Les deux femmes de dos, face au paysage."
+    ],
+    "textes": []
+   }
+  ]
+ },
+ {
+  "id": "088",
+  "titre": "Récents ou lointains ?",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "D",
+    "desc": [
+     "Amani relit une page imprimée : l’article de Miniaci, surligné."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Les lettres ne s’adressent pas à des figures d’ancêtres, mais à des membres de la famille morts récemment. [Miniaci 2016]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani, déconcertée."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Alors mon titre est faux. « Les Lettres aux Ancêtres »… Ils n’écrivaient pas aux ancêtres !"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Naya",
+    "statut": "F",
+    "desc": [
+     "Naya, avec un sourire en coin."
+    ],
+    "textes": [
+     {
+      "qui": "NAYA",
+      "texte": "Qu’est-ce qu’un ancêtre ? Un mort dont on se souvient encore. Le père de Chepsi est devenu un ancêtre pour nous, puisque tu me parles de lui."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen, écran",
+    "statut": "F",
+    "desc": [
+     "Mariam en visioconférence sur la tablette."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Garde ton titre. Mais dis au lecteur ce qu’il cache. C’est ça, la différence entre un titre et un mensonge."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "089",
+  "titre": "Partis vivants",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Insert, colonnes de hiéroglyphes stylisées et non lisibles",
+    "statut": "D*",
+    "desc": [
+     "Une paroi de pyramide évoquée, sans signes lisibles."
+    ],
+    "textes": [
+     {
+      "qui": "CIT",
+      "texte": "« Tu n’es pas parti mort, tu es parti vivant. » [Textes des Pyramides 213, § 134a, d’après Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Mariam (visio)",
+    "statut": "D",
+    "desc": [
+     "Mariam."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Pour les Égyptiens, les morts restaient membres de la société. On pouvait leur parler, et ils avaient des devoirs."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani écrit « membres de la société » dans son carnet."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Cartouche",
+    "statut": "D",
+    "desc": [
+     "Fond de papier."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "La traduction française de ce passage reste à établir sur l’édition."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "090",
+  "titre": "Les appels aux vivants",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, restitution",
+    "statut": "D",
+    "desc": [
+     "Une stèle à l’entrée d’une tombe ; un passant ralentit."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Les « appels aux vivants » : sur sa tombe, le mort demande aux passants de dire pour lui une formule d’offrande."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "La formule d’offrande, symbolisée par du pain, de la bière, une volaille."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Néo (visio)",
+    "statut": "D",
+    "desc": [
+     "Néo, depuis Londres."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "La conversation marche dans les deux sens. Les morts aussi demandaient quelque chose."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani sourit."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Une demande de chaque côté. Un contrat, encore."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "091",
+  "titre": "Un père et un fils",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Un papyrus couvert de colonnes cursives."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Le sortilège 38 des Textes des Sarcophages ressemble, par son contenu, à une lettre aux morts. [De Jong 1995, cité par Troche 2018]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "H",
+    "desc": [
+     "Silhouettes d’un père défunt et de son fils, dos à dos."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Image symbolique."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam (visio)",
+    "statut": "D",
+    "desc": [
+     "Mariam."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Les lettres font partie d’un ensemble plus large d’échanges entre les vivants et les morts."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani dessine un réseau de flèches dans le carnet."
+    ],
+    "textes": []
+   }
+  ]
+ },
+ {
+  "id": "092",
+  "titre": "L’Égypte d’aujourd’hui",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Insert, article",
+    "statut": "D",
+    "desc": [
+     "L’en-tête d’un article à l’écran."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "H. el-Leithy, « Letters to the Dead in Ancient and Modern Egypt », 2003."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen, image générique",
+    "statut": "H",
+    "desc": [
+     "Des papiers pliés déposés près d’un sanctuaire. Aucun lieu identifiable."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Image générique. Contenu de l’article à vérifier avant tout dessin précis."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam (visio)",
+    "statut": "D",
+    "desc": [
+     "Mariam, ferme."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Une ressemblance n’est pas une continuité prouvée. Quatre mille ans, c’est long."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "F",
+    "desc": [
+     "Néo, pensif."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Mais la question, elle, n’a pas vieilli."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "093",
+  "titre": "Ce qu’on ne compare pas",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Insert, carnet",
+    "statut": "F",
+    "desc": [
+     "Deux colonnes : « Égypte ancienne » et « Bangangté »."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Supports. Destinataires. Demandes. Gardiens."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Gros plan",
+    "statut": "F",
+    "desc": [
+     "Amani raye deux mots : « même origine »."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Pas d’origine commune. Pas d’équivalence. Des questions qui se ressemblent, c’est tout."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Naya",
+    "statut": "F",
+    "desc": [
+     "Naya hoche la tête."
+    ],
+    "textes": [
+     {
+      "qui": "NAYA",
+      "texte": "Tu commences à parler comme une vieille."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen, Mariam (visio)",
+    "statut": "F",
+    "desc": [
+     "Mariam rit."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Comparer, c’est d’abord mesurer les différences."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "094",
+  "titre": "Consentement",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Amani, carnet ouvert, s’approche de Naya."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Je pourrais dessiner l’endroit dont tu m’as parlé ? Pour l’exposition ?"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Naya",
+    "statut": "F",
+    "desc": [
+     "Naya pose une main sur le carnet."
+    ],
+    "textes": [
+     {
+      "qui": "NAYA",
+      "texte": "Pas celui-là."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché",
+    "statut": "F",
+    "desc": [
+     "Amani ferme le carnet, sans protester."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "D’accord."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan d’ensemble",
+    "statut": "F",
+    "desc": [
+     "Le paysage des collines. Aucune case ne montre le lieu."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Ce que je n’ai pas dessiné fait aussi partie de l’histoire."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "095",
+  "titre": "Le soin des vivants",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Une jeune cousine, fiévreuse, au dispensaire. Une infirmière prend sa température."
+    ],
+    "textes": [
+     {
+      "qui": "INFIRMIÈRE",
+      "texte": "On va la garder jusqu’à ce soir."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Naya prépare un bouillon dans la cuisine."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani au chevet de sa cousine."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI (pensée)",
+      "texte": "La fille de Hou aussi avait sa mère à son chevet."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Gros plan",
+    "statut": "F",
+    "desc": [
+     "Des mains qui en tiennent d’autres."
+    ],
+    "textes": [
+     {
+      "qui": "CART-F",
+      "texte": "Les soins humains restent au premier plan."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "096",
+  "titre": "Le brouillon",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, nuit",
+    "statut": "F",
+    "desc": [
+     "Amani écrit une lettre à son arrière-grand-père, sous la lampe."
+    ],
+    "textes": [
+     {
+      "qui": "CART-F",
+      "texte": "Exercice de mémoire. Ni rite, ni demande."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "F",
+    "desc": [
+     "Des ratures. Le nom est désormais écrit en entier en haut de la page, mais caché au lecteur par le bras d’Amani."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Naya lit par-dessus l’épaule d’Amani."
+    ],
+    "textes": [
+     {
+      "qui": "NAYA",
+      "texte": "Tu l’as bien écrit, son nom. Toutes les lettres."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché",
+    "statut": "F",
+    "desc": [
+     "Amani lève les yeux. Silence."
+    ],
+    "textes": []
+   }
+  ]
+ },
+ {
+  "id": "097",
+  "titre": "Néo et les sources",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen, écran",
+    "statut": "F",
+    "desc": [
+     "Néo en visio, entouré de livres."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Je t’envoie la bibliographie. Vingt-sept références."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert, écran",
+    "statut": "D",
+    "desc": [
+     "Un document : une liste de références, triées par auteur."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Néo",
+    "statut": "F",
+    "desc": [
+     "Néo, sérieux pour une fois."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Chaque phrase de nos panneaux aura sa source. Sinon, on l’enlève."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani sourit."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Même la mienne ?"
+     },
+     {
+      "qui": "NÉO",
+      "texte": "Surtout la tienne. Ta source, c’est toi."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "098",
+  "titre": "L’objet rendu au silence",
+  "chapitre": "VII",
+  "chapitre_titre": "Les mémoires en dialogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Insert",
+    "statut": "F",
+    "desc": [
+     "La photographie retourne dans la boîte en métal."
+    ],
+    "textes": []
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Le carnet ouvert sur le dessin du bol de Qaou, avec ses deux faces."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Naya",
+    "statut": "F",
+    "desc": [
+     "Naya referme la boîte."
+    ],
+    "textes": [
+     {
+      "qui": "NAYA",
+      "texte": "On la ressortira. Elle ne s’use pas à être regardée."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan d’ensemble, nuit",
+    "statut": "F",
+    "desc": [
+     "La concession sous les étoiles. Une seule lampe."
+    ],
+    "textes": []
+   }
+  ]
+ },
+ {
+  "id": "099",
+  "titre": "Le projet",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "F",
+    "desc": [
+     "Une salle du centre culturel de la ville (lieu fictif). De grandes feuilles blanches sont punaisées au mur."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "On va tout raconter. Avec les sources."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Des gommettes de couleur : vertes pour D, jaunes pour H, roses pour F."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Vert : on sait. Jaune : on suppose. Rose : on invente."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Des enfants du quartier, curieux, aident à découper."
+    ],
+    "textes": [
+     {
+      "qui": "ENFANT",
+      "texte": "Et le rose, c’est mal ?"
+     },
+     {
+      "qui": "AMANI",
+      "texte": "Non. C’est permis, à condition de le dire."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Insert",
+    "statut": "F",
+    "desc": [
+     "Le titre peint sur une banderole."
+    ],
+    "textes": [
+     {
+      "qui": "TITRE",
+      "texte": "Écrire aux morts : ce que l’on sait, ce que l’on suppose."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "100",
+  "titre": "Panneau 1 : un corpus ouvert",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Panneau",
+    "statut": "D",
+    "desc": [
+     "Le premier panneau, lisible."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Environ 15 lettres (Carlos Museum) ; environ 18 documents (Miniaci 2016) ; 21 lettres sur 19 objets (Donnat Beauquier 2014, d’après Troche 2018)."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Néo (visio)",
+    "statut": "D",
+    "desc": [
+     "Néo, sur une tablette posée sur une chaise."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Le chiffre change selon ce qu’on décide d’appeler une « lettre »."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Trois points d’interrogation sur des vignettes : Gef (Boston), le bol de Moscou, le vase de Munich."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Cas discutés."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani colle une gommette verte."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Une vingtaine, selon la définition. Je l’écris comme ça."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "101",
+  "titre": "Panneau 2 : la carte",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Panneau",
+    "statut": "D",
+    "desc": [
+     "Une carte de l’Égypte avec ses points : Saqqara, Assiout, Qaou, Hou, Naga ed-Deir, Thèbes et Deir el-Médineh, Qoubbet el-Hawa."
+    ],
+    "textes": []
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Une légende : pastilles pleines (« contexte connu ») et pastilles vides (« acheté »)."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Néo (visio)",
+    "statut": "D",
+    "desc": [
+     "Néo."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Regarde : beaucoup de pastilles vides. La plupart des lettres viennent du marché de l’art."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, un enfant",
+    "statut": "F",
+    "desc": [
+     "Un enfant pose le doigt sur Qaou."
+    ],
+    "textes": [
+     {
+      "qui": "ENFANT",
+      "texte": "C’est là, le bol à deux lettres ?"
+     },
+     {
+      "qui": "AMANI",
+      "texte": "C’est là."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "102",
+  "titre": "Panneau 3 : deux mille ans",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Panneau",
+    "statut": "D",
+    "desc": [
+     "Une frise du temps, de la fin de l’Ancien Empire à la Basse Époque."
+    ],
+    "textes": []
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Un pic de pastilles à la Première Période intermédiaire."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Le plus grand nombre de lettres date de la Première Période intermédiaire."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Mariam (visio)",
+    "statut": "H",
+    "desc": [
+     "Mariam."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Une époque où le pouvoir était plus local. C’est l’hypothèse de Sylvie Donnat pour expliquer ce pic."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani colle une gommette jaune à côté de l’explication."
+    ],
+    "textes": []
+   }
+  ]
+ },
+ {
+  "id": "103",
+  "titre": "Panneau 4 : anatomie d’une lettre",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Panneau",
+    "statut": "D",
+    "desc": [
+     "Un schéma en quatre blocs colorés."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Adresse. Salutation. Problème. Demande."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "L’exemple choisi : le bol du Louvre (« Ô Mereri, né de Merti ! »)."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Néo (visio)",
+    "statut": "D",
+    "desc": [
+     "Néo."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "Ce n’est pas un modèle fixe. Plutôt un air de famille."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Deux enfants lisent les blocs à voix haute, chacun leur tour."
+    ],
+    "textes": [
+     {
+      "qui": "ENFANT",
+      "texte": "« Adresse… »"
+     },
+     {
+      "qui": "ENFANT 2",
+      "texte": "« …demande ! »"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "104",
+  "titre": "Panneau 5 : trois demandes",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Panneau, section 1",
+    "statut": "D",
+    "desc": [
+     "Le pictogramme du champ."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Héritage : Qaou, le lin du Caire, la coupe d’Oxford."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Panneau, section 2",
+    "statut": "D",
+    "desc": [
+     "Le pictogramme du lit."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Protection ou maladie : Hou, le bol du Caire, N 3500, la stèle de Nebetitef."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Panneau, section 3",
+    "statut": "D",
+    "desc": [
+     "Le pictogramme du berceau."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Naissance : Chicago, le papyrus de Berlin, les figurines."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani recule pour regarder l’ensemble."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Un champ, un lit, un berceau. C’est toute une vie."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "105",
+  "titre": "Panneau 6 : la tombe 7695",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Panneau",
+    "statut": "D",
+    "desc": [
+     "La coupe de la tombe, agrandie."
+    ],
+    "textes": []
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "H",
+    "desc": [
+     "Trois étiquettes jaunes : « père (1928) », « tombe ouverte (2018) », « frère (2016) »."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "En gros caractères : « QUESTION OUVERTE »."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Un enfant lève la main."
+    ],
+    "textes": [
+     {
+      "qui": "ENFANT",
+      "texte": "Mais c’est laquelle, la vraie ?"
+     },
+     {
+      "qui": "AMANI",
+      "texte": "On ne sait pas. Et c’est ça qui est passionnant."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "106",
+  "titre": "Les objets et leurs droits",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Panneau",
+    "statut": "D",
+    "desc": [
+     "Une liste des provenances."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Chicago : acheté au Caire en 1929. Emory : marché de l’art du Caire en 1958."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Une ligne de crédits photographiques en petits caractères."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Néo (visio)",
+    "statut": "F",
+    "desc": [
+     "Néo."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "On ne montre pas une photo sans autorisation. Même pour une expo de quartier."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani colle les crédits sous chaque image."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Chaque objet a une histoire. Celle de son voyage aussi."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "107",
+  "titre": "Visioconférence",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Mariam apparaît sur grand écran devant les enfants assis par terre."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Bonjour, Bangangté !"
+     },
+     {
+      "qui": "ENFANTS",
+      "texte": "Bonjouuur !"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Mariam",
+    "statut": "F",
+    "desc": [
+     "Mariam, chaleureuse."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Une règle, une seule : les noms anciens, on les écrit tels qu’ils sont. On n’en invente pas."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Un enfant, intimidé."
+    ],
+    "textes": [
+     {
+      "qui": "ENFANT",
+      "texte": "Et si on ne connaît pas le nom ?"
+     },
+     {
+      "qui": "MARIAM",
+      "texte": "Alors on écrit « inconnu ». C’est un mot très respectable."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan large",
+    "statut": "F",
+    "desc": [
+     "Naya, au fond de la salle, sourit."
+    ],
+    "textes": []
+   }
+  ]
+ },
+ {
+  "id": "108",
+  "titre": "La question de Naya",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Naya s’avance devant les panneaux."
+    ],
+    "textes": [
+     {
+      "qui": "NAYA",
+      "texte": "Et vous ? Qu’auriez-vous demandé, vous, si vous aviez écrit sur un bol ?"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan d’ensemble",
+    "statut": "F",
+    "desc": [
+     "Des visages pensifs : enfants, Amani, Néo à l’écran."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani baisse les yeux vers son carnet."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Plan large",
+    "statut": "F",
+    "desc": [
+     "Le silence dans la salle."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Personne n’a répondu tout de suite. C’était une bonne question."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "109",
+  "titre": "La lettre d’Amani",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Amani, debout, tient sa feuille."
+    ],
+    "textes": [
+     {
+      "qui": "CART-F",
+      "texte": "Création contemporaine."
+     },
+     {
+      "qui": "AMANI",
+      "texte": "J’ai écrit à mon arrière-grand-père."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché",
+    "statut": "F",
+    "desc": [
+     "Amani lit."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "« Je ne te demande rien. Je te raconte ce que j’ai appris : que d’autres, il y a quatre mille ans, ont écrit à leurs morts… »"
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Naya",
+    "statut": "F",
+    "desc": [
+     "Naya s’essuie le coin de l’œil."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI (off)",
+      "texte": "« …et que leurs noms sont arrivés jusqu’à nous. Le tien aussi arrivera. »"
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan d’ensemble",
+    "statut": "F",
+    "desc": [
+     "Des applaudissements discrets. Un enfant tape plus fort que les autres."
+    ],
+    "textes": [
+     {
+      "qui": "SON",
+      "texte": "Clap clap clap."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "110",
+  "titre": "Les noms",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Panneau",
+    "statut": "D",
+    "desc": [
+     "Un mur couvert de noms antiques calligraphiés."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Chepsi. Iinekhenmout. Iy. Sobekhotep. Henou. Nouaef. Nefersefkhi. Irti. Seankhenptah. Heni. Meru. Nebetitef. Merirtyfy. Mereri. Merti. Dedi. Intef. Imau. Ankhiry. Butehamon. Ikhtay."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "D",
+    "desc": [
+     "Une ligne finale."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Et tous ceux dont le nom ne nous est pas parvenu : la veuve de Hou, sa fille, les scribes, les ouvriers de 1924."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani suit les noms du doigt."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Plan large",
+    "statut": "F",
+    "desc": [
+     "Tout le mur, et les visiteurs devant."
+    ],
+    "textes": []
+   }
+  ]
+ },
+ {
+  "id": "111",
+  "titre": "Ce que nous ne savons pas",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Panneau final",
+    "statut": "D",
+    "desc": [
+     "Le dernier panneau, entièrement en jaune et en blanc."
+    ],
+    "textes": [
+     {
+      "qui": "LEG",
+      "texte": "Les morts ont-ils « répondu » ? Qui est l’homme de la tombe 7695 ? De quoi souffrait la fille de Hou ?"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan rapproché, Néo (visio)",
+    "statut": "F",
+    "desc": [
+     "Néo."
+    ],
+    "textes": [
+     {
+      "qui": "NÉO",
+      "texte": "C’est le panneau que je préfère."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Moi aussi. C’est celui qui donne envie de continuer."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan rapproché, Mariam (visio)",
+    "statut": "F",
+    "desc": [
+     "Mariam."
+    ],
+    "textes": [
+     {
+      "qui": "MARIAM",
+      "texte": "Le savoir commence là où l’on arrête d’inventer."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "112",
+  "titre": "Les vivants écrivent encore",
+  "chapitre": "VIII",
+  "chapitre_titre": "Ce que les lettres nous laissent",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Gros plan",
+    "statut": "D",
+    "desc": [
+     "Le bol de Qaou, d’après une photographie autorisée ou un dessin validé."
+    ],
+    "textes": []
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "F",
+    "desc": [
+     "Le carnet vert, refermé."
+    ],
+    "textes": []
+   },
+   {
+    "k": 3,
+    "cadre": "Insert",
+    "statut": "F",
+    "desc": [
+     "La photographie rangée dans sa boîte."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Plan d’ensemble, aube",
+    "statut": "F",
+    "desc": [
+     "L’horizon de Bangangté, les collines dans la brume."
+    ],
+    "textes": [
+     {
+      "qui": "CART-F",
+      "texte": "À nous de garder les noms."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "E01",
+  "titre": "Les ouvriers de Qaou",
+  "chapitre": "E",
+  "chapitre_titre": "Épilogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan d’ensemble",
+    "statut": "D/H",
+    "desc": [
+     "Retour au plateau de Qaou en 1924, au soir. Les ouvriers rangent les outils ; des silhouettes de dos, sans visages identifiables."
+    ],
+    "textes": [
+     {
+      "qui": "CART-D",
+      "texte": "Le rapport de Brunton ne nomme qu’un seul Égyptien, le chef d’équipe (reïs) Ali es-Suefi. [Horn 2024]"
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Plan moyen",
+    "statut": "H",
+    "desc": [
+     "Un ouvrier pose le dernier panier près de la caisse aux carnets. Son visage reste dans l’ombre."
+    ],
+    "textes": [
+     {
+      "qui": "CART-H",
+      "texte": "Restitution : aucun portrait de ces ouvriers n’est connu."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Insert",
+    "statut": "F",
+    "desc": [
+     "Le carnet vert d’Amani, ouvert sur une page blanche où elle a écrit : « Et ceux de 1924 »."
+    ],
+    "textes": []
+   },
+   {
+    "k": 4,
+    "cadre": "Plan large, crépuscule",
+    "statut": "F",
+    "desc": [
+     "Le plateau vide, la lumière qui baisse sur le Nil au loin."
+    ],
+    "textes": [
+     {
+      "qui": "RECIT",
+      "texte": "Ils ont rendu ces lettres au monde. Nous ne savons pas leurs noms."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "E02",
+  "titre": "Ce qui suit",
+  "chapitre": "E",
+  "chapitre_titre": "Épilogue",
+  "cases": [
+   {
+    "k": 1,
+    "cadre": "Plan moyen",
+    "statut": "F",
+    "desc": [
+     "Bangangté. Amani à une table, entourée de livres, de photocopies et de son carnet."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Le récit s’arrête ici. L’enquête, non."
+     }
+    ]
+   },
+   {
+    "k": 2,
+    "cadre": "Insert",
+    "statut": "F",
+    "desc": [
+     "Le carnet ouvert sur un sommaire écrit à la main : Les lettres. La pensée égyptienne. Les mémoires africaines."
+    ],
+    "textes": [
+     {
+      "qui": "CART-F",
+      "texte": "Les pages suivantes : anthologie (A01-A24), dossiers thématiques (T01-T16), dossiers comparatifs (C01-C08)."
+     }
+    ]
+   },
+   {
+    "k": 3,
+    "cadre": "Plan rapproché, Amani",
+    "statut": "F",
+    "desc": [
+     "Amani sourit, le crayon entre les dents."
+    ],
+    "textes": [
+     {
+      "qui": "AMANI",
+      "texte": "Les sources sont à la fin. Vérifiez-moi."
+     }
+    ]
+   },
+   {
+    "k": 4,
+    "cadre": "Plan d’ensemble",
+    "statut": "F",
+    "desc": [
+     "Le carnet vert posé sur la table, ouvert, au soleil."
+    ],
+    "textes": [
+     {
+      "qui": "CART-F",
+      "texte": "Fin du récit. Début de l’encyclopédie."
+     }
+    ]
+   }
+  ]
+ }
+]

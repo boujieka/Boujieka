@@ -1,0 +1,13 @@
+{
+ "_note": "Identifiants des tâches Runway (nano-banana-2.1, 1K, 3:4) pour chaque case générée. Les URL signées expirent ; régénérer ou relire via get_task.",
+ "refs": {"amani": "ff219fb4-bbb1-47a3-bc11-13164aaa149f", "neo": "9a237e18-a44a-4ace-b9a4-7bec44a69dbe", "mariam": "04bd91c6-bb2a-45cc-a3be-3ddb53693d0b", "naya": "ccc64bf9-29fd-4b54-9b4d-0fb6ebbe4490"},
+ "P01_2": "d74165a5-5d60-4866-b407-30904c272ffb",
+ "P02_1": "6c2a4e0b-348a-4903-89e2-76e6e2116f7a", "P02_2": "1c9989cc-d8d1-4b0e-b5e5-fe1d13951514",
+ "P02_3": "270254ea-5286-4060-8fea-42fd92ddbf2b", "P02_4": "f32ce64c-33e1-44ab-a3c8-b7f4f1edb8fc",
+ "E01_1": "52ff93da-4b1a-4af6-ad39-e563cbef2dcb", "E01_2": "cbfafed2-63c2-44f0-bd4c-8852dac23054",
+ "E01_3": "f2740b5d-59ce-4f28-b084-a09f20197292", "E01_4": "da685f5f-46a2-42d0-aa91-a6ff75dba271",
+ "E02_1": "fa2c2df5-ee5a-4dc6-bb73-9b489a733454", "E02_2": "c94b14cc-4697-44ca-bae3-7842df819c2e",
+ "E02_3": "22042f54-584c-4204-82bc-a5b42e37ddd1", "E02_4": "1972249d-d285-46a0-ba52-29f94b334382",
+ "112_2": "76093473-ecf0-45b0-872e-4bfd90457e13", "112_3": "1cf7d918-b630-4b68-91fe-d07fa525e061",
+ "112_4": "c51b6f6a-85ac-4bfd-a10e-47eec70990b6"
+}
