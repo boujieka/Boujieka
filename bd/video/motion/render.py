@@ -62,7 +62,7 @@ def speakable(t):
     for a, b in rep.items():
         t = t.replace(a, b)
     t = re.sub(r'\bn° ?', 'numéro ', t)
-    if ENGINE == 'chatterbox':
+    if ENGINE in ('chatterbox', 'runway'):
         t = spell_out(t)
     return re.sub(r'\s+', ' ', t).strip()
 
@@ -72,6 +72,8 @@ def spell_out(t):
     from num2words import num2words
     w = lambda n: num2words(int(n), lang='fr')
     t = re.sub(r'\b([DHF])\b(?=\s*[,:)])', lambda m: {'D': 'Dé', 'H': 'Ache', 'F': 'Èfe'}[m[1]], t)
+    t = re.sub(r'\b(\d{3,4})\s?[-–]\s?(\d{3,4})\b', r'entre \1 et \2', t)  # 2118-1980
+    t = t.replace('Vers entre', 'Entre').replace('vers entre', 'entre')
     t = re.sub(r'(?<=\d)\s?(km|m|kg|g)\b(?=[\s,.;:)]|$)',
                lambda m: ' ' + {'km': 'kilomètres', 'm': 'mètres', 'kg': 'kilos', 'g': 'grammes'}[m[1]], t)
     t = re.sub(r'(\d+),(\d+)', lambda m: f'{w(m[1])} virgule {w(m[2])}', t)
@@ -83,7 +85,9 @@ def spell_out(t):
     rom = lambda r: sum({'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100}[c] * (-1 if i + 1 < len(r) and
                     {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100}[c] < {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100}[r[i + 1]] else 1)
                     for i, c in enumerate(r))
-    t = re.sub(r'\b([IVXLC]+)(e|er)\b', lambda m: num2words(rom(m[1]), lang='fr', to='ordinal'), t)
+    ordo = lambda m: num2words(rom(m[1]), lang='fr', to='ordinal')
+    t = re.sub(r'\b([IVXLC]{2,})(e|er)\b', ordo, t)
+    t = re.sub(r'\b([IVX])(e|er)\b(?=\s+(?:siècle|dynastie|millénaire|roi|pharaon))', ordo, t)
     t = re.sub(r'\b(\d+)(e|er|ère)\b', lambda m: num2words(int(m[1]), lang='fr', to='ordinal'), t)
     t = re.sub(r'\d+', lambda m: w(m[0]), t)
     return t
@@ -449,7 +453,7 @@ def episode(ch, idx):
     last = ch == 'E'
     card([('À nous de garder les noms.' if last else 'À suivre', F('MW-BoldItalic', 110), (255, 255, 255)),
           ('Les sources de chaque case sont dans l’album.', F('MW-Italic', 50), GOLD)], cf,
-         sub=('Voix de synthèse (Chatterbox, Resemble AI, licence MIT)' if ENGINE == 'chatterbox' else 'Voix de synthèse (Piper)') + ' · images : planches de l’album')
+         sub={'chatterbox': 'Voix de synthèse (Chatterbox, Resemble AI, licence MIT)', 'runway': 'Voix de synthèse (Runway)'}.get(ENGINE, 'Voix de synthèse (Piper)') + ' · images : planches de l’album')
     v = os.path.join(W, 'end.mp4'); render_shot(cf, None, 5, v, zoom=0.02); add(v, 5)
     lst = os.path.join(W, 'list.txt')
     open(lst, 'w').write(''.join(f"file '{c}'\n" for c in clips))
