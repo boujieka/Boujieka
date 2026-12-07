@@ -1,0 +1,425 @@
+## I | La question qui traverse le temps | 001–014
+
+### 001 | La photographie
+C1 | Plan large, plongée légère | F
+> Bangangté, saison sèche, matin. Une cour de concession, murs de brique, un manguier. Sur une natte, Amani (16 ans) et Tante Naya trient une vieille boîte en métal pleine de photographies.
+CART-F : Bangangté, Ouest-Cameroun. Aujourd’hui.
+NAYA : Doucement. Le papier est plus vieux que toi.
+C2 | Gros plan | F
+> Les doigts d’Amani tiennent un portrait noir et blanc aux bords dentelés : un homme en boubou, assis, regard droit. Au dos (insert), un nom manuscrit dont la moitié s’est effacée. La main d’Amani en cache le reste au lecteur.
+AMANI : Il y a un nom derrière. Je n’arrive pas à le lire.
+C3 | Plan rapproché, Naya | F
+> Naya prend la photo. Elle ne sourit pas tout de suite. Le temps s’arrête : pas de décor, fond uni ocre.
+NAYA : Ton arrière-grand-père. Son nom, on le prononce encore. Le reste s’efface, si personne ne s’en occupe.
+C4 | Plan moyen | F
+> Amani ouvre un carnet neuf à couverture verte et recopie les lettres encore visibles. Naya la regarde faire.
+RECIT : Ce matin-là, je me suis demandé ce qu’on doit à ceux qui sont partis.
+RECIT : Et ce qu’on peut encore attendre d’eux.
+
+### 002 | Le nom et le souvenir
+C1 | Plan large | F
+> Midi. Repas familial dans la cour : oncles, cousines, enfants. Plats partagés, chaises dépareillées. Rien de rituel n’est montré.
+ONCLE : Amani ! Tu as encore ton carnet ? Tu vas nous mettre dans un livre ?
+COUSINE : Elle va finir professeure.
+C2 | Plan moyen, à l’écart | F
+> Sous le manguier, Naya et Amani, assiettes sur les genoux.
+NAYA : Chaque famille a ses usages. Ce que je peux te dire, je te le dirai. Le reste ne m’appartient pas.
+C3 | Plan rapproché, Amani | F
+> Amani hésite, la fourchette suspendue.
+AMANI : Tata… est-ce qu’on peut encore leur demander quelque chose ? Aux morts ?
+C4 | Plan large, contre-champ sur les collines | F
+> Naya sourit sans répondre. Derrière elles, les collines vertes du plateau.
+NAYA : D’autres se sont posé cette question bien avant nous. Va voir comment ils ont fait.
+
+### 003 | Le message de Néo
+C1 | Plan moyen, écran de téléphone | F
+> Le soir. Amani en appel vidéo. À l’écran, Néo (19 ans), cousin d’Amani, dans une bibliothèque londonienne, casque autour du cou.
+NÉO : Tu tombes bien. Je bosse sur un truc fou pour mon cours d’histoire.
+AMANI : Plus fou que tes mémoires sur les ponts romains ?
+C2 | Insert, écran | D
+> Néo partage une photographie : un bol rouge couvert d’écriture noire, avec crédit lisible en bas.
+LEG : Bol de Qaou. Petrie Museum, UCL, UC16163. [Crédit photographique à obtenir]
+NÉO : Des Égyptiens écrivaient sur des bols comme celui-là. À leurs parents morts.
+C3 | Gros plan, Amani | F
+> Amani se rapproche de l’écran.
+AMANI : Des lettres ? À des morts ?
+NÉO (off) : Pour leur demander de l’aide.
+C4 | Plan moyen, Néo | D
+> Néo brandit un vieux livre relié, titre anglais lisible.
+NÉO : Gardiner et Sethe, 1928. C’est eux qui ont inventé le nom : « lettres aux morts ».
+NÉO : Viens à Londres. Je te montre les vrais.
+
+### 004 | Le départ
+C1 | Plongée, valise | F
+> Une valise ouverte sur un lit. Amani glisse la photographie entre deux pages du carnet vert.
+SON : Zzzip.
+C2 | Plan moyen, seuil | F
+> À l’aube, au portail. Naya ajuste le foulard d’Amani.
+NAYA : Écoute avant d’écrire.
+AMANI : Et après ?
+NAYA : Après, écris ce que tu as entendu. Pas ce que tu voulais entendre.
+C3 | Insert, carnet | F
+> Une double page du carnet : carte à main levée, trois points reliés en pointillés — Bangangté, l’Égypte, Londres.
+RECIT : Trois lieux. Une seule question.
+C4 | Case pleine largeur | F
+> Titre de l’album sur un fond ocre, avec le bol stylisé et le carnet ouvert.
+TITRE : BANA ! LES PISTEURS DU TEMPS
+TITRE : LES LETTRES AUX ANCÊTRES
+
+### 005 | La vitrine
+C1 | Plan large, extérieur | D
+> Londres, ciel gris. Entrée du Petrie Museum, dessinée d’après repérage photographique daté.
+CART-D : Londres. Petrie Museum of Egyptian Archaeology, University College London.
+NÉO : Bienvenue chez Flinders Petrie.
+C2 | Plan d’ensemble, intérieur | D
+> Rangées de vitrines anciennes, serrées, étiquettes jaunies. Amani lève la tête, impressionnée.
+NÉO : Une grande partie de ce que tu vois vient des fouilles de Petrie et de ses équipes, il y a un siècle.
+C3 | Plan moyen | F
+> Une femme d’une cinquantaine d’années, lunettes relevées sur le front, s’approche : Dr Mariam, égyptologue indépendante, amie du professeur de Néo.
+MARIAM : Vous êtes les Pisteurs ? Néo m’a prévenue. Vous venez pour les bols.
+MARIAM : Regardez d’abord. Lire viendra après.
+C4 | Plan rapproché, reflet | F
+> Amani devant une vitrine. Son reflet se superpose à un bol de terre rouge.
+AMANI (pensée) : Une écuelle. Juste une écuelle…
+
+### 006 | Deux bols
+C1 | Plan d’ensemble, salle d’étude | D
+> Une salle d’étude. Sur une table recouverte de mousse grise, deux bols : UC16163 (Qaou) et UC16244 (Hou). Mariam porte des gants de nitrile.
+MARIAM : Deux bols. Deux familles. Deux cimetières de Haute-Égypte.
+C2 | Insert, règle graduée | D
+> Une règle de conservateur posée près du bol de Qaou.
+LEG : Qaou : 6 cm de haut, 19,5 cm de diamètre. [Miniaci 2016]
+NÉO : Il tiendrait dans mes deux mains.
+C3 | Plan rapproché, Amani penchée | D
+> Amani tourne la tête pour voir l’extérieur du bol.
+AMANI : Celui-là est écrit dedans… et dehors aussi.
+MARIAM : Bien vu. C’est important. Garde-le en tête.
+C4 | Gros plan, étiquette | D
+> Néo déchiffre une petite étiquette d’inventaire.
+NÉO : « Letter to the dead. » Lettre au mort.
+
+### 007 | L’encre et le temps
+C1 | Très gros plan | D/H
+> L’encre noire, craquelée, sur la céramique rouge.
+MARIAM : De l’encre noire sur un bol rouge. Le rouge revient souvent dans les objets rituels.
+MARIAM : Mais attention : « souvent » ne veut pas dire « toujours ».
+C2 | Insert en deux parties | D
+> À gauche, un signe en écriture hiératique, cursive. À droite, son équivalent hiéroglyphique tiré d’une édition moderne. Flèche entre les deux.
+MARIAM : C’est du hiératique, l’écriture rapide des scribes. Les beaux hiéroglyphes de nos livres sont une transcription moderne.
+C3 | Schéma | D
+> Le bol vu de dessus et de côté : 10 colonnes à l’intérieur, 5 à l’extérieur.
+LEG : 10 colonnes dedans, 5 dehors. [Miniaci 2016]
+C4 | Plan moyen | F
+> Amani commence à dessiner un signe dans son carnet. Mariam pose doucement la main sur la page.
+MARIAM : On ne recopie pas un signe qu’on n’a pas su lire. Sinon, on fabrique des faux sans le vouloir.
+AMANI : D’accord. Je dessine le bol, alors.
+
+### 008 | Trois messages
+C1 | Schéma sur le carnet | D
+> Dessin d’Amani : l’intérieur du bol, une flèche de « Chepsi » vers « Iinekhenmout, son père ».
+LEG : Lettre 1 : intérieur du bol de Qaou.
+MARIAM (off) : Un fils, Chepsi, écrit à son père.
+C2 | Schéma | D
+> L’extérieur du bol, une flèche de « Chepsi » vers « Iy, sa mère ».
+LEG : Lettre 2 : extérieur du bol de Qaou.
+MARIAM (off) : Puis, au dos, à sa mère.
+C3 | Schéma | D
+> Le bol de Hou : une flèche d’« une veuve » vers « Nefersefkhi, son époux ».
+LEG : Lettre 3 : bol de Hou.
+MARIAM (off) : Ici, une veuve écrit à son mari.
+C4 | Plan rapproché, Néo et Amani | D/F
+> Les trois flèches du carnet aboutissent à un grand point d’interrogation.
+NÉO : Et les réponses ?
+MARIAM (off) : On n’en a aucune.
+NÉO : Donc on n’entend que la moitié de la conversation.
+
+### 009 | Lire sans deviner
+C1 | Plan moyen | D
+> Mariam ouvre côte à côte un gros volume relié (Gardiner & Sethe 1928) et une tablette affichant la traduction en ligne de l’UCL.
+MARIAM : Une traduction, c’est une suite de décisions. Deux savants sérieux peuvent ne pas décider pareil.
+C2 | Insert, deux étiquettes | D
+> Un même mot du bol de Qaou, avec deux étiquettes : « cachot (?) » d’après l’UCL, « forteresse » d’après Miniaci (2016).
+LEG : Un même passage, deux lectures.
+NÉO : Cachot ou forteresse ? Ça change tout.
+C3 | Insert, translittération | D/F
+> Une ligne de translittération où une lacune est marquée par […].
+MARIAM : Ces crochets disent : ici, l’objet est abîmé. On ne sait pas.
+MARIAM : C’est l’honnêteté du traducteur.
+C4 | Gros plan, carnet | F
+> Amani trace trois colonnes : D, H, F.
+AMANI : D pour document. H pour hypothèse. F pour fiction.
+AMANI : Je ne les mélange plus.
+
+### 010 | Une dispute
+C1 | Plan moyen, Mariam | D
+> Mariam lit la tablette.
+MARIAM : Chepsi rappelle à son père une phrase qu’il lui aurait dite…
+CIT : « Tous mes biens sont confiés à mon fils Chepsi, avec mes champs. » [UCL]
+C2 | Insert, carnet de Néo | F
+> Néo griffonne des parcelles et un point d’interrogation.
+NÉO : Il y a un conflit sur l’héritage. Mais pourquoi écrire à un mort ? Il n’y avait pas de tribunal ?
+C3 | Plan rapproché, Mariam | H
+> Mariam, pensive.
+MARIAM : Il y avait sans doute d’autres recours. Mais c’est son père qui lui avait donné ces biens.
+MARIAM : Qui mieux que lui pouvait le défendre ?
+C4 | Fondu enchaîné | F
+> La surface rouge du bol se change en berge de terre ocre, le reflet du néon devient un soleil.
+RECIT : Alors j’ai essayé d’imaginer Chepsi.
+
+### 011 | Au bord du Nil
+C1 | Plan d’ensemble | H
+> Paysage restitué : le Nil, des champs inondés en carrés, des digues, et à l’horizon la ligne pâle du désert.
+CART-H : Qaou, fin du IIIe millénaire av. J.-C. (datation discutée). Restitution.
+C2 | Plan large | H
+> Un village de maisons en brique crue, toits plats, fumée.
+SON : Mêêê… (chèvres)
+C3 | Plan moyen | H/F
+> Chepsi, la trentaine, pagne de lin court, travaille un canal d’irrigation avec une houe de bois.
+CART-H : Chepsi : personnage attesté. Son visage et ses vêtements sont restitués.
+C4 | Plan large, dos de Chepsi | F
+> Chepsi s’arrête et regarde vers la lisière du désert, où se trouve la nécropole.
+RECIT : Là-bas, sur le sable, il y avait ses morts.
+
+### 012 | Le repas
+C1 | Plan moyen, couleurs adoucies (souvenir) | D
+> Souvenir : Iinekhenmout, homme âgé, porte une patte avant de bœuf.
+CART-D : Souvenir évoqué dans la lettre de Chepsi.
+C2 | Plan moyen | D
+> Chepsi arrive avec un autre homme, Nouaef, dont on ne sait presque rien.
+CART-D : Nouaef. Son rôle n’est pas expliqué dans la lettre.
+C3 | Plan rapproché, Iinekhenmout | D
+> Le père ouvre les bras.
+CIT : « Soyez les bienvenus, tous les deux. Asseyez-vous, mangez de la viande ! » [UCL]
+C4 | Le souvenir se referme comme un rideau | D/H
+> Le bord de l’image se dissout en grain de papier.
+CART-H : Le lieu de ce repas est incertain : « cachot » ? « forteresse » ?
+
+### 013 | L’absence
+C1 | Plan moyen, couleurs normales | F
+> Présent de Chepsi. La même natte, la même lampe. Une place vide.
+SON : Tac… (un bol posé)
+C2 | Plan large | F
+> Chepsi devant ses champs au coucher du soleil.
+CHEPSI (pensée) : Il l’avait dit. Devant témoins.
+C3 | Plan d’ensemble | F
+> Au loin, une silhouette tend un cordeau entre deux piquets. On ne voit pas son visage.
+CART-F : Scène inventée.
+C4 | Gros plan | F
+> Le visage inquiet de Chepsi.
+CHEPSI : Père…
+
+### 014 | Le premier indice
+C1 | Plan rapproché, retour à Londres | D/F
+> Mariam pose un dossier cartonné sur la table : « Qau 7695 ».
+NÉO : Attends. Le bol est adressé au père et à la mère.
+NÉO : Deux destinataires.
+C2 | Insert, plan de tombe | D
+> Une coupe de tombe tirée des archives de fouille : un puits, une petite chambre, un seul corps allongé.
+MARIAM : Mais on n’a trouvé qu’un seul corps dans cette tombe. Un homme.
+C3 | Plan rapproché, Amani | F
+> Amani regarde le bol, puis le dessin.
+AMANI : Alors… à qui l’avait-on confié ?
+C4 | Gros plan, numéro d’inventaire | D
+> Silence. Le numéro UC16163 à l’encre blanche sur la terre rouge.
+CART-D : Qaou, tombe 7695. La question reste ouverte.
+
+## II | Chepsi et la dette des vivants | 015–028
+
+### 015 | La terre
+C1 | Plan large | H/F
+> Qaou. Chepsi longe la limite d’un champ avec un voisin âgé (personnage fictif).
+CHEPSI : Ce champ, mon père l’a dit devant témoins : il est à moi.
+C2 | Insert | H
+> Piquets et cordeau tendu marquent une limite de parcelle.
+VOISIN (off) : Les témoins aussi meurent, Chepsi.
+C3 | Plan rapproché, le voisin | F
+> Le voisin hausse les épaules.
+VOISIN : Et les morts ne labourent plus.
+C4 | Gros plan, poing | F
+> Le poing de Chepsi se serre sur le manche de sa houe.
+CHEPSI : Les morts ne labourent pas. Mais ils jugent.
+
+### 016 | Les biens du père
+C1 | Plan moyen, souvenir | D
+> Iinekhenmout, assis sous un auvent, parle à Chepsi, plus jeune.
+CIT : « Tous mes biens sont confiés à mon fils Chepsi, avec mes champs. » [UCL]
+C2 | Plan rapproché | H
+> Le jeune Chepsi baisse les yeux, ému.
+CHEPSI (jeune) : Je ne t’oublierai pas, père.
+CART-H : Réplique inventée.
+C3 | Cartouche documentaire seul | D
+> Fond de papier ancien.
+CART-D : Cette phrase du père, c’est Chepsi qui la rapporte. Nous n’avons pas d’autre témoin.
+C4 | Retour au présent de Chepsi | F
+> Chepsi au milieu du champ, seul.
+SON : Fffff… (le vent)
+
+### 017 | Le frère
+C1 | Plan large | H
+> Une enceinte de brique au bord du désert. Sobekhotep, frère de Chepsi, y est en service.
+CART-H : Selon une lecture proposée par G. Miniaci (2016), Sobekhotep vivait dans une « forteresse ». Hypothèse.
+C2 | Plan moyen | H/F
+> Les deux frères se saluent, mains sur les épaules. Aucune tension montrée.
+SOBEKHOTEP : Tu es venu de loin.
+CHEPSI : Père voulait nous voir tous les deux.
+C3 | Plan rapproché, Chepsi | F
+> Chepsi regarde son frère s’éloigner vers son poste.
+C4 | Cartouche de méthode | D
+> Fond uni.
+CART-D : Les lettres ne disent rien du caractère de Sobekhotep. Nous ne lui prêtons aucune intention.
+
+### 018 | La nouvelle
+C1 | Plan large | F
+> Un messager (fictif), couvert de poussière, entre dans le village.
+SON : Tap tap tap…
+C2 | Plan moyen | D
+> La famille rassemblée. Une femme se couvre le visage.
+MESSAGER : Sobekhotep est mort. Là-bas, loin d’ici.
+CART-D : Chepsi écrit qu’il a ramené son frère « d’une autre ville ».
+C3 | Plan rapproché | F
+> Chepsi se lève.
+CHEPSI : Je vais le chercher. Il reposera ici, avec les siens.
+C4 | Plan large, aube | F
+> Chepsi part à pied vers le fleuve, dans la lumière rose.
+
+### 019 | Le voyage du corps
+C1 | Plan large | H
+> Une barque sur le Nil. Un corps enveloppé de nattes est allongé à l’avant.
+CART-H : La lettre ne décrit pas le transport. Restitution prudente.
+C2 | Plan moyen | F
+> Chepsi veille, assis près du corps.
+CHEPSI : Encore deux jours, frère.
+C3 | Plan d’ensemble | H
+> La barque accoste à Qaou. Des proches attendent sur la berge.
+C4 | Gros plan, mains de Chepsi | D/F
+> Les mains de Chepsi, abîmées par la rame.
+RECIT : Ce qu’il a fait pour son frère, il le rappellera deux fois. À son père et à sa mère.
+
+### 020 | La dette
+C1 | Plan moyen | D
+> Chepsi devant une réserve : sacs, jarres.
+CIT : « …alors que trente mesures d’orge raffinée lui étaient dues sur un prêt… » [UCL]
+C2 | Insert | D
+> Un ballot de vêtements noué.
+LEG : Un ballot de vêtements.
+C3 | Insert, nature morte | D
+> Six petits sacs d’orge fine, une pelote de lin, une coupe.
+LEG : Six mesures d’orge fine, une pelote (?) de lin, une coupe.
+C4 | Plan rapproché, Chepsi épuisé | D
+> Chepsi assis par terre, dos contre une jarre.
+CIT : « J’ai fait pour lui ce qui n’était pas dû. » [UCL]
+
+### 021 | Le linceul
+C1 | Insert | D
+> Des pièces de lin blanc pliées en pile.
+CIT : « …et je lui ai donné un linceul. » [UCL, lettre à la mère]
+C2 | Plan moyen, pudique | H
+> Des femmes de la famille préparent le corps derrière un rideau. On ne voit que des silhouettes et le tissu.
+CART-H : Aucun détail d’embaumement : la lettre n’en dit rien.
+C3 | Plan rapproché | F
+> Chepsi, seul, assis dehors, la tête dans les mains.
+C4 | Insert | H
+> Une lampe à huile de terre cuite, flamme droite.
+SON : …
+
+### 022 | L’inhumation
+C1 | Plan d’ensemble | H
+> Une petite procession avance sur le sable de la nécropole.
+SON : Ouuuh… (pleureuses, à distance)
+C2 | Plan en coupe | D
+> On descend le corps dans un puits peu profond vers une chambre latérale.
+CIT : « Je l’ai placé dans sa ville, parmi ses morts, hommes et femmes. » [UCL, lettre à la mère]
+C3 | Plan rapproché | H
+> Un homme ferme l’entrée de la chambre avec un muret de briques crues.
+CART-H : Restitution d’après les tombes à puits de Qaou.
+C4 | Plongée sur le puits | F
+> Chepsi au bord du puits, son ombre tombe dedans.
+RECIT : Retenez ce geste : un frère, un puits, un muret.
+RECIT : Il reviendra.
+
+### 023 | Henou, fils de Sher
+C1 | Gros plan, fac-similé | D
+> Le nom « Henou, fils de Sher » en hiératique (d’après un fac-similé validé uniquement).
+CART-D : Henou, fils de Sher : un nom qui apparaît dans la lettre au père.
+C2 | Demi-case gauche, couleurs froides | D
+> Lecture A, illustrée par une silhouette qui s’éloigne vers le désert.
+LEG : Lecture A (traduction UCL) : Henou « a été emporté ». Il est désormais « avec toi, dans la même ville » : chez les morts.
+C3 | Demi-case droite, couleurs chaudes | D
+> Lecture B, illustrée par une silhouette qui plante un piquet dans le champ de Chepsi.
+LEG : Lecture B (Miniaci 2016) : Henou cherche à s’emparer des biens de Chepsi.
+C4 | Plan moyen, Néo et Mariam (Londres) | F
+> Retour au présent, une case brève.
+NÉO : Il est mort ou il est voleur ?
+MARIAM : Le texte nous laisse le choix. Notre album le laissera aussi.
+
+### 024 | La ville des morts
+C1 | Case symbolique, fond sombre #24343A, traits or | D/H
+> Une cité de silhouettes dorées. Des scribes assis tiennent des palettes.
+CIT : « Tu dois aller en jugement avec lui maintenant, puisque tes scribes sont avec toi, dans la même ville. » [UCL]
+C2 | Même univers | H
+> Iinekhenmout, de dos, avance parmi les silhouettes.
+CART-H : Image symbolique. Elle traduit une croyance, pas une vision de l’au-delà.
+C3 | Retour au réel | D
+> Le bol posé sur la mousse grise, à Londres.
+C4 | Plan rapproché, Mariam | D
+> Mariam enlève ses gants.
+MARIAM : Pour Chepsi, les morts avaient leurs tribunaux et leurs scribes. Un procès pouvait continuer de l’autre côté.
+
+### 025 | Qui écrit ?
+C1 | Plan moyen | H
+> Chepsi assis face à un scribe (fictif) en tailleur, palette sur les genoux.
+CART-H : A-t-il écrit lui-même ou dicté à un scribe ? On l’ignore.
+C2 | Insert | H
+> Le calame de jonc, le godet d’encre noire, la palette de bois.
+SON : Scritch…
+C3 | Plan rapproché | D
+> Le scribe trace la première colonne à l’intérieur du bol rouge.
+CIT : « C’est Chepsi qui parle à son père Iinekhenmout. » [UCL]
+C4 | Plan moyen | H
+> Chepsi récite à voix haute pendant que le scribe écrit.
+CART-H : Les lettres étaient probablement dites à voix haute avant d’être déposées. [Troche 2018]
+CHEPSI : …Est-ce que je dois être maltraité devant toi ?
+
+### 026 | La mère et les cailles
+C1 | Plan moyen, souvenir aux tons chauds | D
+> Iy, âgée, assise à l’ombre d’une palissade.
+CIT : « Apporte-moi des cailles, que je les mange. » [UCL]
+C2 | Plan moyen | D
+> Chepsi revient en tenant des oiseaux par les pattes.
+LEG : Sept cailles.
+C3 | Plan rapproché, Iy | H
+> Iy sourit à son fils.
+IY : Tu n’as jamais oublié.
+CART-H : Réplique inventée.
+C4 | Plan rapproché | D
+> Le scribe a retourné le bol et écrit à l’extérieur.
+CIT : « C’est Chepsi qui parle à sa mère Iy. » [UCL]
+
+### 027 | Qui versera l’eau ?
+C1 | Plan moyen | D
+> Restitution : Chepsi verse de l’eau d’une cruche devant une petite stèle de tombe.
+CIT : « Qui donc versera l’eau pour toi ? » [UCL]
+C2 | Gros plan | H
+> Le filet d’eau tombe sur le sable et s’y enfonce.
+SON : Floc…
+C3 | Plan rapproché, Mariam (Londres) | D/H
+> Mariam, avec un demi-sourire.
+MARIAM : C’est poli, mais c’est une menace. Si tu ne m’aides pas, qui s’occupera de ton culte ?
+C4 | Insert, carnet | F
+> Amani écrit un mot en majuscules : « CONTRAT ».
+AMANI : Offrandes contre protection.
+
+### 028 | À l’extérieur
+C1 | Gros plan, extérieur du bol | D
+> Les cinq colonnes de la face extérieure.
+CART-D : Chepsi s’adresse à Iy, sa mère.
+C2 | Vignette | D
+> Rappel des sept cailles.
+CIT : « Est-ce que je dois être maltraité devant toi, alors que les enfants sont mécontents de ton fils ? » [UCL]
+C3 | Plan rapproché, Chepsi | D
+> Chepsi, la voix tendue.
+CIT : « Puisses-tu juger entre moi et Sobekhotep ! » [UCL]
+CART-D : Pour la première fois, le frère est nommé.
+C4 | Plan large, le bol achevé | D
+> Le bol posé, l’encre qui sèche.
+CIT : « Faire le mal est pénible pour les dieux ! » [UCL]
