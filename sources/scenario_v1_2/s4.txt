@@ -1,0 +1,373 @@
+## VII | Les mémoires en dialogue | 085-098
+
+### 085 | Retour
+C1 | Plan d’ensemble | F
+> Bangangté sous une pluie fine. Une moto-taxi dépose Amani devant la concession.
+CART-F : Bangangté. Trois semaines plus tard.
+SON : Vrrr…
+C2 | Plan moyen | F
+> Naya attend au portail, un pagne sur la tête contre la pluie.
+NAYA : Tu as maigri. Londres ne nourrit pas.
+C3 | Plan rapproché | F
+> Elles s’embrassent.
+AMANI : Tata, j’ai tellement de choses à te raconter.
+C4 | Insert | F
+> Le carnet vert, gonflé, plein de pages ajoutées et de coins cornés.
+
+### 086 | Le récit
+C1 | Plan moyen, veillée | F
+> Le soir, autour d’une lampe. Amani parle, Naya écoute, des cousins s’approchent.
+AMANI : Il y avait un homme, Chepsi…
+C2 | Vignettes en mosaïque | D
+> Rappels dessinés : le bol de Qaou, les sept cailles, la veuve de Hou, la stèle de Nebetitef.
+C3 | Plan rapproché, Naya | F
+> Naya, attentive, les mains jointes.
+C4 | Plan rapproché, Naya | F
+> Naya parle lentement.
+NAYA : Ils écrivaient à des morts qu’ils avaient connus. Des visages, pas des légendes.
+
+### 087 | Ce que Naya peut dire
+C1 | Plan d’ensemble, de loin | F
+> Un coin de la concession, entre des arbres, montré de loin et flou.
+CART-F : Ce lieu n’est représenté qu’avec l’accord de la famille consultée. Sinon, le décor est inventé.
+C2 | Plan rapproché, Naya | F
+> Naya regarde dans cette direction sans la désigner.
+NAYA : Ici, il y a des choses qu’on montre, et d’autres qu’on garde pour la famille.
+C3 | Plan rapproché, Amani | F
+> Amani range son crayon dans la spirale du carnet.
+AMANI : Je ne dessinerai que ce que tu me dis de dessiner.
+C4 | Plan large | F
+> Les deux femmes de dos, face au paysage.
+
+### 088 | Récents ou lointains ?
+C1 | Plan moyen | D
+> Amani relit une page imprimée : l’article de Miniaci, surligné.
+LEG : Les lettres ne s’adressent pas à des figures d’ancêtres, mais à des membres de la famille morts récemment. [Miniaci 2016]
+C2 | Plan rapproché, Amani | F
+> Amani, déconcertée.
+AMANI : Alors mon titre est faux. « Les Lettres aux Ancêtres »… Ils n’écrivaient pas aux ancêtres !
+C3 | Plan rapproché, Naya | F
+> Naya, avec un sourire en coin.
+NAYA : Qu’est-ce qu’un ancêtre ? Un mort dont on se souvient encore. Le père de Chepsi est devenu un ancêtre pour nous, puisque tu me parles de lui.
+C4 | Plan moyen, écran | F
+> Mariam en visioconférence sur la tablette.
+MARIAM : Garde ton titre. Mais dis au lecteur ce qu’il cache. C’est ça, la différence entre un titre et un mensonge.
+
+### 089 | Partis vivants
+C1 | Insert, colonnes de hiéroglyphes stylisées et non lisibles | D*
+> Une paroi de pyramide évoquée, sans signes lisibles.
+CIT : « Tu n’es pas parti mort, tu es parti vivant. » [Textes des Pyramides 213, § 134a, d’après Troche 2018]
+C2 | Plan rapproché, Mariam (visio) | D
+> Mariam.
+MARIAM : Pour les Égyptiens, les morts restaient membres de la société. On pouvait leur parler, et ils avaient des devoirs.
+C3 | Plan rapproché, Amani | F
+> Amani écrit « membres de la société » dans son carnet.
+C4 | Cartouche | D
+> Fond de papier.
+CART-D : La traduction française de ce passage reste à établir sur l’édition.
+
+### 090 | Les appels aux vivants
+C1 | Plan moyen, restitution | D
+> Une stèle à l’entrée d’une tombe ; un passant ralentit.
+LEG : Les « appels aux vivants » : sur sa tombe, le mort demande aux passants de dire pour lui une formule d’offrande.
+C2 | Insert | D
+> La formule d’offrande, symbolisée par du pain, de la bière, une volaille.
+C3 | Plan rapproché, Néo (visio) | D
+> Néo, depuis Londres.
+NÉO : La conversation marche dans les deux sens. Les morts aussi demandaient quelque chose.
+C4 | Plan rapproché, Amani | F
+> Amani sourit.
+AMANI : Une demande de chaque côté. Un contrat, encore.
+
+### 091 | Un père et un fils
+C1 | Insert | D
+> Un papyrus couvert de colonnes cursives.
+LEG : Le sortilège 38 des Textes des Sarcophages ressemble, par son contenu, à une lettre aux morts. [De Jong 1995, cité par Troche 2018]
+C2 | Plan moyen | H
+> Silhouettes d’un père défunt et de son fils, dos à dos.
+CART-H : Image symbolique.
+C3 | Plan rapproché, Mariam (visio) | D
+> Mariam.
+MARIAM : Les lettres font partie d’un ensemble plus large d’échanges entre les vivants et les morts.
+C4 | Plan rapproché, Amani | F
+> Amani dessine un réseau de flèches dans le carnet.
+
+### 092 | L’Égypte d’aujourd’hui
+C1 | Insert, article | D
+> L’en-tête d’un article à l’écran.
+LEG : H. el-Leithy, « Letters to the Dead in Ancient and Modern Egypt », 2003.
+C2 | Plan moyen, image générique | H
+> Des papiers pliés déposés près d’un sanctuaire. Aucun lieu identifiable.
+CART-H : Image générique. Contenu de l’article à vérifier avant tout dessin précis.
+C3 | Plan rapproché, Mariam (visio) | D
+> Mariam, ferme.
+MARIAM : Une ressemblance n’est pas une continuité prouvée. Quatre mille ans, c’est long.
+C4 | Plan rapproché, Néo | F
+> Néo, pensif.
+NÉO : Mais la question, elle, n’a pas vieilli.
+
+### 093 | Ce qu’on ne compare pas
+C1 | Insert, carnet | F
+> Deux colonnes : « Égypte ancienne » et « Bangangté ».
+LEG : Supports. Destinataires. Demandes. Gardiens.
+C2 | Gros plan | F
+> Amani raye deux mots : « même origine ».
+AMANI : Pas d’origine commune. Pas d’équivalence. Des questions qui se ressemblent, c’est tout.
+C3 | Plan rapproché, Naya | F
+> Naya hoche la tête.
+NAYA : Tu commences à parler comme une vieille.
+C4 | Plan moyen, Mariam (visio) | F
+> Mariam rit.
+MARIAM : Comparer, c’est d’abord mesurer les différences.
+
+### 094 | Consentement
+C1 | Plan moyen | F
+> Amani, carnet ouvert, s’approche de Naya.
+AMANI : Je pourrais dessiner l’endroit dont tu m’as parlé ? Pour l’exposition ?
+C2 | Plan rapproché, Naya | F
+> Naya pose une main sur le carnet.
+NAYA : Pas celui-là.
+C3 | Plan rapproché | F
+> Amani ferme le carnet, sans protester.
+AMANI : D’accord.
+C4 | Plan d’ensemble | F
+> Le paysage des collines. Aucune case ne montre le lieu.
+RECIT : Ce que je n’ai pas dessiné fait aussi partie de l’histoire.
+
+### 095 | Le soin des vivants
+C1 | Plan moyen | F
+> Une jeune cousine, fiévreuse, au dispensaire. Une infirmière prend sa température.
+INFIRMIÈRE : On va la garder jusqu’à ce soir.
+C2 | Plan moyen | F
+> Naya prépare un bouillon dans la cuisine.
+C3 | Plan rapproché, Amani | F
+> Amani au chevet de sa cousine.
+AMANI (pensée) : La fille de Hou aussi avait sa mère à son chevet.
+C4 | Gros plan | F
+> Des mains qui en tiennent d’autres.
+CART-F : Les soins humains restent au premier plan.
+
+### 096 | Le brouillon
+C1 | Plan moyen, nuit | F
+> Amani écrit une lettre à son arrière-grand-père, sous la lampe.
+CART-F : Exercice de mémoire. Ni rite, ni demande.
+C2 | Insert | F
+> Des ratures. Le nom est désormais écrit en entier en haut de la page, mais caché au lecteur par le bras d’Amani.
+C3 | Plan moyen | F
+> Naya lit par-dessus l’épaule d’Amani.
+NAYA : Tu l’as bien écrit, son nom. Toutes les lettres.
+C4 | Plan rapproché | F
+> Amani lève les yeux. Silence.
+
+### 097 | Néo et les sources
+C1 | Plan moyen, écran | F
+> Néo en visio, entouré de livres.
+NÉO : Je t’envoie la bibliographie. Vingt-sept références.
+C2 | Insert, écran | D
+> Un document : une liste de références, triées par auteur.
+C3 | Plan rapproché, Néo | F
+> Néo, sérieux pour une fois.
+NÉO : Chaque phrase de nos panneaux aura sa source. Sinon, on l’enlève.
+C4 | Plan rapproché, Amani | F
+> Amani sourit.
+AMANI : Même la mienne ?
+NÉO : Surtout la tienne. Ta source, c’est toi.
+
+### 098 | L’objet rendu au silence
+C1 | Insert | F
+> La photographie retourne dans la boîte en métal.
+C2 | Insert | D
+> Le carnet ouvert sur le dessin du bol de Qaou, avec ses deux faces.
+C3 | Plan rapproché, Naya | F
+> Naya referme la boîte.
+NAYA : On la ressortira. Elle ne s’use pas à être regardée.
+C4 | Plan d’ensemble, nuit | F
+> La concession sous les étoiles. Une seule lampe.
+
+## VIII | Ce que les lettres nous laissent | 099-112
+
+### 099 | Le projet
+C1 | Plan d’ensemble | F
+> Une salle du centre culturel de la ville (lieu fictif). De grandes feuilles blanches sont punaisées au mur.
+AMANI : On va tout raconter. Avec les sources.
+C2 | Plan moyen | F
+> Des gommettes de couleur : vertes pour D, jaunes pour H, roses pour F.
+AMANI : Vert : on sait. Jaune : on suppose. Rose : on invente.
+C3 | Plan moyen | F
+> Des enfants du quartier, curieux, aident à découper.
+ENFANT : Et le rose, c’est mal ?
+AMANI : Non. C’est permis, à condition de le dire.
+C4 | Insert | F
+> Le titre peint sur une banderole.
+TITRE : Écrire aux morts : ce que l’on sait, ce que l’on suppose.
+
+### 100 | Panneau 1 : un corpus ouvert
+C1 | Panneau | D
+> Le premier panneau, lisible.
+LEG : Environ 15 lettres (Carlos Museum) ; environ 18 documents (Miniaci 2016) ; 21 lettres sur 19 objets (Donnat Beauquier 2014, d’après Troche 2018).
+C2 | Plan rapproché, Néo (visio) | D
+> Néo, sur une tablette posée sur une chaise.
+NÉO : Le chiffre change selon ce qu’on décide d’appeler une « lettre ».
+C3 | Insert | D
+> Trois points d’interrogation sur des vignettes : Gef (Boston), le bol de Moscou, le vase de Munich.
+LEG : Cas discutés.
+C4 | Plan rapproché, Amani | F
+> Amani colle une gommette verte.
+AMANI : Une vingtaine, selon la définition. Je l’écris comme ça.
+
+### 101 | Panneau 2 : la carte
+C1 | Panneau | D
+> Une carte de l’Égypte avec ses points : Saqqara, Assiout, Qaou, Hou, Naga ed-Deir, Thèbes et Deir el-Médineh, Qoubbet el-Hawa.
+C2 | Insert | D
+> Une légende : pastilles pleines (« contexte connu ») et pastilles vides (« acheté »).
+C3 | Plan rapproché, Néo (visio) | D
+> Néo.
+NÉO : Regarde : beaucoup de pastilles vides. La plupart des lettres viennent du marché de l’art.
+C4 | Plan rapproché, un enfant | F
+> Un enfant pose le doigt sur Qaou.
+ENFANT : C’est là, le bol à deux lettres ?
+AMANI : C’est là.
+
+### 102 | Panneau 3 : deux mille ans
+C1 | Panneau | D
+> Une frise du temps, de la fin de l’Ancien Empire à la Basse Époque.
+C2 | Insert | D
+> Un pic de pastilles à la Première Période intermédiaire.
+LEG : Le plus grand nombre de lettres date de la Première Période intermédiaire.
+C3 | Plan rapproché, Mariam (visio) | H
+> Mariam.
+MARIAM : Une époque où le pouvoir était plus local. C’est l’hypothèse de Sylvie Donnat pour expliquer ce pic.
+C4 | Plan rapproché, Amani | F
+> Amani colle une gommette jaune à côté de l’explication.
+
+### 103 | Panneau 4 : anatomie d’une lettre
+C1 | Panneau | D
+> Un schéma en quatre blocs colorés.
+LEG : Adresse. Salutation. Problème. Demande.
+C2 | Insert | D
+> L’exemple choisi : le bol du Louvre (« Ô Mereri, né de Merti ! »).
+C3 | Plan rapproché, Néo (visio) | D
+> Néo.
+NÉO : Ce n’est pas un modèle fixe. Plutôt un air de famille.
+C4 | Plan moyen | F
+> Deux enfants lisent les blocs à voix haute, chacun leur tour.
+ENFANT : « Adresse… »
+ENFANT 2 : « …demande ! »
+
+### 104 | Panneau 5 : trois demandes
+C1 | Panneau, section 1 | D
+> Le pictogramme du champ.
+LEG : Héritage : Qaou, le lin du Caire, la coupe d’Oxford.
+C2 | Panneau, section 2 | D
+> Le pictogramme du lit.
+LEG : Protection ou maladie : Hou, le bol du Caire, N 3500, la stèle de Nebetitef.
+C3 | Panneau, section 3 | D
+> Le pictogramme du berceau.
+LEG : Naissance : Chicago, le papyrus de Berlin, les figurines.
+C4 | Plan rapproché, Amani | F
+> Amani recule pour regarder l’ensemble.
+AMANI : Un champ, un lit, un berceau. C’est toute une vie.
+
+### 105 | Panneau 6 : la tombe 7695
+C1 | Panneau | D
+> La coupe de la tombe, agrandie.
+C2 | Insert | H
+> Trois étiquettes jaunes : « père (1928) », « tombe ouverte (2018) », « frère (2016) ».
+C3 | Insert | D
+> En gros caractères : « QUESTION OUVERTE ».
+C4 | Plan moyen | F
+> Un enfant lève la main.
+ENFANT : Mais c’est laquelle, la vraie ?
+AMANI : On ne sait pas. Et c’est ça qui est passionnant.
+
+### 106 | Les objets et leurs droits
+C1 | Panneau | D
+> Une liste des provenances.
+LEG : Chicago : acheté au Caire en 1929. Emory : marché de l’art du Caire en 1958.
+C2 | Insert | D
+> Une ligne de crédits photographiques en petits caractères.
+C3 | Plan rapproché, Néo (visio) | F
+> Néo.
+NÉO : On ne montre pas une photo sans autorisation. Même pour une expo de quartier.
+C4 | Plan rapproché, Amani | F
+> Amani colle les crédits sous chaque image.
+AMANI : Chaque objet a une histoire. Celle de son voyage aussi.
+
+### 107 | Visioconférence
+C1 | Plan moyen | F
+> Mariam apparaît sur grand écran devant les enfants assis par terre.
+MARIAM : Bonjour, Bangangté !
+ENFANTS : Bonjouuur !
+C2 | Plan rapproché, Mariam | F
+> Mariam, chaleureuse.
+MARIAM : Une règle, une seule : les noms anciens, on les écrit tels qu’ils sont. On n’en invente pas.
+C3 | Plan moyen | F
+> Un enfant, intimidé.
+ENFANT : Et si on ne connaît pas le nom ?
+MARIAM : Alors on écrit « inconnu ». C’est un mot très respectable.
+C4 | Plan large | F
+> Naya, au fond de la salle, sourit.
+
+### 108 | La question de Naya
+C1 | Plan moyen | F
+> Naya s’avance devant les panneaux.
+NAYA : Et vous ? Qu’auriez-vous demandé, vous, si vous aviez écrit sur un bol ?
+C2 | Plan d’ensemble | F
+> Des visages pensifs : enfants, Amani, Néo à l’écran.
+C3 | Plan rapproché, Amani | F
+> Amani baisse les yeux vers son carnet.
+C4 | Plan large | F
+> Le silence dans la salle.
+RECIT : Personne n’a répondu tout de suite. C’était une bonne question.
+
+### 109 | La lettre d’Amani
+C1 | Plan moyen | F
+> Amani, debout, tient sa feuille.
+CART-F : Création contemporaine.
+AMANI : J’ai écrit à mon arrière-grand-père.
+C2 | Plan rapproché | F
+> Amani lit.
+AMANI : « Je ne te demande rien. Je te raconte ce que j’ai appris : que d’autres, il y a quatre mille ans, ont écrit à leurs morts… »
+C3 | Plan rapproché, Naya | F
+> Naya s’essuie le coin de l’œil.
+AMANI (off) : « …et que leurs noms sont arrivés jusqu’à nous. Le tien aussi arrivera. »
+C4 | Plan d’ensemble | F
+> Des applaudissements discrets. Un enfant tape plus fort que les autres.
+SON : Clap clap clap.
+
+### 110 | Les noms
+C1 | Panneau | D
+> Un mur couvert de noms antiques calligraphiés.
+LEG : Chepsi. Iinekhenmout. Iy. Sobekhotep. Henou. Nouaef. Nefersefkhi. Irti. Seankhenptah. Heni. Meru. Nebetitef. Merirtyfy. Mereri. Merti. Dedi. Intef. Imau. Ankhiry. Butehamon. Ikhtay.
+C2 | Insert | D
+> Une ligne finale.
+LEG : Et tous ceux dont le nom ne nous est pas parvenu : la veuve de Hou, sa fille, les scribes, les ouvriers de 1924.
+C3 | Plan rapproché, Amani | F
+> Amani suit les noms du doigt.
+C4 | Plan large | F
+> Tout le mur, et les visiteurs devant.
+
+### 111 | Ce que nous ne savons pas
+C1 | Panneau final | D
+> Le dernier panneau, entièrement en jaune et en blanc.
+LEG : Les morts ont-ils « répondu » ? Qui est l’homme de la tombe 7695 ? De quoi souffrait la fille de Hou ?
+C2 | Plan rapproché, Néo (visio) | F
+> Néo.
+NÉO : C’est le panneau que je préfère.
+C3 | Plan rapproché, Amani | F
+> Amani.
+AMANI : Moi aussi. C’est celui qui donne envie de continuer.
+C4 | Plan rapproché, Mariam (visio) | F
+> Mariam.
+MARIAM : Le savoir commence là où l’on arrête d’inventer.
+
+### 112 | Les vivants écrivent encore
+C1 | Gros plan | D
+> Le bol de Qaou, d’après une photographie autorisée ou un dessin validé.
+C2 | Insert | F
+> Le carnet vert, refermé.
+C3 | Insert | F
+> La photographie rangée dans sa boîte.
+C4 | Plan d’ensemble, aube | F
+> L’horizon de Bangangté, les collines dans la brume.
+CART-F : À nous de garder les noms.
