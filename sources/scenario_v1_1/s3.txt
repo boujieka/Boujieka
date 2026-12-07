@@ -1,0 +1,386 @@
+## V | L’époux et le silence | 057–070
+
+### 057 | Le bol de Berlin
+C1 | Vignette d’objet | D
+> Un bol rouge, avec crédit photographique.
+CART-D : Berlin 22573. Première Période intermédiaire. [Troche 2018]
+C2 | Gros plan | D
+> Sur le bol, une petite figure féminine peinte, assise.
+LEG : Une femme assise est dessinée sur le bol.
+C3 | Plan moyen | D
+> Deux silhouettes anonymes : un homme penché vers l’image d’une femme.
+LEG : Un mari, dont on ignore le nom, écrit à son épouse, dont on ignore aussi le nom.
+C4 | Plan rapproché, Mariam | H
+> Mariam, visio.
+MARIAM : L’image représente peut-être la destinataire elle-même. Comme une adresse dessinée.
+
+### 058 | Le bol du Louvre
+C1 | Plan d’ensemble | D
+> Paris, une galerie du Louvre. Une petite vitrine.
+CART-D : Paris, musée du Louvre, E 6134. Hiératique.
+C2 | Gros plan | D
+> Les premiers signes, mis en valeur.
+CIT : « Ô Mereri, né de Merti ! » [Troche 2018]
+C3 | Plan rapproché, Néo (visio) | D
+> Néo lit la notice.
+NÉO : Ici, c’est l’inverse de Chepsi : le destinataire est le fils de la personne qui écrit.
+C4 | Cartouche | D
+> Fond de papier.
+CART-D : Le Louvre date ce bol de la Première Période intermédiaire (vers 2250–2045 av. J.-C.) ; Troche (2018), du Moyen Empire.
+
+### 059 | L’accusation
+C1 | Plan moyen, case sombre | D
+> Une silhouette menaçante, sans visage, pointe le doigt.
+CIT : « Il m’a dit : “Je t’accuserai, toi et tes enfants.” » [Troche 2018]
+C2 | Plan rapproché | F
+> La personne qui écrit, inquiète. Visage dans l’ombre.
+C3 | Case symbolique, fond sombre | D
+> Une silhouette dorée se tient sur un seuil lumineux.
+CIT : « Porte plainte contre cela ! Car tu es au lieu de la justification. » [Troche 2018]
+C4 | Insert | D
+> Le début du texte, la salutation.
+CIT : « Qu’Osiris-Khentyimentyou te donne des millions d’années… » [Troche 2018]
+
+### 060 | Écrire dehors
+C1 | Gros plan | D
+> L’intérieur du bol, couvert de peinture rouge.
+LEG : L’intérieur est peint en rouge. La lettre est donc écrite à l’extérieur. [Troche 2018]
+C2 | Insert, comparaison | D
+> Côte à côte, le bol du Louvre et le bol de Qaou.
+C3 | Plan rapproché, Mariam | H
+> Mariam compte sur ses doigts.
+MARIAM : Dedans ou dehors ? Contrainte pratique, goût du scribe, ou rang du destinataire ? Les trois sont possibles.
+C4 | Plan rapproché, Néo | F
+> Néo griffonne.
+NÉO : Chez Chepsi, le père est dedans, la mère dehors.
+AMANI (off) : Je l’avais remarqué !
+
+### 061 | La coupe d’Oxford
+C1 | Vignette | D
+> Une coupe étroite.
+CART-D : Oxford, Pitt Rivers Museum, 1887.27.1. Deuxième Période intermédiaire ou Nouvel Empire. [Troche 2018]
+C2 | Gros plan | D
+> Un cercueil dessiné sous le texte.
+LEG : Un cercueil est dessiné sous la lettre.
+C3 | Insert, deux étiquettes | D
+> Deux étiquettes posées sur l’objet.
+LEG : Lettre de Teti-aa (Miniaci 2016) à Meniupu (Troche 2018). À vérifier dans l’édition.
+C4 | Plan rapproché, Néo | D
+> Néo coche une case de son tableau.
+LEG : Sujet : un héritage.
+NÉO : Colonne « champ ».
+
+### 062 | Le Nouvel Empire
+C1 | Frise | D
+> Une frise chronologique avance. Des pastilles colorées marquent les lettres connues.
+LEG : Douze lettres pour la Première Période intermédiaire et le Moyen Empire ; quatre seulement ensuite. [Troche 2018]
+C2 | Plan rapproché, Mariam | D
+> Mariam, visio.
+MARIAM : La pratique semble devenir plus rare.
+C3 | Plan rapproché, Néo | F
+> Néo, intrigué.
+NÉO : Ils ont arrêté d’écrire aux morts ?
+C4 | Plan rapproché, Mariam | H
+> Mariam nuance.
+MARIAM : Ou ils l’ont fait autrement : stèles votives, prières aux dieux locaux, lettres aux dieux. C’est une hypothèse.
+
+### 063 | Le papyrus de Leyde
+C1 | Plan d’ensemble | D
+> Leyde, une salle de musée. Un long papyrus sous verre.
+CART-D : Leyde, papyrus I 371. Nouvel Empire, époque ramesside.
+C2 | Gros plan | D
+> La première ligne.
+CIT : « À l’esprit akh efficace, Ankhiry. » [Troche 2018]
+C3 | Plan moyen, restitution | D
+> Un homme d’âge mûr, seul, à sa table.
+LEG : Un mari devenu veuf écrit à sa femme.
+C4 | Plan rapproché, Mariam | H
+> Mariam, visio.
+MARIAM : L’une des lettres aux morts les plus longues et les plus commentées.
+
+### 064 | Trois ans
+C1 | Plan moyen | D*
+> L’homme dans une maison silencieuse.
+LEG : Il écrit environ trois ans après la mort de sa femme.
+C2 | Plan moyen, souvenir aux tons chauds | D*
+> Restitution : il veille une femme malade.
+LEG : Il rappelle ce qu’il a fait pour elle.
+C3 | Plan large | D*
+> Une ombre sur le mur, sans figure.
+LEG : Il se plaint de ce qu’elle lui ferait subir.
+C4 | Cartouche | D
+> Fond de papier.
+CART-D : Les détails de cette lettre doivent être vérifiés dans l’édition avant toute citation.
+
+### 065 | Une autre lecture
+C1 | Insert, article | D
+> Un article à l’écran.
+LEG : L. Troy, « How to treat a lady », 2015.
+C2 | Plan rapproché, Mariam | H
+> Mariam explique.
+MARIAM : On l’a longtemps lue comme une lettre de chagrin. D’autres y voient surtout une plaidoirie : il se défend.
+C3 | Plan rapproché, Amani | F
+> Amani, songeuse.
+AMANI : Une lettre peut être les deux. On peut avoir de la peine et vouloir avoir raison.
+C4 | Plan rapproché, Néo | F
+> Néo sourit.
+NÉO : Ça, c’est la phrase la plus vraie du carnet.
+
+### 066 | Deir el-Médineh
+C1 | Plan d’ensemble, restitution | D
+> Un village de maisons serrées, dans un vallon, à Thèbes-Ouest.
+CART-D : Deir el-Médineh, le village des artisans des tombes royales.
+C2 | Plan moyen | D
+> Un homme, Butehamon, écrit sur un éclat de calcaire (ostracon).
+LEG : Ostracon Louvre N 698. Butehamon ne s’adresse pas directement à son épouse Ikhtay (« Akhtay » sur la notice du Louvre), mais au « noble cercueil » où elle repose. [Troche 2018]
+C3 | Plan rapproché | H
+> Un cercueil peint, dans la pénombre.
+CART-H : Restitution.
+C4 | Plan rapproché, Mariam | D/H
+> Mariam, visio.
+MARIAM : Le cercueil devient un messager.
+
+### 067 | Le cercueil intermédiaire
+C1 | Plan moyen | D
+> Le cercueil, avec une lumière douce.
+LEG : Selon Cooney (2007), un objet chargé par les rites peut servir de canal entre les vivants et les morts.
+C2 | Rappel | D
+> Le cercueil dessiné sur la coupe d’Oxford.
+C3 | Plan rapproché, Amani | F
+> Amani touche la photographie dans son carnet.
+AMANI : Comme une photo qu’on garde ?
+C4 | Plan rapproché, Mariam | F
+> Mariam sourit.
+MARIAM : Prudence avec les comparaisons. Mais la question est bonne. Garde-la pour Bangangté.
+
+### 068 | La statue d’Ahmès-Sapaïr
+C1 | Vignette | D
+> Une statue de jeune prince, au Louvre.
+CART-D : Louvre E 15682. Statue assise d’Ahmès-Sapaïr, 1 m de haut. Début du Nouvel Empire.
+C2 | Gros plan | D
+> L’inscription hiéroglyphique.
+LEG : Une demande d’aide ou de protection. [Troche 2018 ; Barbotin 2005]
+C3 | Plan rapproché, Mariam | H
+> Mariam, visio.
+MARIAM : Cette fois, on ne s’adresse pas à un parent proche, mais à un prince. C’est un cas limite.
+C4 | Cartouche | D
+> Fond de papier.
+CART-D : La notice du musée nomme Iâhmès, fils aîné du roi, sans parler de lettre. Le contenu de l’inscription doit encore être vérifié dans l’édition.
+
+### 069 | La dernière lettre
+C1 | Plan d’ensemble | D
+> New York, une réserve du Brooklyn Museum. Un papyrus sous verre.
+CART-D : Brooklyn Museum, papyrus 37.1799 E, en hiératique dit « anormal ». Basse Époque, entre 664 et 525 av. J.-C. [notice du musée]
+C2 | Gros plan | D
+> Une ligne du texte, mise en valeur.
+CIT : « …récite-la devant lui, à la tombe de Tenhem. » [Troche 2018]
+C3 | Plan moyen, restitution | H
+> Un homme lit à voix haute devant l’entrée d’une tombe.
+CART-H : Restitution.
+C4 | Plan rapproché, Mariam | D
+> Mariam, visio.
+MARIAM : Voilà la preuve qu’au moins une lettre devait être lue à voix haute devant la tombe.
+
+### 070 | Le silence
+C1 | Plan d’ensemble | D
+> Sur une grande table, toutes les vignettes des objets vus depuis le chapitre I.
+C2 | Plan rapproché, Amani | F
+> Amani, les bras croisés.
+AMANI : Et les réponses ? Il n’y a jamais de réponse ?
+C3 | Plan rapproché, Mariam | D
+> Mariam, en visio.
+MARIAM : Aucune lettre écrite par un mort à un vivant. C’est une correspondance à sens unique.
+C4 | Plan large, case vide | F
+> La table, les objets, personne. Une lampe s’éteint.
+RECIT : Le silence fait partie du dossier.
+
+## VI | La tombe au seul occupant | 071–084
+
+### 071 | Le terrain de 1924
+C1 | Plan d’ensemble, sépia | D
+> Le cimetière sud de Qaou : des ouvriers égyptiens portent des paniers, un Européen prend des notes.
+CART-D : 1924. Noel Wheeler fouille le cimetière sud de Qaou pour Flinders Petrie. [Miniaci 2016]
+C2 | Plan moyen, sépia | D
+> Une tente, des registres, des fiches.
+LEG : Chaque tombe reçoit un numéro commençant par 7.
+C3 | Plan moyen, sépia | D
+> Des ouvriers creusent, dessinés avec dignité et individualité.
+CART-D : Les noms des ouvriers ne figurent pas dans nos sources. Leur travail, si.
+C4 | Plongée, sépia | H
+> On dégage l’ouverture d’un puits.
+SON : Tchak… tchak…
+
+### 072 | La tombe 7695
+C1 | Coupe technique | D
+> Un puits peu profond (environ 3,5 m) et une chambre au sud.
+LEG : « Chambre au sud, non perturbée. » [Brunton 1927, cité par Miniaci 2016]
+C2 | Plongée | D
+> Le défunt, allongé sur le côté.
+LEG : Un homme, les pieds croisés, les mains le long du corps, le visage vers l’est.
+C3 | Insert | D
+> Trois pots de terre.
+LEG : Trois pots dans l’angle nord-est, devant le visage.
+C4 | Gros plan | D
+> Le bol rouge, posé derrière le crâne.
+LEG : Derrière la tête, un bol de terre rouge couvert de hiératique, dedans et dehors.
+
+### 073 | Une chambre étroite
+C1 | Coupe cotée | D
+> Les dimensions de la chambre, dessinées sur la coupe.
+LEG : Environ 229 × 53 cm, et 81 cm de haut. [fiche de tombe, d’après Miniaci 2016]
+C2 | Insert, lettre manuscrite, sépia | D
+> Une lettre de Brunton à Gardiner.
+CIT : « Elle ne peut pas avoir été prévue pour une seconde inhumation (celle de l’épouse). » [Brunton, cité par Miniaci 2016]
+C3 | Plan moyen, Londres | F
+> Néo écarte les bras pour mesurer 53 cm.
+NÉO : Ça ? Même pas la place pour deux.
+C4 | Cartouche | D
+> Fond de papier.
+CART-D : L’UCL place les pots « devant la tête », Brunton « dans l’angle nord-est » : c’est le même endroit, car la tête est au nord et le visage tourné vers l’est. [fiche de tombe, Miniaci 2016]
+
+### 074 | Le mur de briques
+C1 | Plan rapproché, sépia | D
+> Un muret de briques crues devant la chambre.
+CIT : « Le muret n’a pas été noté comme intact au moment de la découverte. » [Brunton 1927]
+C2 | Plan rapproché, sépia | D
+> Brunton, de dos, devant le puits.
+CIT : « Mais il semble peu probable que le puits ait été vidé et le mur cassé puis réparé. » [Brunton 1927]
+C3 | Plan rapproché, Mariam | D
+> Mariam, à Londres.
+MARIAM : Même les archives hésitent. Mais tout indique que personne n’est revenu dans cette tombe.
+C4 | Insert, carnet | F
+> Amani écrit : « intact ? » puis ajoute : « très probablement ».
+
+### 075 | 1927–1928
+C1 | Insert, livre | D
+> La couverture de Qau and Badari I (Brunton, 1927).
+C2 | Insert, livre | D
+> La couverture d’Egyptian Letters to the Dead (Gardiner & Sethe, 1928).
+C3 | Case divisée | D
+> À gauche, une pelle (l’archéologie) ; à droite, une oreille (la philologie).
+LEG : Ce que l’on voit, ce que l’on entend. [Miniaci 2016]
+C4 | Plan rapproché, Néo | D/F
+> Néo pose les deux livres l’un sur l’autre.
+NÉO : Le fouilleur dit : un seul homme. Le texte dit : un père et une mère. Il faut faire parler les deux ensemble.
+
+### 076 | Hypothèse 1 : le père
+C1 | Plan moyen | D
+> Silhouette du défunt de la tombe, avec une étiquette « père ? ».
+CIT : « …un homme que nous devons supposer être le père. » [Gardiner & Sethe 1928, cité par Miniaci 2016]
+C2 | Plan large | D
+> Une seconde tombe, lointaine, avec une étiquette « mère ? ».
+LEG : Dans cette lecture, la mère serait morte avant et enterrée ailleurs.
+C3 | Plan moyen | H
+> Chepsi dépose le bol dans la tombe de son père, juste avant de la fermer.
+CART-H : Restitution selon l’hypothèse 1.
+C4 | Cartouche | H
+> Une pastille numérotée.
+CART-H : Hypothèse 1 (1928) : l’homme de la tombe est le père.
+
+### 077 | Hypothèse 2 : la tombe ouverte
+C1 | Plan moyen | H
+> Une tombe ouverte pour un enterrement. Quelqu’un y glisse une lettre au passage.
+LEG : Une tombe ouverte était peut-être simplement une occasion de déposer une lettre. [Troche 2018]
+C2 | Rappel, vignette | D
+> Le puits de Meru (planche 047).
+C3 | Plan rapproché, Mariam | H
+> Mariam, à Londres.
+MARIAM : Enterrer la lettre lui donnait peut-être une double existence : ici, et dans l’au-delà. Peu importait alors qui était le voisin.
+C4 | Cartouche | H
+> Une pastille numérotée.
+CART-H : Hypothèse 2 (2018) : la tombe n’est pas forcément celle d’un destinataire.
+
+### 078 | Ce que disent les autres tombes
+C1 | Tableau | D
+> Le tableau de Miniaci 2016, redessiné : sept lettres trouvées en contexte précis.
+LEG : Deux correspondances certaines entre le nom du mort enterré et le destinataire : Seankhenptah et Meru.
+C2 | Insert | D
+> La stèle de Nebetitef ajoutée au tableau.
+LEG : Une troisième correspondance probable : Nebetitef.
+C3 | Insert | D
+> La ligne « Qaou » surlignée en rouge.
+LEG : Une seule discordance connue : Qaou.
+C4 | Plan rapproché, Néo | D
+> Néo, triomphant.
+NÉO : La règle, c’est la tombe du destinataire. Qaou est l’exception. Donc il y a une raison.
+
+### 079 | Relire une ligne
+C1 | Gros plan, fac-similé | D
+> Une ligne hiératique de l’intérieur du bol.
+LEG : Sylvie Donnat propose de corriger une ligne : « mon frère <Sobek>hotep ».
+C2 | Tableau | D
+> Deux lectures côte à côte.
+LEG : UCL : « là où était Hetepou, fils de Sen ». Donnat et Miniaci : « là où était mon frère <Sobek>hotep ».
+C3 | Plan rapproché, Mariam | D
+> Mariam tape sur la table.
+MARIAM : Corriger quelques signes, et toute l’histoire bascule.
+C4 | Plan rapproché, Amani | H
+> Amani, illuminée.
+AMANI : Alors… le repas du souvenir avait lieu chez le frère ? Dans sa forteresse ?
+
+### 080 | Et si c’était le frère ?
+C1 | Plan rapproché, Néo | D
+> Néo compte sur ses doigts.
+NÉO : Le frère est le dernier à être mort dans cette histoire. C’est même Chepsi qui l’a enterré.
+C2 | Insert | D
+> Mariam fait glisser l’article de 2016 sur la table.
+CART-D : G. Miniaci, ZÄS 143, 2016.
+C3 | Plan rapproché, Amani | H
+> Amani, à voix basse.
+AMANI : Le bol aurait été posé derrière la tête de Sobekhotep ?
+C4 | Plan rapproché, Mariam | H
+> Mariam, sérieuse.
+MARIAM : C’est une proposition argumentée. Pas une identification certaine. Aucun nom n’a été retrouvé dans la tombe.
+
+### 081 | Le frère négligent
+C1 | Plan moyen, case sombre | D
+> Sobekhotep en silhouette, sans visage, détourné.
+LEG : Selon Miniaci, Sobekhotep ne serait pas un mort dangereux, mais un mort négligent. [Miniaci 2016]
+C2 | Plan moyen | D
+> Henou en silhouette, au loin, près du champ.
+LEG : La vraie cause de la plainte serait Henou.
+C3 | Plan rapproché, Chepsi | H
+> Chepsi, amer, devant le puits refermé.
+CHEPSI : Je t’ai ramené, je t’ai enseveli. Et toi, de là-bas, tu ne fais rien pour moi.
+CART-H : Paraphrase de la lecture de Miniaci.
+C4 | Cartouche | H
+> Une pastille numérotée.
+CART-H : Hypothèse 3 (2016) : l’homme de la tombe est le frère, Sobekhotep.
+
+### 082 | Pourquoi écrire aux parents ?
+C1 | Schéma | H
+> Des flèches : Chepsi → les parents → Sobekhotep.
+LEG : Selon Miniaci, Chepsi écrit à ses parents pour pousser son frère à l’aider. [Miniaci 2016]
+C2 | Plan rapproché, Mariam | H
+> Mariam explique.
+MARIAM : Les parents seraient le public. Le vrai destinataire, celui qu’on veut faire réagir, serait le frère.
+C3 | Plan rapproché, Néo | F
+> Néo éclate de rire.
+NÉO : Comme quand on met ses parents en copie d’un message à son frère !
+C4 | Plan moyen | F
+> Mariam rit aussi. Amani note la phrase.
+MARIAM : Je te la vole pour mon prochain cours.
+
+### 083 | Ce que le sol tait
+C1 | Tableau | D
+> Les trois hypothèses à égalité, chacune avec sa date.
+LEG : 1. Le père (1928). 2. Une tombe ouverte (2018). 3. Le frère (2016).
+C2 | Gros plan | D
+> La coupe de la tombe, le crâne sans nom.
+CART-D : Aucun nom n’a été retrouvé avec le défunt.
+C3 | Insert, carnet | F
+> Amani raye sa première note (« le père ») et écrit : « trois réponses possibles ».
+C4 | Plan rapproché, Mariam | F
+> Mariam, doucement.
+MARIAM : Une enquête honnête peut se terminer sur trois réponses. C’est déjà beaucoup plus qu’au départ.
+
+### 084 | Le bol demeure
+C1 | Gros plan | D
+> La face intérieure du bol.
+C2 | Gros plan | D
+> La face extérieure.
+C3 | Plan moyen | D/F
+> Le bol seul sur la mousse grise. Les Pisteurs sont sortis du cadre.
+RECIT : Quatre mille ans plus tard, il garde toujours son secret.
+C4 | Transition | F
+> Dans la vitre de la salle, le reflet des nuages gris devient le ciel de Bangangté.
