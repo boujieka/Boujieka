@@ -14,7 +14,10 @@ STYLE = ("Semi-realistic European bande dessinée style, clean confident ink out
          "no speech bubbles, no watermark. Full-bleed artwork filling the entire canvas edge to edge, "
          "no border, no frame, no panel gutters, a single panel only.")
 CHARS = {'Amani': 'amani', 'Néo': 'neo', 'Mariam': 'mariam', 'Naya': 'naya'}
-REF_TASK = {'amani': 'ff219fb4-bbb1-47a3-bc11-13164aaa149f', 'neo': '9a237e18-a44a-4ace-b9a4-7bec44a69dbe',
+# Amani : design de l'autrice adopté (tresses à perles dorées, créoles, sweat gris, sac à dos,
+# carnet vert relié à ânkh doré). Fiche : refs/amani_v2.png (asset Runway ci-dessous ;
+# l'URL signée expire, renvoyer le fichier avec init_upload si besoin). Ancienne fiche : ff219fb4-...
+REF_TASK = {'amani': 'asset:4fc60482-1a41-4991-bfcc-e1b6fb1f9bb4', 'neo': '9a237e18-a44a-4ace-b9a4-7bec44a69dbe',
             'mariam': '04bd91c6-bb2a-45cc-a3be-3ddb53693d0b', 'naya': 'ccc64bf9-29fd-4b54-9b4d-0fb6ebbe4490'}
 TEXTUAL = re.compile(r'signes|colonnes|hiératique|inscription|écriture|texte|lignes|fac-similé|photographie autorisée|dessin validé|relevé', re.I)
 CLOSE = re.compile(r'Gros plan|Insert|Macro|Vignette|Panneau|Cartouche', re.I)
