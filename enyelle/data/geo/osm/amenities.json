@@ -1,15 +1,1579 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
-    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
-<head>
-  <meta http-equiv="content-type" content="text/html; charset=utf-8" lang="en"/>
-  <title>OSM3S Response</title>
-</head>
-<body>
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-08T10:02:01Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
 
-<p>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</p>
-<p><strong style="color:#FF0000">Error</strong>: runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket::7 </p>
+{
+  "type": "node",
+  "id": 639309140,
+  "lat": 2.9954268,
+  "lon": 18.6978363,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 639309145,
+  "lat": 3.0043553,
+  "lon": 18.6932242,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 922815611,
+  "lat": 3.6411643,
+  "lon": 18.0061716,
+  "tags": {
+    "amenity": "ferry_terminal"
+  }
+},
+{
+  "type": "node",
+  "id": 922815738,
+  "lat": 3.6405078,
+  "lon": 18.0055853,
+  "tags": {
+    "amenity": "ferry_terminal"
+  }
+},
+{
+  "type": "node",
+  "id": 1207660268,
+  "lat": 3.7206667,
+  "lon": 18.7736111,
+  "tags": {
+    "amenity": "school",
+    "attribution": "«Ces données géographiques proviennent du Référentiel Géographique Commun (www.rgc.cd).»",
+    "name": "Ecole primaire Ngombe Poswa",
+    "school:CD": "primaire",
+    "source": "GPS",
+    "source:date": "2010/04/21",
+    "source_ref": "www.rgc.cd"
+  }
+},
+{
+  "type": "node",
+  "id": 1837054214,
+  "lat": 3.6852648,
+  "lon": 18.5363573,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 1878039013,
+  "lat": 3.6431788,
+  "lon": 18.0583779,
+  "tags": {
+    "amenity": "ferry_terminal"
+  }
+},
+{
+  "type": "node",
+  "id": 1882236576,
+  "lat": 3.6870930,
+  "lon": 18.5374738,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 1882346965,
+  "lat": 3.6412863,
+  "lon": 18.0580084,
+  "tags": {
+    "amenity": "ferry_terminal"
+  }
+},
+{
+  "type": "node",
+  "id": 2410754925,
+  "lat": 2.1630185,
+  "lon": 18.0487590,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 4646706299,
+  "lat": 3.0782329,
+  "lon": 18.1879939,
+  "tags": {
+    "name": "carrière tout-venant",
+    "name:fr": "carrière tout-venant",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4646738990,
+  "lat": 2.1705372,
+  "lon": 18.0457175,
+  "tags": {
+    "name": "samba la",
+    "name:fr": "samba la",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4646739691,
+  "lat": 3.1099163,
+  "lon": 18.2083781,
+  "tags": {
+    "name": "limite enyele betou",
+    "name:fr": "limite enyele betou",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4646803589,
+  "lat": 3.0022002,
+  "lon": 18.1338127,
+  "tags": {
+    "name": "village akolo",
+    "name:fr": "village akolo",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4650839589,
+  "lat": 2.5322591,
+  "lon": 18.1731597,
+  "tags": {
+    "name": "bissambi",
+    "name:fr": "bissambi",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4667741290,
+  "lat": 2.1704822,
+  "lon": 18.0458393,
+  "tags": {
+    "name": "sambala",
+    "name:fr": "sambala",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4667741291,
+  "lat": 1.6143270,
+  "lon": 18.0640233,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Tropicana",
+    "name:fr": "Tropicana"
+  }
+},
+{
+  "type": "node",
+  "id": 4675601189,
+  "lat": 1.6155684,
+  "lon": 18.0653209,
+  "tags": {
+    "addr:street": "Blvd Denis Sassou NGUESSO",
+    "amenity": "restaurant",
+    "cuisine": "african;barbecue;breakfast;fish",
+    "name": "hôtel Tropicana",
+    "name:en": "Tropicana Hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4801545022,
+  "lat": 2.1706847,
+  "lon": 18.0458321,
+  "tags": {
+    "name": "sambila",
+    "name:fr": "sambila",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4801545521,
+  "lat": 2.1627549,
+  "lon": 18.0485953,
+  "tags": {
+    "name": "Motaba port",
+    "name:fr": "Motaba port",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 5286480489,
+  "lat": 3.0593737,
+  "lon": 18.5159769,
+  "tags": {
+    "name": "UNHCR",
+    "office": "government",
+    "operator": "UNHCR",
+    "owner": "UNHCR"
+  }
+},
+{
+  "type": "node",
+  "id": 5305117980,
+  "lat": 3.0630228,
+  "lon": 18.5174446,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Marché Ca Mètre"
+  }
+},
+{
+  "type": "node",
+  "id": 5305117981,
+  "lat": 3.0596132,
+  "lon": 18.5180461,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 5305117982,
+  "lat": 3.0588981,
+  "lon": 18.5183519,
+  "tags": {
+    "amenity": "school",
+    "name": "École primaire",
+    "school:FR": "primaire"
+  }
+},
+{
+  "type": "node",
+  "id": 5306573727,
+  "lat": 3.0591169,
+  "lon": 18.5152282,
+  "tags": {
+    "amenity": "school",
+    "name": "École privée la colombe"
+  }
+},
+{
+  "type": "node",
+  "id": 5306573730,
+  "lat": 3.0575423,
+  "lon": 18.5175759,
+  "tags": {
+    "addr:city": "Betou",
+    "addr:street": "Grande Avenue",
+    "amenity": "marketplace",
+    "name": "Grand Marche de Betou"
+  }
+},
+{
+  "type": "node",
+  "id": 5306573732,
+  "lat": 3.0548129,
+  "lon": 18.5230336,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Mokelo"
+  }
+},
+{
+  "type": "node",
+  "id": 5306573733,
+  "lat": 3.0558772,
+  "lon": 18.5228481,
+  "tags": {
+    "amenity": "library",
+    "name": "Centre de lecture les AS"
+  }
+},
+{
+  "type": "node",
+  "id": 5306573734,
+  "lat": 3.0578078,
+  "lon": 18.5187357,
+  "tags": {
+    "amenity": "bar",
+    "name": "ECONOMA"
+  }
+},
+{
+  "type": "node",
+  "id": 5333372373,
+  "lat": 3.0567608,
+  "lon": 18.5072141,
+  "tags": {
+    "name": "Bureau Securite",
+    "office": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5333372418,
+  "lat": 3.0571083,
+  "lon": 18.5059084,
+  "tags": {
+    "building": "yes",
+    "name": "Site 15 Avril",
+    "office": "government",
+    "place": "suburb"
+  }
+},
+{
+  "type": "node",
+  "id": 5683629630,
+  "lat": 3.1770874,
+  "lon": 18.6189200,
+  "tags": {
+    "amenity": "shower",
+    "male": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5683629631,
+  "lat": 3.1771141,
+  "lon": 18.6189039,
+  "tags": {
+    "amenity": "shower",
+    "male": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5683629632,
+  "lat": 3.1771168,
+  "lon": 18.6188167,
+  "tags": {
+    "amenity": "shower",
+    "male": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5683629633,
+  "lat": 3.1768767,
+  "lon": 18.6192789,
+  "tags": {
+    "amenity": "shower",
+    "female": "no",
+    "male": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5683629634,
+  "lat": 3.1769508,
+  "lon": 18.6191694,
+  "tags": {
+    "amenity": "shower",
+    "female": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5683629635,
+  "lat": 3.1769722,
+  "lon": 18.6191104,
+  "tags": {
+    "amenity": "shower",
+    "female": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5683629636,
+  "lat": 3.1770807,
+  "lon": 18.6190689,
+  "tags": {
+    "amenity": "shower",
+    "female": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5683631711,
+  "lat": 3.1838013,
+  "lon": 18.6238968,
+  "tags": {
+    "amenity": "toilets"
+  }
+},
+{
+  "type": "node",
+  "id": 5683631712,
+  "lat": 3.1823110,
+  "lon": 18.6235133,
+  "tags": {
+    "amenity": "toilets"
+  }
+},
+{
+  "type": "node",
+  "id": 5683632482,
+  "lat": 3.1768914,
+  "lon": 18.6192219,
+  "tags": {
+    "amenity": "toilets",
+    "female": "yes",
+    "toilets:disposal": "pitlatrine"
+  }
+},
+{
+  "type": "node",
+  "id": 5683632483,
+  "lat": 3.1770385,
+  "lon": 18.6191010,
+  "tags": {
+    "amenity": "toilets",
+    "female": "yes",
+    "toilets:disposal": "pitlatrine"
+  }
+},
+{
+  "type": "node",
+  "id": 5683632484,
+  "lat": 3.1770599,
+  "lon": 18.6190186,
+  "tags": {
+    "amenity": "toilets",
+    "female": "yes",
+    "toilets:disposal": "pitlatrine"
+  }
+},
+{
+  "type": "node",
+  "id": 5683632485,
+  "lat": 3.1771362,
+  "lon": 18.6188208,
+  "tags": {
+    "amenity": "toilets",
+    "male": "yes",
+    "toilets:disposal": "pitlatrine"
+  }
+},
+{
+  "type": "node",
+  "id": 5683632486,
+  "lat": 3.1771295,
+  "lon": 18.6187537,
+  "tags": {
+    "amenity": "toilets",
+    "male": "yes",
+    "toilets:disposal": "pitlatrine"
+  }
+},
+{
+  "type": "node",
+  "id": 5686142565,
+  "lat": 3.0427366,
+  "lon": 18.5171476,
+  "tags": {
+    "name": "PAM",
+    "office": "government",
+    "operator": "PAM",
+    "operator:type": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 5686147547,
+  "lat": 3.0580169,
+  "lon": 18.5194691,
+  "tags": {
+    "amenity": "studio",
+    "name": "Radio SRTV",
+    "studio": "radio"
+  }
+},
+{
+  "type": "node",
+  "id": 5686148004,
+  "lat": 3.0568544,
+  "lon": 18.5189648,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Restaurant Cathy"
+  }
+},
+{
+  "type": "node",
+  "id": 5686156667,
+  "lat": 3.0580276,
+  "lon": 18.5159701,
+  "tags": {
+    "fixme": "Bureau de coordination du HCR ?+ owner=UNHCR?",
+    "name": "Terre Sans Frontière",
+    "office": "ngo",
+    "operator": "Terre Sans Frontière",
+    "operator:type": "ngo",
+    "owner": "UNHCR",
+    "short_name": "TSF"
+  }
+},
+{
+  "type": "node",
+  "id": 5686192689,
+  "lat": 3.1824368,
+  "lon": 18.6235844,
+  "tags": {
+    "amenity": "hospital",
+    "health_facility:type": "health_centre",
+    "name": "Centre de Santé Intégré",
+    "short_name": "CSI"
+  }
+},
+{
+  "type": "node",
+  "id": 5686192690,
+  "lat": 3.1771074,
+  "lon": 18.6214427,
+  "tags": {
+    "amenity": "place_of_worship",
+    "denomination": "protestant",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 5686192693,
+  "lat": 3.1766804,
+  "lon": 18.6205788,
+  "tags": {
+    "amenity": "social_facility",
+    "name": "Espace Ami des enfants",
+    "operator": "AAREC",
+    "owner": "UNICEF",
+    "social_facility": "outreach"
+  }
+},
+{
+  "type": "node",
+  "id": 5686460011,
+  "lat": 3.1833161,
+  "lon": 18.6240492,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 5808963937,
+  "lat": 2.7222697,
+  "lon": 18.4075112,
+  "tags": {
+    "amenity": "marketplace"
+  }
+},
+{
+  "type": "node",
+  "id": 6024691561,
+  "lat": 2.3364012,
+  "lon": 18.5688137,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Eglise Catholique",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 6024691866,
+  "lat": 2.3360260,
+  "lon": 18.5689196,
+  "tags": {
+    "amenity": "school",
+    "name": "Institut Bolomba"
+  }
+},
+{
+  "type": "node",
+  "id": 6024691867,
+  "lat": 2.3374598,
+  "lon": 18.5692053,
+  "tags": {
+    "amenity": "school",
+    "name": "EP Ngando"
+  }
+},
+{
+  "type": "node",
+  "id": 6356910844,
+  "lat": 3.7146363,
+  "lon": 18.5868582,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "name": "Zinga",
+    "network": "Brazzaville - Bangui",
+    "operator": "CGTA",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 7095872085,
+  "lat": 1.5891583,
+  "lon": 18.0614383,
+  "tags": {
+    "name": "Port d'Impfondo",
+    "shop": "ticket"
+  }
+},
+{
+  "type": "node",
+  "id": 8501944223,
+  "lat": 2.1635678,
+  "lon": 18.0470594,
+  "tags": {
+    "amenity": "ferry_terminal",
+    "ferry": "yes",
+    "public_transport": "station"
+  }
+},
+{
+  "type": "node",
+  "id": 8880034820,
+  "lat": 3.6520733,
+  "lon": 18.7691867,
+  "tags": {
+    "amenity": "water_point",
+    "name": "Rivière Ngosagwa (limite)"
+  }
+},
+{
+  "type": "node",
+  "id": 8880040284,
+  "lat": 3.6315816,
+  "lon": 18.7537448,
+  "tags": {
+    "amenity": "drinking_water",
+    "name": "Source Ngonderandu"
+  }
+},
+{
+  "type": "node",
+  "id": 8880043761,
+  "lat": 3.6539250,
+  "lon": 18.7731317,
+  "tags": {
+    "amenity": "drinking_water",
+    "name": "Rivière Moteya (limite)"
+  }
+},
+{
+  "type": "node",
+  "id": 8880048952,
+  "lat": 3.6516650,
+  "lon": 18.7687450,
+  "tags": {
+    "amenity": "water_point",
+    "name": "Rivière Ngosagwa limite"
+  }
+},
+{
+  "type": "node",
+  "id": 8880054301,
+  "lat": 3.6979582,
+  "lon": 18.7501441,
+  "tags": {
+    "amenity": "water_point",
+    "name": "Rivière Boma"
+  }
+},
+{
+  "type": "node",
+  "id": 8880057912,
+  "lat": 3.6340582,
+  "lon": 18.7301633,
+  "tags": {
+    "amenity": "water_point",
+    "name": "Rivière Sasio (Limite)"
+  }
+},
+{
+  "type": "node",
+  "id": 8880058771,
+  "lat": 3.6488683,
+  "lon": 18.7669917,
+  "tags": {
+    "amenity": "water_point",
+    "name": "Rivière Epanga (pêche)"
+  }
+},
+{
+  "type": "node",
+  "id": 8880060626,
+  "lat": 3.6431217,
+  "lon": 18.7657667,
+  "tags": {
+    "amenity": "water_point",
+    "name": "Rivière Ngola Ekenge"
+  }
+},
+{
+  "type": "node",
+  "id": 8880063091,
+  "lat": 3.6291184,
+  "lon": 18.7467700,
+  "tags": {
+    "amenity": "water_point",
+    "name": "Rivière Ngonderandu"
+  }
+},
+{
+  "type": "node",
+  "id": 13378847602,
+  "lat": 3.6538478,
+  "lon": 18.0241166,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Chapelle Saint Joseph de SCAD"
+  }
+},
+{
+  "type": "node",
+  "id": 14125619101,
+  "lat": 1.7524994,
+  "lon": 18.5717442,
+  "tags": {
+    "name": "Bolanga",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 14125641601,
+  "lat": 1.8249183,
+  "lon": 18.5974213,
+  "tags": {
+    "name": "Bomwanga",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 14248367702,
+  "lat": 1.8246381,
+  "lon": 18.5978088,
+  "tags": {
+    "name": "Mobusi",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 317183252,
+  "bounds": {
+    "minlat": 3.6430448,
+    "minlon": 18.6284504,
+    "maxlat": 3.6439515,
+    "maxlon": 18.6293040
+  },
+  "nodes": [
+    3234249864,
+    3234249865,
+    3234249863,
+    3234249861,
+    3234249862,
+    3234249864
+  ],
+  "geometry": [
+    { "lat": 3.6438656, "lon": 18.6284504 },
+    { "lat": 3.6439515, "lon": 18.6291827 },
+    { "lat": 3.6431264, "lon": 18.6293040 },
+    { "lat": 3.6430448, "lon": 18.6286000 },
+    { "lat": 3.6431152, "lon": 18.6285182 },
+    { "lat": 3.6438656, "lon": 18.6284504 }
+  ],
+  "tags": {
+    "amenity": "marketplace"
+  }
+},
+{
+  "type": "way",
+  "id": 317782223,
+  "bounds": {
+    "minlat": 3.7172524,
+    "minlon": 18.7692004,
+    "maxlat": 3.7179866,
+    "maxlon": 18.7699314
+  },
+  "nodes": [
+    3240857810,
+    3240858098,
+    3240858147,
+    3240909941,
+    3240858110,
+    3240857808,
+    3240857761,
+    3240857527,
+    3240857498,
+    3240857810
+  ],
+  "geometry": [
+    { "lat": 3.7175971, "lon": 18.7692004 },
+    { "lat": 3.7178493, "lon": 18.7694675 },
+    { "lat": 3.7179866, "lon": 18.7696291 },
+    { "lat": 3.7179261, "lon": 18.7696766 },
+    { "lat": 3.7178765, "lon": 18.7697155 },
+    { "lat": 3.7175924, "lon": 18.7699058 },
+    { "lat": 3.7175285, "lon": 18.7699314 },
+    { "lat": 3.7174471, "lon": 18.7697363 },
+    { "lat": 3.7172524, "lon": 18.7695875 },
+    { "lat": 3.7175971, "lon": 18.7692004 }
+  ],
+  "tags": {
+    "FIXME": "needs confirmation",
+    "amenity": "marketplace"
+  }
+},
+{
+  "type": "way",
+  "id": 317798577,
+  "bounds": {
+    "minlat": 3.7187638,
+    "minlon": 18.7705020,
+    "maxlat": 3.7194297,
+    "maxlon": 18.7710223
+  },
+  "nodes": [
+    3241033564,
+    3241033565,
+    3241024459,
+    3241024456,
+    3241033564
+  ],
+  "geometry": [
+    { "lat": 3.7193733, "lon": 18.7710223 },
+    { "lat": 3.7194297, "lon": 18.7706490 },
+    { "lat": 3.7188360, "lon": 18.7705020 },
+    { "lat": 3.7187638, "lon": 18.7709001 },
+    { "lat": 3.7193733, "lon": 18.7710223 }
+  ],
+  "tags": {
+    "FIXME": "needs confirmation",
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 382469011,
+  "bounds": {
+    "minlat": 3.7278361,
+    "minlon": 18.7583117,
+    "maxlat": 3.7399343,
+    "maxlon": 18.7724101
+  },
+  "nodes": [
+    3856696165,
+    3856696170,
+    3856696175,
+    3856696176,
+    3856696178,
+    3856696179,
+    3856696177,
+    3856696174,
+    3856696173,
+    3856696168,
+    3856696166,
+    3856696164,
+    3856696160,
+    3856693854,
+    3856693850,
+    3856693847,
+    3856693844,
+    3856693848,
+    3856693846,
+    3856693838,
+    3856693837,
+    3856693831,
+    3856693830,
+    3856693832,
+    3856693833,
+    3856693835,
+    3856693834,
+    3856693836,
+    3856693839,
+    3856693843,
+    3856693845,
+    3856693851,
+    3856696158,
+    3856696165
+  ],
+  "geometry": [
+    { "lat": 3.7320097, "lon": 18.7611790 },
+    { "lat": 3.7352741, "lon": 18.7586257 },
+    { "lat": 3.7363010, "lon": 18.7583117 },
+    { "lat": 3.7381900, "lon": 18.7609755 },
+    { "lat": 3.7385216, "lon": 18.7631581 },
+    { "lat": 3.7399343, "lon": 18.7664735 },
+    { "lat": 3.7369507, "lon": 18.7677489 },
+    { "lat": 3.7350587, "lon": 18.7682441 },
+    { "lat": 3.7343356, "lon": 18.7673745 },
+    { "lat": 3.7336487, "lon": 18.7670364 },
+    { "lat": 3.7327026, "lon": 18.7671934 },
+    { "lat": 3.7318590, "lon": 18.7670394 },
+    { "lat": 3.7314372, "lon": 18.7670817 },
+    { "lat": 3.7306660, "lon": 18.7674742 },
+    { "lat": 3.7302773, "lon": 18.7679572 },
+    { "lat": 3.7297229, "lon": 18.7681716 },
+    { "lat": 3.7295542, "lon": 18.7687151 },
+    { "lat": 3.7297236, "lon": 18.7690540 },
+    { "lat": 3.7296469, "lon": 18.7702838 },
+    { "lat": 3.7287308, "lon": 18.7722820 },
+    { "lat": 3.7285349, "lon": 18.7724101 },
+    { "lat": 3.7278403, "lon": 18.7719832 },
+    { "lat": 3.7278361, "lon": 18.7713341 },
+    { "lat": 3.7280108, "lon": 18.7702624 },
+    { "lat": 3.7283303, "lon": 18.7694084 },
+    { "lat": 3.7284539, "lon": 18.7689644 },
+    { "lat": 3.7283559, "lon": 18.7686569 },
+    { "lat": 3.7285135, "lon": 18.7677902 },
+    { "lat": 3.7287317, "lon": 18.7673481 },
+    { "lat": 3.7292363, "lon": 18.7667503 },
+    { "lat": 3.7296385, "lon": 18.7663639 },
+    { "lat": 3.7302818, "lon": 18.7661857 },
+    { "lat": 3.7307318, "lon": 18.7637544 },
+    { "lat": 3.7320097, "lon": 18.7611790 }
+  ],
+  "tags": {
+    "amenity": "refugee_site",
+    "landuse": "residential",
+    "name": "Site de réfugiés de Boyabu"
+  }
+},
+{
+  "type": "way",
+  "id": 546928271,
+  "bounds": {
+    "minlat": 3.0551443,
+    "minlon": 18.5219756,
+    "maxlat": 3.0552128,
+    "maxlon": 18.5220990
+  },
+  "nodes": [
+    5284912304,
+    5284912303,
+    5284912302,
+    5284912301,
+    5284912304
+  ],
+  "geometry": [
+    { "lat": 3.0551443, "lon": 18.5220949 },
+    { "lat": 3.0551523, "lon": 18.5219756 },
+    { "lat": 3.0552128, "lon": 18.5219797 },
+    { "lat": 3.0552048, "lon": 18.5220990 },
+    { "lat": 3.0551443, "lon": 18.5220949 }
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "health_facility:type": "health_centre",
+    "healthcare": "hospital",
+    "name": "Centre de Sante"
+  }
+},
+{
+  "type": "way",
+  "id": 547070373,
+  "bounds": {
+    "minlat": 3.0727988,
+    "minlon": 18.5177346,
+    "maxlat": 3.0728569,
+    "maxlon": 18.5177966
+  },
+  "nodes": [
+    5286078958,
+    5286078959,
+    5286078960,
+    5286078961,
+    5286078958
+  ],
+  "geometry": [
+    { "lat": 3.0728422, "lon": 18.5177346 },
+    { "lat": 3.0727988, "lon": 18.5177476 },
+    { "lat": 3.0728135, "lon": 18.5177966 },
+    { "lat": 3.0728569, "lon": 18.5177836 },
+    { "lat": 3.0728422, "lon": 18.5177346 }
+  ],
+  "tags": {
+    "amenity": "school",
+    "building": "yes",
+    "name": "École Marc MAYINGA"
+  }
+},
+{
+  "type": "way",
+  "id": 547142674,
+  "bounds": {
+    "minlat": 3.0615966,
+    "minlon": 18.5191874,
+    "maxlat": 3.0617224,
+    "maxlon": 18.5192948
+  },
+  "nodes": [
+    5286699106,
+    5286699105,
+    5286699104,
+    5286699103,
+    5286699106
+  ],
+  "geometry": [
+    { "lat": 3.0615966, "lon": 18.5192534 },
+    { "lat": 3.0616946, "lon": 18.5191874 },
+    { "lat": 3.0617224, "lon": 18.5192287 },
+    { "lat": 3.0616244, "lon": 18.5192948 },
+    { "lat": 3.0615966, "lon": 18.5192534 }
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "denomination": "islam",
+    "name": "Mosqute Tchadien",
+    "religion": "muslim",
+    "source:name": "Local knowledge"
+  }
+},
+{
+  "type": "way",
+  "id": 549191687,
+  "bounds": {
+    "minlat": 3.0626665,
+    "minlon": 18.5149656,
+    "maxlat": 3.0631071,
+    "maxlon": 18.5154015
+  },
+  "nodes": [
+    5305117979,
+    5305117978,
+    5305117977,
+    5305117976,
+    5305117979
+  ],
+  "geometry": [
+    { "lat": 3.0630408, "lon": 18.5149656 },
+    { "lat": 3.0631071, "lon": 18.5153250 },
+    { "lat": 3.0627392, "lon": 18.5154015 },
+    { "lat": 3.0626665, "lon": 18.5150555 },
+    { "lat": 3.0630408, "lon": 18.5149656 }
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "name": "Hôpital MDA",
+    "operator": "Médecins d'Afrique"
+  }
+},
+{
+  "type": "way",
+  "id": 597102529,
+  "bounds": {
+    "minlat": 3.1767490,
+    "minlon": 18.6189704,
+    "maxlat": 3.1768761,
+    "maxlon": 18.6191172
+  },
+  "nodes": [
+    5686312023,
+    5686312022,
+    5686312021,
+    5686311920,
+    5686312023
+  ],
+  "geometry": [
+    { "lat": 3.1767951, "lon": 18.6189704 },
+    { "lat": 3.1768761, "lon": 18.6190033 },
+    { "lat": 3.1768300, "lon": 18.6191172 },
+    { "lat": 3.1767490, "lon": 18.6190843 },
+    { "lat": 3.1767951, "lon": 18.6189704 }
+  ],
+  "tags": {
+    "amenity": "kitchen",
+    "building": "yes",
+    "operator:type": "community"
+  }
+},
+{
+  "type": "way",
+  "id": 597102542,
+  "bounds": {
+    "minlat": 3.1768368,
+    "minlon": 18.6187008,
+    "maxlat": 3.1769639,
+    "maxlon": 18.6188475
+  },
+  "nodes": [
+    5686312063,
+    5686312062,
+    5686312061,
+    5686312060,
+    5686312063
+  ],
+  "geometry": [
+    { "lat": 3.1768829, "lon": 18.6187008 },
+    { "lat": 3.1769639, "lon": 18.6187336 },
+    { "lat": 3.1769178, "lon": 18.6188475 },
+    { "lat": 3.1768368, "lon": 18.6188147 },
+    { "lat": 3.1768829, "lon": 18.6187008 }
+  ],
+  "tags": {
+    "amenity": "kitchen",
+    "building": "yes",
+    "operator:type": "community"
+  }
+},
+{
+  "type": "way",
+  "id": 597102555,
+  "bounds": {
+    "minlat": 3.1773249,
+    "minlon": 18.6188680,
+    "maxlat": 3.1774520,
+    "maxlon": 18.6190148
+  },
+  "nodes": [
+    5686312103,
+    5686312102,
+    5686312101,
+    5686312100,
+    5686312103
+  ],
+  "geometry": [
+    { "lat": 3.1773709, "lon": 18.6188680 },
+    { "lat": 3.1774520, "lon": 18.6189009 },
+    { "lat": 3.1774059, "lon": 18.6190148 },
+    { "lat": 3.1773249, "lon": 18.6189819 },
+    { "lat": 3.1773709, "lon": 18.6188680 }
+  ],
+  "tags": {
+    "amenity": "kitchen",
+    "building": "yes",
+    "operator:type": "community"
+  }
+},
+{
+  "type": "way",
+  "id": 597102572,
+  "bounds": {
+    "minlat": 3.1775955,
+    "minlon": 18.6189617,
+    "maxlat": 3.1777226,
+    "maxlon": 18.6191085
+  },
+  "nodes": [
+    5686312143,
+    5686312142,
+    5686312141,
+    5686312140,
+    5686312143
+  ],
+  "geometry": [
+    { "lat": 3.1776416, "lon": 18.6189617 },
+    { "lat": 3.1777226, "lon": 18.6189946 },
+    { "lat": 3.1776765, "lon": 18.6191085 },
+    { "lat": 3.1775955, "lon": 18.6190757 },
+    { "lat": 3.1776416, "lon": 18.6189617 }
+  ],
+  "tags": {
+    "amenity": "kitchen",
+    "building": "yes",
+    "operator:type": "community"
+  }
+},
+{
+  "type": "way",
+  "id": 597102585,
+  "bounds": {
+    "minlat": 3.1775034,
+    "minlon": 18.6192328,
+    "maxlat": 3.1776305,
+    "maxlon": 18.6193796
+  },
+  "nodes": [
+    5686312183,
+    5686312182,
+    5686312181,
+    5686312180,
+    5686312183
+  ],
+  "geometry": [
+    { "lat": 3.1775495, "lon": 18.6192328 },
+    { "lat": 3.1776305, "lon": 18.6192657 },
+    { "lat": 3.1775844, "lon": 18.6193796 },
+    { "lat": 3.1775034, "lon": 18.6193467 },
+    { "lat": 3.1775495, "lon": 18.6192328 }
+  ],
+  "tags": {
+    "amenity": "kitchen",
+    "building": "yes",
+    "operator:type": "community"
+  }
+},
+{
+  "type": "way",
+  "id": 597102598,
+  "bounds": {
+    "minlat": 3.1772298,
+    "minlon": 18.6191203,
+    "maxlat": 3.1773569,
+    "maxlon": 18.6192671
+  },
+  "nodes": [
+    5686312223,
+    5686312222,
+    5686312221,
+    5686312220,
+    5686312223
+  ],
+  "geometry": [
+    { "lat": 3.1772759, "lon": 18.6191203 },
+    { "lat": 3.1773569, "lon": 18.6191532 },
+    { "lat": 3.1773109, "lon": 18.6192671 },
+    { "lat": 3.1772298, "lon": 18.6192343 },
+    { "lat": 3.1772759, "lon": 18.6191203 }
+  ],
+  "tags": {
+    "amenity": "kitchen",
+    "building": "yes",
+    "operator:type": "community"
+  }
+},
+{
+  "type": "way",
+  "id": 597102611,
+  "bounds": {
+    "minlat": 3.1771377,
+    "minlon": 18.6194058,
+    "maxlat": 3.1772648,
+    "maxlon": 18.6195526
+  },
+  "nodes": [
+    5686312263,
+    5686312262,
+    5686312261,
+    5686312260,
+    5686312263
+  ],
+  "geometry": [
+    { "lat": 3.1771838, "lon": 18.6194058 },
+    { "lat": 3.1772648, "lon": 18.6194387 },
+    { "lat": 3.1772187, "lon": 18.6195526 },
+    { "lat": 3.1771377, "lon": 18.6195198 },
+    { "lat": 3.1771838, "lon": 18.6194058 }
+  ],
+  "tags": {
+    "amenity": "kitchen",
+    "building": "yes",
+    "operator:type": "community"
+  }
+},
+{
+  "type": "way",
+  "id": 597102619,
+  "bounds": {
+    "minlat": 3.1773962,
+    "minlon": 18.6195049,
+    "maxlat": 3.1775233,
+    "maxlon": 18.6196517
+  },
+  "nodes": [
+    5686312283,
+    5686312280,
+    5686312281,
+    5686312282,
+    5686312283
+  ],
+  "geometry": [
+    { "lat": 3.1774423, "lon": 18.6195049 },
+    { "lat": 3.1775233, "lon": 18.6195378 },
+    { "lat": 3.1774772, "lon": 18.6196517 },
+    { "lat": 3.1773962, "lon": 18.6196189 },
+    { "lat": 3.1774423, "lon": 18.6195049 }
+  ],
+  "tags": {
+    "amenity": "kitchen",
+    "building": "yes",
+    "operator:type": "community"
+  }
+},
+{
+  "type": "way",
+  "id": 597102631,
+  "bounds": {
+    "minlat": 3.1765180,
+    "minlon": 18.6208056,
+    "maxlat": 3.1766540,
+    "maxlon": 18.6209978
+  },
+  "nodes": [
+    5686312331,
+    5686312328,
+    5686312329,
+    5686312330,
+    5686312331
+  ],
+  "geometry": [
+    { "lat": 3.1765784, "lon": 18.6208056 },
+    { "lat": 3.1766540, "lon": 18.6208334 },
+    { "lat": 3.1765936, "lon": 18.6209978 },
+    { "lat": 3.1765180, "lon": 18.6209699 },
+    { "lat": 3.1765784, "lon": 18.6208056 }
+  ],
+  "tags": {
+    "amenity": "community_centre",
+    "building": "yes",
+    "operator": "AAREC",
+    "operator:type": "ngo;community"
+  }
+},
+{
+  "type": "way",
+  "id": 639350315,
+  "bounds": {
+    "minlat": 2.3368488,
+    "minlon": 18.5929187,
+    "maxlat": 2.3369492,
+    "maxlon": 18.5930237
+  },
+  "nodes": [
+    6024602289,
+    6024602288,
+    6024602287,
+    6024602286,
+    6024602289
+  ],
+  "geometry": [
+    { "lat": 2.3369345, "lon": 18.5929187 },
+    { "lat": 2.3369492, "lon": 18.5930099 },
+    { "lat": 2.3368635, "lon": 18.5930237 },
+    { "lat": 2.3368488, "lon": 18.5929325 },
+    { "lat": 2.3369345, "lon": 18.5929187 }
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Eglise Branhamiste",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 784139985,
+  "bounds": {
+    "minlat": 3.1823284,
+    "minlon": 18.6233645,
+    "maxlat": 3.1825975,
+    "maxlon": 18.6237051
+  },
+  "nodes": [
+    7324838303,
+    5280211417,
+    7324838304,
+    7324838305,
+    7324838303
+  ],
+  "geometry": [
+    { "lat": 3.1823806, "lon": 18.6233645 },
+    { "lat": 3.1823284, "lon": 18.6236018 },
+    { "lat": 3.1824850, "lon": 18.6237051 },
+    { "lat": 3.1825975, "lon": 18.6234288 },
+    { "lat": 3.1823806, "lon": 18.6233645 }
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centre de Santé Intégré"
+  }
+},
+{
+  "type": "way",
+  "id": 792482073,
+  "bounds": {
+    "minlat": 2.3295833,
+    "minlon": 18.6007212,
+    "maxlat": 2.3303991,
+    "maxlon": 18.6018354
+  },
+  "nodes": [
+    6024602850,
+    7410386981,
+    7410386982,
+    7410386983,
+    7410386984,
+    7410412485,
+    6024602850
+  ],
+  "geometry": [
+    { "lat": 2.3303901, "lon": 18.6013663 },
+    { "lat": 2.3303991, "lon": 18.6017542 },
+    { "lat": 2.3301016, "lon": 18.6018354 },
+    { "lat": 2.3296148, "lon": 18.6015467 },
+    { "lat": 2.3295833, "lon": 18.6011993 },
+    { "lat": 2.3300971, "lon": 18.6007212 },
+    { "lat": 2.3303901, "lon": 18.6013663 }
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hôpital Dr EBENYA"
+  }
+},
+{
+  "type": "way",
+  "id": 792529088,
+  "bounds": {
+    "minlat": 3.0559358,
+    "minlon": 18.5018510,
+    "maxlat": 3.0609872,
+    "maxlon": 18.5080844
+  },
+  "nodes": [
+    7410876821,
+    7410876820,
+    7410876819,
+    7410876818,
+    7410876817,
+    7410876816,
+    7410876815,
+    7410876814,
+    7410876813,
+    7410876812,
+    7410876811,
+    7410876810,
+    7410876809,
+    7410876808,
+    7410876807,
+    7410876821
+  ],
+  "geometry": [
+    { "lat": 3.0559358, "lon": 18.5018510 },
+    { "lat": 3.0574892, "lon": 18.5034549 },
+    { "lat": 3.0587106, "lon": 18.5043830 },
+    { "lat": 3.0591713, "lon": 18.5048711 },
+    { "lat": 3.0599748, "lon": 18.5058421 },
+    { "lat": 3.0609872, "lon": 18.5067916 },
+    { "lat": 3.0599373, "lon": 18.5072637 },
+    { "lat": 3.0599480, "lon": 18.5077947 },
+    { "lat": 3.0592141, "lon": 18.5080844 },
+    { "lat": 3.0587079, "lon": 18.5070062 },
+    { "lat": 3.0577785, "lon": 18.5072851 },
+    { "lat": 3.0566884, "lon": 18.5072610 },
+    { "lat": 3.0566455, "lon": 18.5061452 },
+    { "lat": 3.0564420, "lon": 18.5052896 },
+    { "lat": 3.0563241, "lon": 18.5047585 },
+    { "lat": 3.0559358, "lon": 18.5018510 }
+  ],
+  "tags": {
+    "amenity": "refugee_site",
+    "landuse": "residential",
+    "name": "15 Avril",
+    "source": "UNHCR"
+  }
+},
+{
+  "type": "way",
+  "id": 792537157,
+  "bounds": {
+    "minlat": 3.1764352,
+    "minlon": 18.6184224,
+    "maxlat": 3.1779377,
+    "maxlon": 18.6198574
+  },
+  "nodes": [
+    7410932597,
+    7410932596,
+    7410932595,
+    7410932594,
+    7410932597
+  ],
+  "geometry": [
+    { "lat": 3.1779377, "lon": 18.6189401 },
+    { "lat": 3.1775868, "lon": 18.6198574 },
+    { "lat": 3.1764352, "lon": 18.6194229 },
+    { "lat": 3.1767700, "lon": 18.6184224 },
+    { "lat": 3.1779377, "lon": 18.6189401 }
+  ],
+  "tags": {
+    "amenity": "refugee_site",
+    "name": "Ikpembele"
+  }
+},
+{
+  "type": "way",
+  "id": 997117821,
+  "bounds": {
+    "minlat": 1.5931454,
+    "minlon": 18.0500433,
+    "maxlat": 1.5935853,
+    "maxlon": 18.0505555
+  },
+  "nodes": [
+    9207271414,
+    9207271413,
+    9207271412,
+    9207271411,
+    9207271414
+  ],
+  "geometry": [
+    { "lat": 1.5935200, "lon": 18.0500433 },
+    { "lat": 1.5935853, "lon": 18.0505021 },
+    { "lat": 1.5932108, "lon": 18.0505555 },
+    { "lat": 1.5931454, "lon": 18.0500967 },
+    { "lat": 1.5935200, "lon": 18.0500433 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1463208493,
+  "bounds": {
+    "minlat": 1.6232215,
+    "minlon": 18.0602744,
+    "maxlat": 1.6246305,
+    "maxlon": 18.0617358
+  },
+  "nodes": [
+    13421836476,
+    13421855917,
+    13421855904,
+    13421855910,
+    13421836476
+  ],
+  "geometry": [
+    { "lat": 1.6246305, "lon": 18.0609881 },
+    { "lat": 1.6239490, "lon": 18.0602744 },
+    { "lat": 1.6232215, "lon": 18.0608354 },
+    { "lat": 1.6239853, "lon": 18.0617358 },
+    { "lat": 1.6246305, "lon": 18.0609881 }
+  ],
+  "tags": {
+    "amenity": "marketplace"
+  }
+}
 
-</body>
-</html>
+  ]
+}
