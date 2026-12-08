@@ -1,0 +1,12 @@
+bloc,scenario,gasoil,duree,redevance_MFCFA_an,dotation_MFCFA_an,ecart_MFCFA_an,diesel_FCFA_kwh,hybride_8pc_FCFA_kwh,ppa_indicatif_FCFA_kwh,economie_vs_diesel_pct,capex_MUSD,pv_kwc,batt_kwh,litres_an_diesel,litres_an_hybride,economie_autoprod_MFCFA_an
+centrale_250kVA_ESCO,H1,850.0,10.0,30.0,15.3,14.7,,,,,,,,,,
+centrale_250kVA_ESCO,H1,850.0,15.0,25.9,15.3,10.6,,,,,,,,,,
+centrale_250kVA_ESCO,H2,850.0,10.0,49.0,15.3,33.7,,,,,,,,,,
+centrale_250kVA_ESCO,H2,850.0,15.0,42.5,15.3,27.2,,,,,,,,,,
+centrale_250kVA_ESCO,H3,850.0,10.0,60.4,15.3,45.1,,,,,,,,,,
+centrale_250kVA_ESCO,H3,850.0,15.0,52.3,15.3,37.0,,,,,,,,,,
+sites_CIB_PPA,C4,625.0,,,,,248.0,188.0,227.0,0.08,6.26,2700.0,5000.0,1527516.0,491892.0,259.0
+sites_CIB_PPA,C4,850.0,,,,,328.0,202.0,259.0,0.21,9.07,3500.0,9000.0,1527516.0,186507.0,544.0
+sites_CIB_PPA,C4,1000.0,,,,,381.0,209.0,266.0,0.3,9.07,3500.0,9000.0,1527516.0,186507.0,743.0
+sites_CIB_PPA,C4,1200.0,,,,,452.0,217.0,281.0,0.38,10.26,4400.0,9000.0,1527516.0,121659.0,1015.0
+sites_CIB_PPA,C4,1500.0,,,,,558.0,224.0,296.0,0.47,11.58,4400.0,12000.0,1527516.0,44396.0,1442.0
