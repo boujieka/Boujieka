@@ -1,12 +1,18 @@
-# BANA ! Les Deux Serpents de l'Éternité · Bible scientifique, encyclopédique et scénaristique intégrale (V2.0)
+# BANA ! Les Deux Serpents de l'Éternité · Bible scientifique, encyclopédique et scénaristique intégrale (V2.1)
 
-Version 2.0 · 8 décembre 2026 · Emma B.
+Version 2.1 · 8 décembre 2026 · Emma B.
 
-## Mode d'emploi de la bible V2.0
+## Mode d'emploi de la bible V2.1
 
-Cette bible découpe l'album en 320 planches, toutes scénarisées : chaque planche donne ses cases, ses dialogues, ses récitatifs, son encadré « Savoir », son statut scientifique et sa source. Les dix-huit scènes du Livre énigmatique de la deuxième chapelle occupent chacune un module de six planches, précédé d'un dossier scientifique. La V2.0 remplace la V1.1, qui reste le document d'architecture.
+Cette bible découpe l'album en 320 planches, toutes scénarisées : chaque planche donne ses cases, ses dialogues, ses récitatifs, son encadré « Savoir », son statut scientifique et sa source. Les dix-huit scènes du Livre énigmatique de la deuxième chapelle occupent chacune un module de six planches, précédé d'un dossier scientifique. La V2.1 remplace la V1.1 et la V2.0 ; la V1.1 reste le document d'architecture.
 
-Une règle domine tout le reste : ce qui n'a pas été lu dans une source n'est pas écrit comme un fait. Là où la documentation manque encore (en particulier pour la fin de la première face et pour la seconde face, dont le commentaire détaillé de Darnell 2004 n'a pas pu être consulté), la planche est écrite comme une enquête et porte un emplacement **[RELEVÉ À FAIRE]** qui précise quoi chercher et où. Ces emplacements sont récapitulés dans le registre final.
+Une règle domine tout le reste : ce qui n'a pas été lu dans une source n'est pas écrit comme un fait. Là où la documentation manque encore (surtout pour les signes hiéroglyphiques et les translittérations : le commentaire de Darnell 2004 au-delà de la p. 81 et les fac-similés de Piankoff & Rambova 1955 n'ont pas pu être consultés), la planche est écrite comme une enquête et porte un emplacement **[RELEVÉ À FAIRE]** qui précise quoi chercher et où. Ces emplacements sont récapitulés dans le registre final.
+
+### Audit des citations (V2.1)
+
+La V2.1 est la V2.0 après un audit systématique des citations. Chaque affirmation sourcée (1 036 au total) a été confrontée à la page citée. Résultat : 789 conformes, 12 pages fausses, 68 inexactitudes, 45 surinterprétations, 1 affirmation introuvable, 121 points non vérifiables avec les sources disponibles. Toutes les erreurs ont été corrigées d'après le texte des sources, puis une passe d'harmonisation a unifié translittérations, numérotations et renvois. Les 121 points non vérifiables gardent leur mention [RELEVÉ À FAIRE] ou [À VÉRIFIER] : ils exigent les publications imprimées (Darnell 2004 au-delà de la p. 81, Piankoff & Rambova 1955, Quack 2005, Hornung 1981 et 1983) et la relecture d'un égyptologue.
+
+Quand Darnell & Manassa Darnell (2018) révisent une lecture de Darnell (2004), la bible donne les deux, la plus récente en premier. Les deux ouvrages ne numérotent pas les scènes de la même façon : la bible suit la numérotation de 2004 et signale l'autre quand elle diffère.
 
 ### Règle absolue de production
 
@@ -175,7 +181,7 @@ CARTER (bulle du livre) : « Yes, wonderful things. »
 
 LÉGENDE : « Journal de Carter, 26 novembre 1922 (TAA i.2.1.035) : « Oui, c'est merveilleux. » Livre publié, Carter & Mace 1923, vol. I, p. 96 : « Oui, des choses merveilleuses. » »
 
-> **Savoir [D] [?]** : La réplique la plus célèbre de l'égyptologie existe en au moins deux versions. Dans son journal de fouille, à la date du 26 novembre 1922, Carter écrit qu'à la question de Carnarvon « Can you see anything », il répondit « Yes, it is wonderful » (Griffith Institute, transcription TAA i.2.1.035). Dans le livre publié en 1923 (Carter & Mace, vol. I, p. 95 à 96), la réponse devient « Yes, wonderful things ». Des notes de conférence de Carter (vers 1924, TAA i.12.07) donnent déjà « Yes wonderful things ». Personne ne sait mot pour mot ce qui fut dit : seules les versions écrites sont documentées.
+> **Savoir [D] [?]** : La réplique la plus célèbre de l'égyptologie existe en au moins deux versions. Dans son journal de fouille, à la date du 26 novembre 1922, Carter écrit qu'à la question de Carnarvon « Can you see anything », il répondit « Yes, it is wonderful » (Griffith Institute, transcription TAA i.2.1.035). Dans le livre publié en 1923 (Carter & Mace, vol. I, p. 95 à 96), la réponse devient « Yes, wonderful things ». Personne ne sait mot pour mot ce qui fut dit : seules les versions écrites sont documentées.
 
 ### Planche 4 : Le mur d'or
 
@@ -205,7 +211,7 @@ LA PISTEUSE : « Et Carter s'attendait à cinq chapelles. Il l'écrit le 8 déce
 
 **Case 6** (présent, l'Ancien, doigt levé, la vitrine en arrière-plan) :
 
-L'ANCIEN : « Il pensait au plan de la tombe de Ramsès IV, sur papyrus. Voilà ce qu'on sait : il y en avait quatre. »
+L'ANCIEN : « Il pensait au plan de la tombe de Ramsès IV. Voilà ce qu'on sait : il y en avait quatre. »
 
 > **Savoir [D]** : Le journal de Carter note le 16 février 1923 l'ouverture de la porte scellée de la chambre funéraire devant des officiels du Service des Antiquités (dont Lacau) et l'équipe (Mace, Callender, Lucas, Burton), puis le 18 l'« official opening » avec la reine des Belges. Le 8 décembre 1923, Carter écrit qu'il n'y a apparemment que quatre chapelles emboîtées et non cinq « as in tomb plan of Rameses IV ». Le 3 janvier 1924, il ouvre les portes des troisième et quatrième chapelles et découvre le sarcophage intact. La deuxième chapelle a la forme du sanctuaire pr-wr de Haute-Égypte (Darnell 2004, p. 36).
 
@@ -311,7 +317,7 @@ L'ANCIEN : « Darnell, page 78. Mais il dit lui-même que ces annotations sont "
 
 **Case 6** (plan large, le trio face à la figure, ombre du serpent sur le sol) :
 
-L'ANCIEN : « Voilà ce qu'on sait : il y a deux serpents et une légende répétée. Voilà ce qu'on suppose : sa lecture. C'est là que l'enquête commence. »
+L'ANCIEN : « Voilà ce qu'on sait : il y a deux serpents et une légende répétée. Voilà ce qu'on suppose : sa lecture. L'enquête commence. »
 
 > **Savoir [T] [H] [?]** : Pour Darnell (2004, p. 78 à 79), le serpent qui encercle la tête de la figure porte le nom mḥn, Mehen, et la légende de la figure se lit dwꜣ wnwn Rꜥ/itn pw wnwn, « Adoration du tournoyant : le tournoyant, c'est Rê / le disque ». Il reprend à Piankoff le verbe wnwn (« tourner, se mouvoir en cercle »), mais rejette sa lecture wnw.t, « heure ». Il reconnaît que ces annotations sont « somewhat difficult to understand ». Darnell appelle les deux serpents encerclants des « uroboroi » : l'annotation assimilerait leur mouvement circulaire au disque solaire. Lecture proposée, non consensuelle.
 
@@ -489,7 +495,7 @@ LÉGENDE : « « Leurs sanctuaires étaient comme s'ils n'avaient jamais existé
 
 **Case 5** (gros plan sur une ligne de texte en relevé, avec translittération) :
 
-LÉGENDE : « wnn tꜣ m snj-mnt, nṯrw mkḥꜣ=sn tꜣ pn : « Le pays était en détresse, les dieux se détournaient de ce pays. » (translittération et traduction anglaise Nederhof 2006, rendues en français) »
+LÉGENDE : « wnn tꜣ m sni-mnt, nṯr.w mkḥꜣ=sn tꜣ pn : « Le pays était en détresse, les dieux se détournaient de ce pays. » (translittération et traduction anglaise Nederhof 2006, rendues en français) »
 
 **Case 6** (Bana, la main sur le cœur) :
 
@@ -551,7 +557,7 @@ LÉGENDE : « [RELEVÉ À FAIRE : décalquer la légende horizontale d'après Da
 
 **Case 3** (la Pisteuse lit à voix haute, le texte se déroule sous ses doigts) :
 
-LÉGENDE : « « Le dieu parfait, seigneur du Double Pays, Nebkheperourê, l'aimé, fils de Rê de son corps, qu'il aime, le seigneur des apparitions glorieuses, Toutânkhamon, souverain de l'Héliopolis de Haute-Égypte… » (Darnell 2004, p. 38, rendu en français) »
+LÉGENDE : « « Le dieu parfait, seigneur du Double Pays, Nebkheperourê, l'aimé, fils de Rê de son corps, le seigneur des apparitions glorieuses, Toutânkhamon, souverain de l'Héliopolis de Haute-Égypte… » (Darnell 2004, p. 38, rendu en français) »
 
 **Case 4** (gros plan sur la suite de l'étiquette) :
 
@@ -723,7 +729,7 @@ LA PISTEUSE : « Morsi la range dans la liste, comme "Livre de l'Unité solaire-
 
 L'ANCIEN : « Darnell dit que la première face rappelle l'Amdouat et le Livre des Portes, la seconde les livres plus tardifs, comme les Cavernes. »
 
-> **Savoir [E] [D]** : Au Nouvel Empire apparaît un genre de compositions associant textes et images, qui décrivent la topographie de l'au-delà et le passage à travers lui. Les Égyptiens les désignaient surtout par le terme imy dwꜣt, « ce qui est dans la Douat », aussi nom du plus ancien, l'Amdouat (Morsi 2019, p. 1, d'après Hornung). Morsi cite ensuite le Livre des Portes, des Cavernes, de la Terre, la Litanie de Rê et le Livre de l'Unité solaire-osirienne. Leur thème principal est le voyage nocturne du dieu solaire. Darnell rapproche la première face de la chapelle du style de l'Amdouat et du Livre des Portes, la seconde des Cavernes (2004, p. 37).
+> **Savoir [E] [D]** : Au Nouvel Empire apparaît un genre de compositions associant textes et images, qui décrivent la topographie de l'au-delà et le passage à travers lui. Les Égyptiens les désignaient surtout par le terme imy dwꜣ.t, « ce qui est dans la Douat », aussi nom du plus ancien, l'Amdouat (Morsi 2019, p. 1, d'après Hornung). Morsi cite ensuite le Livre des Portes, des Cavernes, de la Terre, la Litanie de Rê et le Livre de l'Unité solaire-osirienne. Leur thème principal est le voyage nocturne du dieu solaire. Darnell rapproche la première face de la chapelle du style de l'Amdouat et du Livre des Portes, la seconde des Cavernes (2004, p. 37).
 
 ### Planche 21 : Le voyage nocturne en une planche
 
@@ -853,7 +859,7 @@ Le trio quitte les livres pour entrer dans la chambre funéraire. Dans cette par
 
 ### Planche 25 : Ouverture de partie, la maison d'or emboîtée
 
-*Fonction : ouverture spectaculaire, poser le schéma général · Statut : [R] [D] · Pied de planche : Carter 1927, vol. II, p. 41 à 49 ; Griffith Institute, TAA i.3.23.30*
+*Fonction : ouverture spectaculaire, poser le schéma général · Statut : [R] [D] · Pied de planche : Carter 1927, vol. II, p. 41 à 47 ; Griffith Institute, TAA i.3.23.30*
 
 **Case 1** (pleine largeur, vue éclatée, fond crème) : les quatre chapelles dorées sortent les unes des autres comme des tiroirs, en perspective axonométrique ; au centre, la cuve de pierre jaune du sarcophage ; entre la première et la deuxième chapelle flotte un cadre de bois en forme de toit, couvert d'une toile brune constellée de petites fleurs d'or. Estampille [R].
 
@@ -885,7 +891,7 @@ L'ANCIEN : « Carter lui-même : son livre de 1927 et ses notes conservées à O
 
 ### Planche 26 : Bois, plâtre et feuille d'or
 
-*Fonction : comprendre la matière avant le décor · Statut : [D] [E] · Pied de planche : Griffith Institute, TAA i.3.25.7 ; i.3.24.6 à 7 ; i.3.27.6 à 7*
+*Fonction : comprendre la matière avant le décor · Statut : [D] [E] [?] · Pied de planche : Griffith Institute, TAA i.3.25.7 ; i.3.24.6 à 7 ; i.3.27.6 à 7*
 
 **Case 1** (gros plan, coupe d'un panneau en trois couches, trait noir sur crème) : en bas, des planches de bois ; au milieu, une couche blanche ; en haut, une pellicule dorée très fine.
 
@@ -903,7 +909,7 @@ LÉGENDE : « Carter : bois enduit de gesso, recouvert d'une mince feuille d'or 
 
 **Case 4** (plan rapproché sur l'Ancien qui compte sur ses doigts) :
 
-L'ANCIEN : « Le botaniste L. A. Boodle a examiné des éclats : cèdre pour les planches, chêne et jujubier épineux pour des languettes. »
+L'ANCIEN : « Le botaniste L. A. Boodle a examiné quelques éclats : cèdre, chêne, jujubier épineux. Le cèdre des planches, c'est une déduction de Carter. »
 
 **Case 5** (carte simplifiée de la Méditerranée orientale, flèches vers l'Égypte) :
 
@@ -915,7 +921,7 @@ BANA : « Donc le bois a voyagé avant l'or. »
 
 LA PISTEUSE : « Bois tendre pour les grandes surfaces, bois dur pour les assemblages. C'est logique. »
 
-> **Savoir [D] [E]** : D'après les notes de Carter (TAA i.3.25.7 ; i.3.24.6 à 7 ; i.3.27.7), les chapelles sont en bois recouvert de gesso (un enduit de plâtre et de colle), puis d'une feuille d'or très mince. Le botaniste L. A. Boodle identifia du cèdre (*Cedrus libani*) pour les planches, du chêne (*Quercus cerris*) et du jujubier épineux, ou « épine du Christ » (*Ziziphus spina-christi*), pour des languettes et des tenons. Carter écrit que c'était, à sa connaissance, la première identification de chêne en Égypte ancienne. Le jujubier pousse en Égypte ; le cèdre et le chêne étaient importés [D] ; la provenance exacte reste une estimation de Carter [H].
+> **Savoir [D] [?]** : Les chapelles sont en bois enduit de gesso, puis couvert d'une feuille d'or très mince (TAA i.3.25.7). Le botaniste L. A. Boodle (Kew) n'a examiné que des échantillons : un tenon de cèdre et une languette de chêne (*Quercus cerris*) sur la première chapelle, chêne et jujubier épineux (*Ziziphus spina-christi*) sur des languettes de la deuxième, copeaux de cèdre (*C. atlantica* ou *C. libani*) sur la quatrième (TAA i.3.24.6 à 7 ; i.3.25.7 ; i.3.27.6 à 7). Carter y voit la première identification de chêne en Égypte. Des planches toutes en cèdre : déduction de Carter [?] ; en 1927 (vol. II, p. 39), il écrivait « oak planking ». Provenances : estimation de Carter [H].
 
 ### Planche 27 : Les dimensions, à l'échelle humaine
 
@@ -951,7 +957,7 @@ L'ANCIEN : « Le sarcophage : neuf pieds de long, quatre pieds dix pouces de lar
 
 LA PISTEUSE : « Et les parois ne sont pas verticales : elles penchent légèrement vers l'intérieur. Carter appelle ça le fruit. »
 
-> **Savoir [D]** : Toutes les cotes viennent des notes dactylographiées de Carter (Griffith Institute) : base, hauteur, ouverture des portes et même le « fruit » des parois, c'est-à-dire leur légère inclinaison vers l'intérieur (16,8 mm par mètre pour la deuxième chapelle, TAA i.3.25.7). Le sarcophage est mesuré dans le livre de 1927 en unités anglaises (vol. II, p. 48) ; la conversion en mètres est la nôtre [E]. Attention : ces nombres sont des « mean measurements » de Carter, et la transcription en ligne doit être recontrôlée sur les manuscrits avant impression [RELEVÉ À FAIRE : collationner les cotes sur les images des pages TAA].
+> **Savoir [D]** : Toutes les cotes viennent des notes dactylographiées de Carter (Griffith Institute) : base, hauteur, ouverture des portes et même le « fruit » des parois, c'est-à-dire leur légère inclinaison vers l'intérieur (16,8 mm par mètre pour la deuxième chapelle, TAA i.3.25.7). Le sarcophage est mesuré dans le livre de 1927 en unités anglaises (vol. II, p. 48) ; la conversion en mètres est la nôtre [E]. Attention : ces nombres sont des « mean measurements » de Carter, et ses fiches divergent parfois (238 : 12 sections sur la fiche 238-01) [RELEVÉ À FAIRE : collationner les cotes sur les images des pages TAA].
 
 ### Planche 28 : Les marques de montage
 
@@ -1009,9 +1015,9 @@ LA PISTEUSE : « Il a vu des coups de marteau sur la dorure et des copeaux jamai
 
 **Case 6** (plan rapproché sur la plus petite chapelle) :
 
-L'ANCIEN : « Et la quatrième chapelle était un peu trop petite pour le sarcophage. On a élargi des joints et retaillé le bois. »
+L'ANCIEN : « Ses notes disent la quatrième chapelle un peu trop petite, retaillée sur place. Son livre de 1927 dit l'inverse. »
 
-> **Savoir [D] [H]** : Pour chaque chapelle, Carter note que les marques indiquent des portes tournées vers l'ouest, mais que les chapelles furent dressées portes vers l'est (TAA i.3.24.7 ; i.3.25.11 ; i.3.27.6). Sur la plus grande, la section centrale du toit fut même posée à l'envers (TAA i.3.24.5). En 1927 (vol. II, p. 24 à 25 et 47 à 48), Carter avance deux raisons [H] : l'exiguïté de la chambre, qui aurait rendu les portes inaccessibles, et la négligence d'obsèques « hurriedly performed » (marques de coups, éclats de dorure, copeaux laissés sur place). Il note aussi que la quatrième chapelle fut ajustée de force au sarcophage, qui n'était pas un rectangle parfait (TAA i.3.27.6).
+> **Savoir [D] [H]** : Pour chaque chapelle, Carter note que les marques indiquent des portes tournées vers l'ouest, mais que les chapelles furent dressées portes vers l'est (TAA i.3.24.7 ; i.3.25.11 ; i.3.27.6). Sur la plus grande, la section centrale du toit fut même posée à l'envers (TAA i.3.24.5). En 1927 (vol. II, p. 24 à 25 et 47 à 48), Carter avance deux raisons [H] : l'exiguïté de la chambre, qui aurait rendu les portes inaccessibles, et la négligence d'obsèques « hurriedly performed » (marques de coups, éclats de dorure, copeaux laissés sur place). Ses notes disent la quatrième chapelle trop petite et retaillée (TAA i.3.27.6) ; le livre de 1927 dit qu'elle « exactly fitted » (p. 47).
 
 ### Planche 30 : Le poêle de lin et son support
 
@@ -1105,7 +1111,7 @@ BANA : « Modifiés ? Alors elle était pour quelqu'un d'autre ! »
 
 L'ANCIEN : « Carter l'a supposé, et pensé à Smenkhkarê. C'est une hypothèse. »
 
-> **Savoir [D] [H]** : Darnell (2004, p. 36) indique que la deuxième des quatre chapelles porte au Musée du Caire le numéro 1321 et reproduit la forme du sanctuaire *pr-wr* de Haute-Égypte. Le Griffith Institute la catalogue sous le numéro Carter 237 (TAA i.3.25), en signalant que Carter, comptant de l'intérieur, l'appelle « troisième chapelle ». Elle compte seize pièces (TAA i.3.25.8). Carter note des cartouches modifiés et un style proche d'Amarna, et suggère qu'elle fut peut-être faite pour un autre roi, « possibly Semenkh-ka-re » (TAA i.3.25.11) [H]. Localisation actuelle [RELEVÉ À FAIRE].
+> **Savoir [D] [H]** : Darnell (2004, p. 36) indique que la deuxième des quatre chapelles porte au Musée du Caire le numéro 1321 et reproduit la forme du sanctuaire *pr-wr* de Haute-Égypte. Le Griffith Institute la catalogue sous le numéro Carter 237 ; dans ses notes, Carter, comptant de l'intérieur, l'intitule « third shrine » (TAA i.3.25.7). Elle compte seize pièces (TAA i.3.25.8). Carter note des cartouches modifiés et un style proche d'Amarna, et suggère qu'elle fut peut-être faite pour un autre roi, « possibly Semenkh-ka-re » (TAA i.3.25.11) [H]. Numéros d'après le Griffith Institute (object record 237) : JE 60666, Exhib. 1321, GEM 14. Localisation actuelle [RELEVÉ À FAIRE].
 
 ### Planche 33 : Deuxième chapelle, ce qui est écrit où
 
@@ -1197,11 +1203,11 @@ LA PISTEUSE : « Portes et extrémité ouest : déesses ailées. Parois : textes
 
 L'ANCIEN : « Entre la troisième et la quatrième, Carter trouva des arcs, des flèches et deux éventails de cérémonie. »
 
-> **Savoir [D]** : La quatrième chapelle (n° 239 ; Carter : « first innermost shrine ») enveloppait directement le sarcophage. Elle compte cinq sections seulement, dont un toit en berceau d'un seul tenant (Carter 1927, vol. II, p. 46 ; TAA i.3.27.3). Les planches sont en cèdre, tenons et languettes en jujubier épineux (TAA i.3.27.7). Toutes les surfaces sont sculptées en bas-relief, sauf le toit gravé de formules ; déesses ailées sur les portes et l'extrémité ouest (Carter 1927, vol. II, p. 46). Elle était légèrement trop petite et fut retaillée sur place (TAA i.3.27.6). Programme textuel détaillé [RELEVÉ À FAIRE : Piankoff & Rambova 1955].
+> **Savoir [D] [?]** : La quatrième chapelle (n° 239 ; Carter : « first innermost shrine ») enveloppait directement le sarcophage. Elle compte cinq sections seulement (TAA i.3.27.3), dont un toit en berceau d'un seul tenant (Carter 1927, vol. II, p. 46 à 47). Carter en déduit des planches de cèdre et des languettes de jujubier épineux (TAA i.3.27.6 à 7). Toutes les surfaces sont sculptées en bas-relief, sauf le toit gravé de formules (TAA i.3.27.7) ; déesses ailées sur les portes et l'extrémité ouest (Carter 1927, p. 45 à 46). Ajustage : « slightly too small » selon les notes (TAA i.3.27.6), « exactly fitted » selon le livre (1927, p. 47) [?]. Programme textuel détaillé [RELEVÉ À FAIRE : Piankoff & Rambova 1955].
 
 ### Planche 36 : Le sarcophage de quartzite
 
-*Fonction : atteindre le cœur de pierre · Statut : [D] · Pied de planche : Carter 1927, vol. II, p. 47 à 51 ; Griffith Institute, object record 240*
+*Fonction : atteindre le cœur de pierre · Statut : [D] [H] · Pied de planche : Carter 1927, vol. II, p. 47 à 51 ; Griffith Institute, object record 240*
 
 **Case 1** (pleine largeur, flash-back sépia) : la lumière d'une lampe frappe un bloc de pierre claire ; aux angles, des déesses aux ailes déployées enveloppent la cuve.
 
@@ -1209,7 +1215,7 @@ RÉCITATIF : « Février 1924. Le sarcophage apparaît, libre de toute structure
 
 **Case 2** (gros plan sur une déesse d'angle, contour pointillé à décalquer) :
 
-L'ANCIEN : « Carter nomme les quatre gardiennes : Isis, Nephthys, Neith et Selkis, sculptées aux angles. »
+L'ANCIEN : « Carter nomme les quatre gardiennes : Isis, Nephthys, Neith et Selkit, sculptées aux angles. »
 
 **Case 3** (plan moyen sur le couvercle fissuré) :
 
@@ -1227,7 +1233,7 @@ LA PISTEUSE : « Plus d'une tonne et quart pour le couvercle, d'après Carter. E
 
 L'ANCIEN : « Le Griffith Institute le note : “Still in situ”. »
 
-> **Savoir [D] [H]** : Le sarcophage (n° 240) est taillé dans un seul bloc de quartzite jaune ; Carter (1927, vol. II, p. 48) donne 9 pieds de long, 4 pieds 10 pouces de large et de haut. Corniche à gorge, frise inscrite, déesses Isis, Nephthys, Neith et Selkis aux angles, frise de *djed* et *tit* à la base (p. 49). Le couvercle, en granit rose teinté, était fissuré et réparé ; Carter suppose que le couvercle de quartzite prévu n'était pas prêt [H] (p. 50). Le Griffith Institute (object record 240) indique que la cuve est toujours en place dans la tombe.
+> **Savoir [D] [H]** : Le sarcophage (n° 240) est taillé dans un seul bloc de quartzite jaune ; Carter (1927, vol. II, p. 48) donne 9 pieds de long, 4 pieds 10 pouces de large et de haut. Corniche à gorge, frise inscrite, déesses Isis, Nephthys, Neith et Selkit aux angles, frise de *djed* et *tit* à la base (p. 49). Le couvercle, en granit rose teinté, était fissuré et réparé ; Carter suppose que le couvercle de quartzite prévu n'était pas prêt [H] (p. 50). Le Griffith Institute (object record 240) indique que la cuve est toujours en place dans la tombe.
 
 ### Planche 37 : Les débuts du côté des portes
 
@@ -1406,7 +1412,7 @@ L'ANCIEN : « Et pour l'objet : numéro Carter 237, numéro du Caire 1321 chez D
 
 LA PISTEUSE : « Et Carter l'appelle “troisième” parce qu'il compte depuis l'intérieur. Piège à éviter. »
 
-> **Savoir [D] [E]** : Darnell reproduit le côté 1 d'après Piankoff & Rambova 1955, fig. 41 (sa pl. 2), et le côté 2 d'après la fig. 42 (sa pl. 3) ; ses pl. 4 à 8 détaillent le côté 1, ses pl. 9 à 14 le côté 2 (liste des planches, p. vii à viii). Deux pièges de numérotation : dans ses notes, Carter compte les chapelles de l'intérieur vers l'extérieur (239 « première », 238 « deuxième », 237 « troisième », 207 « quatrième ») ; dans son livre de 1927 et chez les auteurs actuels, on compte de l'extérieur. Le Griffith Institute le signale pour 237 et 238.
+> **Savoir [D] [E]** : Darnell reproduit le côté 1 d'après Piankoff & Rambova 1955, fig. 41 (sa pl. 2), et le côté 2 d'après la fig. 42 (sa pl. 3) ; ses pl. 4 à 8 détaillent le côté 1, ses pl. 9 à 14 le côté 2 (liste des planches, p. vii à viii). Deux pièges de numérotation : dans ses notes, Carter compte les chapelles de l'intérieur vers l'extérieur (239 « première », 238 « deuxième », 237 « troisième », 207 « quatrième ») ; dans son livre de 1927 et chez les auteurs actuels, on compte de l'extérieur. Le Griffith Institute le signale pour 207 et 239.
 
 ### Planche 43 : Synthèse, la chapelle dépliée
 
@@ -1450,15 +1456,15 @@ LÉGENDE : « Vignettes en silhouette, aucun signe reproduit. »
 
 **Case 3** (questions numérotées dans le carnet de la Pisteuse) :
 
-LA PISTEUSE : « 1. Où commence le côté 1 ? 2. Sens de ses bandes ? 3. Quelle scène du côté 2 se lit de haut en bas ? »
+LA PISTEUSE : « 1. Où commence le côté 1 ? 2. Sens de ses bandes ? 3. Quelle scène du côté 2 se lit verticalement ? »
 
 **Case 4** (question piège, Bana se gratte la tête) :
 
-BANA : « 4. Vrai ou faux : “Carter appelle cette chapelle la deuxième.” »
+BANA : « 4. Vrai ou faux : “Dans ses notes, Carter appelle cette chapelle la deuxième.” »
 
 **Case 5** (corrigé, tête en bas en bas de page) :
 
-LÉGENDE : « Corrigé : 1. en haut à droite, du côté des portes (A, F). 2. bandes verticales de haut en bas, prises de droite à gauche ; fin en bas à gauche (C). 3. la scène la plus à gauche (D), d'où partent les oiseaux-bâ (E). 4. Faux : il l'appelle “third shrine”. »
+LÉGENDE : « Corrigé : 1. en haut à droite, du côté des portes (A, F). 2. bandes verticales de haut en bas, prises de droite à gauche ; fin en bas à gauche (C). 3. la scène la plus à gauche (D), d'où partent les oiseaux-bâ (E). 4. Faux : “third shrine” dans ses notes ; mais “second shrine” dans son livre de 1927. »
 
 > **Savoir [H]** : L'exercice entraîne trois réflexes. S'orienter : les deux scènes d'ouverture sont du côté des portes (Darnell 2004, p. 36). Lire : côté 1 en bandes verticales de droite à gauche, côté 2 en bandes horizontales de gauche à droite, sauf la scène la plus à gauche (p. 37 à 38). Vérifier les numéros : 237 pour Carter, 1321 au Caire selon Darnell, et « troisième » dans les notes de Carter parce qu'il compte depuis l'intérieur. Ces réponses reflètent l'hypothèse de Darnell : un lecteur qui proposerait un autre ordre en l'argumentant n'aurait pas « faux ».
 
@@ -1500,7 +1506,7 @@ L'ANCIEN : « Une mer qui serait aussi en dessous et au-dessus. Le monde créé 
 
 **Case 3** (relevé, trait noir sur crème, scène du Livre des Portes en silhouette) : un personnage appuyé sur un bâton, devant des corps flottant dans l'eau.
 
-L'ANCIEN : « Dans le Livre des Portes, un personnage s'appelle “Celui qui est dans le Noun”. Il veille sur des noyés. »
+L'ANCIEN : « Dans le Livre des Portes, un personnage s'appelle “Celui qui est dans le Noun”. Il veille sur des corps qui flottent. »
 
 **Case 4** (gros plan sur les corps flottants) :
 
@@ -1542,7 +1548,7 @@ LA PISTEUSE : « Question de notre époque. Les Égyptiens les faisaient coexist
 
 ### Planche 48 : Rê (*rꜥ*) et ses formes
 
-*Fonction : reconnaître le soleil sous ses apparences, dont celles de la chapelle · Statut : [E] [D] [T] · Pied de planche : Darnell 2004, p. 55 à 56, 72*
+*Fonction : reconnaître le soleil sous ses apparences, dont celles de la chapelle · Statut : [E] [D] [T] · Pied de planche : Darnell 2004, p. 55 à 56, 72 ; scènes numérotées selon Darnell 2004*
 
 **Case 1** (bande horizontale, trois moments du ciel) : à gauche, un scarabée poussant un disque à l'aube ; au centre, un disque au zénith ; à droite, un vieillard au couchant. Silhouettes seulement.
 
@@ -1568,9 +1574,9 @@ BANA : « Rouge le soir, rouge le matin. Il entre comme il sortira ? »
 
 L'ANCIEN : « C'est l'idée que Darnell tire de ce nom. On y revient planche 62. »
 
-> **Savoir [E] [T] [H]** : Le soleil change de forme selon l'heure : Khépri (scarabée) le matin, Rê au zénith, Atoum le soir [E]. Sur la chapelle (côté 1, scène 3), il apparaît en oiseau-bâ à tête de bélier dans un disque, là où le Livre des Portes montre un scarabée (Darnell 2004, p. 56). Darnell rappelle aussi que le dieu assis dans le disque est le bâ de Rê (p. 55). Il lit dans la scène 5 un nom qu'il traduit « Red of Face » et le rapproche de la Litanie de Rê : « Jubilation to you, oh one of redness, red ba who opens up the west » [T Hornung, cité par Darnell, p. 72].
+> **Savoir [E] [T] [H]** : Le soleil change de forme selon l'heure : Khépri (scarabée) le matin, Rê au zénith, Atoum le soir [E]. Sur la chapelle (côté 1, scène 3), il apparaît en oiseau-bâ à tête de bélier dans un disque, là où le Livre des Portes montre un scarabée (Darnell 2004, p. 56). Darnell rappelle aussi qu'Amon assis dans le disque est le bâ de Rê (p. 55, scène 2). Il lit dans la scène 5 un nom qu'il traduit « Red of Face » et le rapproche de la Litanie de Rê : « Jubilation to you, oh one of redness, red ba who opens up the west » [T Darnell 2004, p. 72, d'après l'édition de Hornung].
 
-### Planche 49 : Osiris (*wsjr*), le dieu qui demeure
+### Planche 49 : Osiris (*wsir*), le dieu qui demeure
 
 *Fonction : raconter le mythe en sachant d'où il vient · Statut : [E] [C] [H] · Pied de planche : Hornung, Cadmo 11, p. 9 ; Assmann 2006, p. 496 à 497*
 
@@ -1598,9 +1604,9 @@ LÉGENDE : « Assmann : le nom Wennefer, porté par Osiris, signifierait “celu
 
 > **Savoir [E] [C] [H]** : Le mythe d'Osiris (assassinat par Seth, quête d'Isis, momification, résurrection et royauté sur les morts) est raconté de façon continue surtout par Plutarque, *De Iside et Osiride*, à l'époque romaine ; les textes égyptiens procèdent par allusions [E] [C]. Hornung cite d'ailleurs Plutarque (chap. 12) pour l'origine des cinq jours ajoutés à l'année (Cadmo 11, p. 9). Pour Jan Assmann, Osiris est le dieu de la durée achevée : son épithète Wennefer (grec Onnophris) voudrait dire « der in Vollendung Währende » (Assmann 2006, p. 496 à 497) [H].
 
-### Planche 50 : La Douat (*dwꜣt*), ni enfer ni paradis
+### Planche 50 : La Douat (*dwꜣ.t*), ni enfer ni paradis
 
-*Fonction : définir l'espace nocturne et les livres qui le décrivent · Statut : [E] [D] · Pied de planche : Morsi 2019, p. 1 à 2 ; Darnell 2004, p. 5, 38*
+*Fonction : définir l'espace nocturne et les livres qui le décrivent · Statut : [E] [D] · Pied de planche : Morsi 2019, p. 1 à 2 ; Darnell 2004, p. 38*
 
 **Case 1** (carte reconstituée, fond bleu-noir, figures or [R]) : un long fleuve souterrain divisé en douze secteurs ; une barque y avance d'ouest en est.
 
@@ -1614,7 +1620,7 @@ L'ANCIEN : « Non. C'est le monde que le soleil traverse la nuit. Les morts y vi
 
 **Case 3** (plan moyen, la Pisteuse aligne des fiches : « Amdouat », « Portes », « Cavernes », « Terre ») :
 
-LA PISTEUSE : « Et les Égyptiens avaient un nom pour ces livres : *imy dwꜣt*, “ce qui est dans la Douat”. »
+LA PISTEUSE : « Et les Égyptiens avaient un nom pour ces livres : *imy dwꜣ.t*, “ce qui est dans la Douat”. »
 
 **Case 4** (flèche du temps, petites dates) :
 
@@ -1624,7 +1630,7 @@ L'ANCIEN : « L'Amdouat complet apparaît chez Thoutmosis III ; le Livre de la T
 
 LA PISTEUSE : « Et l'en-tête de notre chapelle se range dans ce genre : un *imy.t-Dꜣ.t*. »
 
-> **Savoir [E] [D]** : La Douat est l'au-delà souterrain que le soleil parcourt la nuit, peuplé de dieux, de morts bienheureux et d'ennemis châtiés [E]. Au Nouvel Empire, des compositions illustrées la décrivent heure par heure ; les Égyptiens les désignaient par l'expression *imy dwꜣt*, « ce qui est dans la Douat », qui est aussi le titre de la plus ancienne, l'Amdouat (Morsi 2019, p. 1). Morsi situe une première version complète de l'Amdouat dans la tombe de Thoutmosis III (KV 34) et le Livre de la Terre sous Ramsès VI (p. 2). Darnell range l'en-tête de la chapelle dans ce genre (2004, p. 38).
+> **Savoir [E] [D]** : La Douat est l'au-delà souterrain que le soleil parcourt la nuit, peuplé de dieux, de morts bienheureux et d'ennemis châtiés [E]. Au Nouvel Empire, des compositions illustrées la décrivent heure par heure ; les Égyptiens les désignaient par l'expression *imy dwꜣ.t*, « ce qui est dans la Douat », qui est aussi le titre de la plus ancienne, l'Amdouat (Morsi 2019, p. 1). Morsi situe une première version complète de l'Amdouat dans la tombe de Thoutmosis III (KV 34) et le Livre de la Terre sous Ramsès VI (p. 2). Darnell range l'en-tête de la chapelle dans ce genre (2004, p. 38).
 
 ### Planche 51 : Douze heures et une vie par heure
 
@@ -1712,9 +1718,9 @@ LA PISTEUSE : « Darnell dit lui-même que ces légendes sont difficiles. Pianko
 
 L'ANCIEN : « Mehen veut dire à peu près “celui qui est enroulé”. Un jeu de plateau en spirale porte aussi ce nom. »
 
-> **Savoir [D] [T] [?]** : Sur le côté 1, la tête et les pieds du géant sont entourés de serpents ; Darnell les appelle « uroboroi » et lit la légende du serpent supérieur *mḥn*, « Mehen » (2004, p. 7 et 78). La légende du géant serait *dwꜣ wnwn Rꜥ itn pw wnwn*, « Adoration of the circling one, the circling one is Re/the sun disk » ; Darnell reconnaît que ces annotations sont « somewhat difficult to understand » et rappelle la lecture différente de Piankoff (p. 78 à 79) [?]. Il en conclut que l'annotation identifie les serpents enroulés au disque solaire (p. 79). Parmi les thèmes du livre, il cite « resurrection from the serpent Mehen » (p. 6).
+> **Savoir [D] [T] [?]** : Sur le côté 1, la tête et les pieds du géant sont entourés de serpents ; Darnell les appelle « uroboroi » et lit la légende du serpent supérieur *mḥn*, « Mehen » (2004, p. 7 et 78). La légende du géant serait *dwꜣ wnwn Rꜥ itn pw wnwn*, « Adoration of the circling one, the circling one is Re/the sun disk » ; Darnell reconnaît que ces annotations sont « somewhat difficult to understand » et rappelle la lecture différente de Piankoff (p. 78 à 79) [?]. Il en conclut que l'annotation identifie les serpents enroulés au disque solaire (p. 79). Ailleurs, il dit tête et pieds entourés par « a Mehen serpent » et cite « resurrection from the serpent Mehen » (p. 6).
 
-### Planche 54 : Le corps (*ẖꜣt*) et le kâ (*kꜣ*)
+### Planche 54 : Le corps (*ẖꜣ.t*) et le kâ (*kꜣ*)
 
 *Fonction : poser les deux premières composantes de la personne · Statut : [E] [?] · Pied de planche : savoir de manuel ; [RELEVÉ À FAIRE : référence de synthèse sur les composantes de la personne]*
 
@@ -1742,7 +1748,7 @@ L'ANCIEN : « Parce qu'aucun mot français ne convient. On garde le mot égyptie
 
 LÉGENDE : « Ne pas reproduire au musée. »
 
-> **Savoir [E] [?]** : Les Égyptiens pensaient la personne comme un ensemble de composantes. Le corps (*ẖꜣt*), préservé par la momification, reste nécessaire à l'existence après la mort [E]. Le kâ (*kꜣ*), écrit avec deux bras levés, est la part de la personne qui reçoit les offrandes ; on le traduit par « force vitale » ou « double », approximations débattues [?]. Sur la chapelle, les corps restent à leur place quand autre chose s'en va (planche suivante).
+> **Savoir [E] [?]** : Les Égyptiens pensaient la personne comme un ensemble de composantes. Le corps (*ẖꜣ.t*), préservé par la momification, reste nécessaire à l'existence après la mort [E]. Le kâ (*kꜣ*), écrit avec deux bras levés, est la part de la personne qui reçoit les offrandes ; on le traduit par « force vitale » ou « double », approximations débattues [?]. Sur la chapelle, les corps restent à leur place quand autre chose s'en va (planche suivante).
 
 ### Planche 55 : Le bâ, l'akh, le nom et l'ombre
 
@@ -1772,7 +1778,7 @@ LA PISTEUSE : « Le nom (*rn*) et l'ombre (*šwt*) aussi font partie de la perso
 
 > **Savoir [E] [T]** : Le bâ (*bꜣ*), souvent un oiseau à tête humaine, exprime la mobilité et la capacité de se manifester ; l'akh (*ꜣḫ*) désigne le défunt transfiguré et efficace ; le nom (*rn*) et l'ombre (*šwt*) sont aussi des composantes de la personne [E]. Sur la chapelle (côté 1, scène 7), Darnell traduit une annotation sur des déesses dans leurs sarcophages : « they beholding the light of his disk. Their ba's enter after him, <their> corp<s>es <remaining in their places> » (2004, p. 81) [T]. Il signale un passage parallèle dans le Livre de la Création du disque solaire.
 
-### Planche 56 : Maât (*mꜣꜥt*) et isfet (*jsft*)
+### Planche 56 : Maât (*mꜣꜥt*) et isfet (*isft*)
 
 *Fonction : poser l'ordre et le désordre · Statut : [E] [T] [H] · Pied de planche : Morsi 2019, p. 13 ; Assmann 2006, p. 501*
 
@@ -1798,11 +1804,11 @@ LA PISTEUSE : « Donc le désordre ne vient pas du dieu. Il vient du cœur des h
 
 L'ANCIEN : « Et au bord du monde, le chaos est repoussé chaque nuit. Maât doit être refaite sans cesse. »
 
-> **Savoir [E] [T] [H]** : Maât (*mꜣꜥt*) désigne l'ordre juste du monde ; isfet (*jsft*), son contraire. Assmann rappelle que Maât se paraphrase par « ordre, justice, vérité », sans équivalent exact (Assmann 2006, p. 501). Dans la formule 1130 des Textes des Sarcophages, le créateur affirme : « I made every man as his fellow, I did not command them to do Isefet, but their hearts disobeyed what I said » [T Faulkner, cité par Morsi 2019, p. 13]. Morsi en déduit, avec Assmann, que le mal naît du cœur humain et n'appartient pas au monde créé [H].
+> **Savoir [E] [T] [H]** : Maât (*mꜣꜥt*) désigne l'ordre juste du monde ; isfet (*isft*), son contraire. Assmann rappelle que Maât se paraphrase par « ordre, justice, vérité », sans équivalent exact (Assmann 2006, p. 501). Dans la formule 1130 des Textes des Sarcophages, le créateur affirme : « I made every man as his fellow, I did not command them to do Isefet, but their hearts disobeyed what I said » [T Faulkner, cité par Morsi 2019, p. 13]. Morsi en déduit, avec Assmann, que le mal naît du cœur humain et n'appartient pas au monde créé [H].
 
 ### Planche 57 : Neheh (*nḥḥ*), le temps qui revient
 
-*Fonction : premier mot du temps, le cycle · Statut : [E] [H] [T] · Pied de planche : Assmann 2006, p. 496 à 497 ; Hornung, Cadmo 11, p. 10 à 12*
+*Fonction : premier mot du temps, le cycle · Statut : [H] [T] · Pied de planche : Assmann 2006, p. 496 à 497 ; Hornung, Cadmo 11, p. 10 à 12*
 
 **Case 1** (pleine largeur, bande de jours et de nuits qui s'enroule en spirale, fond crème) : levers, couchers, crues, moissons, fêtes, en petites vignettes.
 
@@ -1948,7 +1954,7 @@ L'ANCIEN : « Aucune. En haut : “Mehen”. Autour du géant : une adoration du
 
 BANA : « Mais Assmann dit bien que l'ouroboros, c'est neheh ? »
 
-L'ANCIEN : « Il dit que les Grecs l'ont interprété ainsi, et à propos d'un papyrus plus tardif. Pas de notre chapelle. »
+L'ANCIEN : « Il le dit d'une image tardive, un papyrus du XIe siècle av. J.-C., en suivant les Grecs. Pas de notre chapelle. »
 
 **Case 5** (plan moyen, la Pisteuse écrit dans la marge une pastille rouge [?]) :
 
@@ -1958,7 +1964,7 @@ LA PISTEUSE : « Je note : rapprochement possible, non démontré. »
 
 BANA : « D'accord. Je ne devine plus. Je cherche la légende. »
 
-> **Savoir [?]** : Sur la chapelle, le seul nom lisible donné à un serpent est *mḥn*, Mehen ; Darnell lit la légende du géant comme l'adoration du « circulant », identifié à Rê ou au disque (2004, p. 78 à 80). Aucune légende n'associe un serpent à neheh ou à djet. Assmann (2006, p. 506) écrit que les Grecs ont interprété le serpent qui se mord la queue, sur un papyrus du XIe siècle av. J.-C., comme symbole du temps cyclique, donc du neheh. Transposer cette lecture aux deux serpents de Toutânkhamon est une hypothèse de l'album, à présenter comme telle [?].
+> **Savoir [?]** : Sur la chapelle, le seul nom lisible donné à un serpent est *mḥn*, Mehen ; Darnell lit la légende du géant comme l'adoration du « circulant », identifié à Rê ou au disque (2004, p. 78 à 80). Aucune légende n'associe un serpent à neheh ou à djet. Assmann (2006, p. 506) décrit un papyrus du XIe siècle av. J.-C. où un serpent qui se mord la queue entoure le disque ; les Grecs ont nommé ce serpent Ouroboros et l'ont lu comme le temps cyclique, le neheh, lecture qu'Assmann reprend pour cette image. Transposer cette lecture aux deux serpents de Toutânkhamon est une hypothèse de l'album, à présenter comme telle [?].
 
 ### Planche 62 : Kheper (*ḫpr*) et le mouvement perpétuel du soleil
 
@@ -1990,9 +1996,9 @@ LA PISTEUSE : « Scène de gauche du côté 2 : Osiris en haut pour la nuit, bra
 
 ### Planche 63 : Synthèse, la carte des notions
 
-*Fonction : récapituler les quinze notions de la partie · Statut : [E] [H] [?] · Pied de planche : synthèse des planches 45 à 62*
+*Fonction : récapituler les seize notions de la partie · Statut : [E] [H] [?] · Pied de planche : synthèse des planches 45 à 62*
 
-**Case 1** (pleine page aux deux tiers, carte mentale sur papier crème) : au centre, « la nuit du soleil » ; autour, quinze bulles reliées par des flèches : Noun, création, Rê, Osiris, Douat, douze heures, Apophis, Mehen, corps, kâ, bâ, akh, nom et ombre, Maât et isfet, neheh et djet, kheper.
+**Case 1** (pleine page aux deux tiers, carte mentale sur papier crème) : au centre, « la nuit du soleil » ; autour, seize bulles reliées par des flèches : Noun, création, Rê, Osiris, Douat, douze heures, Apophis, Mehen, corps, kâ, bâ, akh, nom et ombre, Maât et isfet, neheh et djet, kheper.
 
 LÉGENDE : « Chaque bulle porte sa pastille de statut. »
 
@@ -2022,11 +2028,11 @@ BANA : « Comme les chapelles. »
 
 RÉCITATIF : « À toi ! Relie chaque mot à sa définition, puis trouve l'intrus et classe trois phrases selon leur statut. »
 
-**Case 2** (deux colonnes dans le carnet de la Pisteuse) : à gauche *nwn*, *dwꜣt*, *mḥn*, *nḥḥ*, *ḏt*, *mꜣꜥt* ; à droite « temps du retour », « durée de l'accompli », « eau d'avant le monde », « ordre juste », « monde nocturne du soleil », « serpent enroulé nommé sur la chapelle ».
+**Case 2** (deux colonnes dans le carnet de la Pisteuse) : à gauche *nwn*, *dwꜣ.t*, *mḥn*, *nḥḥ*, *ḏt*, *mꜣꜥt* ; à droite « temps du retour », « durée de l'accompli », « eau d'avant le monde », « ordre juste », « monde nocturne du soleil », « serpent enroulé nommé sur la chapelle ».
 
 LÉGENDE : « Exercice 1 : relier. »
 
-**Case 3** (quatre vignettes : scarabée, momie, pierre, ouroboros sur la chapelle) :
+**Case 3** (quatre vignettes : scarabée, momie, pierre, Osiris) :
 
 BANA : « Exercice 2 : l'intrus pour “djet” selon Assmann ? »
 
@@ -2036,9 +2042,9 @@ LA PISTEUSE : « Exercice 3 : statut ? a) “Le serpent du haut s'appelle Mehen.
 
 **Case 5** (corrigé, tête en bas en bas de page) :
 
-LÉGENDE : « Corrigé : 1. *nwn* eau d'avant le monde ; *dwꜣt* monde nocturne ; *mḥn* serpent nommé ; *nḥḥ* retour ; *ḏt* accompli ; *mꜣꜥt* ordre juste. 2. Le scarabée (lié au devenir, donc à neheh). 3. a) [D] [T] ; b) [H] Assmann ; c) [?] non démontré. »
+LÉGENDE : « Corrigé : 1. *nwn* eau d'avant le monde ; *dwꜣ.t* monde nocturne ; *mḥn* serpent nommé ; *nḥḥ* retour ; *ḏt* accompli ; *mꜣꜥt* ordre juste. 2. Le scarabée (lié au devenir, donc à neheh). 3. a) [D] [T] ; b) [H] Assmann ; c) [?] non démontré. »
 
-> **Savoir [H]** : L'exercice rappelle trois points. Un mot égyptien se lit avec sa translittération exacte : *nḥḥ* pour neheh, *ḏt* pour djet. Une définition de neheh et djet est toujours celle d'un chercheur : ici Assmann (2006) et Hornung (Cadmo 11), qui convergent sur un temps cyclique et une durée accomplie mais divergent sur les mots pour le dire. Une association entre un concept et une image de la chapelle doit s'appuyer sur une légende ou sur un parallèle publié ; sinon elle reçoit la pastille rouge [?], même quand elle est belle.
+> **Savoir [H]** : L'exercice rappelle trois points. Un mot égyptien se lit avec sa translittération exacte : *nḥḥ* pour neheh, *ḏt* pour djet. Une définition de neheh et djet est toujours celle d'un chercheur : ici Assmann (2006) et Hornung (Cadmo 11), Hornung reprenant Assmann en termes d'aspects dynamique et statique du temps. Une association entre un concept et une image de la chapelle doit s'appuyer sur une légende ou sur un parallèle publié ; sinon elle reçoit la pastille rouge [?], même quand elle est belle.
 
 
 
@@ -2074,7 +2080,7 @@ L'ANCIEN : « Ils ne se sont pas trompés. Ils ont choisi. Voilà ce qu'on sait.
 
 RÉCITATIF : « Partie IV. Pour lire le Livre énigmatique, il faut d'abord apprendre comment l'Égypte jouait avec sa propre écriture. »
 
-> **Savoir [D] [E]** : Les deux longues faces extérieures de la deuxième des quatre chapelles dorées de Toutânkhamon (aujourd'hui au Musée du Caire) portent une composition écrite presque entièrement en écriture « énigmatique ». Seules quelques étiquettes et des extraits du Livre des Morts sont en écriture ordinaire (Darnell 2004, p. 6 et 36). Darnell montre que ce texte appartient à une même famille que le plafond du couloir G de la tombe de Ramsès VI et le « mur énigmatique » de la tombe de Ramsès IX : il l'appelle le Livre de l'unité solaire-osirienne.
+> **Savoir [D] [E] [H]** : Les deux longues faces extérieures de la deuxième des quatre chapelles dorées de Toutânkhamon portent une composition écrite presque entièrement en écriture « énigmatique ». Seules quelques étiquettes et des extraits du Livre des Morts sont en écriture ordinaire (Darnell 2004, p. 6 et 36). Darnell propose de rattacher ce texte à une même famille que le plafond du couloir G de la tombe de Ramsès VI et le « mur énigmatique » de la tombe de Ramsès IX : il l'appelle le Livre de l'unité solaire-osirienne.
 
 ### Planche 66 : Sons, mots et classificateurs
 
@@ -2114,7 +2120,7 @@ BANA : « Donc on a enlevé les étiquettes qui aidaient à lire. Malin. »
 
 **Case 1** (pleine largeur) : un grand tableau mural de 24 cases, chaque case avec un signe décalqué et sa translittération. [RELEVÉ À FAIRE : décalque des 24 unilitères d'après une grammaire de référence, avec droits.]
 
-LÉGENDE : « ꜣ (vautour) · ỉ (roseau) · y · ꜥ (bras) · w (poussin de caille) · b (jambe) · p (siège) · f (vipère à cornes) · m (chouette) · n (eau) · r (bouche) · h · ḥ · ḫ · ẖ · s (verrou) · s (tissu plié) · š (bassin) · q (pente) · k (corbeille) · g (support de jarre) · t (pain) · ṯ (entrave) · d (main) · ḏ (cobra) [E]. »
+LÉGENDE : « ꜣ (vautour) · i (roseau) · ꜥ (bras) · w (poussin de caille) · b (jambe) · p (siège) · f (vipère à cornes) · m (chouette) · n (eau) · r (bouche) · h · ḥ · ḫ · ẖ · s (verrou) · s (tissu plié) · š (bassin) · q (pente) · k (corbeille) · g (support de jarre) · t (pain) · ṯ (entrave) · d (main) · ḏ (cobra) [E]. »
 
 **Case 2** (plan moyen) : Bana recopie le tableau, tire la langue.
 
@@ -2302,7 +2308,7 @@ RÉCITATIF : « Louxor. Sur les architraves de sa cour, Ramsès II a fait graver
 
 **Case 2** (insert, trait noir sur crème) : le groupe énigmatique de l'architrave est. [RELEVÉ À FAIRE : décalque de Darnell 2004, pl. 1A, d'après Drioton, ASAE 40, 1940 ; droits à vérifier.]
 
-LÉGENDE : « Texte en clair, côté ouest : mry Ỉmn-Rꜥ nb ns.wt Tꜣ.wy ḫnty Ỉp.t-s.wt, « aimé d'Amon-Rê, seigneur des trônes des Deux Terres, qui préside à Karnak » (trad. d'après Darnell 2004, p. 18) [T]. »
+LÉGENDE : « Texte en clair, côté ouest : mry Imn-Rꜥ nb ns.wt Tꜣ.wy ḫnty Ip.t-s.wt, « aimé d'Amon-Rê, seigneur des trônes des Deux Terres, qui préside à Karnak » (trad. d'après Darnell 2004, p. 18) [T]. »
 
 **Case 3** (plan rapproché) : la Pisteuse aligne le texte clair et les signes énigmatiques, comme une pierre de Rosette miniature.
 
@@ -2314,7 +2320,7 @@ LÉGENDE : « À vous : retrouvez dans le texte clair le mot que chaque vignette
 
 **Case 5** (bandeau corrigé, fond crème) : les quatre vignettes reliées par des flèches aux mots.
 
-LÉGENDE : « Corrigé (Darnell 2004, p. 18 à 21) : 1. Amon assis sur le signe mr = mry Ỉmn-Rꜥ. 2. Le « seigneur » debout = nb. 3. Le bateau = ḫnty, écrit comme le verbe « naviguer vers le sud ». 4. Le signe de la femme qui compte (ỉp) = Ỉp.t ; les trois dieux assis (Amon, Khonsou, Mout) = les traits du pluriel de s.wt ; la ville allongée = déterminatif de Ỉp.t-s.wt [T]. »
+LÉGENDE : « Corrigé (Darnell 2004, p. 18 à 21) : 1. Amon assis sur le signe mr = mry Imn-Rꜥ. 2. Le « seigneur » debout = nb. 3. Le bateau = ḫnty, écrit comme le verbe « naviguer vers le sud ». 4. Le signe de la femme qui compte (ip) = Ip.t ; les trois dieux assis (Amon, Khonsou, Mout) = les traits du pluriel de s.wt ; la ville allongée = déterminatif de Ip.t-s.wt [T]. »
 
 **Case 6** (vignette portrait de Drioton, d'après photographie publiée, droits à vérifier ; bulle-citation) :
 
@@ -2408,9 +2414,9 @@ LÉGENDE : « Piankoff y voit « des extraits d'une composition cosmologique inc
 
 L'ANCIEN : « Erik Hornung, en 1983, consacre un article à ce “livre énigmatique de l'au-delà” et dresse une liste des valeurs des signes. »
 
-**Case 4** (insert) : liste de Hornung en trois lignes : « oiseaux interchangeables », « serpents interchangeables », « plantes interchangeables », « t, ṯ, d, ḏ confondus », « peu de déterminatifs ».
+**Case 4** (insert, autre ouvrage : Das Buch von den Pforten, 1980, salle du jugement d'Osiris) : liste de Hornung : « oiseaux interchangeables », « serpents interchangeables », « plantes interchangeables », « t, ṯ, d, ḏ confondus », « peu de déterminatifs ».
 
-LÉGENDE : « Traits de la cryptographie du Nouvel Empire selon Hornung (1980), cité par Darnell 2004, p. 16 [E]. »
+LÉGENDE : « Traits relevés par Hornung en 1980 dans le Livre des Portes, non sur la chapelle (Darnell 2004, p. 16, n. 9) [E]. »
 
 **Case 5** (pleine largeur, carte de la Vallée des Rois) : trois pastilles : KV62 (Toutânkhamon, deuxième chapelle), KV9 (Ramsès VI, plafond du couloir G), KV6 (Ramsès IX, « mur énigmatique »).
 
@@ -2490,7 +2496,7 @@ L'ANCIEN : « Exactement. Et la réponse doit marcher ailleurs dans le texte. »
 
 ### Planche 79 : Règle 2 : faire exprès les fautes des copistes
 
-*Fonction : confusions hiératiques volontaires et ressemblances de forme · Statut : [E] [T] · Pied de planche : Darnell 2004, p. 8, 34, 39 et 40, 56*
+*Fonction : confusions hiératiques volontaires et ressemblances de forme · Statut : [E] [T] · Pied de planche : Darnell 2004, p. 8, 34, 39 et 40, 56 ; scènes numérotées selon Darnell 2004*
 
 **Case 1** (plan moyen) : la Pisteuse pose côte à côte une photographie de papyrus hiératique et un relevé de la chapelle.
 
@@ -2498,15 +2504,15 @@ LA PISTEUSE : « Deuxième règle : recréer en hiéroglyphes des confusions bie
 
 **Case 2** (insert, fac-similé de la scène 3 de la première face) : un bras au-dessus de deux jambes qui marchent. [RELEVÉ À FAIRE : Darnell 2004, pl. 5A.]
 
-LÉGENDE : « Le bras sur les jambes en marche écrit ʿq, « entrer » : le q et les jambes sont confondus, sans doute exprès (Darnell 2004, p. 56) [T]. »
+LÉGENDE : « Le bras sur les jambes en marche écrit ꜥq, « entrer » : le q et les jambes sont confondus, sans doute exprès (Darnell 2004, p. 56) [T]. »
 
 **Case 3** (insert) : un rectangle et un carré ; un ovale et un cercle.
 
 LÉGENDE : « Substitutions d'apparence : rectangle pour carré, ovale pour cercle (p. 8) [E]. »
 
-**Case 4** (insert) : trois signes allongés : le signe s, le canal mr, l'île ỉw (N18).
+**Case 4** (insert) : trois signes allongés : le signe s, le canal mr, l'île iw (N18).
 
-LÉGENDE : « Le signe s, le signe mr et l'île ỉw se ressemblent : ils peuvent s'échanger (p. 39 et 40) [E]. »
+LÉGENDE : « Le signe s, le signe mr et l'île iw se ressemblent : ils peuvent s'échanger (p. 39 et 40) [E]. »
 
 **Case 5** (plan rapproché) : Bana écarquille les yeux.
 
@@ -2516,7 +2522,7 @@ L'ANCIEN : « La comparaison est moderne, mais l'idée y est : la forme compte a
 
 **Case 6** (plan serré) : la Pisteuse referme son carnet sur une note : « Toujours retourner au fac-similé. »
 
-> **Savoir [E]** : Pour Darnell, le cœur du code solaire-osirien est double : les substitutions de même sorte et l'exploitation des confusions visuelles possibles, en hiéroglyphes comme en hiératique (Darnell 2004, p. 34). Il parle de « recréation volontaire » de confusions hiératiques attestées, et cite aussi des substitutions fondées sur la simple ressemblance graphique. La même graphie de ʿq, bras sur jambes, se retrouve au pied du sarcophage de Ramsès IV (p. 56, n. 99). [RELEVÉ À FAIRE : les paires de signes de la p. 34 sont illisibles dans l'OCR disponible ; les relever sur l'exemplaire imprimé.]
+> **Savoir [E]** : Pour Darnell, le cœur du code solaire-osirien est double : les substitutions de même sorte et l'exploitation des confusions visuelles possibles, en hiéroglyphes comme en hiératique (Darnell 2004, p. 34). Il parle de « recréation volontaire » de confusions hiératiques attestées, et cite aussi des substitutions fondées sur la simple ressemblance graphique. La même graphie de ꜥq, bras sur jambes, se retrouve au pied du sarcophage de Ramsès IV (p. 56, n. 99). [RELEVÉ À FAIRE : les paires de signes de la p. 34 sont illisibles dans l'OCR disponible ; les relever sur l'exemplaire imprimé.]
 
 ### Planche 80 : Règle 3 : écrire comme on prononce
 
@@ -2548,7 +2554,7 @@ LA PISTEUSE : « Donc le code nous renseigne aussi sur la langue parlée de l'é
 
 L'ANCIEN : « C'est un bénéfice inattendu. Le t final d'Isis, par exemple, est déjà muet. »
 
-> **Savoir [E]** : Le principe consonantique de Fairman (planche 75) explique plusieurs valeurs : la couronne rouge n.t vaut n (Darnell 2004, p. 41), le signe tꜣ vaut t, le ciel p.t vaut p. Darnell insiste aussi sur les orthographes qui suivent la prononciation : nṯr écrit nṯl, sḫr écrit avec une finale affaiblie (p. 34). Il rapproche une lecture ỉws du nom d'Isis des graphies plus tardives Iwst, où le t final note un son faible devenu muet, et de la forme copte (p. 40). L'écriture énigmatique devient ainsi un témoin de l'évolution de la langue.
+> **Savoir [E]** : Le principe consonantique de Fairman (planche 75) explique plusieurs valeurs : la couronne rouge n.t vaut n (Darnell 2004, p. 41), le signe tꜣ vaut t, le ciel p.t vaut p. Darnell insiste aussi sur les orthographes qui suivent la prononciation : nṯr écrit nṯl, sḫr écrit avec une finale affaiblie (p. 34). Il rapproche une lecture iws du nom d'Isis des graphies plus tardives Iwst, où le t final note un son faible devenu muet, et de la forme copte (p. 40). L'écriture énigmatique devient ainsi un témoin de l'évolution de la langue.
 
 ### Planche 81 : Ce que le code de la chapelle n'utilise pas
 
@@ -2620,7 +2626,7 @@ L'ANCIEN : « Darnell voit même dans ces signes un paysage de l'horizon est. Il
 
 **Case 1** (fond bleu-noir et or, [R]) : la déesse Nout étirée au-dessus du monde, ventre constellé.
 
-RÉCITATIF : « Dans le Livre de Nout de l'Osiréion d'Abydos, la déesse est décrite comme une truie qui mange ses porcelets, image des étoiles qui disparaissent. »
+RÉCITATIF : « Dans le Livre de Nout de l'Osiréion d'Abydos, un passage sur les êtres stellaires décrit la déesse comme une truie qui mange ses porcelets. »
 
 **Case 2** (insert) : un cochon suivi d'un vautour, au-dessus de la mention sm.
 
@@ -2678,7 +2684,7 @@ LÉGENDE : « Drioton travaillait sur une copie mise en ligne : il a réuni en u
 
 LA PISTEUSE : « Encore une fois : le fac-similé avant tout. »
 
-> **Savoir [E] [H]** : Darnell renvoie, « avec prudence », à l'article de Drioton sur la cryptographie par perturbation (ASAE 44, 1944), étudiée surtout sur des scarabées (Darnell 2004, p. 46). L'exemple de Parennefer, contemporain de Toutânkhamon, montre qu'une perturbation complexe est possible à cette époque (p. 48). Sur la chapelle, une scène parallèle juste en dessous porte, en écriture ordinaire, « c'est autour de toi (en protection) qu'ils sont » : le texte, l'image et le parallèle concordent et expliquent la disposition circulaire (p. 11). Le second cas de perturbation est à relever dans le commentaire de Darnell. [RELEVÉ À FAIRE : localiser le second cas, Darnell 2004, chap. 3.]
+> **Savoir [E] [H]** : Darnell renvoie, « avec prudence », à l'article de Drioton sur la cryptographie par perturbation (ASAE 44, 1944), étudiée surtout sur des scarabées (Darnell 2004, p. 46). L'exemple de Parennefer, contemporain de Toutânkhamon, montre qu'une perturbation complexe est possible à cette époque (p. 48). Sur la chapelle, une scène parallèle juste en dessous porte, en écriture ordinaire, « c'est autour de toi (en protection) qu'ils sont » : le texte, l'image et le parallèle concordent et expliquent la disposition circulaire (p. 11 et 52). Le second cas de perturbation est à relever dans le commentaire de Darnell. [RELEVÉ À FAIRE : localiser le second cas, Darnell 2004, chap. 3.]
 
 ### Planche 85 : Atelier 2 : « Ils sont ainsi… » Quatre lectures d'une annotation
 
@@ -2704,7 +2710,7 @@ L'ANCIEN : « Traduction : “Ils sont de cette manière, la tête brillant, eux
 
 **Case 5** (pleine largeur, quatre vignettes portraits, droits à vérifier, chacune avec sa lecture) :
 
-LÉGENDE : « Drioton (1949) : nn m sḫr pn sp ỉtn msy=f, « Ils sont ainsi : le Disque commence à naître » (cité par Darnell 2004, p. 49) [T]. »
+LÉGENDE : « Drioton (1949) : nn m sḫr pn sp itn msy=f, « Ils sont ainsi : le Disque commence à naître » (cité par Darnell 2004, p. 49) [T]. »
 
 LÉGENDE : « Piankoff (1951 à 1952) : nn m sḫ(r) pn sp tp stp=s sꜣ ḥꜣ=f, sans traduction ; en 1955, il revient à Drioton (p. 49) [T]. »
 
@@ -2734,13 +2740,13 @@ LÉGENDE : « Question 1 : comment lire deux signes s pour obtenir le nom d'Isis
 
 **Case 2** (plan moyen) : Bana se lance.
 
-BANA : « Facile : le premier s reste s, le second devient t. Ça donne st, comme Ỉs.t ! »
+BANA : « Facile : le premier s reste s, le second devient t. Ça donne st, comme Is.t ! »
 
 LA PISTEUSE : « C'est la lecture de Drioton et de Hornung. Darnell n'est pas d'accord. »
 
-**Case 3** (bandeau corrigé 1) : deux chemins dessinés : un chemin tortueux de signe en signe jusqu'à t, barré ; un chemin court : s ressemble à l'île ỉw.
+**Case 3** (bandeau corrigé 1) : deux chemins dessinés : un chemin tortueux de signe en signe jusqu'à t, barré ; un chemin court : s ressemble à l'île iw.
 
-LÉGENDE : « Corrigé (Darnell 2004, p. 39 et 40) : s pour t n'est attesté nulle part ; le chemin serait « tortueux ». Mieux : le premier s remplace l'île ỉw (ressemblance de forme) et vaut ỉ ; le second vaut s. Lecture ỉws, comparable aux graphies tardives Iwst et au copte [T] [?]. »
+LÉGENDE : « Corrigé (Darnell 2004, p. 39 et 40) : s pour t n'est attesté nulle part ; le chemin serait « tortueux ». Mieux : le premier s remplace l'île iw (ressemblance de forme) et vaut i ; le second vaut s. Lecture iws, comparable aux graphies tardives Iwst et au copte [T] [?]. »
 
 **Case 4** (insert, relevé scène 2) : deux déesses agenouillées de part et d'autre du poteau wsr ; l'une les mains levées, l'autre nommée par un signe de bassin, un signe de terre et une finale. [RELEVÉ À FAIRE : Darnell 2004, pl. 4C.]
 
@@ -2748,29 +2754,29 @@ LÉGENDE : « Question 2 : qui sont ces deux déesses ? Indice : le début du Li
 
 **Case 5** (bandeau corrigé 2) : les deux noms et leurs lectures concurrentes.
 
-LÉGENDE : « Corrigé : à gauche, la femme qui adore (variante de A30) écrit dwꜣ : Dwꜣ.t, « la Douat ». À droite, Drioton, Piankoff et Hornung lisent Stꜣy.t ; Darnell lit Smy.t, « la Nécropole, le désert », comme au Livre des Portes (p. 52 à 54) [T] [?]. »
+LÉGENDE : « Corrigé : à gauche, la femme qui adore (variante de A30) écrit dwꜣ : Dwꜣ.t, « la Douat ». À droite, Drioton, Piankoff et Hornung lisent Štꜣy.t ; Darnell lit Smy.t, « la Nécropole, le désert », comme au Livre des Portes (p. 52 à 54) [T] [?]. »
 
 **Case 6** (insert, texte en clair) : les deux annotations en écriture ordinaire au-dessus des déesses.
 
-LÉGENDE : « En clair : wnn=sn ḥꜣ=k, « c'est autour de toi (en protection) qu'ils sont » ; ʿnḫ=k mi Rꜥ rꜥ nb, « puisses-tu vivre comme Rê chaque jour » (trad. d'après Darnell 2004, p. 52) [T]. »
+LÉGENDE : « En clair : wnn=sn ḥꜣ=k, « c'est autour de toi (en protection) qu'ils sont » ; ꜥnḫ=k mi Rꜥ rꜥ nb, « puisses-tu vivre comme Rê chaque jour » (trad. d'après Darnell 2004, p. 52) [T]. »
 
 **Case 7** (plan rapproché) : l'Ancien.
 
 L'ANCIEN : « Voilà ce qu'on sait : le parallèle existe. Voilà ce qu'on suppose : que le cryptographe l'a suivi. »
 
-> **Savoir [T] [?]** : Pour Isis, Darnell admet que la graphie st du plafond de Ramsès VI pourrait appuyer Drioton et Hornung, mais refuse une valeur t « non attestée » pour le signe s (Darnell 2004, p. 39). Pour la seconde déesse, il reconnaît que la lecture Stꜣy.t est « possible », mais préfère Smy.t parce que la scène reprend le début du Livre des Portes, où les deux divinités agenouillées près du cou wsr de Rê s'appellent la Douat et Smy.t (p. 52). Sa lecture passe par plusieurs échanges entre signes de terre et d'eau (p. 53 et 54). Le débat reste ouvert [?].
+> **Savoir [T] [?]** : Pour Isis, Darnell admet que la graphie st du plafond de Ramsès VI pourrait appuyer Drioton et Hornung, mais refuse une valeur t « non attestée » pour le signe s (Darnell 2004, p. 39). Pour la seconde déesse, il reconnaît que la lecture Štꜣy.t est « possible », mais préfère Smy.t parce que la scène reprend le début du Livre des Portes, où les deux divinités agenouillées près du cou wsr de Rê s'appellent la Douat et Smy.t (p. 52). Sa lecture passe par plusieurs échanges entre signes de terre et d'eau (p. 53 et 54). Le débat reste ouvert [?].
 
 ### Planche 87 : Atelier 4 : entrer, sortir, et le pot renversé
 
-*Fonction : déchiffrer des groupes courts et juger des explications · Statut : [T] [?] [H] · Pied de planche : Darnell 2004, p. 56 et 57, 60, 71, 76 et 77 ; pl. 5A, 5C*
+*Fonction : déchiffrer des groupes courts et juger des explications · Statut : [T] [?] [H] · Pied de planche : Darnell 2004, p. 56 et 57, 60, 71, 76 et 77 ; pl. 5A, 5C ; scènes numérotées selon Darnell 2004*
 
-**Case 1** (insert, relevé scène 3) : deux carrés de signes à droite d'un disque où vole un oiseau-ba à tête de bélier ; dans chaque carré, un bras au-dessus de jambes qui marchent. [RELEVÉ À FAIRE : Darnell 2004, pl. 5A.]
+**Case 1** (insert, relevé scène 3) : deux carrés de signes à gauche d'un disque où vole un oiseau-ba à tête de bélier, lus en partant du disque ; dans chaque carré, un bras au-dessus de jambes qui marchent. [RELEVÉ À FAIRE : Darnell 2004, pl. 5A.]
 
 LÉGENDE : « Question 1 : que fait le soleil ici ? Indice : planche 79. »
 
 **Case 2** (bandeau corrigé 1) :
 
-LÉGENDE : « Corrigé : 1) ʿq pr.t <m> Ỉmn.t, « entrer et sortir de l'au-delà » ; 2) ʿq Ỉmn.t, « entrer dans l'au-delà » (Darnell traduit Ỉmn.t, l'Occident, par « Netherworld ») (Darnell 2004, p. 56) [T]. »
+LÉGENDE : « Corrigé : 1) ꜥq pr.t <m> Imn.t, « entrer et sortir de l'au-delà » ; 2) ꜥq Imn.t, « entrer dans l'au-delà » (Darnell traduit Imn.t, l'Occident, par « Netherworld ») (Darnell 2004, p. 56) [T]. »
 
 **Case 3** (insert) : la colonne centrale de la même scène : deux plumes seules, sans jambes.
 
@@ -2782,7 +2788,7 @@ LÉGENDE : « Question 2 : Drioton lisait ce pot par acrophonie d'un mot signifi
 
 **Case 5** (bandeau corrigé 2) :
 
-LÉGENDE : « Corrigé : Darnell juge invraisemblable de tirer deux valeurs différentes de deux mots « chavirer » jamais employés pour un vase. Il lit ʿq : le support vaut q (confusion des gutturales) et le pot vaut ʿ, par ressemblance avec la pustule, qui vaut ʿ (p. 76 et 77) [T] [?]. »
+LÉGENDE : « Corrigé : Darnell juge invraisemblable de tirer deux valeurs différentes de deux mots « chavirer » jamais employés pour un vase. Il lit ꜥq : le support vaut q (confusion des gutturales) et le pot vaut ꜥ, tiré d'un verbe qu'il sert à écrire, valeur renforcée par sa ressemblance avec la pustule (p. 76 et 77) [T] [?]. »
 
 **Case 6** (insert, nom divin) : un oiseau-ba, un signe de terre, deux canards.
 
@@ -2790,11 +2796,11 @@ LÉGENDE : « Bonus : Bꜣ-Tꜣ-ṯnn, « Ba de Tatenen » : le signe tꜣ rempl
 
 **Case 7** (plan moyen) : Bana, fier, montre son carnet rempli.
 
-BANA : « J'ai trouvé ʿq tout seul ! Bon… avec la planche 79. »
+BANA : « J'ai trouvé ꜥq tout seul ! Bon… avec la planche 79. »
 
 LA PISTEUSE : « C'est ça, vérifier. Tu progresses. »
 
-> **Savoir [E] [?]** : La valeur ʿ de la pustule (Aa2) a sa propre enquête : Drioton la tirait par acrophonie d'un mot « graisse », ce que Darnell rejette ; il la rattache à ʿꜣ.t, « enflure », retrouvé grâce à des papyrus médicaux et magiques (Darnell 2004, p. 46 à 48). Le pot renversé de la chapelle, aux anses saillantes, rappelle la pustule, d'où sa valeur ʿ (p. 77). Ces explications restent des hypothèses argumentées : elles obéissent aux quatre clés de la planche 77, sans certitude absolue.
+> **Savoir [E] [?]** : La valeur ꜥ de la pustule (Aa2) a sa propre enquête : Drioton la tirait par acrophonie d'un mot « graisse », ce que Darnell rejette ; il la rattache à ꜥꜣ.t, « enflure », retrouvé grâce à des papyrus médicaux et magiques (Darnell 2004, p. 46 à 48). Le pot renversé de la chapelle tient sa valeur ꜥ d'un verbe qu'il sert à écrire ; ses anses saillantes, qui rappellent la pustule, la renforcent (p. 77). Ces explications restent des hypothèses argumentées : elles obéissent aux quatre clés de la planche 77, sans certitude absolue.
 
 ### Planche 88 : À quoi sert l'écriture énigmatique ?
 
@@ -2841,9 +2847,9 @@ BANA : « Et cette fois, je vérifie avant de deviner. »
 
 ## Partie V : Première face, scènes 1 à 9 (planches 89 à 142)
 
-La première face de la deuxième chapelle dorée (Le Caire, n° 1321 d'après Darnell 2004, p. 35) est le début du traité. Darnell la décrit « dans le style du Livre de l'Amdouat et du Livre des Portes » : elle s'ouvre sur une scène qui rappelle le début du Livre des Portes, s'organise autour d'une figure géante de Rê-Osiris et se termine, en bas à gauche, par le coffre mystérieux au fond du monde inférieur (Darnell 2004, p. 37 à 38) [H]. Elle se lit de haut en bas, en quatre bandes verticales, de droite à gauche (p. 38) [H]. Une étiquette horizontale, en haut à droite, présente le tout comme un « Amdouat » offert par Toutânkhamon à son père Rê-Horakhty (pl. 4A, p. 38) [T]. Les scènes 1 à 5 forment l'ouverture et les deux premiers étages du voyage nocturne. Avertissement de méthode : les translittérations citées viennent d'une reconnaissance de caractères (OCR) de Darnell 2004 qui perd des signes diacritiques ; elles sont normalisées ici et doivent être collationnées sur l'édition imprimée avant impression [RELEVÉ À FAIRE : collation générale, Darnell 2004, p. 38 à 78].
+La première face de la deuxième chapelle dorée (Le Caire, n° 1321 d'après Darnell 2004, p. 36) est le début du traité. Darnell la décrit « dans le style du Livre de l'Amdouat et du Livre des Portes » : elle s'ouvre sur une scène qui rappelle le début du Livre des Portes, s'organise autour d'une figure géante de Rê-Osiris et se termine, en bas à gauche, par le coffre mystérieux au fond du monde inférieur (Darnell 2004, p. 37 à 38) [H]. Elle se lit de haut en bas, en quatre bandes verticales, de droite à gauche (p. 38) [H]. Une étiquette horizontale, en haut à droite, présente le tout comme un « Amdouat » offert par Toutânkhamon à son père Rê-Horakhty (pl. 4A, p. 38) [T]. Les scènes 1 à 5 forment l'ouverture et les deux premiers étages du voyage nocturne. Avertissement de méthode : les translittérations citées viennent d'une reconnaissance de caractères (OCR) de Darnell 2004 qui perd des signes diacritiques ; elles sont normalisées ici et doivent être collationnées sur l'édition imprimée avant impression [RELEVÉ À FAIRE : collation générale, Darnell 2004, p. 38 à 78].
 
-### Scène 1 : La tête de Rê entre Isis et Nephthys (pl. 89 à 94 · CH2-F1-S01 · Darnell 2004, pl. 4B, p. 38 à 51)
+### Scène 1 : La tête de Rê entre Isis et Nephthys (pl. 89 à 94 · CH2-F1-S01 · Darnell 2004, pl. 4B, p. 39 à 52)
 
 **Dossier scientifique**
 
@@ -2853,9 +2859,9 @@ La première face de la deuxième chapelle dorée (Le Caire, n° 1321 d'après D
 
 **Texte.**
 - Étiquettes : *tp-Rꜥ*, « Tête de Rê » ; *Is.t*, « Isis » ; *Nb.t-ḥyt*, « Nephthys » (graphie de la deuxième consonne à collationner) [T] d'après Darnell 2004, p. 39 à 40.
-- Annotation : *nn m sḫ(r) pn sp tp* […] *sn m-ḥꜣ=f*. Traduction de Darnell : « Ceux-ci sont de cette manière, la tête (de Rê) brillant, elles étant autour de lui (en protection). » [T] d'après Darnell 2004, p. 41 et 51. Les deux éléments notés « sp » et la suite de la première ligne sont à vérifier sur le livre [RELEVÉ À FAIRE : Darnell 2004, p. 41, ligne de translittération complète].
+- Annotation : *nn m sḫ(r) pn sp tp sn m-ḥꜣ=f*. Traduction de Darnell : « Ceux-ci sont de cette manière, la tête (de Rê) brillant, elles étant autour de lui (en protection). » [T] d'après Darnell 2004, p. 41 et 51 ; même traduction en 2018, p. 538. Diacritiques à collationner [RELEVÉ À FAIRE : Darnell 2004, p. 41].
 
-**Commentaire.** Pour Darnell, le texte qui décrit les déesses « disposées en protection autour de la tête » se lit en cercle : « les capacités verbales et picturales de l'écriture fusionnent » (p. 49) [H]. Il y reconnaît un exemple de cryptographie « par perturbation », c'est-à-dire de signes volontairement déplacés, et cite un parallèle contemporain dans la tombe de Parennefer à Dra Abou el-Naga (p. 46 à 48) [H]. La tête est la tête de bélier, et peut aussi désigner le disque solaire lui-même, ce qui annonce l'équation tête et soleil des textes ptolémaïques (p. 51) [H]. Le verbe noté *sp* serait une forme courte d'un verbe signifiant « briller », avec un jeu probable sur l'homonyme « recevoir » (p. 50 à 51) [H]. Darnell rapproche aussi la présence d'Isis et Nephthys des scènes où les deux sœurs adorent le soleil levant, et cite la scène de Rê-Osiris uni adoré par les deux sœurs dans la tombe de Néfertari (p. 45, n. 40) [C].
+**Commentaire.** Pour Darnell, le texte qui décrit les déesses « disposées en protection autour de la tête » se lit en cercle : « les capacités verbales et picturales de l'écriture fusionnent » (p. 49) [H]. Il y reconnaît un exemple de cryptographie « par perturbation », c'est-à-dire de signes volontairement déplacés, et cite un parallèle contemporain dans la tombe de Parennefer à Dra Abou el-Naga (p. 46 à 48) [H]. La tête est la tête de bélier, et peut aussi désigner le disque solaire lui-même, ce qui annonce l'équation tête et soleil des textes ptolémaïques (p. 51) [H]. Le verbe noté *sp* serait une graphie cryptique de *sšp*, « briller », plutôt que de *šsp*, « recevoir » ; Darnell cite un jeu probable entre ces deux verbes dans le Livre des Portes (p. 50 à 51, n. 78) [H]. Darnell rapproche aussi la présence d'Isis et Nephthys des scènes où les deux sœurs adorent le soleil levant, et cite la scène de Rê-Osiris uni adoré par les deux sœurs dans la tombe de Néfertari (p. 45, n. 40) [C].
 
 **Débats et lectures concurrentes.**
 - Le nom d'Isis : Drioton et Hornung lisent le premier signe *s* comme *s* et le second comme *t* ; Darnell lit le premier comme substitut du signe de l'île (*iw*) et propose *Iws*, à rapprocher des graphies tardives *Iwst* et du copte (p. 39 à 40) [?].
@@ -2921,17 +2927,17 @@ LÉGENDE : « Drioton et Hornung : premier signe = *s*, second = *t*. Darnell : 
 
 BANA : « Un signe qui vaut "île" au lieu de "s" ? C'est de la triche ! »
 
-L'ANCIEN : « C'est de la cryptographie. Les signes de terre et d'eau s'échangent souvent. Revoyez l'atelier de la planche 79. »
+L'ANCIEN : « C'est de la cryptographie. Les signes de terre et d'eau s'échangent souvent. Revoyez les ateliers des planches 78 et 79. »
 
 **Case 5** (gros plan, relevé) : l'étiquette 3, Nephthys.
 
-L'ANCIEN : « Étiquette 3 : Nephthys, sous une forme *Nb.t-ḥyt* attestée ailleurs, et dans le plafond de Ramsès VI. »
+L'ANCIEN : « Étiquette 3 : Nephthys, forme *Nb.t-ḥyt* (à collationner), attestée ailleurs, et dans le plafond de Ramsès VI. »
 
 **Case 6** (tableau dessiné dans le carnet de la Pisteuse) : trois lignes, colonnes « signe (renvoi au relevé) / translittération / traduction / traducteur ».
 
 LA PISTEUSE : « Je ne recopie pas les signes de mémoire. Je renvoie au relevé numéroté. »
 
-LÉGENDE : « 1 : *tp-Rꜥ*, Tête de Rê. 2 : *Is.t* (ou *Iws*), Isis. 3 : *Nb.t-ḥyt*, Nephthys. Traductions d'après Darnell 2004, p. 39 à 40. »
+LÉGENDE : « 1 : *tp-Rꜥ*, Tête de Rê. 2 : *Is.t* (ou *Iws*), Isis. 3 : *Nb.t-ḥyt* (à collationner), Nephthys. D'après Darnell 2004, p. 39 à 40. »
 
 > **Savoir [T] [?]** : Pour le nom d'Isis, Darnell (2004, p. 39 à 40) rappelle que Drioton et Hornung lisaient le second signe comme un *t*, valeur qu'aucun autre texte ne confirme. Il préfère voir dans le premier signe un remplaçant du signe de l'île, de lecture *iw*, ce qui donne *Iws*. Cette forme rejoint des écritures plus tardives du nom, *Iwst*, et la forme copte. La même graphie d'Isis se retrouve au plafond du couloir G de Ramsès VI (pl. 15 de Darnell), ce qui pourrait au contraire soutenir la lecture de Drioton et Hornung. Le débat reste ouvert.
 
@@ -2977,7 +2983,7 @@ LA PISTEUSE : « Le verbe de l'annotation, Darnell le comprend comme "briller". 
 
 **Case 2** (gros plan, schéma dans le carnet : deux mots égyptiens proches, flèche « jeu de mots ») :
 
-L'ANCIEN : « Il voit un jeu entre deux verbes presque identiques : "recevoir" et "briller". Le soleil reçu, le soleil qui brille. »
+L'ANCIEN : « Il cite, dans le Livre des Portes, un jeu entre deux verbes presque identiques : "recevoir" et "briller". »
 
 **Case 3** (relevé au trait, d'après Piankoff 1944, Livre des Cavernes, deuxième division) : deux poteaux, l'un à tête, l'autre en forme de cou, chacun avec un disque devant lui.
 
@@ -3069,26 +3075,26 @@ LÉGENDE : « Corrigé. 1 : poteau = Tête de Rê ; déesses = Isis et Nephthys 
 
 > **Savoir [E]** : Distinguer ce qui est sûr de ce qui est supposé est le premier geste de l'égyptologue. Une étiquette nette, lue de la même façon par tous les spécialistes, a un statut solide. Une lecture qui suppose un ordre inhabituel des signes, même brillante, reste une hypothèse : elle porte le nom de son auteur. Dans cet album, chaque encadré porte un code qui le rappelle. Le lecteur peut ainsi refaire le chemin de la preuve, et même proposer une autre lecture, à condition de l'argumenter avec des parallèles.
 
-### Scène 2 : Le cou de Rê, la Douat et le Désert (?) (pl. 95 à 100 · CH2-F1-S02 · Darnell 2004, pl. 4C, p. 51 à 55)
+### Scène 2 : Le cou de Rê, la Douat et le Désert (?) (pl. 95 à 100 · CH2-F1-S02 · Darnell 2004, pl. 4C, p. 52 à 56)
 
 **Dossier scientifique**
 
 **Identification.** Registre inférieur de l'extrémité droite de la première face, sous la scène 1 (Darnell 2004, pl. 4C). Darnell voit dans les deux poteaux du haut et du bas un rappel de la scène d'ouverture du Livre des Portes (p. 51) [H].
 
-**Description.** Un poteau en forme de cou-*wsr* (signe de la force et du cou), entre deux déesses. Celle de gauche a les mains levées en adoration ; son nom est écrit avec une femme en adoration, variante graphique du signe A30 (homme debout en adoration) selon Darnell (p. 52) [D] [T]. Au-dessus de chacune des deux déesses, une annotation écrite non pas en cryptographie mais en écriture normale (Normalschrift) [D].
+**Description.** Un poteau en forme de cou-*wsr* (signe de la force et du cou), entre deux déesses. La déesse nommée Douat (à gauche selon Darnell 2004, p. 52 ; à droite selon Darnell et Manassa Darnell 2018, p. 537 [?]) a les mains levées ; son nom est écrit avec une femme en adoration, variante graphique du signe A30 (homme debout en adoration) selon Darnell (p. 52) [D] [T]. Au-dessus de chacune des deux déesses, une annotation écrite non pas en cryptographie mais en écriture normale (Normalschrift) [D].
 
 **Texte.**
 - Étiquette du poteau : *wsr Rꜥ*, « Cou de Rê » (litt. « Gorge-*wsr* de Rê ») [T] d'après Darnell 2004, p. 52.
-- Étiquette de la déesse de gauche : *Dwꜣ.t*, « Monde inférieur » (la Douat) [T] p. 52.
-- Étiquette de la déesse de droite : *Smy.t*, « Nécropole », ou « Désert » dans la discussion (p. 52 à 54) [T] [?].
+- Étiquette de la première déesse : *Dwꜣ.t*, « Monde inférieur » (la Douat) [T] p. 52.
+- Étiquette de la seconde déesse : *Smy.t*, « Nécropole », ou « Désert » (Darnell 2004, p. 52 à 54) ; « la Mystérieuse » dans la traduction de 2018 (p. 537) [T] [?].
 - Au-dessus de *Dwꜣ.t* : *wnn=sn ḥꜣ=k*, « C'est autour de toi (en protection) qu'elles existent. » [T] p. 52.
 - Au-dessus de *Smy.t* : *ꜥnḫ=k mi Rꜥ rꜥ nb*, « Puisses-tu vivre comme Rê chaque jour. » [T] p. 52. Translittération à collationner [RELEVÉ À FAIRE : Darnell 2004, p. 52].
 
 **Commentaire.** L'annotation *wnn=sn ḥꜣ=k* est la clé de la scène 1 : Darnell l'utilise pour lire, au-dessus de la tête de Rê, la forme circonstancielle *sn m-ḥꜣ=f*, « elles étant autour de lui » (p. 45 et 51) [H]. Les deux scènes se répondent : en haut la tête, en bas le cou ; en haut Isis et Nephthys, en bas le Monde inférieur et le Désert. Darnell souligne que, dans le Livre des Portes, les deux divinités agenouillées de part et d'autre du cou-*wsr* de Rê s'appellent justement *Dꜣ.t* et *Smy.t*, « Monde inférieur » et « Désert » (p. 52, d'après Hornung, *Pforten* I, p. 4) [C].
 
-**Débats et lectures concurrentes.** Drioton, Piankoff et Hornung lisent le nom de la déesse de droite *Štꜣy.t* (Shetayet), et Darnell reconnaît que c'est possible, en comparant une graphie de *Štꜣy.t* ailleurs sur cette face (p. 52) [?]. Il préfère *Smy.t* pour retrouver le couple du Livre des Portes, au prix d'une série d'échanges entre signes de terre et d'eau qu'il juge attestés (p. 52 à 54) [H]. Zago (2021) rappelle que *Štꜣy.t*, « la Mystérieuse », est le plus souvent interprétée comme une désignation de la déesse du ciel Nout, Barguet y ayant vu un aspect d'Isis (Zago 2021, p. 18) [?] : si l'on suit la lecture *Štꜣy.t*, la scène prend une couleur plus « cosmique » que topographique.
+**Débats et lectures concurrentes.** Drioton, Piankoff et Hornung lisent le nom de la seconde déesse *Štꜣy.t* (Shetayet), et Darnell reconnaît que c'est possible, en comparant une graphie de *Štꜣy.t* ailleurs sur cette face (p. 52) [?]. En 2004, il préfère *Smy.t* pour retrouver le couple du Livre des Portes, au prix d'une série d'échanges entre signes de terre et d'eau qu'il juge attestés (p. 52 à 54) [H]. En 2018, Darnell et Manassa Darnell traduisent « la Mystérieuse » et gardent « Désert » en variante (p. 537, n. 34) [?]. Zago (2021) rappelle que *Štꜣy.t*, « la Mystérieuse », est le plus souvent interprétée comme une désignation de la déesse du ciel Nout, Barguet y ayant vu un aspect d'Isis (Zago 2021, p. 18) [?].
 
-**Ce qui reste à vérifier.** Collation des translittérations ; identification précise des signes de terre et d'eau dans le nom de la déesse de droite (Darnell cite les codes N 17, N 18, N 21, N 23, p. 53 à 54, mais la reproduction graphique doit venir du fac-similé) ; choix d'une tombe et d'une image du Livre des Portes pour la comparaison, avec droits [RELEVÉ À FAIRE : première heure du Livre des Portes, Hornung 1979, vol. 1, p. 4].
+**Ce qui reste à vérifier.** Collation des translittérations ; identification précise des signes de terre et d'eau dans le nom de la seconde déesse (Darnell cite les codes N 17, N 18, N 21, N 23, p. 53 à 54, mais la reproduction graphique doit venir du fac-similé) ; choix d'une tombe et d'une image du Livre des Portes pour la comparaison, avec droits [RELEVÉ À FAIRE : première heure du Livre des Portes, Hornung 1979, vol. 1, p. 4].
 
 **Références.** Darnell 2004, p. 45, 50 à 55, pl. 4C ; Hornung 1979 (*Das Buch von den Pforten des Jenseits*), cité par Darnell ; Zago 2021, « Once Again on Shetayt », p. 9 à 21.
 
@@ -3112,9 +3118,9 @@ BANA : « Ce poteau a une forme bizarre. On dirait un cou d'animal avec une têt
 
 L'ANCIEN : « Bonne observation. C'est le signe *wsr*, qui évoque la force et le cou. »
 
-**Case 4** (gros plan sur la déesse de gauche) :
+**Case 4** (gros plan sur la déesse Douat ; côté à vérifier, gauche en 2004, droite en 2018) :
 
-LA PISTEUSE : « Celle de gauche lève les mains. Son étiquette est faite… d'une femme qui lève les mains. »
+LA PISTEUSE : « Celle-ci lève les mains. Son étiquette est faite… d'une femme qui lève les mains. »
 
 **Case 5** (gros plan sur les deux annotations) :
 
@@ -3138,17 +3144,17 @@ L'ANCIEN : « Étiquette du poteau : *wsr Rꜥ*. Darnell traduit "Cou de Rê", l
 
 **Case 2** (gros plan, étiquette « 2 ») :
 
-L'ANCIEN : « La déesse de gauche : *Dwꜣ.t*, la Douat, le monde inférieur. »
+L'ANCIEN : « La première déesse : *Dwꜣ.t*, la Douat, le monde inférieur. »
 
 **Case 3** (gros plan, étiquette « 3 », avec un point d'interrogation rouge) :
 
-LA PISTEUSE : « La déesse de droite : *Smy.t*, "Nécropole" ou "Désert", selon Darnell. Les autres lisent Shetayet. »
+LA PISTEUSE : « L'autre déesse : *Smy.t*, "Désert", selon Darnell en 2004. Les autres, et Darnell lui-même en 2018, lisent Shetayet. »
 
 **Case 4** (gros plan, annotation « 4 », au-dessus de la Douat) :
 
 LÉGENDE : « *wnn=sn ḥꜣ=k* : "C'est autour de toi (en protection) qu'elles existent." Traduction d'après Darnell 2004, p. 52. »
 
-**Case 5** (gros plan, annotation « 5 », au-dessus de la déesse de droite) :
+**Case 5** (gros plan, annotation « 5 », au-dessus de l'autre déesse) :
 
 LÉGENDE : « "Puisses-tu vivre comme Rê chaque jour." Traduction d'après Darnell 2004, p. 52. »
 
@@ -3190,13 +3196,13 @@ LA PISTEUSE : « Je note : "parallèle", pas "copie". Et je mets la date à vér
 
 RÉCITATIF : « Reconstitution [R] : deux poteaux, deux étages, une même entrée dans la nuit. »
 
-> **Savoir [C] [?]** : Le Livre des Portes découpe la nuit en douze heures séparées par des portes gardées. Sa scène d'ouverture montre un poteau-*wsr* entre deux divinités. Darnell (2004, p. 51 à 52) y retrouve le modèle des scènes 1 et 2 de la chapelle. Il en tire un argument de lecture : puisque les noms du Livre des Portes sont « Monde inférieur » et « Désert », il cherche les mêmes noms ici. La relation d'antériorité entre les deux compositions doit être vérifiée [RELEVÉ À FAIRE : datation des premières attestations du Livre des Portes, Hornung, ouvrage de synthèse sur les livres de l'au-delà].
+> **Savoir [C] [E]** : Le Livre des Portes découpe la nuit en douze heures séparées par des portes gardées. Sa scène d'ouverture montre un poteau-*wsr* entre deux divinités. Darnell (2004, p. 51 à 52) y retrouve le modèle des scènes 1 et 2 de la chapelle. Il en tire un argument de lecture : puisque les noms du Livre des Portes sont « Monde inférieur » et « Désert », il cherche les mêmes noms ici. Or le Livre des Portes n'est attesté, incomplet, qu'à partir de la tombe d'Horemheb, après Toutânkhamon (Morsi 2019, p. 2) : parallèle, pas modèle copié.
 
 #### Planche 98 : Terre ou eau, un signe qui change de valeur
 
 *Fonction : Approfondir · Statut : [H] [E] · Pied de planche : Darnell 2004, p. 52 à 54*
 
-**Case 1** (gros plan, relevé du nom de la déesse de droite, chaque signe entouré et numéroté) :
+**Case 1** (gros plan, relevé du nom de la seconde déesse, chaque signe entouré et numéroté) :
 
 L'ANCIEN : « Pour lire *Smy.t*, Darnell fait jouer plusieurs échanges entre signes de terre et signes d'eau. »
 
@@ -3220,7 +3226,7 @@ L'ANCIEN : « Il cite Drioton, Fischer, Vandier. Il dit lui-même que ces échan
 
 L'ANCIEN : « Voilà ce qu'on sait : les échanges existent. Voilà ce qu'on suppose : qu'ils jouent tous ici. »
 
-> **Savoir [E] [H]** : En cryptographie égyptienne, un signe peut prendre la valeur d'un autre signe de la même famille : deux oiseaux, deux serpents, un bassin et une bande de terre. Darnell (2004, p. 54) parle de substitution « de genre » (terre et eau) et de « ressemblance graphique ». Il reconnaît que ces échanges « peuvent sembler peu structurés » mais affirme qu'ils sont attestés dans les textes cryptographiques. Pour le nom de la déesse de droite, la lecture *Smy.t* exige plusieurs de ces échanges à la suite : elle est possible, mais plus coûteuse qu'une lecture directe.
+> **Savoir [E] [H]** : En cryptographie égyptienne, un signe peut prendre la valeur d'un autre signe de la même famille : deux oiseaux, deux serpents, un bassin et une bande de terre. Darnell (2004, p. 54) parle de substitution « de genre » (terre et eau) et de « ressemblance graphique ». Il reconnaît que ces échanges « peuvent sembler peu structurés » mais affirme qu'ils sont attestés dans les textes cryptographiques. Pour le nom de la seconde déesse, la lecture *Smy.t* exige plusieurs de ces échanges à la suite : elle est possible, mais plus coûteuse qu'une lecture directe.
 
 #### Planche 99 : Shetayet ou le Désert ?
 
@@ -3228,7 +3234,7 @@ L'ANCIEN : « Voilà ce qu'on sait : les échanges existent. Voilà ce qu'on sup
 
 **Case 1** (plan large, tableau blanc divisé en deux colonnes « *Štꜣy.t* » et « *Smy.t* ») :
 
-RÉCITATIF : « Débat du jour : comment s'appelle la déesse de droite ? »
+RÉCITATIF : « Débat du jour : comment s'appelle la seconde déesse ? »
 
 **Case 2** (colonne de gauche, médaillons de Drioton, Piankoff, Hornung) :
 
@@ -3236,7 +3242,7 @@ LA PISTEUSE : « Pour *Štꜣy.t*, Shetayet : Drioton, Piankoff, Hornung. Et une
 
 **Case 3** (colonne de droite, médaillon de Darnell) :
 
-L'ANCIEN : « Pour *Smy.t* : Darnell, à cause du parallèle avec le Livre des Portes. Il admet que Shetayet est possible. »
+L'ANCIEN : « Pour *Smy.t* : Darnell en 2004, à cause du Livre des Portes. En 2018, il traduit pourtant "la Mystérieuse". Un chercheur qui se corrige. »
 
 **Case 4** (insert, relevé de la déesse Shetayet du Livre des Cavernes, d'après Zago 2021, droits à vérifier) :
 
@@ -3252,7 +3258,7 @@ L'ANCIEN : « C'est une idée. Mais personne ne l'a publiée, à ma connaissance
 
 LA PISTEUSE : « Je l'écris au crayon. Pas à l'encre. »
 
-> **Savoir [?]** : Deux lectures s'opposent. Lire *Štꜣy.t* (Shetayet) suit une graphie attestée sur la même chapelle et la majorité des premiers éditeurs. Lire *Smy.t*, « Désert » ou « Nécropole », rapproche la scène de l'ouverture du Livre des Portes, mais demande plusieurs échanges de signes (Darnell 2004, p. 52 à 54). Selon Zago (2021, p. 18 à 20), Shetayet est une personnification de l'au-delà, souvent rapprochée de Nout, espace de régénération du soleil. Les deux lectures donnent donc deux sens voisins : un lieu (le désert des tombes) ou une déesse-matrice.
+> **Savoir [?]** : Deux lectures s'opposent. Lire *Štꜣy.t* (Shetayet) suit une graphie attestée sur la même chapelle, les premiers éditeurs et, en 2018, la traduction de Darnell et Manassa Darnell (p. 537). Lire *Smy.t*, « Désert », proposé par Darnell en 2004, rapproche la scène de l'ouverture du Livre des Portes, mais demande plusieurs échanges de signes (p. 52 à 54). Selon Zago (2021, p. 18 à 20), Shetayet est une personnification de l'au-delà, souvent rapprochée de Nout, espace de régénération du soleil. Les deux lectures donnent donc deux sens voisins : un lieu (le désert des tombes) ou une déesse-matrice.
 
 #### Planche 100 : Atelier, retrouver le couple
 
@@ -3264,7 +3270,7 @@ BANA : « Cette fois c'est moi qui donne l'exercice. J'ai enfin compris le syst�
 
 **Case 2** (fiche, fond crème : deux colonnes « Scène 1, haut » et « Scène 2, bas », quatre cases vides chacune) :
 
-LÉGENDE : « Exercice 1 : remplis : poteau, déesse de gauche, déesse de droite, annotation. »
+LÉGENDE : « Exercice 1 : remplis : poteau, première déesse, seconde déesse, annotation. »
 
 **Case 3** (fiche) : liste mélangée : « Tête de Rê ; Cou de Rê ; Isis ; Nephthys ; Douat ; Désert ou Shetayet ; elles étant autour de lui ; c'est autour de toi qu'elles existent ».
 
@@ -3286,7 +3292,7 @@ LÉGENDE : « Corrigé. 1 : haut = Tête de Rê, Isis, Nephthys, "elles étant a
 
 > **Savoir [E]** : La symétrie haut et bas est un outil de lecture puissant. Quand deux scènes se répondent, une partie claire peut éclairer une partie obscure. C'est exactement ce que fait Darnell : l'annotation lisible de la scène 2 l'aide à déchiffrer l'annotation cryptée de la scène 1. Ce raisonnement par parallèle est au cœur de l'étude des textes énigmatiques. Il a pourtant une limite : il suppose que les deux scènes disent la même chose, ce qui n'est jamais garanti.
 
-### Scène 3 : Le bâ à tête de bélier dans le disque (pl. 101 à 106 · CH2-F1-S03 · Darnell 2004, pl. 5A, p. 54 à 58)
+### Scène 3 : Le bâ à tête de bélier dans le disque (pl. 101 à 106 · CH2-F1-S03 · Darnell 2004, pl. 5A, p. 56 à 59)
 
 **Dossier scientifique**
 
@@ -3295,12 +3301,13 @@ LÉGENDE : « Corrigé. 1 : haut = Tête de Rê, Isis, Nephthys, "elles étant a
 **Description.** Un disque solaire contenant un oiseau-bâ à tête de bélier. À gauche du disque s'étirent des groupes de signes disposés en carrés : une première colonne de deux carrés, puis six colonnes, soit douze carrés (p. 56 à 57) [D]. Tous ces groupes contiennent le signe des jambes en marche, sauf la colonne du milieu, qui ne porte que deux plumes ; la colonne suivante intègre la tête et les pattes avant d'un scarabée (p. 57) [D]. Sous les groupes, des lignes en zigzag (p. 56) [D].
 
 **Texte.**
-- Première colonne, carré 1 : *ꜥq pr.t <m> imn.t*, « Entrer et sortir du monde inférieur » ; carré 2 : *ꜥq imn.t*, « Entrer dans le monde inférieur » [T] d'après Darnell 2004, p. 56. Le mot *imn.t* désigne littéralement l'Occident [E] ; Darnell le rend par « Netherworld ». Translittération à collationner [RELEVÉ À FAIRE : Darnell 2004, p. 56].
-- Lectures proposées pour les autres carrés, « sous réserve » selon Darnell : 2A *ꜥq Šw*, « Shou entrant » ; 2B *iw Šw*, « Shou venant » ; 3A et 3B peut-être identiques ; 4A et 4B *<ꜥḥꜥ> Šw*, « Shou <immobile> » ; 5A et 5B *iw ḫprw Šw*, « la manifestation de Shou venant » ; 6A à 7B *iw itn Šw*, « le disque de Shou venant » [T] [?] d'après Darnell 2004, p. 57.
+- Première colonne, carré 1 : *ꜥq pr.t <m> imn.t*, « Entrer et sortir du monde inférieur » ; carré 2 : *ꜥq imn.t*, « Entrer dans le monde inférieur » [T] d'après Darnell 2004, p. 56. Le mot *imn.t* désigne littéralement l'Occident [E] ; Darnell le rend par « Netherworld » en 2004, par « West » en 2018 (p. 539). Translittération à collationner [RELEVÉ À FAIRE : Darnell 2004, p. 56].
+- Lectures antérieures (Darnell 2004, p. 57, « sous réserve ») : 2A *ꜥq Šw*, « Shou entrant » ; 2B *iw Šw*, « Shou venant » ; 3A et 3B peut-être identiques ; 4A et 4B *<ꜥḥꜥ> Šw*, « Shou <immobile> » ; 5A et 5B *iw ḫprw Šw*, « la manifestation de Shou venant » ; 6A à 7B *iw itn Šw*, « le disque de Shou venant » [T] [?].
+- Lectures les plus récentes (Darnell et Manassa Darnell 2018, p. 539) : « la lumière entre ; la lumière voyage » (deux paires) ; « la lumière ; la lumière » ; « la lumière de Khépri sort » ; « la lumière de Rê sort » (deux paires) [T] [?].
 
-**Commentaire.** Comme au début du Livre des Portes, le dieu solaire n'a pas de corps humain : là, un scarabée dans un disque ; ici, l'oiseau-bâ à tête de bélier dans le disque (p. 56) [C]. Darnell y voit « le dieu solaire voyageant dans son disque » et cite le Livre de la Création du disque solaire : « Alors ce grand dieu entre dans son disque, après avoir atteint les domaines mystérieux… » (p. 54) [T]. Les épithètes « celui qui est dans le disque » et « seigneur du disque » désignent la forme nocturne du soleil, qui traverse la nuit dans le disque comme dans un ventre, avant de renaître le matin ; elles sont attestées pour Amon (p. 55) [H]. Les groupes de signes sont « seulement partiellement » un texte énigmatique : ils figurent surtout la course du soleil dans le monde inférieur (p. 56) [H]. Les six paires de carrés représenteraient les douze heures de la nuit, groupées par deux comme les six divisions du Livre des Cavernes ; elles vont de droite (le bâ qui entre) à gauche (vers le grand dieu central, qui figure la fin de la nuit) (p. 57) [H]. La colonne sans jambes en marche évoquerait l'arrêt de la barque solaire sur le dos d'Apophis à minuit ; la colonne au scarabée, un changement de forme du soleil près de ce moment dangereux (p. 57) [H]. Les zigzags, qui rappellent les rayons tombant des disques de la seconde face, compareraient l'eau et la lumière ; ils évoquent le signe N4 et le mot *šny.t*, « averse », par jeu sur *šni*, « encercler, enchanter » (p. 56) [H].
+**Commentaire.** Comme au début du Livre des Portes, le dieu solaire n'a pas de corps humain : là, un scarabée dans un disque ; ici, l'oiseau-bâ à tête de bélier dans le disque (p. 56) [C]. Darnell y voit « le dieu solaire voyageant dans son disque » et cite le Livre de la Création du disque solaire : « Alors ce grand dieu entre dans son disque, après avoir atteint les domaines mystérieux… » (p. 54) [T]. Les épithètes « celui qui est dans le disque » et « seigneur du disque » désignent la forme nocturne du soleil, qui traverse la nuit dans le disque comme dans un ventre, avant de renaître le matin ; elles sont attestées pour Amon (p. 55) [H]. Les groupes de signes sont « seulement partiellement » un texte énigmatique : ils figurent surtout la course du soleil dans le monde inférieur (p. 56) [H]. En 2004, les six paires représenteraient les douze heures de la nuit, comme les six divisions du Livre des Cavernes, de droite (le bâ qui entre) à gauche (le grand dieu central, fin de la nuit) (p. 57) [H] ; en 2018, la paire centrale marque l'arrêt et les autres évoquent les heures du jour et de la nuit (p. 539) [?]. La colonne sans jambes en marche évoquerait l'arrêt de la barque solaire sur le dos d'Apophis à midi et à minuit ; la colonne au scarabée, un changement de forme du soleil près de ce moment dangereux (p. 57) [H]. Les zigzags, qui rappellent les rayons tombant des disques de la seconde face, compareraient l'eau et la lumière ; ils évoquent le signe N4 et le mot *šny.t*, « averse », par jeu sur *šni*, « encercler, enchanter » (p. 56) [H].
 
-**Débats et lectures concurrentes.** Darnell lui-même déclare que des lectures exactes de ces groupes « sont difficiles à donner avec certitude » et qu'ils paraissent « plus héraldiques qu'inscriptionnels » (p. 57) [?].
+**Débats et lectures concurrentes.** Darnell lui-même déclare que des lectures exactes de ces groupes « sont difficiles à donner avec certitude » et qu'ils paraissent « plus héraldiques qu'inscriptionnels » (p. 57) [?]. Il les révise en 2018 (p. 539) : « Shou » devient « la lumière » [?].
 
 **Ce qui reste à vérifier.** Numérotation exacte des carrés (2A à 7B) sur la pl. 5A ; diacritiques de *šny.t* et *šni* (l'OCR les perd) ; tracé du signe des jambes en marche avec le bras (*ꜥq*) sur le fac-similé [RELEVÉ À FAIRE : Darnell 2004, pl. 5A et p. 56 à 57].
 
@@ -3358,15 +3365,15 @@ L'ANCIEN : « Second carré : *ꜥq imn.t*, "Entrer dans le monde inférieur". *
 
 LA PISTEUSE : « Ce bras au-dessus de jambes qui marchent : Darnell le lit *ꜥq*, "entrer". Une confusion de signes exploitée exprès. »
 
-BANA : « Comme à l'atelier de la planche 80 ! »
+BANA : « Comme à l'atelier de la planche 79 ! »
 
 **Case 4** (tableau dans le carnet : carrés 2A à 7B, lectures, avec un « ? » rouge sur chaque ligne) :
 
-LÉGENDE : « 2A "Shou entrant" ; 2B "Shou venant" ; 4A et 4B "Shou <immobile>" ; 5A et 5B "la manifestation de Shou venant" ; 6A à 7B "le disque de Shou venant". Lectures proposées par Darnell 2004, p. 57. »
+LÉGENDE : « 2004 (p. 57) : Shou entrant, venant, immobile ; manifestation, disque de Shou venant. 2018 (p. 539) : la lumière entre ; la lumière de Khépri, de Rê sort. »
 
 **Case 5** (plan rapproché, la Pisteuse) :
 
-LA PISTEUSE : « Il écrit lui-même que ces lectures sont difficiles à établir avec certitude. Donc point d'interrogation partout. »
+LA PISTEUSE : « Il les jugeait difficiles à établir, et il les a révisées en 2018. Donc point d'interrogation partout. »
 
 **Case 6** (plan rapproché, Bana) :
 
@@ -3374,7 +3381,7 @@ BANA : « Et pourquoi "Shou" ? Ce n'est pas Rê qui voyage ? »
 
 L'ANCIEN : « Les plumes peuvent noter le mot *šw*, la lumière, lié au dieu Shou. Darnell garde les deux idées. »
 
-> **Savoir [T] [?]** : Les deux premiers carrés ont des verbes à l'infinitif, « entrer », « sortir », comme des titres. Darnell (2004, p. 57 à 58) en déduit que les autres groupes sont des formes verbales décrivant une action en cours, employées comme légendes d'image. Il traduit les plumes par « Shou » ou « lumière » : en égyptien, le mot pour la lumière solaire et le nom du dieu Shou s'écrivent de façon proche [RELEVÉ À FAIRE : graphies exactes, Darnell 2004, p. 57]. Il qualifie lui-même la frise de « plus héraldique qu'inscriptionnelle » : une image à lire, plus qu'une phrase.
+> **Savoir [T] [?]** : Les deux premiers carrés ont des verbes à l'infinitif, « entrer », « sortir », comme des titres. Darnell (2004, p. 57 à 58) en déduit que les autres groupes sont des formes verbales décrivant une action en cours, employées comme légendes d'image. Il traduit les plumes par « Shou » ou « lumière » en 2004, par « la lumière » seule en 2018 (p. 539) : en égyptien, le mot pour la lumière solaire et le nom du dieu Shou s'écrivent de façon proche [RELEVÉ À FAIRE : graphies exactes, Darnell 2004, p. 57]. Il qualifie lui-même la frise de « plus héraldique qu'inscriptionnelle » : une image à lire, plus qu'une phrase.
 
 #### Planche 103 : Douze heures en six paires
 
@@ -3386,7 +3393,7 @@ RÉCITATIF : « Reconstitution [R] d'après l'interprétation de Darnell. »
 
 **Case 2** (schéma pédagogique, fond crème : la frise redessinée en six paires de carrés, une horloge de nuit numérotée 1 à 12 au-dessus) :
 
-L'ANCIEN : « Pour Darnell, ces douze carrés sont les douze heures de la nuit, groupées par paires. »
+L'ANCIEN : « En 2004, Darnell y voit les douze heures de la nuit, par paires. En 2018, les heures du jour et de la nuit. »
 
 **Case 3** (gros plan, la Pisteuse) :
 
@@ -3406,7 +3413,7 @@ L'ANCIEN : « L'image est jolie. Elle est de vous, pas de Darnell. »
 
 LA PISTEUSE : « Les groupes de gauche rappellent un texte du plafond de Ramsès VI : *iw Rꜥ*, "Rê vient". »
 
-> **Savoir [H]** : Darnell (2004, p. 57) propose que la frise de la scène 3 représente les douze heures de la nuit en six paires. Elle commence à droite, près du bâ solaire qui entre entre les deux poteaux, et se termine à gauche, vers la figure géante du centre de la face, qui représente selon lui l'extrémité orientale du monde inférieur, la fin de la nuit. Les derniers groupes rappellent le début du texte du registre médian au plafond du couloir G de Ramsès VI, qu'il lit « Rê vient ». La chapelle résumerait ainsi tout le voyage nocturne en une seule ligne de signes.
+> **Savoir [H] [?]** : Darnell (2004, p. 57) proposait que la frise représente les douze heures de la nuit en six paires, de droite, près du bâ solaire qui entre entre les deux poteaux, à gauche, vers la figure géante du centre, extrémité orientale du monde inférieur. Les derniers groupes rappellent le plafond de Ramsès VI, qu'il lit « Rê vient ». En 2018 (p. 539), Darnell et Manassa Darnell comptent sept paires : la paire centrale marque l'arrêt de midi et de minuit, les autres évoquent les heures du jour et de la nuit. Un chercheur peut corriger sa propre lecture.
 
 #### Planche 104 : L'arrêt de minuit et la pluie de lumière
 
@@ -3440,7 +3447,7 @@ L'ANCIEN : « De la lumière qui tombe comme une pluie. Et un jeu de mots avec *
 
 L'ANCIEN : « Le soleil encercle le monde. Il l'enchante. L'eau et la lumière disent ce mouvement. C'est son hypothèse. »
 
-> **Savoir [E] [H]** : Apophis est le grand serpent qui menace chaque nuit la barque du soleil ; les livres de l'au-delà montrent sa défaite [E]. Darnell (2004, p. 57) rattache la colonne « immobile » à l'arrêt de la barque sur le dos d'Apophis au milieu de la nuit, et la colonne au scarabée à un changement de manifestation du soleil, attesté près des êtres dangereux dans le Livre des Portes. Pour les zigzags, il propose une comparaison entre eau et lumière, et un jeu sur le verbe « encercler », qui décrit la course du soleil autour du cosmos (p. 56).
+> **Savoir [E] [H]** : Apophis est le grand serpent qui menace chaque nuit la barque du soleil ; les livres de l'au-delà montrent sa défaite [E]. Darnell (2004, p. 57) rattache la colonne « immobile » à l'arrêt de la barque sur le dos d'Apophis à midi et à minuit, et la colonne au scarabée à un changement de manifestation du soleil, attesté près des êtres dangereux dans le Livre des Portes. Pour les zigzags, il propose une comparaison entre eau et lumière, et un jeu sur le verbe « encercler », qui décrit la course du soleil autour du cosmos (p. 56).
 
 #### Planche 105 : Scarabée ou bélier ?
 
@@ -3490,7 +3497,7 @@ LÉGENDE : « Frise : [J+P] [J+P] [P] [S+J+P] [D+J+P]. Exercice 1 : quel carré 
 
 **Case 3** (fiche) :
 
-LÉGENDE : « Exercice 2 : associe chaque groupe à la lecture de Darnell : "Shou venant" ; "Shou <immobile>" ; "la manifestation de Shou venant" ; "le disque de Shou venant". »
+LÉGENDE : « Exercice 2 : associe chaque groupe à la lecture de Darnell 2004 : "Shou venant" ; "Shou <immobile>" ; "la manifestation de Shou venant" ; "le disque de Shou venant". »
 
 **Case 4** (fiche) :
 
@@ -3504,17 +3511,17 @@ L'ANCIEN : « Exact. Et vous l'avez justifié. Vous progressez. »
 
 **Case 6** (bandeau corrigé) :
 
-LÉGENDE : « Corrigé. 1 : [P], sans jambes = arrêt (Darnell 2004, p. 57). 2 : [J+P] = "Shou venant" ; [P] = "Shou <immobile>" ; [S+J+P] = "la manifestation de Shou venant" ; [D+J+P] = "le disque de Shou venant". 3 : 2 + 12 = 14 carrés. Attention : codes simplifiés, la frise réelle est à relever sur la pl. 5A. »
+LÉGENDE : « Corrigé. 1 : [P], sans jambes = arrêt (Darnell 2004, p. 57). 2 : [J+P] = "Shou venant" ; [P] = "Shou <immobile>" ; [S+J+P] = "la manifestation de Shou venant" ; [D+J+P] = "le disque de Shou venant". 3 : 2 + 12 = 14 carrés. Lectures de 2004, révisées en 2018 ("la lumière"). Codes simplifiés : relever la frise sur la pl. 5A. »
 
 > **Savoir [E]** : Le scarabée se dit *ḫprr* en égyptien et évoque le verbe *ḫpr*, « venir à l'existence, devenir » ; c'est pourquoi le dieu-scarabée Khépri incarne le soleil qui renaît [E]. Dans la frise de la chapelle, Darnell lit le scarabée comme « manifestation », *ḫprw*. Cet exercice utilise des codes inventés pour l'entraînement ([F]) : il ne remplace pas un relevé. Avant toute reproduction, il faut décalquer les vrais signes sur le fac-similé publié.
 
-### Scène 4 : Huit noms du soleil dans les cavernes d'en haut (pl. 107 à 112 · CH2-F1-S04 · Darnell 2004, pl. 5B, p. 59 à 69)
+### Scène 4 : Huit noms du soleil dans les cavernes d'en haut (pl. 107 à 112 · CH2-F1-S04 · Darnell 2004, pl. 5B, p. 59 à 70)
 
 **Dossier scientifique**
 
 **Identification.** Registre supérieur de la première face, à hauteur de la tête de la grande figure de Rê-Osiris ; les pieds des dieux sont au niveau du signe du ciel placé au-dessus du disque du bâ à tête de bélier (Darnell 2004, pl. 5B ; p. 67) [D]. Position exacte sur la face dépliée à confirmer [RELEVÉ À FAIRE : Darnell 2004, pl. 2 et 5B ; voir p. 73, n. 175].
 
-**Description.** Une file de dieux, chacun avec une courte légende, et une annotation commune. Morsi (2019, p. 164, citant Darnell 2004, p. 64) parle d'un « groupe de huit dieux » [D]. Darnell signale un être à tête de lion, un être à tête « grasse » et une tête qui évoquerait un animal à cornes (p. 60 à 63) [H]. Morsi décrit *Miw.ty* comme une momie à tête de chat (2019, p. 164) [D] ; le nombre de figures momiformes et les attributs exacts sont à relever [RELEVÉ À FAIRE : pl. 5B].
+**Description.** Une file de dieux, chacun avec une courte légende, et une annotation commune. Morsi (2019, p. 165, citant Darnell 2004, p. 64) parle d'un « groupe de huit dieux » et décrit *Miw.ty* comme une momie à tête de chat [D]. Darnell et Manassa Darnell (2018, p. 538) décrivent huit êtres momiformes, de droite à gauche : tête humaine barbue, de taureau, d'uraeus, visage de face, gros visage de face, lion, chat, capridé [D]. À contrôler sur le fac-similé [RELEVÉ À FAIRE : pl. 5B].
 
 **Texte.** Noms, dans l'ordre donné par Darnell 2004, p. 59 à 63 [T] :
 - *Štꜣy*, « le Mystérieux ».
@@ -3526,14 +3533,14 @@ LÉGENDE : « Corrigé. 1 : [P], sans jambes = arrêt (Darnell 2004, p. 57). 2 :
 - *Miw.ty*, « celui en forme de chat ».
 - *ꜥry*, « celui qui monte, qui s'approche » [?].
 
-Annotation : *nn n nṯr.w m sḫr pn m qrr.wt=sn imy.wt ḥry.t wnn ẖꜣ.t(?)=sn m kkw*. « Ces dieux sont de cette manière dans leurs cavernes qui sont dans la Région supérieure : c'est dans l'obscurité que leurs cadavres (?) existent. » [T] d'après Darnell 2004, p. 64 ; même translittération dans Morsi 2019, p. 164.
+Annotation : *nn n nṯr.w m sḫr pn m qrr.wt=sn imy.wt ḥry.t wnn ẖꜣ.t(?)=sn m kkw*. « Ces dieux sont de cette manière dans leurs cavernes qui sont dans la Région supérieure : c'est dans l'obscurité que leurs cadavres (?) existent. » [T] d'après Darnell 2004, p. 64 ; même translittération dans Morsi 2019, p. 165.
 
 **Commentaire.** Presque chaque nom est une appellation du soleil dans la Grande Litanie de Rê : « le Mystérieux » à la 52e invocation, « celui de l'uraeus » à la 22e, « celui en forme de chat » à la 33e ; « celui de l'Occident » dans la troisième litanie ; le verbe « s'approcher » dans les 11e et 12e invocations, « Qui s'approche des cavernes », « Qui s'approche de ce qu'Anubis a caché » (Darnell 2004, p. 59 et 63) [T] [C]. Des noms comme « le Mystérieux » renvoient au cadavre du dieu, qualifié de « mystérieux » (p. 59) [H]. *ꜥn-ḥr* nomme un des haleurs à tête humaine de la barque solaire dans la scène finale du Livre des Cavernes (p. 59 à 60) [C]. Le dieu chat rappelle le « grand matou » tueur d'Apophis du chapitre 17 du Livre des Morts (p. 63) [C]. Pour *ꜥry*, Darnell propose deux jeux de mots : avec *ꜥry*, « animal à cornes », d'où la tête, et avec *ꜥr*, « escalier », écrit ici par deux signes d'escalier, ce qui évoquerait la salle du jugement d'Osiris (p. 63 à 64, n. 132) [H].
 
 **Débats et lectures concurrentes.**
 - Région : Piankoff, Drioton et Hornung lisent *Dꜣ.t* ; Darnell lit *ḥry(.t)*, « Région supérieure », forme courte de « Douat supérieure », en contraste avec la « Place de destruction » de la scène 5 (p. 65 à 68) [?].
 - Nom 5 : Drioton lisait *Ḏdꜣ-ḥr*, « gras de visage » ; Darnell, avec Hornung, préfère *ꜥpr-ḥr*, nom attesté dans l'Amdouat (p. 60 à 62) [?].
-- Figure du chat : Morsi reproduit aussi, sous le nom *Miw.ty*, une figure à tête de lion portant deux serpents d'après Piankoff (Morsi 2019, p. 165, fig. 66), alors que Darnell attribue la tête de lion à *Ḥsꜣ.ty*, qui précède *Miw.ty* (p. 62) [?]. À trancher sur le fac-similé.
+- Figure du chat : Morsi reproduit aussi, sous le nom *Miw.ty*, une figure à tête de lion portant deux serpents d'après Piankoff (Morsi 2019, p. 165, fig. 66), alors que Darnell attribue la tête de lion à *Ḥsꜣ.ty* (2004, p. 62 ; 2018, p. 538). La figure de Morsi pourrait être le lion *miwy* de la seconde face (Darnell 2004, p. 62, pl. 13A) [?].
 
 **Ce qui reste à vérifier.** Collation ; verbe « s'approcher » de la Litanie, illisible dans l'OCR [RELEVÉ À FAIRE : Darnell 2004, p. 63] ; correspondance noms et têtes.
 
@@ -3541,7 +3548,7 @@ Annotation : *nn n nṯr.w m sḫr pn m qrr.wt=sn imy.wt ḥry.t wnn ẖꜣ.t(?)
 
 #### Planche 107 : Une file de dieux
 
-*Fonction : Observer · Statut : [D] · Pied de planche : Darnell 2004, pl. 5B ; Morsi 2019, p. 164*
+*Fonction : Observer · Statut : [D] · Pied de planche : Darnell 2004, pl. 5B ; Morsi 2019, p. 165*
 
 **Case 1** (plan large, la face dépliée, le doigt de l'Ancien sur la bande suivante, en haut) :
 
@@ -3601,7 +3608,7 @@ LA PISTEUSE : « Morsi, en 2019, donne la même translittération, en citant Dar
 
 BANA : « Des cadavres dans des cavernes, dans la région d'en haut. C'est glauque et beau à la fois. »
 
-> **Savoir [T]** : *Iꜥrw.ty*, « celui de l'uraeus », renvoie au cobra dressé qui orne le front des rois et des dieux solaires [E]. Dans la Grande Litanie de Rê, ce nom est écrit avec deux uraei, ce qui expliquerait la graphie de la chapelle (Darnell 2004, p. 59). *Štꜣy*, « le Mystérieux », est aussi le nom d'un être à tête de disque au plafond de Ramsès VI. L'annotation commune situe tous ces dieux « dans leurs cavernes », un mot qui revient dans tous les livres tardifs de l'au-delà, et place leurs corps « dans l'obscurité ».
+> **Savoir [T]** : *Iꜥrw.ty*, « celui de l'uraeus », renvoie au cobra dressé qui orne le front des rois et des dieux solaires [E]. Dans la Grande Litanie de Rê, ce nom est écrit avec deux uraei, ce qui expliquerait la graphie de la chapelle (Darnell 2004, p. 59). Un nom voisin, *Štꜣ*, désigne un être à tête de disque au plafond de Ramsès VI. L'annotation commune situe tous ces dieux « dans leurs cavernes », un mot qui revient dans tous les livres tardifs de l'au-delà, et place leurs corps « dans l'obscurité ».
 
 #### Planche 109 : Les noms de la Litanie
 
@@ -3705,7 +3712,7 @@ L'ANCIEN : « Peut-être une confusion de figures voisines. Darnell place le lio
 
 LA PISTEUSE : « Post-it rouge : "relevé à faire, figure par figure". »
 
-> **Savoir [?]** : Pour Darnell (2004, p. 65 à 68), le mot de lieu se lit *ḥry(.t)*, « Région supérieure », forme courte de « Douat supérieure », attestée dans la Création du disque solaire et chez Ramsès IX. Cette lecture s'accorde avec la place des dieux en haut, et s'oppose à *ḥtmy.t*, la « Place de destruction », dans la scène 5, en bas. Elle s'oppose aussi à la lecture *Dꜣ.t* de Piankoff, Drioton et Hornung, qui demande une valeur de signe que Darnell ne trouve attestée nulle part ailleurs. L'accord entre texte et image est ici l'argument principal.
+> **Savoir [?]** : Pour Darnell (2004, p. 65 à 68), le mot de lieu se lit *ḥry(.t)*, « Région supérieure », forme courte de « Douat supérieure », attestée dans la Création du disque solaire et chez Ramsès IX. Son argument premier : la valeur *ḥr* du signe de la route est attestée chez Ramsès IX, alors que la lecture *Dꜣ.t* de Piankoff, Drioton et Hornung demande une valeur attestée nulle part ailleurs. S'y ajoutent la place des dieux en haut et le contraste avec *ḥtmy.t*, la « Place de destruction », dans la scène 5, en bas.
 
 #### Planche 112 : Atelier, retrouver la Litanie
 
@@ -3745,13 +3752,13 @@ LÉGENDE : « Corrigé : 1 d ; 2 a ; 3 e ; 4 b ; 5 c. Bonus : le Livre des Porte
 
 **Identification.** Section inférieure droite de la première face (Darnell 2004, p. 42, n. 23 ; p. 74) [D]. La scène fait pendant à la scène 4 : même formule d'annotation, mais « dans la Place de destruction » au lieu de « dans la Région supérieure » [D] [H].
 
-**Description.** Une file d'êtres nommés, suivie d'une annotation de plusieurs lignes. Darnell signale un être dont la tête de chacal surmonte un corps de scarabée (le nom lu « Ika (?) ») et décrit *Snbty* comme une figure momiforme (p. 71 et 73) [D]. Autres figures à relever [RELEVÉ À FAIRE : Darnell 2004, pl. 5C].
+**Description.** Une file d'êtres nommés, suivie d'une annotation de plusieurs lignes. Darnell signale un être dont la tête de chacal surmonte un corps de scarabée (le nom lu « Ika (?) ») et décrit *Snbty* comme une figure momiforme (p. 71 et 73) [D]. En 2018 (p. 540), les quatre premiers ont un buste de scarabée (têtes humaine, de bélier, de faucon, de chacal), les quatre suivants sont momiformes (têtes humaine barbue, de bélier, de faucon, de chacal) [D] [RELEVÉ À FAIRE : pl. 5C].
 
 **Texte.** Noms commentés par Darnell 2004, p. 70 à 74 [T] :
 - *Ḫpry*, « Khépri ».
 - *Bꜣ-ḥtm*, « Bâ destructeur ».
 - *Ḥr-ꜥnḫ-ḫpr(.w)*, « Horus vivant de manifestation ».
-- *Ik* (?), « Ika (?) » [?].
+- *Ik* (?), « Ika (?) » ; « Celui qui se manifeste (?) » en 2018 (p. 540, n. 35) [?].
 - *Bꜣ-Tꜣ-ṯnn*, « Bâ de Taténen ».
 - *Tms-ḥr*, « Rouge de visage » (première consonne à collationner).
 - *Snbty* (désignation du faucon solaire ; initiale à collationner).
@@ -3762,8 +3769,8 @@ Annotation, à collationner : *nn n nṯr.w m sḫr pn m qrr.wt=sn imy.wt ḥtmy
 **Commentaire.** Khépri est la figure des 2e et 12e invocations de la Grande Litanie ; sa présence avec le Bâ destructeur évoque l'ouverture de la deuxième litanie : « Oh, ouvrez-moi un chemin, car je voyage à la suite du bâ de Rê ; oh, ouvrez-moi un chemin, à moi, ce Khépri » (Darnell 2004, p. 70) [T]. Le Bâ destructeur vient de la cinquième litanie : « bâ destructeur qui sort de la Place de destruction » (p. 70) [T]. « Horus vivant de manifestation » étiquette un être à tête de faucon adorant le soleil levant dans la scène finale du Livre des Cavernes (p. 71) [C]. Le nom de Taténen reprend, en plus crypté, celui de la septième heure de l'Amdouat (p. 71) [C]. « Rouge de visage » n'a pas de parallèle exact ; il rappelle « le rouge, bâ rouge qui ouvre l'Occident » de la quatrième litanie et suggère le mouvement perpétuel du soleil, qui entre dans la nuit déjà sous la forme du bâ rouge du lever (p. 72) [H]. *Snbty* désigne le faucon solaire momiforme, comme dans la douzième heure du Livre des Portes ; Darnell y voit un écho du géant de l'horizon oriental, au centre de cette face (p. 73) [H]. Anubis rappelle la 12e invocation : « Salut à toi, Rê, haut de puissance, qui s'approches de ce qu'Anubis a caché : tu es le cadavre de Khépri » (p. 73) [T] ; ailleurs, il garde le coffre mystérieux (p. 73 à 74) [C].
 
 **Débats et lectures concurrentes.**
-- *Ik* (?) : rapprochements de Piankoff (Livre des Portes) et de Drioton (Textes des Pyramides), jugés « très spéculatifs » par Darnell (p. 71) [?].
-- Fin de l'annotation : Piankoff, Drioton et Hornung lisent *iw*, « sont » ; Darnell lit *ii*, « venir » (p. 75 à 76) [?].
+- *Ik* (?) : Piankoff rapproche *ikk* (Livre des Portes) ; Drioton, *ik* (Textes des Pyramides), proposition que Darnell juge « très spéculative », tout en lui trouvant un appui dans la tête de chacal (p. 71) [?].
+- Verbe des bâs, au milieu de l'annotation : Piankoff, Drioton et Hornung lisent *iw*, « sont » ; Darnell lit *ii*, « venir » (p. 75 à 76) [?].
 - Vase couché : Drioton y voyait la valeur *ꜥq* tirée d'un mot « chavirer » ; Darnell rejette cette dérivation, qui « met la crédulité à rude épreuve », mais garde la lecture *ꜥq* par le contexte (p. 76 à 78) [?].
 
 **Ce qui reste à vérifier.** Collation de l'annotation ; terme exact désignant l'objet qui contient le cadavre du dieu, en face d'Anubis (illisible dans l'OCR, p. 74) ; consonnes initiales de « Rouge de visage » et de *Snbty* [RELEVÉ À FAIRE : Darnell 2004, p. 72 à 74].
@@ -3802,7 +3809,7 @@ LA PISTEUSE : « Les deux annotations commencent de la même façon. Mot pour mo
 
 L'ANCIEN : « Alors cherchez la différence. C'est elle qui porte le sens. »
 
-> **Savoir [D] [H]** : Les scènes 4 et 5 sont construites en miroir. En haut, une file de dieux « dans leurs cavernes qui sont dans la Région supérieure » ; en bas, une file de dieux « dans leurs cavernes qui sont dans la Place de destruction » (Darnell 2004, p. 64 et 74). Le début des deux annotations est le même. Darnell s'appuie sur ce parallélisme pour lire le mot difficile de la scène 4 : si le bas est une « Place de destruction », le haut doit être une région nommée, la « Région supérieure ».
+> **Savoir [D] [H]** : Les scènes 4 et 5 sont construites en miroir. En haut, une file de dieux « dans leurs cavernes qui sont dans la Région supérieure » ; en bas, une file de dieux « dans leurs cavernes qui sont dans la Place de destruction » (Darnell 2004, p. 64 et 74). Le début des deux annotations est le même. Pour le mot difficile de la scène 4, Darnell s'appuie d'abord sur des valeurs de signes attestées ; ce parallélisme vient en appui : en bas une « Place de destruction », en haut la « Région supérieure ».
 
 #### Planche 114 : Huit noms et une procession
 
@@ -3926,13 +3933,13 @@ L'ANCIEN : « Tout. Une valeur mal expliquée sert ensuite à lire d'autres text
 
 **Case 6** (schéma pédagogique : support → *q* ; vase couché, proche du signe de la pustule → *ꜥ* ; ensemble → *ꜥq*) :
 
-LÉGENDE : « Explication de Darnell : le support vaut *q* par rapprochement des gutturales ; le vase à anses ressemble au signe de la pustule, qui vaut *ꜥ* dès la XVIIIe dynastie (p. 77 à 78). »
+LÉGENDE : « Explication de Darnell : le support vaut *q* par rapprochement des gutturales ; le vase tient *ꜥ* d'un verbe qu'il sert à écrire, valeur renforcée par sa ressemblance avec la pustule (p. 77). »
 
 **Case 7** (petite case, débat Ika) :
 
-LA PISTEUSE : « Même méthode pour le nom 4, Ika : Darnell juge les propositions de Piankoff et Drioton "très spéculatives". D'où le point d'interrogation. »
+LA PISTEUSE : « Même prudence pour le nom 4, Ika : Darnell juge la proposition de Drioton "très spéculative". D'où le point d'interrogation. »
 
-> **Savoir [?]** : Dans l'annotation de la scène 5, Drioton, Piankoff et Hornung s'accordent avec Darnell sur le sens « entrer » pour le groupe du vase couché sur un support. Mais Drioton justifiait cette valeur par un mot « chavirer », jamais employé pour un vase. Darnell (2004, p. 76 à 78) propose une autre voie, fondée sur la ressemblance entre vase à anses et pustule, signe qui a la valeur *ꜥ* dans la cryptographie de la XVIIIe dynastie. Le débat porte donc sur la méthode, pas sur la traduction.
+> **Savoir [?]** : Dans l'annotation de la scène 5, Drioton, Piankoff et Hornung s'accordent avec Darnell sur le sens « entrer » pour le groupe du vase couché sur un support. Drioton justifiait cette valeur par un mot « chavirer », et celle du vase voisin de la pl. 7B, qu'il lisait avec Piankoff et Hornung *kkw*, « ténèbres », par un autre « chavirer » : aucun des deux n'est attesté pour un vase (Darnell 2004, p. 76 à 77). Pour Darnell, le vase tient *ꜥ* d'un verbe qu'il sert à écrire, valeur renforcée par la ressemblance de ses anses avec la pustule (p. 77). Le débat porte sur la méthode, pas sur la traduction.
 
 #### Planche 118 : Atelier, Région supérieure et Place de destruction
 
@@ -3978,7 +3985,7 @@ LÉGENDE : « Corrigé. 1 : "Région supérieure" / "Place de destruction" ; "ob
 
 **Identification.** Scène centrale de la première face de la deuxième chapelle dorée (Le Caire, n° 1321 selon Darnell 2004, p. 36). Darnell la publie sous le titre « First Side, Scene 6 (pl. 6A) » (p. 78). C'est l'image que l'album porte dans son titre : un dieu géant, momiforme, dont la tête et les pieds sont entourés chacun par un serpent qui se mord la queue [D]. Darnell rappelle que la première face « se lit de haut en bas en quatre bandes verticales, ces bandes étant lues de droite à gauche » (p. 38) [T] ; le géant en occupe le milieu.
 
-**Description.** Figure debout, momiforme, barbue, d'aspect osirien. Il regarde vers la droite. Un ouroboros encercle la tête, un autre les pieds ; leurs queues touchent réellement leurs bouches (Darnell & Manassa Darnell 2018, p. 192, n. 97) [D]. Une même annotation énigmatique est écrite deux fois, de part et d'autre de la tête, et se poursuit de part et d'autre du bas des jambes (2018, p. 541 ; Darnell 2004, p. 78) [D]. Au milieu du corps, un disque contient un oiseau à tête de bélier, tourné vers la gauche, aux bras humains levés comme en adoration ; une ligne sort du disque, quitte le corps du géant et passe au-dessus des sept êtres de la scène 8 (2018, p. 541) [D]. S. Zago (2021) décrit le géant comme « enceint » de cet oiseau-bâ [H]. Textes en écriture normale voisins : devant le bas des jambes, dix colonnes d'une version du chapitre 1 du Livre des Morts (adresse du roi à Thot) ; à gauche de la scène 8, une version du chapitre 29, contre des messagers divins dangereux (2018, p. 540 à 541 et 543) [D]. Darnell 2004 (p. 6) parlait d'un texte « devant » le géant au sujet des messagers ; la position exacte est à contrôler sur le fac-similé [?].
+**Description.** Figure debout, momiforme, barbue, d'aspect osirien. Il regarde vers la droite. Un ouroboros encercle la tête, un autre les pieds ; leurs queues touchent réellement leurs bouches (Darnell & Manassa Darnell 2018, p. 192, n. 97) [D]. Une même annotation énigmatique est écrite deux fois, de part et d'autre de la tête, et se poursuit de part et d'autre du bas des jambes (2018, p. 541 ; Darnell 2004, p. 78) [D]. Au milieu du corps, un disque contient un oiseau à tête de bélier, tourné vers la gauche, aux bras humains levés comme en adoration ; une ligne sort du disque, quitte le corps du géant et passe au-dessus des sept êtres de la scène 8 (2018, p. 541) [D]. S. Zago (2021) décrit le géant comme « enceint » de cet oiseau-bâ [H]. Textes en écriture normale voisins : devant le bas des jambes, dix colonnes d'une version du chapitre 1 du Livre des Morts (adresse du roi à Thot) ; à gauche de la scène 8, une version du chapitre 29, contre des messagers divins dangereux (2018, p. 540 à 541 et 543) [D]. Darnell 2004 (p. 6) parlait d'un texte horizontal « devant » le géant au sujet des messagers ; 2018 décrit dix colonnes : position et disposition à contrôler sur le fac-similé [?].
 
 **Texte (Darnell 2004, p. 78)** [T] :
 - Légende du serpent du haut : *mḥn*, « Mehen » ; traduit en 2018 « Encircling Serpent », le « serpent qui encercle » (p. 541).
@@ -3988,20 +3995,20 @@ LÉGENDE : « Corrigé. 1 : "Région supérieure" / "Place de destruction" ; "ob
 **Commentaire.** Darnell (p. 79) part de la lecture de Piankoff, *wnwn*, verbe du mouvement circulaire, et l'applique aux deux colonnes. Le verbe convient aux serpents qui tournent autour de la tête et des pieds [H, Darnell]. Il rappelle l'image du cosmos comme « ce que le disque encercle » (Wb. IV 493) et le mouvement *wnwn* de l'uræus, l'œil du soleil, appelé aussi *wnwn.t*, qui s'enroule sur le front du roi (Wb. I 318, 7) [H]. Conclusion de Darnell : l'annotation identifie les ouroboros encerclants au disque solaire, lui-même souvent figuré comme l'uræus cracheur de feu (p. 79 à 80) [H]. La figure, osirienne d'aspect mais légendée Rê, est « Rê-Osiris unifié », au moment où les deux dieux se combinent à l'horizon oriental (p. 80) [H]. En 2018, Darnell et Manassa Darnell ajoutent que le registre supérieur droit est la « Région supérieure » et le registre inférieur le « Lieu de destruction » : le Rê-Osiris central occuperait donc toute la Douat, ses rayons pénétrant l'obscurité uniforme (p. 525) [H]. La composition se lirait depuis ses deux extrémités vers « le grand mystère du soleil-Osiris » de la première face (p. 525) [H].
 
 **Débats et lectures concurrentes.**
-- Piankoff (*Les chapelles de Tout-Ankh-Amon*, 1952, cité par Darnell p. 78) lisait la légende du haut *Imn wnw.t* ; il n'expliquait pas la colonne du bas. Darnell admet *wnwn* mais refuse le « petit saut » vers *wnw.t*, « heure » : rien dans la graphie ne l'indique (p. 79) [?].
+- Piankoff (lecture rapportée par Darnell p. 78 ; publication exacte à vérifier, 1949 ou 1952) lisait la légende du haut *Imn wnw.t* ; il n'expliquait pas la colonne du bas. Darnell admet *wnwn* mais refuse le « petit saut » vers *wnw.t*, « heure » : rien dans la graphie ne l'indique (p. 79) [?].
 - Le premier signe peut se lire *imn* (lecture de Piankoff) ou *dwꜣ*, « adorer » (Darnell, p. 79, n. 199) [?].
 - Autre lecture écartée par Darnell : le mot du bas comme *šnꜥ*, « repousser » ; « c'est Rê qui repousse » supposerait un mal non nommé et casserait le parallélisme (p. 79, n. 201) [?].
 - Jeu de mots possible avec *wnwn.t*, lieu des étoiles au ciel et dans la Douat (Darnell, n. 203, d'après Hornung) [H].
 - Hornung : sa lecture propre de cette scène n'a pas été lue pour ce dossier [RELEVÉ À FAIRE : Hornung, « Ein aenigmatisches Unterweltsbuch », JSSEA 13, 1983, et Hornung, *Conceptions of God*, p. 178 à 179 sur l'ouroboros].
 - J. F. Quack a discuté l'interprétation de Darnell dans un compte rendu (WdO 35, 2005, p. 22 à 47, signalé par Morsi 2019) [RELEVÉ À FAIRE : contenu non lu].
 
-**Ce qui reste à vérifier.** Le nom du serpent du bas : la légende n'est donnée que pour le serpent du haut (2004, p. 78 ; 2018, p. 541) ; mais Darnell écrit en introduction que « la tête et les pieds » sont entourés « par un serpent Mehen » (2004, p. 6) [?]. La position exacte des textes en écriture normale par rapport au géant (fac-similé). Le commentaire du chapitre 6 de Darnell 2004, p. 374 à 425 [RELEVÉ À FAIRE]. Les diacritiques de certaines formes, l'OCR consulté les ayant perdus.
+**Ce qui reste à vérifier.** Le serpent du bas : la légende *mḥn* n'est écrite qu'en haut (2004, p. 78) ; Darnell et Manassa Darnell jugent que les deux serpents sont Mehen, figurant la Douat supérieure et la Douat inférieure (2018, p. 14 ; Darnell 2004, p. 380 à 381) [H]. La position exacte des textes en écriture normale par rapport au géant (fac-similé). Le commentaire du chapitre 6 de Darnell 2004, p. 374 à 425 [RELEVÉ À FAIRE]. Les diacritiques de certaines formes, l'OCR consulté les ayant perdus.
 
 **Références.** Darnell 2004, p. 6 à 7, 36 à 38, 73, 78 à 80 ; Darnell & Manassa Darnell 2018, *The Ancient Egyptian Netherworld Books* (SBL Press), p. 192 n. 97, 523 à 526, 540 à 541 ; Zago 2021 (« Once Again on Shetayt », *His Good Name*, Mélanges Leprohon) ; Morsi 2019, thèse Liverpool ; Piankoff 1952 et Piankoff & Rambova 1955, fig. 41 (fac-similé, droits à vérifier).
 
 #### Planche 119 : Observer · Le géant
 
-*Fonction : choc visuel, découverte de la scène-titre · Statut : [D] [R] · Pied de planche : Darnell 2004, pl. 2 et 6A ; Darnell & Manassa Darnell 2018, p. 541 ; Piankoff & Rambova 1955, fig. 41*
+*Fonction : choc visuel, découverte de la scène-titre · Statut : [D] [R] · Pied de planche : Darnell 2004, p. 6 à 7, pl. 2 et 6A ; Darnell & Manassa Darnell 2018, p. 523, 541 ; Piankoff & Rambova 1955, fig. 41*
 
 **Case 1** (pleine largeur, plan d'ensemble) : la première face dépliée en relevé crème. Une lampe frontale balaie la surface de droite à gauche. Le trio, de dos, minuscule.
 
@@ -4029,7 +4036,7 @@ BANA : « Donc c'est Osiris, avec ses bandelettes. Facile. »
 
 L'ANCIEN : « Patience. Le texte écrit à côté de lui dit un autre nom. »
 
-> **Savoir [D]** : Le géant occupe le centre de la première face de la deuxième chapelle. Il est momiforme et barbu, comme Osiris. Sa tête et ses pieds sont chacun encerclés par un serpent qui se mord la queue : un ouroboros. Dans son corps, un disque abrite un oiseau-bâ à tête de bélier aux bras levés ; une ligne en part vers la gauche (Darnell & Manassa Darnell 2018, p. 541). Des figures semblables existent dans deux tombes royales plus tardives : au plafond du couloir G de Ramsès VI et sur un mur de la tombe de Ramsès IX. Darnell en conclut que les trois œuvres copient un même modèle.
+> **Savoir [D]** : Au centre de la première face, le géant est momiforme et barbu, comme Osiris. Sa tête et ses pieds sont chacun encerclés par un serpent qui se mord la queue : un ouroboros. Dans son corps, un disque abrite un oiseau-bâ à tête de bélier aux bras levés ; une ligne en part vers la gauche (Darnell & Manassa Darnell 2018, p. 541). Des géants comparables existent dans deux tombes royales plus tardives : couloir G de Ramsès VI (à jambes de serpent) et mur de Ramsès IX. Pour Darnell, les trois œuvres dérivent d'un même modèle conceptuel (2004, p. 6 à 7 ; 2018, p. 523).
 
 #### Planche 120 : Lire · « Adoration du tournoyant »
 
@@ -4059,7 +4066,7 @@ L'ANCIEN : « Ou bien les deux à la fois. Gardez la question. »
 
 **Case 5** (vignette sépia, portrait d'Alexandre Piankoff d'après photographie publiée, droits à vérifier) : bulle-citation.
 
-LÉGENDE : « Piankoff (1952) lisait en haut *Imn wnw.t*. Les signes du bas, écrivait-il, “font allusion au verbe wn […], wnwn”. »
+LÉGENDE : « Piankoff, selon Darnell (2004, p. 78), lisait en haut *Imn wnw.t*. Les signes du bas, écrivait-il, “font allusion au verbe wn […], wnwn”. »
 
 **Case 6** (vignette couleur, portrait de John C. Darnell, droits à vérifier) : encadré-citation, sans bulle parlée.
 
@@ -4113,7 +4120,7 @@ L'ANCIEN : « Voilà ce qu'on sait : Rê est nommé. Voilà ce qu'on suppose : l
 
 **Case 1** (plan large, Douat reconstituée [R]) : à l'extrémité est de la nuit, une ligne d'horizon rougeoyante ; le géant se tient sur la ligne, ses rayons traversent les trois registres sombres.
 
-RÉCITATIF : « Pour Darnell, Rê et Osiris se combinent ici, à l'horizon oriental. En 2018, il ajoute : le géant occupe toute la Douat. »
+RÉCITATIF : « Pour Darnell, Rê et Osiris se combinent ici, à l'horizon oriental. En 2018, les Darnell ajoutent : il occupe toute la Douat. »
 
 **Case 2** (plan moyen, l'Ancien lit son carnet) : lunettes sur le front.
 
@@ -4131,7 +4138,7 @@ LA PISTEUSE : « Le corps reste en bas. La lumière repart. Il faut les deux. »
 
 **Case 5** (gros plan, relevé du disque sur la poitrine du géant) : l'oiseau-bâ à tête de bélier.
 
-L'ANCIEN : « Zago voit ici le cadavre osirien à l'horizon de l'est, à l'intérieur duquel le soleil se régénère. »
+L'ANCIEN : « Zago rapporte la lecture de Darnell : le cadavre osirien à l'horizon de l'est, où le soleil se régénère. »
 
 **Case 6** (trois petites vignettes en frise, relevés en trait) : 1. le géant de Toutânkhamon ; 2. le géant de Ramsès IX ; 3. le géant du couloir G de Ramsès VI.
 
@@ -4151,7 +4158,7 @@ BANA : « Je note : “Rê-Osiris” est une hypothèse de Darnell, pas un nom �
 
 LA PISTEUSE : « Quatre fiches. Une par lecture. On compare avant de choisir. »
 
-**Case 2** (gros plan, fiche 1) : « Piankoff 1952 : *Imn wnw.t*, à peu près “Amon (?) de l'heure” ; sa traduction exacte reste à relever. »
+**Case 2** (gros plan, fiche 1) : « Piankoff : *Imn wnw.t* (d'après Darnell 2004, p. 78) ; “Amon (?) de l'heure” est notre glose [?] ; sa traduction reste à relever. »
 
 L'ANCIEN : « Piankoff a ouvert la voie. Darnell garde son *wnwn*, mais refuse “heure”. »
 
@@ -4175,13 +4182,13 @@ L'ANCIEN : « La légende *mḥn* est en haut seulement. Mais en introduction, D
 
 BANA : « Donc les deux sont Mehen ? »
 
-L'ANCIEN : « Peut-être. Pastille rouge. »
+L'ANCIEN : « Probablement, selon Darnell et Manassa Darnell en 2018 : Douat d'en haut, Douat d'en bas. Pastille orange. »
 
 **Case 7** (plan rapproché, la Pisteuse, demi-sourire) :
 
 LA PISTEUSE : « Il y a aussi un compte rendu critique de Quack, en 2005. Non lu. Je le note. »
 
-> **Savoir [C] [?]** : L'ouroboros n'est pas une invention de la chapelle. Dans la septième heure de l'Amdouat, une légende désigne « Osiris qui est dans le serpent Mehen » (trad. Morsi 2019, d'après Hornung, *Texte zum Amduat* II, p. 533). Morsi juge très probable que Mehen soit le serpent à l'intérieur duquel Rê et Osiris se régénèrent. Darnell rapproche le géant d'une autre figure : la déesse Shetayt du Livre des Cavernes et du Livre de la Terre (Zago 2021, n. 22). Toute lecture « alchimique » de l'ouroboros de Toutânkhamon est un rapprochement tardif, non démontré pour l'Égypte du XIVe siècle av. J.-C. [?].
+> **Savoir [C] [?]** : L'ouroboros n'est pas une invention de la chapelle. Dans la septième heure de l'Amdouat, une légende désigne « Osiris qui est dans le serpent Mehen » (trad. Morsi 2019, p. 228, d'après Hornung, *Texte zum Amduat* II, p. 533). Pour des images de la XXIe dynastie, Morsi (p. 210) juge très probable qu'un serpent non légendé soit Mehen, « à l'intérieur duquel Rê et Osiris se régénéraient ». Darnell rapproche le géant d'une autre figure : la déesse Shetayt du Livre des Cavernes et du Livre de la Terre (Zago 2021, n. 22). Toute lecture « alchimique » de l'ouroboros de Toutânkhamon est un rapprochement tardif, non démontré pour l'Égypte du XIVe siècle av. J.-C. [?].
 
 #### Planche 124 : Atelier corrigé · Lire une légende cryptographique
 
@@ -4213,7 +4220,7 @@ LÉGENDE : « Corrigé 2. Les deux serpents tournent autour de la tête et des p
 
 **Case 5** (suite du corrigé) :
 
-LÉGENDE : « Corrigé 3. a) [T] : légende lue par Darnell. b) [H] : interprétation de Darnell (p. 80). c) [?] : la légende n'est écrite qu'en haut. »
+LÉGENDE : « Corrigé 3. a) [T] : légende lue par Darnell. b) [H] : interprétation de Darnell (p. 80). c) [H] : la légende n'est écrite qu'en haut ; Darnell et Manassa Darnell le proposent (2018, p. 14). »
 
 **Case 6** (plan large, le trio s'éloigne vers la gauche du relevé) :
 
@@ -4232,13 +4239,13 @@ L'ANCIEN : « Vous avez lu une image. Maintenant, les déesses qui la regardent.
 **Texte : les noms (Darnell 2004, p. 80 à 81)** [T] :
 - *Ḥry.t*, « la région supérieure » ;
 - *Štꜣy.t*, « Shetayet » (2018 : « Lieu mystérieux ») ;
-- *Qrr(.ty).t*, « habitante de caverne » ;
+- *Qrr(y).t* (graphie à confirmer), « habitante de caverne » ;
 - *Ḏbꜣ.t(y).t*, « habitante de sarcophage » ;
 - *Nsy.t*, « celle qui se rapporte au feu » ;
 - *Mwy.t*, « celle qui se rapporte à l'eau » ;
 - *Tꜣy.t*, « celle qui se rapporte à la terre ».
 
-**Texte : l'annotation (Darnell 2004, p. 81 ; même traduction en 2018, p. 542)** [T] : « Ces déesses sont ainsi dans leurs sarcophages : elles contemplent la lumière de son disque. Leurs bâ entrent à sa suite, <leurs> corps <restant à leur place>. » Les crochets sont des restitutions de Darnell. Fin de la translittération donnée par Darnell à travers le parallèle de la Création du disque solaire : *bꜣ.w=sn ꜥpp=sn m-ḫt=f ḫꜣ.wt=sn mn m s.t=sn*. Translittération complète de l'annotation de la chapelle [RELEVÉ À FAIRE : Darnell 2004, p. 81, sur l'imprimé, l'OCR consulté étant corrompu].
+**Texte : l'annotation (Darnell 2004, p. 81 ; même traduction en 2018, p. 542)** [T] : « Ces déesses sont ainsi dans leurs sarcophages : elles contemplent la lumière de son disque. Leurs bâ entrent à sa suite, <leurs> corps <restant à leur place>. » Les crochets sont des restitutions de Darnell. Fin de la translittération donnée par Darnell à travers le parallèle de la Création du disque solaire : *bꜣ.w=sn ꜥpp=sn m-ḫt=f ẖꜣ.wt=sn mn m s.t=sn*. Translittération complète de l'annotation de la chapelle [RELEVÉ À FAIRE : Darnell 2004, p. 81, sur l'imprimé, l'OCR consulté étant corrompu].
 
 **Commentaire.** Darnell rattache chaque nom à un parallèle. *Ḥry.t* et *Štꜣy.t* sont des personnifications de la Douat. « Habitante de caverne » et « habitante de sarcophage » sont les formes féminines de deux noms de Rê dans la Grande Litanie (28e et 35e adresses). Darnell & Manassa Darnell (2018, p. 525) résument : les quatre premiers noms renvoient aux régions de la Douat, à grande échelle (région supérieure, Lieu mystérieux) et à petite échelle (caverne, sarcophage) ; les trois derniers sont « élémentaires », feu, eau, terre [H]. Feu, eau et terre renvoient au Livre des Cavernes (cinquième et sixième divisions, version de Ramsès VI publiée par Piankoff, BIFAO 42 et 43) [T] [C]. L'annotation décrit un mécanisme précis : les corps restent couchés, les bâ partent derrière le soleil [T]. La scène 5 disait presque la même chose des dieux « dans leurs cavernes qui sont dans le lieu de destruction » (Darnell p. 74) [C].
 
@@ -4295,7 +4302,7 @@ L'ANCIEN : « Deux noms de lieux devenus des déesses. Shetayet évoque le lieu 
 
 **Case 2** (gros plan, troisième et quatrième légendes) :
 
-LÉGENDE : « *Qrr(.ty).t* : “habitante de caverne”. *Ḏbꜣ.t(y).t* : “habitante de sarcophage”. »
+LÉGENDE : « *Qrr(y).t* : “habitante de caverne”. *Ḏbꜣ.t(y).t* : “habitante de sarcophage”. »
 
 **Case 3** (gros plan, cinquième, sixième et septième légendes) :
 
@@ -4455,7 +4462,7 @@ LÉGENDE : « Corrigé 1. “Ces dieux / ces déesses sont ainsi” (*nn n … m
 
 L'ANCIEN : « Descendons d'un registre. Sous les déesses, des dieux qui adorent ; plus bas encore, le coffre. »
 
-> **Savoir [E]** : La formule *nn n nṯrw m sḫr pn*, « ces dieux sont sous cette forme », ouvre de nombreuses annotations dans les livres funéraires. Morsi (2019) la relève dans le Livre de la Terre et signale, d'après Darnell (p. 458 à 459), qu'elle est aussi employée dans le livre énigmatique de l'unité solaire-osirienne. Repérer ces formules répétées aide à découper un texte cryptographique : quand on reconnaît le début, on sait où commence la description, et l'on peut comparer d'une scène à l'autre.
+> **Savoir [E]** : La formule *nn n nṯr.w m sḫr pn*, « ces dieux sont sous cette forme », ouvre de nombreuses annotations dans les livres funéraires. Morsi (2019) la relève dans le Livre de la Terre et signale, d'après Darnell (p. 458 à 459), qu'elle est aussi employée dans le livre énigmatique de l'unité solaire-osirienne. Repérer ces formules répétées aide à découper un texte cryptographique : quand on reconnaît le début, on sait où commence la description, et l'on peut comparer d'une scène à l'autre.
 
 ### Scène 8 : Les adorateurs de la lumière (pl. 131 à 136 · CH2-F1-S08 · Darnell 2004, pl. 7B, p. 84 à 90 ; Darnell & Manassa Darnell 2018, p. 526, 542 à 543)
 
@@ -4476,9 +4483,9 @@ Darnell 2004 (p. 7) signalait déjà cette file d'êtres aux bras levés dans le
 - annotation : « Ces dieux sont ainsi, recevant la lumière de son œil lumineux quand il illumine les corps des habitants de la Douat. Quand il passe, ils se retournent <aprè>s que les bâ sont entrés. »
 Translittérations, signes, nom éventuel de la septième figure [RELEVÉ À FAIRE : Darnell 2004, p. 84 à 90 et pl. 7B].
 
-**Commentaire.** Les noms parlent d'adoration et de luminosité (2018, p. 542) [T]. Les dieux ne sont pas de simples spectateurs : selon l'introduction de 2018, ils « imitent en même temps le pouvoir illuminant du soleil » (p. 526) [H]. Le dernier mot traduit, « entrer », concorde avec la lecture *ꜥq* que Darnell 2004 (p. 77) jugeait idéale pour le groupe « vase sur support » de la fin de pl. 7B, par comparaison avec pl. 5C [H].
+**Commentaire.** Les noms parlent d'adoration et de luminosité (2018, p. 542) [T]. Les dieux ne sont pas de simples spectateurs : selon l'introduction de 2018, ils « imitent en même temps le pouvoir illuminant du soleil » (p. 526) [H]. La traduction « entrer » s'accorde avec la lecture *ꜥq* que Darnell 2004 (p. 76 à 77) juge souhaitable pour le groupe vase couché au-dessus d'un support de la fin de pl. 7B, par comparaison avec pl. 5C [H] ; Drioton et Piankoff, suivis par Hornung, y lisaient *kkw*, « obscurité » [?].
 
-**Débats et lectures concurrentes.** Lectures de Drioton, Piankoff et Hornung pour cette scène : non lues [RELEVÉ À FAIRE : Darnell 2004, p. 84 à 90]. Le rapprochement entre le mot final et le groupe *ꜥq* de pl. 7B reste à confirmer sur le commentaire de 2004 [?]. Le serpent à tête humaine *tpy* signalé par Darnell 2004 p. 90 n'appartient pas à cette scène : la description de 2018 le place dans la scène 9.
+**Débats et lectures concurrentes.** Lectures de Drioton, Piankoff et Hornung pour cette scène : seule celle du groupe vase et support, *kkw*, est connue (Darnell 2004, p. 76) [RELEVÉ À FAIRE : Darnell 2004, p. 84 à 90]. La place de ce groupe dans l'annotation reste à vérifier : l'ordre des mots anglais n'est pas celui de l'égyptien [?]. Le serpent à tête humaine *tpy* signalé par Darnell 2004 p. 90 n'appartient pas à cette scène : la description de 2018 le place dans la scène 9.
 
 **Ce qui reste à vérifier.** Signes et translittérations ; septième figure ; position exacte des colonnes du chapitre 29.
 
@@ -4540,17 +4547,17 @@ LÉGENDE : « Annotation (trad. 2018, p. 542) : “Ces dieux sont ainsi, recevan
 
 LÉGENDE : « “Quand il passe, ils se retournent <aprè>s que les bâ sont entrés.” Les crochets marquent une restitution des traducteurs. »
 
-**Case 6** (deux relevés côte à côte) : le groupe « vase couché sur support » de la scène 5 (pl. 5C) et celui de la fin de pl. 7B.
+**Case 6** (deux relevés côte à côte) : le groupe vase couché sur support de la scène 5 (pl. 5C) et, en fin de pl. 7B, le vase couché au-dessus du support, séparé de lui.
 
-L'ANCIEN : « En 2004, Darnell disait que ces deux groupes devraient avoir la même lecture : *ꜥq*, “entrer”. »
+L'ANCIEN : « En 2004, Darnell disait qu'idéalement ces deux groupes auraient la même lecture, *ꜥq*, “entrer”. Drioton et Piankoff lisaient ici *kkw*, “obscurité”. »
 
 **Case 7** (plan rapproché, Bana, doigt sur le dernier mot de la traduction) :
 
 BANA : « Et la traduction finit par “entrés” ! Ça colle. »
 
-L'ANCIEN : « Ça colle. Pastille orange quand même : la page 84 confirmera. »
+L'ANCIEN : « En anglais, oui. Mais l'ordre des mots égyptiens diffère. Pastille orange : pages 84 à 90 à lire. »
 
-> **Savoir [T]** : Les noms des dieux de la scène 8 parlent tous d'adoration et de lumière : « Celui qui adore », « Brillant de bras », « Le Brillant »… (Darnell & Manassa Darnell 2018, p. 542). L'annotation explique ce qu'ils font : ils reçoivent la lumière de « son œil lumineux », celui du soleil, quand il éclaire les corps des habitants de la Douat ; puis ils se retournent, après l'entrée des bâ. La fin du texte, « entrer », s'accorde avec un groupe de signes que Darnell (2004, p. 77) lisait *ꜥq* : un petit vase couché posé sur un support.
+> **Savoir [T] [?]** : Les noms des dieux de la scène 8 parlent tous d'adoration et de lumière : « Celui qui adore », « Brillant de bras », « Le Brillant »… (Darnell & Manassa Darnell 2018, p. 542). L'annotation explique ce qu'ils font : ils reçoivent la lumière de « son œil lumineux », celui du soleil, quand il éclaire les corps des habitants de la Douat ; puis ils se retournent, après l'entrée des bâ. Le verbe « entrer » s'accorderait avec un groupe de signes, un petit vase couché au-dessus d'un support, que Darnell (2004, p. 76 à 77) propose de lire *ꜥq* ; Drioton et Piankoff y lisaient *kkw*, « obscurité ».
 
 #### Planche 133 : Comprendre · Une corde de lumière
 
@@ -4610,7 +4617,7 @@ BANA : « Des messagers dangereux dans l'au-delà ? Comme des huissiers qui vien
 
 L'ANCIEN : « Le chapitre 27, à droite du géant, protège justement le cœur du roi. Les textes normaux encadrent l'énigme. »
 
-**Case 5** (schéma de la face, trois flèches) : chapitre 27 à gauche de la scène 4 ; chapitre 1 devant les jambes du géant ; chapitre 29 à gauche de la scène 8 ; chapitre 26 à droite de la scène 9.
+**Case 5** (schéma de la face, quatre flèches) : chapitre 27 à gauche de la scène 4 ; chapitre 1 devant les jambes du géant ; chapitre 29 à gauche de la scène 8 ; chapitre 26 à droite de la scène 9.
 
 LÉGENDE : « Textes en écriture normale de la première face, d'après Darnell & Manassa Darnell 2018, p. 539 à 544. »
 
@@ -4650,7 +4657,7 @@ LA PISTEUSE : « Plus que tu ne crois. Mais j'en garde une pour les translittér
 
 **Case 6** (plan moyen, l'Ancien remet la fiche « Drioton, Piankoff, Hornung » au tableau) :
 
-L'ANCIEN : « Leurs lectures de cette scène, nous ne les avons toujours pas lues. Une nouvelle source ne remplace pas les anciennes. »
+L'ANCIEN : « Leurs lectures de cette scène, sauf *kkw* pour un groupe, nous ne les avons pas lues. Une nouvelle source ne remplace pas les anciennes. »
 
 > **Savoir [E]** : La recherche progresse par éditions successives. Piankoff publie la chapelle en 1952, puis avec Rambova en 1955 ; Drioton (1949) et Hornung (1983) en proposent des traductions ; Darnell donne en 2004 une édition commentée, et en 2018, avec Colleen Manassa Darnell, une traduction anglaise de toute la composition (Darnell & Manassa Darnell 2018, p. 523). Chaque étape peut corriger la précédente. Une bonne enquête note toujours quelle édition elle suit, et ce qu'elle n'a pas pu consulter.
 
@@ -4666,7 +4673,7 @@ LA PISTEUSE : « Cinq phrases sur la scène 8. Donne à chacune son code. »
 
 LÉGENDE : « a) Sept dieux lèvent les bras sous une ligne qui sort du disque du géant. b) Un dieu s'appelle “Brillant de bras”. c) La ligne est une corde qui montre le chemin du soleil. »
 
-LÉGENDE : « d) Le dernier mot de l'annotation s'écrit avec un vase couché sur un support. e) Dans la Douat reconstituée, la corde brille. »
+LÉGENDE : « d) L'annotation se termine par un groupe vase couché et support, à lire *ꜥq*, “entrer”. e) Dans la Douat reconstituée, la corde brille. »
 
 **Case 3** (plan rapproché, Bana réfléchit, crayon sur la tempe) :
 
@@ -4676,7 +4683,7 @@ BANA : « Attends, attends… cette fois je ne réponds pas tout de suite. »
 
 LÉGENDE : « Corrigé. a) [D] : ce qu'on voit (description 2018, p. 542). b) [T] : traduction de Darnell & Manassa Darnell. c) [H] : leur interprétation (p. 526). »
 
-LÉGENDE : « d) [H] : proposition de Darnell (2004, p. 77), à confirmer p. 84 à 90. e) [R] : reconstitution graphique. »
+LÉGENDE : « d) [H] [?] : proposition de Darnell (2004, p. 76 à 77) ; Drioton lisait *kkw* ; à confirmer p. 84 à 90. e) [R] : reconstitution graphique. »
 
 **Case 5** (plan rapproché, Bana a tout juste) :
 
@@ -4701,13 +4708,13 @@ L'ANCIEN : « Maintenant, le fond. Ce qu'il y a de plus caché sur cette face. �
 - À droite, une structure à double contour et sommet arrondi, semblable aux sarcophages de la scène 7, nommée « Coffre (mystérieux) » ; elle contient une annotation énigmatique au-dessus de la tête d'un bélier qui sort de la ligne de sol.
 - À droite de la scène, neuf colonnes en écriture normale : une version du chapitre 26 du Livre des Morts, pour que le roi ait son cœur et l'usage de sa bouche et de ses membres (2018, p. 543 à 544).
 
-**Texte (trad. 2018, p. 543, retraduite)** [T] : « Ces dieux sont ainsi, dans la caverne qui est dans le Lieu de destruction. Le bâ de Rê appelle ses cadavres qui s'y trouvent, quand il entre dans cette caverne, la lumière de Celui à tête humaine étant là. C'est par sa voix que Rê illumine ceux qui y sont. C'est après avoir été appelés qu'ils respirent. » Translittération, signes et forme égyptienne du nom du coffre sur la chapelle [RELEVÉ À FAIRE : Darnell 2004, p. 90 à 102 et pl. 8]. Darnell 2004 (p. 74) cite la ligne 8 de l'annotation de pl. 8 pour la graphie de *ḫꜣ.t*, « cadavre » ; cela concorde avec « ses cadavres » [D].
+**Texte (trad. 2018, p. 543, retraduite)** [T] : « Ces dieux sont ainsi, dans la caverne qui est dans le Lieu de destruction. Le bâ de Rê appelle ses cadavres qui s'y trouvent, quand il entre dans cette caverne, la lumière de Celui à tête humaine étant là. C'est par sa voix que Rê illumine ceux qui y sont. C'est après avoir été appelés qu'ils respirent. » Translittération, signes et forme égyptienne du nom du coffre sur la chapelle [RELEVÉ À FAIRE : Darnell 2004, p. 90 à 102 et pl. 8]. Darnell 2004 (p. 74) cite la ligne 8 de l'annotation de pl. 8 pour la graphie de *ẖꜣ.t*, « cadavre » ; cela concorde avec « ses cadavres » [D].
 
 **Le serpent *tpy*.** Morsi (2019, p. 115, n. 94) signale que sur la deuxième chapelle « un serpent à tête humaine est identifié comme *tpy* » (Darnell 2004, p. 90). La seule figure de ce type décrite en 2018 pour les scènes 8 et 9 est « Celui à tête humaine » de la scène 9 : l'attribution à la scène 9 est donc acquise, et l'équation *tpy* = « Celui à tête humaine » très probable [H].
 
 **Commentaire.** Selon l'introduction de 2018 (p. 526), le serpent à tête humaine protège le corps osirien, juxtaposé au « coffre mystérieux » qui apparaît aussi dans le Livre des Cavernes et dans les Livres de la Création du disque solaire [H]. Le coffre ferait allusion au coffre à canopes d'Osiris (Heerma van Voss 1969), qui a pour pendant solaire le coffre de Rê servant de sarcophage à l'aspect osirien du soleil nocturne (Borghouts 1973 à 1974) (2018, p. 543, n. 36) [H]. Le bélier solaire sortant du sol se retrouve dans les tombes de Ramsès VII et de Ramsès IX (même note) [C]. Darnell 2004 (p. 74) parlait du coffre « qui contient le cadavre de la divinité solaire-osirienne » [H].
 
-**Débats et lectures concurrentes.** Les lectures de Drioton, Piankoff et Hornung pour cette scène n'ont pas été lues [RELEVÉ À FAIRE]. On ignore si l'annotation traduite en 2018 est celle qui figure à l'intérieur du coffre ou un texte distinct placé au-dessus de la scène [?]. Le lien entre ce corps protégé et le géant de la scène 6 est une hypothèse de lecture [H] [?].
+**Débats et lectures concurrentes.** Les lectures de Drioton, Piankoff et Hornung pour cette scène n'ont pas été lues [RELEVÉ À FAIRE]. La traduction de 2018 est celle de l'annotation placée au-dessus de la scène ; l'annotation à l'intérieur du coffre n'y est pas traduite [RELEVÉ À FAIRE : Darnell 2004, p. 90 à 102]. Le lien entre ce corps protégé et le géant de la scène 6 est une hypothèse de lecture [H] [?].
 
 **Références.** Darnell 2004, p. 38, 59, 73 à 74 ; Darnell & Manassa Darnell 2018, p. 361 à 362, 468 à 469, 525 à 526, 543 à 544 ; Morsi 2019, p. 115 et 222 à 223 ; Zago 2021.
 
@@ -4719,7 +4726,7 @@ L'ANCIEN : « Maintenant, le fond. Ce qu'il y a de plus caché sur cette face. �
 
 LÉGENDE : « Fin de la première face : registre 3, à gauche (Darnell & Manassa Darnell 2018, p. 543). »
 
-**Case 2** (grande case, relevé crème) : de gauche à droite : un dieu momiforme ; un serpent à tête humaine, bras tendus, qui entoure en rectangle deux ovales superposés, chacun avec une momie couchée ; un coffre à sommet arrondi, double contour, avec une tête de bélier qui sort du sol et des signes au-dessus ; un second dieu momiforme.
+**Case 2** (grande case, relevé crème) : de gauche à droite : un dieu momiforme ; un serpent à tête humaine, bras tendus, qui entoure en rectangle deux ovales superposés, chacun avec une momie couchée ; un coffre à sommet arrondi, double contour, avec un bélier qui émerge de la ligne de sol, des signes au-dessus de sa tête ; un second dieu momiforme.
 
 LÉGENDE : « Relevé d'après pl. 8 (description : Darnell & Manassa Darnell 2018, p. 543). Signes à décalquer. »
 
@@ -4735,11 +4742,11 @@ BANA : « Un coffre, tout au fond de la nuit ? Qu'est-ce qu'on y cache ? »
 
 L'ANCIEN : « Regardez à côté. Ces deux momies couchées, protégées par le serpent. Pas quelque chose : quelqu'un. »
 
-**Case 6** (gros plan sur le coffre) : la tête de bélier qui sort de la ligne de sol.
+**Case 6** (gros plan sur le coffre) : le bélier qui émerge de la ligne de sol.
 
 LA PISTEUSE : « Et dans le coffre, pas de momie : un bélier qui sort du sol. »
 
-> **Savoir [D]** : La dernière scène de la première face est, selon Darnell et Manassa Darnell (2018, p. 543), la plus complexe des registres. Deux dieux momiformes l'encadrent. Un serpent à tête humaine, bras tendus, entoure deux ovales où sont couchées deux momies, l'une coiffée de la couronne blanche. À droite se dresse un « coffre (mystérieux) » à sommet arrondi, semblable aux sarcophages des déesses de la scène 7 ; à l'intérieur, une tête de bélier sort du sol sous une annotation. Darnell 2004 (p. 38) appelait la fin de cette face « le coffre mystérieux dans les entrailles de la Douat ».
+> **Savoir [D]** : La dernière scène de la première face est, selon Darnell et Manassa Darnell (2018, p. 543), la plus complexe des registres. Deux dieux momiformes l'encadrent. Un serpent à tête humaine, bras tendus, entoure deux ovales où sont couchées deux momies, l'une coiffée de la couronne blanche. À droite se dresse un « coffre (mystérieux) » à sommet arrondi, semblable aux sarcophages des déesses de la scène 7 ; à l'intérieur, un bélier émerge de la ligne de sol, sous une annotation. Darnell 2004 (p. 38) appelait la fin de cette face « le coffre mystérieux dans les entrailles de la Douat ».
 
 #### Planche 138 : Lire · Les noms et l'annotation
 
@@ -4781,7 +4788,7 @@ LA PISTEUSE : « Sur la chapelle, la forme égyptienne exacte du nom du coffre r
 
 *Fonction : comprendre le sens de la scène · Statut : [H] [T] [R] · Pied de planche : Darnell & Manassa Darnell 2018, p. 526, 543 n. 36 ; Darnell 2004, p. 59, 73 à 74*
 
-**Case 1** (pleine largeur, Douat reconstituée [R], fond bleu-noir, figures or) : une caverne ; le serpent à tête humaine entoure les deux momies couchées ; un rayon venu d'en haut entre dans la caverne ; dans le coffre voisin, la tête de bélier s'éclaire.
+**Case 1** (pleine largeur, Douat reconstituée [R], fond bleu-noir, figures or) : une caverne ; le serpent à tête humaine entoure les deux momies couchées ; un rayon venu d'en haut entre dans la caverne ; dans le coffre voisin, le bélier s'éclaire.
 
 RÉCITATIF : « Reconstitution [R]. Le bâ de Rê entre, appelle, éclaire. Les corps respirent. »
 
@@ -4811,7 +4818,7 @@ LÉGENDE : « Scène 4 : *Štꜣy*, “le Mystérieux”, nom qui renvoie au cad
 
 L'ANCIEN : « Voilà ce qu'on sait : le soleil entre, appelle, et les corps respirent. Voilà ce qu'on suppose : que ce corps soit celui de Rê-Osiris. »
 
-> **Savoir [E] [H]** : Dans la pensée égyptienne du Nouvel Empire, le soleil qui traverse la nuit rejoint le corps d'Osiris, caché au plus profond de la Douat, pour se régénérer. Le corps reste en bas ; la lumière et la vie repartent vers l'est. La scène 9 met ce thème en image : un corps couché sous la garde d'un serpent, un coffre d'où sort un bélier solaire. Pour Darnell et Manassa Darnell (2018, p. 543, n. 36), ce coffre évoque à la fois le coffre à canopes d'Osiris et le coffre de Rê. Zago (2021) rappelle que le cadavre était « le plus grand mystère » (*sštꜣ*).
+> **Savoir [E] [H]** : Dans la pensée égyptienne du Nouvel Empire, le soleil qui traverse la nuit rejoint le corps d'Osiris, caché au plus profond de la Douat, pour se régénérer. Le corps reste en bas ; la lumière et la vie repartent vers l'est. La scène 9 met ce thème en image : un corps couché sous la garde d'un serpent, un coffre d'où sort un bélier solaire. Pour Darnell et Manassa Darnell (2018, p. 543, n. 36), ce coffre ferait allusion au coffre à canopes d'Osiris, qui a pour pendant solaire le coffre de Rê. Zago (2021) rappelle que le cadavre était « le plus grand mystère » (*sštꜣ*).
 
 #### Planche 140 : Approfondir · Coffres mystérieux ailleurs
 
@@ -4823,7 +4830,7 @@ LÉGENDE : « Tombe de Ramsès VI : sanctuaire d'Osiris et coffre (Morsi 2019, f
 
 **Case 2** (plan moyen, la Pisteuse compare deux pages) :
 
-LA PISTEUSE : « Morsi appelle ce livre “Livre de la Terre”. Darnell et Manassa Darnell le rangent dans les “Livres de la Création du disque solaire”. Même scène décrite. »
+LA PISTEUSE : « Morsi l'appelle “Livre de la Terre”. Darnell et Manassa Darnell le rangent dans les “Livres de la Création du disque solaire”. Même scène. »
 
 L'ANCIEN : « Deux noms modernes pour la même composition. Toujours vérifier qu'on parle de la même image. »
 
@@ -4845,7 +4852,7 @@ L'ANCIEN : « Bien vu. Comparaison [C] : même idée du souffle rendu, dans un a
 
 LA PISTEUSE : « Sur la chapelle, Anubis est en scène 5, dans le même registre. Darnell 2004 le place en face du coffre. »
 
-> **Savoir [C]** : Le « coffre mystérieux » n'est pas propre à la chapelle. Dans le Livre des Cavernes, des dieux tendent les bras au-dessus du « coffre d'Osiris », dans la grotte du mystère que voient les habitants de la Douat pour respirer (Darnell & Manassa Darnell 2018, p. 361 à 362). Dans la tombe de Ramsès VI, un coffre placé sous le sanctuaire d'Osiris est gardé par Anubis et « Celui qui rend mystérieux » ; Morsi (2019) le traduit *ꜥfdt štꜣt*, « coffre mystérieux ». Sur la chapelle, Anubis apparaît dans la scène 5, en face du coffre (Darnell 2004, p. 74).
+> **Savoir [C]** : Le « coffre mystérieux » n'est pas propre à la chapelle. Dans le Livre des Cavernes, des dieux tendent les bras au-dessus du « coffre d'Osiris », dans la grotte du mystère que voient les habitants de la Douat pour respirer (Darnell & Manassa Darnell 2018, p. 361 à 362). Dans la tombe de Ramsès VI, un coffre placé sous le sanctuaire d'Osiris est gardé par Anubis et « Celui qui rend mystérieux » ; sa légende, *ꜥfdt štꜣt*, est traduite « coffre mystérieux (c'est-à-dire cercueil d'Osiris) » (Morsi 2019, p. 223, d'après Darnell 2004, p. 92 à 93). Sur la chapelle, Anubis apparaît dans la scène 5, en face du coffre (Darnell 2004, p. 74).
 
 #### Planche 141 : Comparer et débattre · Du géant au corps couché
 
@@ -4911,7 +4918,7 @@ LÉGENDE : « Corrigé 2. La ligne qui sort du disque dans le corps du géant et
 
 **Case 5** (suite du corrigé) :
 
-LÉGENDE : « Corrigé 3, exemples : le nom du serpent du bas autour du géant ; la place exacte du texte contre les messagers ; l'identité des momies couchées de la scène 9. »
+LÉGENDE : « Corrigé 3, exemples : la lecture du groupe final de la scène 8 (*ꜥq* ou *kkw*) ; la place exacte du texte contre les messagers ; l'identité des momies couchées de la scène 9. »
 
 **Case 6** (plan large, le trio devant la face entière, lumière du matin qui entre par la porte) :
 
@@ -4934,15 +4941,17 @@ La seconde face de la deuxième chapelle est la moins connue du public, et longt
 | --- | --- | --- | --- |
 | CH2-F2-S01 | scène 1, pl. 9A | scène 10, p. 544 | 1 (haut) |
 | CH2-F2-S02 | scène 2, pl. 9B | scène 11, p. 545 | 1 |
-| CH2-F2-S03 | scène 3, pl. 10A [à vérifier] | scène 12, p. 545 à 546 | 1 |
-| CH2-F2-S04 | scène 4, pl. 10B [à vérifier] | scène 13, p. 546 à 547 | 2 (milieu) |
-| CH2-F2-S05 | scène 5, pl. 11 [à vérifier] | scène 14, p. 548 à 549 | 2 |
+| CH2-F2-S03 | scène 3, pl. 10A | scène 12, p. 545 à 546 | 1 |
+| CH2-F2-S04 | scène 4, pl. 10B | scène 13, p. 546 à 547 | 2 (milieu) |
+| CH2-F2-S05 | scène 5, pl. 11 | scène 14, p. 548 à 549 | 2 |
+
+Attention : l'introduction de 2018 (p. 526) numérote encore ces scènes à la manière de 2004 (scènes 1, 2, 3, 6).
 
 ### Scène 1 : Six momies et la lumière qui entre (pl. 143 à 148 · CH2-F2-S01 · Darnell 2004, pl. 9A, p. 102 à 108 ; Darnell & Manassa Darnell 2018, scène 10, p. 544)
 
 **Dossier scientifique**
 
-*Identification.* Registre 1 (supérieur) de la seconde face, premier groupe après la grande scène verticale de l'extrémité gauche (future scène 9). Darnell 2004 la publie sur sa planche 9A et la commente p. 102 à 108 (pages non lues directement ; contenu connu par Morsi 2019, p. 189 à 190, et par Darnell & Manassa Darnell 2018, p. 544). Le fac-similé d'ensemble de la face est Piankoff & Rambova 1955, fig. 42 (concordance de Darnell & Manassa Darnell 2018, p. 641) ; un dessin d'après ce fac-similé figure dans leur planche 48.
+*Identification.* Registre 1 (supérieur) de la seconde face, premier groupe après la grande scène verticale de l'extrémité gauche (future scène 9 ; scène 18 en 2018). Darnell 2004 la publie sur sa planche 9A et la commente p. 102 à 108 (pages non lues directement ; contenu connu par Morsi 2019, p. 189 à 190, et par Darnell & Manassa Darnell 2018, p. 544). Le fac-similé d'ensemble de la face est Piankoff & Rambova 1955, fig. 42 (concordance de Darnell & Manassa Darnell 2018, p. 641) ; un dessin d'après ce fac-similé figure dans leur planche 48.
 
 *Description* [D] (d'après Darnell & Manassa Darnell 2018, p. 544) :
 
@@ -4951,13 +4960,13 @@ La seconde face de la deuxième chapelle est la moins connue du public, et longt
 - devant chacune, un oiseau-bâ à tête humaine, chacun légendé « Voyageur », d'où descendent quatre lignes vers le sol ;
 - au-dessus des têtes des cinq premières figures, une étoile à cinq branches ; des « bras » des étoiles partent trois lignes de lumière vers le front de la figure suivante, ou vers l'étoile suivante.
 
-*Texte.* Noms des six figures, de gauche à droite, selon la traduction de 2018 : « Celui de la Douat (?) », « Celui de l'Étoile (?) », « Le Vêtu », « Celui des bandelettes de momie », « L'Incomplet », « Le Lié » [T]. Morsi (2019, p. 190, d'après Darnell 2004, p. 102 à 103) donne pour l'uræus la lecture *iꜥrt* et pour « Le Vêtu » la forme *ḥbsy* [T]. Annotation au-dessus du groupe, en translittération de Morsi (convertie ici de son codage informatique en caractères égyptologiques) : *nn n n⟨ṯrw⟩ m sḫr pn / ḥḏwt rꜥ ꜥq m ẖꜣwt=sn / dwi=f bꜣw=sn / sn r=sn ꜥp=sn ḫtw bꜣw* [T]. Traduction, d'après l'anglais de Darnell & Manassa Darnell 2018 : « Ces di⟨eux⟩ sont de cette manière, la lumière de Rê étant entrée dans leurs corps. Quand il appelle leurs bâ, ils se mettent en route à la suite des (autres ?) bâ. » [T]
+*Texte.* Noms des six figures, de gauche à droite, selon la traduction de 2018 : « Celui de la Douat (?) », « Celui de l'Étoile (?) », « Le Vêtu », « Celui des bandelettes de momie », « L'Incomplet », « Le Lié » [T]. Morsi (2019, p. 190, d'après Darnell 2004, p. 102 à 103) donne pour l'uræus la lecture *iꜥrt* et pour « Le Vêtu » la forme *ḥbsy* [T]. Annotation au-dessus du groupe, en translittération de Morsi (convertie ici de son codage informatique en caractères égyptologiques) : *nn n n⟨ṯr.w⟩ m sḫr pn / ḥḏwt Rꜥ ꜥqw m ẖꜣ.wt=sn / ḏwi=f bꜣ.w=sn / sn r=sn ꜥp=sn ḫtw bꜣw* [T]. Traduction, d'après l'anglais de Darnell & Manassa Darnell 2018 : « Ces di⟨eux⟩ sont de cette manière, la lumière de Rê étant entrée dans leurs corps. Quand il appelle leurs bâ, ils se mettent en route à la suite des (autres ?) bâ. » [T]
 
-*Commentaire* [E]. La scène met en image une phrase : la lumière solaire entre dans le cadavre, puis l'appel du dieu met les âmes en mouvement. Darnell et Manassa Darnell (2018, p. 526) soulignent que la seconde face donne l'une des représentations de la lumière les plus graphiques de tous les livres de l'au-delà : des rayons relient réellement le disque ou l'étoile aux têtes.
+*Commentaire* [E]. La scène met en image une phrase : la lumière solaire entre dans le cadavre, puis l'appel du dieu met les âmes en mouvement. Darnell et Manassa Darnell (2018, p. 526) soulignent que la seconde face donne l'une des représentations de la lumière les plus graphiques de tous les livres de l'au-delà : des rayons relient réellement le disque aux momies ; ici, des étoiles relaient ces rayons (p. 544).
 
 *Débats et lectures concurrentes* [?] :
 
-- la place du « Vêtu » : la légende de la figure 83 de Morsi le dit « dernier d'un groupe de six dieux », alors que la liste de 2018 le place en troisième position depuis la gauche ;
+- la place du « Vêtu » : troisième depuis la gauche en 2018 ; Morsi se contredit, « dernier » dans sa légende de la figure 83 (p. 189) et sa n. 39 (p. 191), deuxième ou troisième dans sa liste (p. 190, qui fond deux noms en « *dwꜣty* ou *wnwty* ») ;
 - le sens du nom *ḥbsy* : Piankoff le lisait « Le Faible (?) » (Piankoff & Rambova 1955, p. 128, cité par Morsi 2019, p. 190, n. 25) ;
 - un nom que Morsi rend par « Le Complet » apparaît en 2018 comme « L'Incomplet ».
 
@@ -5013,7 +5022,7 @@ L'ANCIEN : « Morsi, en 2019, recopie la translittération de Darnell. Quatre se
 
 **Case 3** (bande de texte sous le relevé, quatre lignes alignées) :
 
-LÉGENDE : « nn n n⟨ṯrw⟩ m sḫr pn / ḥḏwt rꜥ ꜥq m ẖꜣwt=sn / dwi=f bꜣw=sn / sn r=sn ꜥp=sn ḫtw bꜣw »
+LÉGENDE : « nn n n⟨ṯr.w⟩ m sḫr pn / ḥḏwt Rꜥ ꜥqw m ẖꜣ.wt=sn / ḏwi=f bꜣ.w=sn / sn r=sn ꜥp=sn ḫtw bꜣw »
 
 **Case 4** (même bande, traduction ligne à ligne) :
 
@@ -5029,9 +5038,9 @@ L'ANCIEN : « Darnell 2004, page 104, reprise par Morsi, et la traduction anglai
 
 BANA : « Et les noms des momies ? »
 
-LA PISTEUSE : « Six légendes. La troisième, Le Vêtu, se lit ḥbsy. Pour les autres, j'attends le relevé. »
+LA PISTEUSE : « Six légendes. La troisième en 2018, Le Vêtu, se lit ḥbsy. Pour les autres, j'attends le relevé. »
 
-> **Savoir [T]** : Les noms donnés en 2018, de gauche à droite : « Celui de la Douat (?) », « Celui de l'Étoile (?) », « Le Vêtu », « Celui des bandelettes de momie », « L'Incomplet », « Le Lié ». Chaque oiseau-bâ porte la légende « Voyageur ». L'uræus est lu *iꜥrt* (Morsi 2019, p. 190). Les points d'interrogation sont ceux des traducteurs : ils signalent une lecture incertaine du signe cryptographique. La formule *nn n nṯrw m sḫr pn*, « ces dieux sont de cette manière », ouvre beaucoup d'annotations de ce livre (Morsi 2019, p. 228, citant Darnell 2004, p. 458 à 459).
+> **Savoir [T]** : Les noms donnés en 2018, de gauche à droite : « Celui de la Douat (?) », « Celui de l'Étoile (?) », « Le Vêtu », « Celui des bandelettes de momie », « L'Incomplet », « Le Lié ». Chaque oiseau-bâ porte la légende « Voyageur ». L'uræus est lu *iꜥrt* (Morsi 2019, p. 190). Les points d'interrogation sont ceux des traducteurs : ils signalent une lecture incertaine du signe cryptographique. La formule *nn n nṯr.w m sḫr pn*, « ces dieux sont de cette manière », ouvre beaucoup d'annotations de ce livre (Morsi 2019, p. 228, citant Darnell 2004, p. 458 à 459).
 
 #### Planche 145 : La lumière comme une clé
 
@@ -5083,7 +5092,7 @@ LÉGENDE : « Hypothèse de Bana [?] : les étoiles relaient la lumière de Rê 
 
 **Case 4** (plan rapproché sur l'Ancien, livre de 2018 ouvert) :
 
-L'ANCIEN : « Les auteurs constatent seulement que les rayons relient réellement les astres aux têtes. Pas de simple disque qui plane. »
+L'ANCIEN : « Les auteurs constatent seulement que les rayons relient réellement le disque aux momies. Pas de simple disque qui plane. »
 
 **Case 5** (bandeau sépia, vignette portrait d'Alexandre Piankoff d'après photographie publiée, sans bulle) :
 
@@ -5119,13 +5128,13 @@ L'ANCIEN : « Dans l'Amdouat, neuvième heure, des dieux sont dits "vêtus de le
 
 **Case 5** (plan moyen, la Pisteuse lève la main) :
 
-LA PISTEUSE : « Débat : Le Vêtu est-il troisième ou dernier ? Morsi et le livre de 2018 ne disent pas la même chose. »
+LA PISTEUSE : « Débat : Le Vêtu est-il troisième ou dernier ? Morsi lui-même dit l'un et l'autre. »
 
 **Case 6** (case finale, pastille rouge [?] dessinée sur le carnet) :
 
 L'ANCIEN : « Nous ne trancherons pas sans le fac-similé. Inscris-le dans la liste des vérifications. »
 
-> **Savoir [C] [?]** : La formule de la scène 1 (lumière qui « entre ») et celle de la scène 6 (lumière qui « revêt ») se répondent d'un registre à l'autre (Morsi 2019, p. 190 et 192, suivant Darnell 2004, p. 104 et 132). Darnell et Manassa Darnell (2018, p. 372) rapprochent les momies couronnées de la scène 6 de figures semblables du Livre des Cavernes, troisième division. Point débattu : la place du « Vêtu » dans le groupe (troisième depuis la gauche en 2018, « dernier » dans la légende de la figure 83 de Morsi).
+> **Savoir [C] [?]** : La formule de la scène 1 (lumière qui « entre ») et celle de la scène 6 (lumière qui « revêt ») se répondent d'un registre à l'autre (Morsi 2019, p. 190 et 192, suivant Darnell 2004, p. 104 et 132). Darnell et Manassa Darnell (2018, p. 372) rapprochent les momies couronnées de la scène 6 de figures semblables du Livre des Cavernes, troisième division. Point débattu : la place du « Vêtu » dans le groupe (troisième depuis la gauche en 2018 ; chez Morsi, « dernier » dans la légende de la figure 83, mais deuxième ou troisième dans sa liste, p. 190).
 
 #### Planche 148 : Atelier, lire une scène sans la deviner
 
@@ -5155,7 +5164,7 @@ LÉGENDE : « Question 4 : pourquoi ne peut-on pas encore dessiner les signes de
 
 BANA : « Le corrigé est en bas. Pas de triche ! »
 
-> **Savoir corrigé [E]** : 1. Un uræus (lu *iꜥrt*), six momies, six oiseaux-bâ « Voyageur », des étoiles à cinq branches. 2. La lumière de Rê entre dans les corps ; Rê appelle leurs bâ ; les bâ se mettent en route. 3. Sûr : la formule et le nom « Le Vêtu » (*ḥbsy*). Incertains : « Celui de la Douat (?) », « Celui de l'Étoile (?) », et « (autres ?) bâ ». 4. Parce que les signes doivent être décalqués sur le fac-similé (Piankoff & Rambova 1955 ; Darnell 2004, pl. 9A) après accord de droits : on ne dessine jamais un hiéroglyphe de mémoire.
+> **Savoir corrigé [E]** : 1. Un uræus (lu *iꜥrt*), six momies, six oiseaux-bâ « Voyageur », des étoiles à cinq branches. 2. La lumière de Rê entre dans les corps ; Rê appelle leurs bâ ; les bâ se mettent en route. 3. Sans point d'interrogation chez les traducteurs : la formule et le nom « Le Vêtu » (*ḥbsy*, place débattue). Marqués « (?) » : « Celui de la Douat (?) », « Celui de l'Étoile (?) », et « (autres ?) bâ ». 4. Parce que les signes doivent être décalqués sur le fac-similé (Piankoff & Rambova 1955 ; Darnell 2004, pl. 9A) après accord de droits : on ne dessine jamais un hiéroglyphe de mémoire.
 
 ### Scène 2 : Le chat et les momies sans tête (pl. 149 à 154 · CH2-F2-S02 · Darnell 2004, pl. 9B, p. 108 à 118 ; Darnell & Manassa Darnell 2018, scène 11, p. 545)
 
@@ -5171,7 +5180,7 @@ BANA : « Le corrigé est en bas. Pas de triche ! »
 - au-dessus de chaque corps, un disque solaire d'où sortent deux jambes humaines ; quatre lignes verticales de lumière descendent du disque jusqu'à la zone du cou ;
 - devant la poitrine de chaque momie, une tête vue de face, en forme de pain, posée sur un disque solaire d'où partent trois lignes de lumière vers le sol ; sous chaque groupe, sur les anneaux du serpent, un petit disque.
 
-*Texte.* Légendes des têtes, de gauche à droite (2018) : « Tête d'Horus », « Visage d'Horus », « Gorge d'Horus », « Corps d'Horus », « L'Inconnu », « L'Inconnu » [T]. Darnell 2004 (p. 61) cite trois de ces étiquettes, que l'OCR consulté rend de façon imparfaite et que nous lisons *tp-Ḥr*, *ḥr-Ḥr*, *wsrt-Ḥr* [?] (à confirmer sur l'original). Le chat est appelé *miwy* (Darnell 2004, p. 62). Annotation au-dessus du félin : « Ces dieux sont de cette manière, et leurs têtes » ; variante proposée par les traducteurs : « ce sont leurs têtes » [T] (2018, p. 545 et n. 38).
+*Texte.* Légendes des têtes, de gauche à droite (2018) : « Tête d'Horus », « Visage d'Horus », « Gorge d'Horus », « Corps d'Horus », « L'Inconnu », « L'Inconnu » [T]. Darnell 2004 (p. 61) cite trois de ces étiquettes, que l'OCR consulté rend de façon imparfaite et que nous lisons *tp-Ḥr*, *ḥr-Ḥr*, *wsr.t-Ḥr* [?] (à confirmer sur l'original). Le chat est appelé *miwy* (Darnell 2004, p. 62). Annotation au-dessus du félin : « Ces dieux sont de cette manière, et leurs têtes » ; variante proposée par les traducteurs : « ce sont leurs têtes » [T] (2018, p. 545 et n. 38).
 
 *Commentaire* [E] [H]. Darnell décrit des « momies sans tête, des disques brillant vers le bas dans leur cou, chacune avec une tête posée sur un disque devant elle » (2004, p. 7). Il rattache ce motif à une croyance qu'il appelle *akephalios* : la tête du mort béni voyage avec la barque du soleil jusqu'à ce qu'elle soit rattachée à la momie à l'extrémité orientale de la Douat (résumé de la monographie, Darnell 2004). Il identifie le chat qui répand la lumière sur les cous à l'Œil solaire (Darnell 2004, p. 113, d'après Morsi 2019, p. 138, n. 250) [H].
 
@@ -5180,9 +5189,9 @@ BANA : « Le corrigé est en bas. Pas de triche ! »
 - tête « absente » ou tête « en voyage » ? Les têtes sont dessinées à côté des corps, et non effacées ; le sens exact de l'annotation (« et leurs têtes » ou « ce sont leurs têtes ») reste ouvert ;
 - l'absence de tête n'est pas propre aux damnés : la tête peut être séparée chez des êtres bénis et chez le dieu solaire lui-même (Darnell & Manassa Darnell 2018, p. 310, n. 142, renvoyant à Darnell 2004, p. 110 à 115).
 
-*Ce qui reste à vérifier.* [RELEVÉ À FAIRE : six étiquettes des têtes et annotation, signes et translittération, Darnell 2004, pl. 9B et p. 108 à 118] ; [RELEVÉ À FAIRE : contrôle des lectures *tp-Ḥr*, *ḥr-Ḥr*, *wsrt-Ḥr* sur l'édition imprimée de Darnell 2004, p. 61] ; [RELEVÉ À FAIRE : cliché Burton correspondant].
+*Ce qui reste à vérifier.* [RELEVÉ À FAIRE : six étiquettes des têtes et annotation, signes et translittération, Darnell 2004, pl. 9B et p. 108 à 118] ; [RELEVÉ À FAIRE : contrôle des lectures *tp-Ḥr*, *ḥr-Ḥr*, *wsr.t-Ḥr* sur l'édition imprimée de Darnell 2004, p. 61] ; [RELEVÉ À FAIRE : cliché Burton correspondant].
 
-*Références.* Darnell 2004, p. 7, 37, 61, 62, 108 à 118 ; Darnell & Manassa Darnell 2018, p. 310 à 311, 445, 545 ; Morsi 2019, p. 138, 141, 165.
+*Références.* Darnell 2004, p. 7, 37, 61, 62, 108 à 118 ; Darnell & Manassa Darnell 2018, p. 310 à 311, 445, 545 ; Morsi 2019, p. 138, 165.
 
 #### Planche 149 : Il leur manque quelque chose
 
@@ -5216,7 +5225,7 @@ LA PISTEUSE : « Inventaire : six corps, six têtes, six disques avec des jambes
 
 LÉGENDE : « [RELEVÉ À FAIRE : cliché Burton de la scène, Griffith Institute ; droits] »
 
-> **Savoir [D]** : Darnell (2004, p. 7) décrit ce groupe comme des « momies sans tête », avec des disques qui brillent vers le bas dans leur cou, et une tête posée sur un disque devant chacune. La description de 2018 (p. 545) précise : au-dessus de chaque corps, un disque d'où sortent deux jambes humaines ; quatre lignes de lumière descendent jusqu'au cou ; les têtes, vues de face, ont une forme de pain. Les pieds des deux premières momies passent sous la ligne de sol, comme si elles émergeaient encore de la terre.
+> **Savoir [D]** : Darnell (2004, p. 7) décrit ce groupe comme des « momies sans tête », avec des disques qui brillent vers le bas dans leur cou, et une tête posée sur un disque devant chacune. La description de 2018 (p. 545) précise : au-dessus de chaque corps, un disque d'où sortent deux jambes humaines ; quatre lignes de lumière descendent jusqu'au cou ; les têtes, vues de face, ont une forme de pain. Les pieds des deux premières momies passent sous la ligne de sol ; les quatre autres se tiennent dessus.
 
 #### Planche 150 : Les noms des têtes
 
@@ -5238,7 +5247,7 @@ L'ANCIEN : « Une liste de parties, oui. "Découpé", c'est toi qui l'ajoutes. �
 
 **Case 4** (insert, page de Darnell 2004 photocopiée, une ligne surlignée) :
 
-LA PISTEUSE : « Darnell cite trois étiquettes : tp-Ḥr, ḥr-Ḥr, wsrt-Ḥr. Mais mon scan est flou. Je mets un point d'interrogation. »
+LA PISTEUSE : « Darnell cite trois étiquettes : tp-Ḥr, ḥr-Ḥr, wsr.t-Ḥr. Mais mon scan est flou. Je mets un point d'interrogation. »
 
 **Case 5** (gros plan sur le chat, étiquette au-dessus) :
 
@@ -5248,7 +5257,7 @@ L'ANCIEN : « Le félin s'appelle miwy, "le Chat", ou "Celui en forme de chat". 
 
 LÉGENDE : « Annotation : "Ces dieux sont de cette manière, et leurs têtes." Variante : "ce sont leurs têtes." [T] »
 
-> **Savoir [T] [?]** : L'annotation de la scène est très courte, et les traducteurs proposent deux lectures (Darnell & Manassa Darnell 2018, p. 545, n. 38). Le nom du chat admet aussi deux traductions (n. 37). Darnell (2004, p. 61) remarque que les noms des têtes « n'ont rien à voir » avec leur aspect rebondi : il s'en sert pour corriger la lecture d'un nom de la première face. Les translittérations *tp-Ḥr*, *ḥr-Ḥr*, *wsrt-Ḥr* sont tirées d'un OCR imparfait de cette page et doivent être contrôlées.
+> **Savoir [T] [?]** : L'annotation de la scène est très courte, et les traducteurs proposent deux lectures (Darnell & Manassa Darnell 2018, p. 545, n. 38). Le nom du chat admet aussi deux traductions (n. 37). Darnell (2004, p. 61) remarque que les noms des têtes « n'ont rien à voir » avec leur aspect rebondi : il s'en sert pour corriger la lecture d'un nom de la première face. Les translittérations *tp-Ḥr*, *ḥr-Ḥr*, *wsr.t-Ḥr* sont tirées d'un OCR imparfait de cette page et doivent être contrôlées.
 
 #### Planche 151 : Une tête qui voyage
 
@@ -5316,7 +5325,7 @@ LA PISTEUSE : « Les traducteurs comparent eux-mêmes ces cous avec ceux de notr
 
 #### Planche 153 : Le chat de Rê
 
-*Fonction : Comparer et débattre · Statut : [T] [C] [H] [?] · Pied de planche : Morsi 2019, p. 138, 141, 165 ; Darnell 2004, p. 62*
+*Fonction : Comparer et débattre · Statut : [T] [C] [H] [?] · Pied de planche : Morsi 2019, p. 138, 165 ; Darnell 2004, p. 62*
 
 **Case 1** (relevé au trait, vignette du chapitre 17 du Livre des Morts, chat et arbre ished) [RELEVÉ À FAIRE : papyrus source et droits] :
 
@@ -5374,11 +5383,11 @@ LA PISTEUSE : « Raté. On voit un chat. L'Œil, c'est Darnell qui le propose. �
 
 > **Savoir corrigé [E]** : 1. a) vu (description de Darnell 2004, p. 7, et de 2018, p. 545) ; b) lu (étiquettes traduites en 2018) ; c) supposé, hypothèse [H] de Darnell (2004, p. 113) ; d) supposé, hypothèse [H] de Darnell (résumé de 2004). 2. Quatre lignes par disque, selon la description de 2018. 3. Parce que les têtes sont présentes devant les corps, que l'annotation dit « et leurs têtes », et que l'absence de tête n'est pas réservée aux damnés dans les livres de l'au-delà (2018, p. 310, n. 142).
 
-### Scène 3 : Ceux qui se relèvent sur les serpents (pl. 155 à 160 · CH2-F2-S03 · Darnell 2004, pl. 10A, p. 118 à 123 [à vérifier] ; Darnell & Manassa Darnell 2018, scène 12, p. 545 à 546)
+### Scène 3 : Ceux qui se relèvent sur les serpents (pl. 155 à 160 · CH2-F2-S03 · Darnell 2004, pl. 10A, p. 118 à 123 [pages à vérifier] ; Darnell & Manassa Darnell 2018, scène 12, p. 545 à 546)
 
 **Dossier scientifique**
 
-*Identification.* Troisième et dernier groupe du registre 1, à l'angle supérieur droit de la seconde face. La version 1.1 laissait cette scène vide. Deux sources lues la documentent : Darnell 2004 signale « en haut à droite de la seconde face » des êtres qui se relèvent debout sur des serpents (p. 7) et y voit la résurrection (p. 37) ; la traduction de 2018 la décrit et la traduit (p. 545 à 546). Le numéro de planche (10A) et les pages (118 à 123) de Darnell 2004 viennent du découpage V1.1 et n'ont pas été contrôlés.
+*Identification.* Troisième et dernier groupe du registre 1, à l'angle supérieur droit de la seconde face. La version 1.1 laissait cette scène vide. Deux sources lues la documentent : Darnell 2004 signale « en haut à droite de la seconde face » des êtres qui se relèvent debout sur des serpents (p. 7) et y voit la résurrection (p. 37) ; la traduction de 2018 la décrit et la traduit (p. 545 à 546). Le numéro de planche (10A) est confirmé par la liste des planches de Darnell 2004 ; les pages (118 à 123) viennent du découpage V1.1 et n'ont pas été contrôlées.
 
 *Description* [D] (Darnell & Manassa Darnell 2018, p. 545 à 546) :
 
@@ -5468,7 +5477,7 @@ L'ANCIEN : « Ce petit groupe pourrait se lire Rꜥ ꜥq m dwꜣ.t, "Rê entre d
 
 LA PISTEUSE : « Tu as écrit "Rê entre". Ajoute "lecture possible". Les traducteurs l'écrivent ainsi. »
 
-> **Savoir [T]** : Les noms et l'annotation sont traduits d'après Darnell et Manassa Darnell (2018, p. 546). Les parenthèses de « (Re)né » sont les leurs : elles signalent que le mot égyptien veut dire « né » et que le contexte suggère une nouvelle naissance. L'annotation donne une variante, « Rê-Atoum » au lieu d'« Atoum » (n. 40). Le groupe formé d'un disque, de jambes en marche dirigées vers le bas et d'une étoile « peut être lu » *Rꜥ ꜥq m dwꜣ.t*, « Rê entre dans la Douat » (n. 39). Ce sont les seules translittérations de la scène dont nous disposons.
+> **Savoir [T]** : Les noms et l'annotation sont traduits d'après Darnell et Manassa Darnell (2018, p. 546). Les parenthèses de « (Re)né » sont les leurs : elles marquent un élément ajouté par les traducteurs pour le sens. L'annotation donne une variante, « Rê-Atoum » au lieu d'« Atoum » (n. 40). Le groupe formé d'un disque, de jambes en marche dirigées vers le bas et d'une étoile « peut être lu » *Rꜥ ꜥq m dwꜣ.t*, « Rê entre dans la Douat » (n. 39). Ce sont les seules translittérations de la scène dont nous disposons.
 
 #### Planche 157 : Se lever, c'est revivre
 
@@ -5594,11 +5603,11 @@ BANA : « Le roi parmi les dieux, sans différence. C'est flatteur, ou c'est un 
 
 > **Savoir corrigé [E]** : 1. Au roi défunt : Nebkheperourê est le nom de couronnement de Toutânkhamon [E]. 2. Dans les textes funéraires, le roi mort est assimilé à Osiris et reçoit ce nom devant le sien [E] ; « justifié » signale qu'il a passé le jugement [E]. 3. Les deux colonnes sont en hiéroglyphes normaux et s'adressent directement au roi (Darnell & Manassa Darnell 2018, p. 546) ; l'annotation est cryptographique et décrit les dieux de la scène. Les deux sont des documents [D], mais seule l'annotation pose un problème de déchiffrement.
 
-### Scène 4 : Les dieux qui respirent la lumière (pl. 161 à 166 · CH2-F2-S04 · Darnell 2004, pl. 10B, p. 123 à 128 [à vérifier] ; Darnell & Manassa Darnell 2018, scène 13, p. 546 à 547)
+### Scène 4 : Les dieux qui respirent la lumière (pl. 161 à 166 · CH2-F2-S04 · Darnell 2004, pl. 10B, p. 123 à 128 [pages à vérifier] ; Darnell & Manassa Darnell 2018, scène 13, p. 546 à 547)
 
 **Dossier scientifique**
 
-*Identification.* Premier groupe du registre 2 (médian), à gauche. C'est la scène qui touche directement la grande scène verticale de l'extrémité gauche (future scène 9) : selon Darnell et Manassa Darnell, elle fournit « le lien le plus clair » entre les trois registres et la partie finale du traité (2018, p. 546 à 547). Numéro de planche et pages de Darnell 2004 repris de la version 1.1, non contrôlés.
+*Identification.* Premier groupe du registre 2 (médian), à gauche. C'est la scène qui touche directement la grande scène verticale de l'extrémité gauche (future scène 9) : selon Darnell et Manassa Darnell, elle fournit « le lien le plus clair » entre les trois registres et la partie finale du traité (2018, p. 546 à 547). Planche 10B confirmée par la liste des planches de Darnell 2004 ; pages reprises de la version 1.1, non contrôlées.
 
 *Description* [D] (2018, p. 546 à 547) :
 
@@ -5611,7 +5620,7 @@ BANA : « Le roi parmi les dieux, sans différence. C'est flatteur, ou c'est un 
 
 - annotation : « Ces dieux sont de cette manière, la lumière de Rê étant entrée dans leurs corps. Quand ils voient son bâ, ils se réjouissent ; il appelle leurs bâ, eux étant à sa suite, eux le guidant dans le Lieu myst[érieux]. » ;
 - légende de chacun des dieux à tête de lion : « C'est la barque (solaire) qui parcourt la terre. » ;
-- groupe de neuf signes : un signe *ꜥḥꜥ* au centre, deux colonnes de chaque côté, un disque en haut et en bas de chaque colonne, des jambes en marche dont certaines inversées. Lecture proposée par les traducteurs : « Le disque solaire entrant dans le ciel et en sortant, et traversant la Douat, s'arrêtant aux apogées solaires de midi et de minuit. »
+- groupe de neuf signes : un signe *ꜥḥꜥ* au centre, une colonne de chaque côté, avec un disque en haut et en bas et, au milieu, deux jambes en marche dont une inversée. Lecture proposée par les traducteurs : « Le disque solaire entrant dans le ciel et en sortant, et traversant la Douat, s'arrêtant aux apogées solaires de midi et de minuit. »
 
 *Commentaire* [E]. La lumière passe de bouche en bouche : les auteurs y voient une équation saisissante entre lumière, souffle et parole (2018, p. 6 et 526). Les bras cachés font de ces dieux des porteurs de « mystères », comme les dieux du Livre des Portes, sixième heure, registre 2, scène 38 (p. 526 ; texte p. 289).
 
@@ -5813,11 +5822,11 @@ BANA : « Disque, bouche, nuque, bouche, nuque… C'est un relais ! »
 
 > **Savoir corrigé [E]** : 1. Du disque solaire placé au-dessus du serpent (trois lignes de lumière). 2. De l'arrière de la tête du lion 1. 3. La description de 2018 indique des lignes partant de l'arrière de la tête des trois premiers seulement : le lion 4 ne transmet donc rien sur l'image décrite. On peut le constater ; on ne peut pas en tirer une explication sans source. 4. Ils « voient » son bâ, ils « se réjouissent », ils le « guident » (Darnell & Manassa Darnell 2018, p. 547).
 
-### Scène 5 : Le disque entre dans la terre (pl. 167 à 172 · CH2-F2-S05 · Darnell 2004, pl. 11, p. 128 à 130 [à vérifier] ; Darnell & Manassa Darnell 2018, scène 14, p. 548 à 549)
+### Scène 5 : Le disque entre dans la terre (pl. 167 à 172 · CH2-F2-S05 · Darnell 2004, pl. 11, p. 128 à 130 [pages à vérifier] ; Darnell & Manassa Darnell 2018, scène 14, p. 548 à 549)
 
 **Dossier scientifique**
 
-*Identification.* Second groupe du registre 2 (médian), à droite de la scène 4, qu'il répète en l'élargissant. Darnell 2004 voit dans la ressemblance de ces « deux groupes de représentations du registre médian » un argument pour l'ordre de lecture de la seconde face (p. 37 à 38). La traduction de 2018 renvoie, pour l'idée d'« entrer dans la terre », à Darnell 2004, p. 129, ce qui concorde avec les pages 128 à 130 du découpage V1.1 (numéro de planche non contrôlé).
+*Identification.* Second groupe du registre 2 (médian), à droite de la scène 4, qu'il répète en l'élargissant. Darnell 2004 voit dans la ressemblance de ces « deux groupes de représentations du registre médian » un argument pour l'ordre de lecture de la seconde face (p. 37 à 38). La traduction de 2018 renvoie, pour l'idée d'« entrer dans la terre », à Darnell 2004, p. 129, ce qui concorde avec les pages 128 à 130 du découpage V1.1 (planche 11 confirmée par la liste des planches de Darnell 2004).
 
 *Description* [D] (Darnell & Manassa Darnell 2018, p. 548) :
 
@@ -5947,7 +5956,7 @@ BANA : « Hypothèse [?] : la barque est dite, pas dessinée. Les lions la font 
 
 **Case 1** (plan d'ensemble, extrémité droite du registre 2 : six colonnes de hiéroglyphes normaux encadrées) [RELEVÉ À FAIRE : décalque des six colonnes] :
 
-LA PISTEUSE : « Fin du registre du milieu. Six colonnes non cryptées. Celles-là, Carter pouvait les lire. »
+LA PISTEUSE : « Fin du registre du milieu. Six colonnes non cryptées. »
 
 **Case 2** (bande de texte, première partie) :
 
@@ -5987,7 +5996,7 @@ BANA : « Pourquoi l'Amdouat ? Ici, il n'y a pas d'heures numérotées. »
 
 **Case 3** (plan rapproché sur la Pisteuse) :
 
-LA PISTEUSE : « Sa phrase est coupée dans mon scan, page 37. La suite est page 38. Je n'ai pas son argument complet. »
+LA PISTEUSE : « Sa phrase court de la page 37 à la page 38. Il n'en dit pas plus et renvoie à Barta, 1987. »
 
 **Case 4** (relevé au trait, Amdouat, onzième heure, « Horus qui est sur son escalier ») [RELEVÉ À FAIRE : fac-similé sourcé] :
 
@@ -6001,7 +6010,7 @@ BANA : « Donc deux comparaisons avec l'Amdouat, pour deux raisons différentes.
 
 LA PISTEUSE : « Et aucune ne prouve que l'artiste copiait l'Amdouat. Comparer, ce n'est pas dériver. »
 
-> **Savoir [H] [C]** : Darnell (2004, p. 37 à 38) écrit que la ressemblance des deux groupes du registre médian de la seconde face suggère une lecture semblable à celle de la première heure de l'Amdouat ; l'argument détaillé reste à lire dans l'édition imprimée [RELEVÉ À FAIRE]. Darnell et Manassa Darnell (2018, p. 548, n. 42) rapprochent par ailleurs l'« assignation de la position » du disque de la onzième heure de l'Amdouat, où Horus fixe les stations des heures. Ce sont deux comparaisons, de nature différente.
+> **Savoir [H] [C]** : Darnell (2004, p. 37 à 38) écrit que la ressemblance des deux groupes du registre médian de la seconde face suggère une lecture semblable à celle de la première heure de l'Amdouat ; il n'en dit pas plus et renvoie à Barta (GM 100, 1987, p. 7 à 14). Darnell et Manassa Darnell (2018, p. 548, n. 42) rapprochent par ailleurs l'« assignation de la position » du disque de la onzième heure de l'Amdouat, où Horus fixe les stations des heures. Ce sont deux comparaisons, de nature différente.
 
 #### Planche 172 : Atelier, la grille des différences
 
@@ -6027,7 +6036,7 @@ LÉGENDE : « Question bonus : quelle phrase de l'annotation de la scène 5 expl
 
 BANA : « J'ai tout bon, sauf la ligne 4. »
 
-LA PISTEUSE : « Normal. À la scène 4, rien n'est écrit au-dessus de la main : c'est le groupe de neuf signes. »
+LA PISTEUSE : « Normal. À la scène 4, au-dessus de la main, c'est le groupe de neuf signes, pas le disque qui entre. »
 
 **Case 6** (case finale, l'Ancien tourne la page vers le registre du bas) :
 
@@ -6037,27 +6046,27 @@ L'ANCIEN : « Le registre du bas nous attend. Six dieux couronnés, et une lumi�
 
 
 
-### Scène 6 : les six porteurs de couronne blanche vêtus de lumière (pl. 173 à 178 · CH2-F2-S06 · Darnell 2004, pl. 12, p. 130 à 139 ; Darnell & Manassa Darnell 2018, scène 15, p. 549 à 550)
+### Scène 6 : Les six porteurs de couronne blanche vêtus de lumière (pl. 173 à 178 · CH2-F2-S06 · Darnell 2004, pl. 12, p. 130 à 139 ; Darnell & Manassa Darnell 2018, scène 15, p. 549 à 550)
 
 **Dossier scientifique**
 
-*Identification.* Seconde face de la deuxième chapelle dorée (Le Caire, Musée égyptien, n° 1321 selon Darnell 2004, p. 37 ; emplacement actuel [RELEVÉ À FAIRE : vérifier si l'objet est exposé au Grand Musée égyptien]). Registre inférieur, première scène en partant de la gauche. Darnell 2004 la publie sur sa planche 12, qu'il situe dans « la section inférieure gauche de la seconde face » (Darnell 2004, p. 75, n. b) [D]. Dans le volume de traductions de 2018, la même scène porte le numéro 15, car les auteurs numérotent en continu les dix-huit scènes des deux faces (Darnell & Manassa Darnell 2018, p. 524 et 549) [E]. Fac-similé de référence : Piankoff & Rambova 1955, fig. 42 (seconde face), reproduit par Darnell & Manassa Darnell 2018, pl. 48 « avec l'autorisation de Princeton University Press » [D] ; droits à négocier pour l'album.
+*Identification.* Seconde face de la deuxième chapelle dorée (Le Caire, Musée égyptien, n° 1321 selon Darnell 2004, p. 36 ; emplacement actuel [RELEVÉ À FAIRE : vérifier si l'objet est exposé au Grand Musée égyptien]). Registre inférieur, première scène en partant de la gauche. Darnell 2004 la publie sur sa planche 12, qu'il situe dans « la section inférieure gauche de la seconde face » (Darnell 2004, p. 75, n. b) [D]. Dans le volume de traductions de 2018, la même scène porte le numéro 15, car les auteurs numérotent en continu les dix-huit scènes des deux faces (Darnell & Manassa Darnell 2018, p. 524 et 549) [E]. Fac-similé de référence : Piankoff & Rambova 1955, fig. 42 (seconde face), reproduit par Darnell & Manassa Darnell 2018, pl. 48 « avec l'autorisation de Princeton University Press » [D] ; droits à négocier pour l'album.
 
 *Description* [D] (d'après Darnell & Manassa Darnell 2018, p. 549 à 550, et Morsi 2019, p. 191) :
 
 - six figures momiformes debout, tournées vers la gauche, portant la barbe divine et la couronne blanche ;
-- devant chacune, un grand signe que Darnell et Manassa Darnell décrivent comme une **voile**, et Morsi comme un **mât** ; au sommet, une étoile, elle-même surmontée d'un disque solaire ;
+- devant chacune, un grand signe que Darnell & Manassa Darnell (2018, p. 549) décrivent comme une **voile**, et Morsi (2019, p. 191) comme un **mât** ; au sommet, une étoile, elle-même surmontée d'un disque solaire ;
 - du disque sortent deux têtes : une tête de félin (lion) à gauche et un cobra dressé (uræus) à droite ;
 - à l'extrémité gauche, un grand uræus, étiqueté « Uræus », semble échanger trois lignes de lumière avec la bouche du félin du premier disque ;
 - l'uræus de chaque disque crache trois lignes de lumière qui passent en arc au-dessus de la couronne du dieu suivant et entrent dans la bouche du félin du disque suivant ; derrière le dernier dieu, la lumière retombe jusqu'au sol.
 
-Les noms, de gauche à droite, traduits par Darnell & Manassa Darnell 2018 (p. 549) puis mis en français par nos soins [T] : « Celui de la Chambre cachée », « Courbé de bras », « Remuant de bras », « Brillant de bras », « Caché de bras », « Couvert de bras ». Morsi lit le cinquième *imnw-ꜥ*, « Celui au bras caché » (Morsi 2019, p. 191) [T].
+Les noms, de gauche à droite, traduits par Darnell & Manassa Darnell 2018 (p. 549) puis mis en français par nos soins [T] : « Celui de la Chambre cachée », « Courbé de bras », « Remuant de bras », « Brillant de bras », « Caché de bras », « Couvert de bras ». Morsi identifie parmi eux un *imnw-ꜥ*, « Celui au bras caché » (Morsi 2019, p. 191 ; dernier du groupe selon sa n. 39), sans doute le « Caché de bras » de 2018 [?].
 
 *Texte.* Annotation au-dessus du groupe, transcription de Morsi 2019 (p. 192, qui suit la traduction de Darnell 2004, p. 132), convertie en caractères égyptologiques [T] :
 
-- *nn n nṯrw m sḫr pn* : « Ces dieux sont sous cette forme : »
-- *ḥḏwt rꜥ ḥbs(t) ẖꜣwt=sn* : « c'est la lumière de Rê qui revêt leurs cadavres. »
-- *ḏwi=f bꜣw=sn* : « Quand il appelle leurs bâ, »
+- *nn n nṯr.w m sḫr pn* : « Ces dieux sont sous cette forme : »
+- *ḥḏwt Rꜥ ḥbs(t) ẖꜣ.wt=sn* : « c'est la lumière de Rê qui revêt leurs cadavres. »
+- *ḏwi=f bꜣ.w=sn* : « Quand il appelle leurs bâ, »
 - *sn r=sn ꜥp=sn m-ḫtw(=f)* : « ils passent derrière (lui). »
 
 La traduction de 2018 dit « ils voyagent derrière », sans « lui » (p. 550) [T]. Relevé des signes : [RELEVÉ À FAIRE : copier l'annotation sur Darnell 2004, pl. 12, et sur Piankoff & Rambova 1955, fig. 42 ; ne pas dessiner de mémoire].
@@ -6066,15 +6075,15 @@ La traduction de 2018 dit « ils voyagent derrière », sans « lui » (p. 550) 
 
 *Débats et lectures concurrentes.*
 
-- Voile ou mât ? Le choix compte : la voile est le signe qui écrit couramment « vent, souffle » [E] ; Darnell & Manassa Darnell (p. 526) y voient l'idée de la lumière qui dispense le souffle [H].
-- Registre 3 ou registre 2 ? Le même livre place la scène au registre 3 (p. 549) puis, dans une note, au « registre 2 » (p. 372, n. 59) [?] : simple coquille probable.
-- Morsi (2019, p. 193) range les noms « liés au vêtement » dans un ensemble de dieux qui punissent les ennemis d'Osiris [H, Morsi].
+- Voile (Darnell & Manassa Darnell 2018, p. 549) ou mât (Morsi 2019, p. 191) ? Le choix compte : la voile est le signe qui écrit couramment « vent, souffle » [E] ; Darnell & Manassa Darnell (p. 526) y voient l'idée de la lumière qui dispense le souffle [H].
+- Registre 3, non 2 : Darnell & Manassa Darnell 2018 placent la scène au registre 3 (p. 526 et 549) ; le « registre 2 » de la p. 372, n. 59, qui cite pourtant l'annotation de cette scène, est une coquille de 2018 [E].
+- Morsi (2019, p. 189 à 193) étudie des dieux de l'Amdouat, 9e heure, dont deux noms reviennent sur la chapelle (Hbsy, *imnw-ꜥ*) ; dans l'Amdouat, ils « renversent les ennemis d'Osiris » (p. 192). Étendre ce rôle aux six dieux de la chapelle serait une extrapolation [?].
 
-*Ce qui reste à vérifier.* Lecture égyptienne des six noms ; le nom écrit avec trois oiseaux que Darnell lit « m3w-ꜥ » sur la pl. 12 (Darnell 2004, p. 75, n. b ; texte OCR peu sûr) [RELEVÉ À FAIRE] ; pages 130 à 139 de Darnell 2004 non lues.
+*Ce qui reste à vérifier.* Lecture égyptienne des six noms ; le nom écrit avec trois oiseaux que Darnell lit *mꜣw-ꜥ* sur la pl. 12 (Darnell 2004, p. 75, n. b ; texte OCR peu sûr) [RELEVÉ À FAIRE] ; pages 130 à 139 de Darnell 2004 non lues.
 
-*Références.* Darnell 2004, p. 37, 75, 132 (via Morsi) ; Darnell & Manassa Darnell 2018, p. 372, 524 à 527, 549 à 550 ; Morsi 2019, p. 189 à 193 ; Piankoff & Rambova 1955, fig. 42.
+*Références.* Darnell 2004, p. 36, 75, 132 (via Morsi) ; Darnell & Manassa Darnell 2018, p. 372, 524 à 527, 549 à 550 ; Morsi 2019, p. 189 à 193 ; Piankoff & Rambova 1955, fig. 42.
 
-#### Planche 173 : six rois de lumière ?
+#### Planche 173 : Six rois de lumière ?
 
 *Fonction : Observer · Statut : [D] [R] · Pied de planche : Darnell 2004, pl. 12 ; Darnell & Manassa Darnell 2018, p. 549*
 
@@ -6090,11 +6099,11 @@ LÉGENDE : « Seconde face, registre inférieur, scène 6 (CH2-F2-S06). »
 
 **Case 3** (gros plan sur un disque) : du disque sortent une tête de lion, à gauche, et un cobra dressé, à droite.
 
-L'ANCIEN : « Regardez le sommet du mât : une étoile, puis un disque. Et du disque, deux têtes. »
+L'ANCIEN : « Regardez le sommet du grand signe : une étoile, puis un disque. Et du disque, deux têtes. »
 
 BANA : « Un lion et un cobra sur un soleil. C'est un blason ? »
 
-**Case 4** (gros plan, extrémité gauche) : le grand uræus enroulé, tourné vers la droite, trois lignes partant de sa bouche.
+**Case 4** (gros plan, extrémité gauche) : le grand uræus, tourné vers la droite, trois lignes partant de sa bouche.
 
 LA PISTEUSE : « Celui-là est seul, à l'entrée. Étiquette : "Uræus". Trois lignes vont de sa bouche vers le premier lion. »
 
@@ -6108,7 +6117,7 @@ BANA : « Une chaîne. Le feu se transmet de bouche en bouche. »
 
 L'ANCIEN : « Vous décrivez. Vous n'interprétez pas encore. Voilà ce qu'on voit. Le reste viendra. »
 
-> **Savoir [D]** : La seconde face de la deuxième chapelle compte trois registres horizontaux et neuf scènes. La plupart des figures regardent vers la gauche (Darnell & Manassa Darnell 2018, p. 526). La scène 6 ouvre le registre inférieur. Darnell (2004, p. 33, n. 93) note qu'on y voit, comme dans la scène suivante, une association de disques solaires et d'étoiles ; selon lui, l'étoile peut parfois servir à écrire le disque. Les six dieux portent la couronne blanche, coiffure associée à la Haute-Égypte et souvent à Osiris [E].
+> **Savoir [D]** : La seconde face de la deuxième chapelle compte trois registres horizontaux et neuf scènes. La plupart des figures regardent vers la gauche (Darnell & Manassa Darnell 2018, p. 526). La scène 6 ouvre le registre inférieur. Darnell (2004, p. 33, n. 93) note qu'on y voit, comme sur sa planche 13 (scènes 7 et 8), une association de disques solaires et d'étoiles ; selon lui, l'étoile peut parfois servir à écrire le disque. Les six dieux portent la couronne blanche, coiffure associée à la Haute-Égypte et souvent à Osiris [E].
 
 #### Planche 174 : « la lumière de Rê revêt leurs cadavres »
 
@@ -6120,7 +6129,7 @@ LA PISTEUSE : « Je n'ai pas encore recopié les signes. Je laisse le cadre vide
 
 **Case 2** (bandeau horizontal, quatre lignes) : la transcription en caractères latins, une ligne par proposition.
 
-LÉGENDE : « *nn n nṯrw m sḫr pn* / *ḥḏwt rꜥ ḥbs(t) ẖꜣwt=sn* / *ḏwi=f bꜣw=sn* / *sn r=sn ꜥp=sn m-ḫtw(=f)* (transcription Morsi 2019, p. 192). »
+LÉGENDE : « *nn n nṯr.w m sḫr pn* / *ḥḏwt Rꜥ ḥbs(t) ẖꜣ.wt=sn* / *ḏwi=f bꜣ.w=sn* / *sn r=sn ꜥp=sn m-ḫtw(=f)* (transcription d'après Morsi 2019, p. 192). »
 
 **Case 3** (l'Ancien lit à voix haute, livre ouvert) :
 
@@ -6132,7 +6141,7 @@ L'ANCIEN : « "Quand il appelle leurs bâ, ils passent derrière lui." »
 
 BANA : « *ḥbs*… Comme "Le Vêtu", le dieu de la scène 1 ? »
 
-LA PISTEUSE : « Même racine, "vêtir" : Morsi rapproche les deux. »
+LA PISTEUSE : « Même racine, "vêtir". Morsi étudie les deux scènes ensemble ; le rapprochement des mots est le nôtre. »
 
 **Case 5** (deux colonnes côte à côte, scène 1 à gauche, scène 6 à droite) :
 
@@ -6144,9 +6153,9 @@ LA PISTEUSE : « En 2018, Darnell écrit seulement "ils voyagent derrière". Le 
 
 L'ANCIEN : « Normal. Un traducteur se relit. On cite les deux, avec la date. »
 
-> **Savoir [T]** : La formule « Ces dieux sont sous cette forme » ouvre beaucoup d'annotations des livres de l'au-delà. Elle signale que le texte commente l'image placée juste dessous [E]. Ici, la suite emploie *ḥbs*, « vêtir », et *ẖꜣwt*, « cadavres » : la lumière du soleil devient une étoffe posée sur les corps. Les bâ, forme mobile de la personne, partent à la suite de Rê quand il les appelle [E]. Translittération et traduction viennent de Morsi (2019, p. 192), qui suit Darnell (2004, p. 132) ; la traduction française est la nôtre.
+> **Savoir [T]** : La formule « Ces dieux sont sous cette forme » ouvre beaucoup d'annotations des livres de l'au-delà. Elle signale que le texte commente l'image placée juste dessous [E]. Ici, la suite emploie *ḥbs*, « vêtir », et *ẖꜣ.wt*, « cadavres » : la lumière du soleil devient une étoffe posée sur les corps. Les bâ, forme mobile de la personne, partent à la suite de Rê quand il les appelle [E]. Translittération et traduction viennent de Morsi (2019, p. 192), qui suit Darnell (2004, p. 132) ; la traduction française est la nôtre.
 
-#### Planche 175 : un vêtement de lumière
+#### Planche 175 : Un vêtement de lumière
 
 *Fonction : Comprendre · Statut : [R] [E] [H] · Pied de planche : Darnell & Manassa Darnell 2018, p. 526 ; Darnell 2004, p. 133 à 138*
 
@@ -6180,13 +6189,13 @@ L'ANCIEN : « Voilà ce qu'on sait : le texte dit "revêtir". Voilà ce qu'on su
 
 > **Savoir [E] [H]** : Dans les livres de l'au-delà, le dieu soleil traverse la nuit et réveille les morts en les éclairant [E]. La seconde face de la chapelle est, selon Darnell & Manassa Darnell (2018, p. 526), « l'une des représentations les plus graphiques de la lumière » de tout ce corpus : au lieu d'un simple disque posé au-dessus d'une momie, des rayons relient le disque et les corps. Darnell (2004, p. 133 à 138) rassemble des textes parallèles sur la lumière qui « habille » [RELEVÉ À FAIRE : lire ces pages et en tirer deux exemples datés].
 
-#### Planche 176 : la voile et le souffle
+#### Planche 176 : La voile et le souffle
 
 *Fonction : Approfondir · Statut : [H] [E] [?] · Pied de planche : Darnell & Manassa Darnell 2018, p. 526 ; Morsi 2019, p. 191*
 
 **Case 1** (gros plan sur le signe vertical devant le premier dieu, relevé au trait) :
 
-LA PISTEUSE : « Morsi écrit "mât". Darnell et Manassa Darnell écrivent "voile". Même dessin, deux mots. »
+LA PISTEUSE : « Morsi (2019) écrit "mât". Darnell et Manassa Darnell (2018) écrivent "voile". Même dessin, deux mots. »
 
 **Case 2** (insert pédagogique, au trait) : un signe de voile gonflée isolé, sans code, avec la mention « forme à vérifier sur le fac-similé ».
 
@@ -6200,21 +6209,21 @@ BANA : « Lumière, souffle… Le soleil leur rend la respiration ? »
 
 L'ANCIEN : « Pour Darnell et Manassa Darnell, les voiles remplacent ici les lignes de lumière de la scène 1 : la lumière donne le souffle. »
 
-LÉGENDE : « Hypothèse [H] : Darnell & Manassa Darnell 2018, p. 526. »
+LÉGENDE : « Hypothèse [H] : Darnell & Manassa Darnell 2018, p. 526 à 527 (où notre scène est dite "Scene 6", numérotation par face). »
 
 **Case 5** (plan rapproché, la Pisteuse fronce les sourcils) :
 
 LA PISTEUSE : « Mais leur livre dit "registre 3" à la page 549, et "registre 2" dans une note page 372. »
 
-L'ANCIEN : « Probablement une coquille. On la signale, on ne la corrige pas en silence. [?] »
+L'ANCIEN : « Une coquille : la note cite pourtant l'annotation de notre scène. On la signale, on ne la corrige pas en silence. »
 
 **Case 6** (case finale, reconstitution [R], fond bleu-noir) : une momie dont la bouche reçoit un filet d'or.
 
 RÉCITATIF : « Lumière, souffle et parole se répondent dans plusieurs livres de l'au-delà (Darnell & Manassa Darnell 2018, p. 526). »
 
-> **Savoir [H]** : Darnell & Manassa Darnell (2018, p. 526) observent que, dans les registres 2 et 3 de la seconde face, des dieux « inhalent littéralement la lumière divine », image qui assimile lumière, souffle et parole, une équation souvent attestée par écrit dans d'autres compositions. Ils renvoient aussi au Livre des Cavernes et au Livre de l'adoration de Rê pour « l'appel de l'œil apportant lumière et souffle » (p. 527, n. 6). Le choix entre « voile » et « mât » reste à trancher sur le fac-similé [?].
+> **Savoir [H]** : Darnell & Manassa Darnell (2018, p. 526) observent que, dans les registres 2 et 3 de la seconde face, des dieux « inhalent littéralement la lumière divine », image qui assimile lumière, souffle et parole, une équation souvent attestée par écrit dans d'autres compositions. Ils renvoient aussi au Livre des Cavernes et au Livre de l'adoration de Rê pour « l'appel de l'œil apportant lumière et souffle » (p. 527, n. 6). « Voile » (Darnell & Manassa Darnell 2018, p. 549) ou « mât » (Morsi 2019, p. 191) : à trancher sur le fac-similé [?].
 
-#### Planche 177 : d'autres porteurs de couronne blanche
+#### Planche 177 : D'autres porteurs de couronne blanche
 
 *Fonction : Comparer et débattre · Statut : [C] [T] [H] · Pied de planche : Morsi 2019, p. 192 (Amdouat, 9e heure, d'après Hornung) ; Darnell & Manassa Darnell 2018, p. 372, n. 59*
 
@@ -6238,17 +6247,17 @@ LÉGENDE : « "Vous êtes vêtus de vos étoffes, vous êtes distingués dans vo
 
 BANA : « Encore des vêtements ! Toujours des vêtements ! C'est un livre de tailleurs ! »
 
-L'ANCIEN : « Presque. Morsi classe justement plusieurs noms dans un groupe « lié au vêtement », dont Le Vêtu. »
+L'ANCIEN : « Presque. Morsi classe des noms de l'Amdouat dans un groupe « lié au vêtement », dont Hbs, "Celui qui est vêtu". »
 
 **Case 6** (l'Ancien, ton calme) :
 
-L'ANCIEN : « Pour Morsi, ces êtres appartiennent au cycle d'Osiris et d'Horus et punissent les ennemis d'Osiris. Pour Darnell, ils reçoivent la lumière de Rê. »
+L'ANCIEN : « Dans l'Amdouat, ces dieux renversent les ennemis d'Osiris. Les nôtres aussi ? Morsi ne le dit pas. Darnell parle de lumière. »
 
 LA PISTEUSE : « Les deux ne s'excluent pas forcément. [?] »
 
-> **Savoir [C] [H]** : Morsi (2019, p. 191) explique le nom « Celui au bras caché » par une observation simple : quand un corps est enveloppé de bandelettes, les bras disparaissent. Dans l'Amdouat, neuvième heure, des dieux sont « vêtus » par Horus, qui a « caché son père » dans la Douat (traduction Morsi, p. 192, d'après Hornung). Morsi propose de lire ces noms comme ceux de dieux qui punissent les ennemis d'Osiris [H, Morsi]. Darnell met l'accent sur la lumière solaire [H, Darnell]. Une scène peut porter plusieurs couches de sens.
+> **Savoir [C] [H]** : Morsi (2019, p. 191) explique le nom « Celui au bras caché » par une observation simple : quand un corps est enveloppé de bandelettes, les bras disparaissent. Dans l'Amdouat, neuvième heure, des dieux sont « vêtus » par Horus, qui a « caché son père » dans la Douat (traduction Morsi, p. 192, d'après Hornung). Dans l'Amdouat, ces dieux « renversent les ennemis d'Osiris » (p. 192) ; étendre ce rôle aux dieux de la chapelle reste une hypothèse [?]. Darnell met l'accent sur la lumière solaire [H, Darnell]. Une scène peut porter plusieurs couches de sens.
 
-#### Planche 178 : atelier, deux annotations jumelles
+#### Planche 178 : Atelier, deux annotations jumelles
 
 *Fonction : Atelier corrigé · Statut : [T] [E] · Pied de planche : Morsi 2019, p. 190 et 192 ; Darnell & Manassa Darnell 2018, p. 544 et 550*
 
@@ -6268,7 +6277,7 @@ LA PISTEUSE : « Un : quel verbe change ? Deux : qui suit qui ? Trois : quel mot
 
 **Case 4** (encart « Corrigé », bandeau vert) :
 
-LÉGENDE : « 1. "Entrer" devient "revêtir". 2. En A, les bâ suivent d'autres bâ ; en B, ils suivent Rê. 3. "Revêtir" (*ḥbs*) rappelle "Le Vêtu" de la scène 1. »
+LÉGENDE : « 1. "Entrer" devient "revêtir". 2. En A, les bâ suivent d'autres bâ ; en B, ils le suivent, lui (Rê), selon la restitution de 2004. 3. "Revêtir" (*ḥbs*) rappelle "Le Vêtu" de la scène 1. »
 
 **Case 5** (l'Ancien ajoute une nuance) :
 
@@ -6282,11 +6291,11 @@ LA PISTEUSE : « Au moins deux. Et on note la page. »
 
 > **Savoir [E]** : Une méthode simple pour lire les annotations énigmatiques : les aligner. Quand deux scènes répètent une même formule avec un seul mot changé, ce mot porte souvent le sens propre de la scène. Ici, la lumière qui « entre » (scène 1) devient une lumière qui « revêt » (scène 6). Attention cependant : nous travaillons sur des traductions anglaises de Darnell, retraduites en français. Pour une édition, il faudra repartir des signes relevés sur le fac-similé [RELEVÉ À FAIRE].
 
-### Scène 7 : le lion et les six béliers distingués (pl. 179 à 184 · CH2-F2-S07 · Darnell 2004, pl. 13A, p. 139 à 142 [pagination du plan V1.1, à confirmer] ; Darnell & Manassa Darnell 2018, scène 16, p. 550)
+### Scène 7 : Le lion et les six béliers distingués (pl. 179 à 184 · CH2-F2-S07 · Darnell 2004, pl. 13A, p. 139 à 142 ; Darnell & Manassa Darnell 2018, scène 16, p. 550)
 
 **Dossier scientifique**
 
-*Identification.* Registre inférieur de la seconde face, scène centrale (Darnell & Manassa Darnell 2018, p. 527 : « la scène centrale du registre 3 ») [D]. La V1.1 ne lui attribuait aucun thème ; la description vient du volume de 2018, qui lui donne le numéro 16. La correspondance avec la pl. 13A de Darnell 2004 suit l'ordre des planches du plan V1.1 [?] : [RELEVÉ À FAIRE : vérifier sur Darnell 2004, pl. 13A, et p. 139 à 142].
+*Identification.* Registre inférieur de la seconde face, scène centrale (Darnell & Manassa Darnell 2018, p. 527 : « la scène centrale du registre 3 ») [D]. La V1.1 ne lui attribuait aucun thème ; la description vient du volume de 2018, qui lui donne le numéro 16. La correspondance avec la pl. 13A et les p. 139 à 142 de Darnell 2004 est confirmée par sa table des matières et sa liste des planches [D].
 
 *Description* [D] (Darnell & Manassa Darnell 2018, p. 550) :
 
@@ -6301,7 +6310,7 @@ Les six noms, de gauche à droite [T, Darnell & Manassa Darnell 2018, p. 550, tr
 
 *Texte.* Annotation [T, ibid.] : « Ces dieux sont de cette façon, cherchant les grands mystères, et voyant le roi de Haute et Basse-Égypte Nebkheperourê, doué de vie comme Rê pour toujours. » Aucune translittération n'est disponible dans les sources lues [RELEVÉ À FAIRE : translittération dans Darnell 2004, p. 139 à 142].
 
-*Commentaire.* Pour Darnell & Manassa Darnell (2018, p. 527), un lion « préside à l'illumination » de dieux à tête de bélier, « distingués » par la lumière solaire qui brille devant eux [H]. La tête de bélier est l'un des visages du soleil de la nuit [E] ; Darnell la qualifie de « symbole du soleil nocturne » dans son chapitre sur la cryptographie (Darnell 2004, chap. 2, vers p. 30 à 31 [RELEVÉ À FAIRE : page exacte]) [T]. Fait remarquable : l'annotation nomme le roi, Nebkheperourê, c'est-à-dire Toutânkhamon par son nom de couronnement [E]. Le roi entre dans le texte même du livre.
+*Commentaire.* Pour Darnell & Manassa Darnell (2018, p. 527), un lion « préside à l'illumination » de dieux à tête de bélier, « distingués » par la lumière solaire qui brille devant eux [H]. La tête de bélier est l'un des visages du soleil de la nuit [E] ; Darnell la qualifie de « symbole du soleil nocturne » dans son chapitre sur la cryptographie (Darnell 2004, p. 31) [T]. Fait remarquable : l'annotation nomme le roi, Nebkheperourê, c'est-à-dire Toutânkhamon par son nom de couronnement [E]. Le roi entre dans le texte même du livre.
 
 *Débats et lectures concurrentes.*
 
@@ -6312,7 +6321,7 @@ Les six noms, de gauche à droite [T, Darnell & Manassa Darnell 2018, p. 550, tr
 
 *Références.* Darnell & Manassa Darnell 2018, p. 526 à 527, 545, 550 ; Morsi 2019, p. 138, n. 250 (citant Darnell 2004, p. 113), p. 165 et 192 ; Darnell 2004, pl. 13A [non lue].
 
-#### Planche 179 : le registre qui répond au registre
+#### Planche 179 : Le registre qui répond au registre
 
 *Fonction : Observer · Statut : [D] [R] · Pied de planche : Darnell & Manassa Darnell 2018, p. 550 ; Piankoff & Rambova 1955, fig. 42*
 
@@ -6346,7 +6355,7 @@ L'ANCIEN : « Excellent. Une différence de mise en page est aussi une donnée. 
 
 > **Savoir [D]** : Darnell & Manassa Darnell (2018, p. 550) décrivent la scène 7 comme « parallèle » à la scène 2 du registre supérieur. Même schéma : un félin à gauche, six figures momiformes tournées vers la gauche, un grand serpent sous la ligne de sol, de petits disques posés sur ses anneaux. Mais au registre inférieur, les dieux ont une tête de bélier, chaque tête est surmontée du signe des jambes en marche, et le félin est l'avant-train dressé d'un lion. Ces correspondances entre registres structurent toute la seconde face.
 
-#### Planche 180 : six fois « distingué »
+#### Planche 180 : Six fois « distingué »
 
 *Fonction : Lire · Statut : [T] [?] · Pied de planche : Darnell & Manassa Darnell 2018, p. 550*
 
@@ -6382,7 +6391,7 @@ LÉGENDE : « Écriture normale ou cryptographique ? [RELEVÉ À FAIRE] »
 
 > **Savoir [T] [E]** : Nebkheperourê est le nom de couronnement de Toutânkhamon, celui qu'il reçoit en devenant roi [E]. Les annotations de la seconde face reviennent souvent à la même formule (« Ces dieux sont de cette façon… »), mais celle-ci ne parle pas de lumière : les dieux « cherchent les grands mystères » et « voient le roi » (Darnell & Manassa Darnell 2018, p. 550) [T]. Le roi défunt est donc placé dans le champ de vision des dieux de la nuit, comme un être doué de vie « comme Rê ».
 
-#### Planche 181 : béliers de la nuit
+#### Planche 181 : Béliers de la nuit
 
 *Fonction : Comprendre · Statut : [R] [E] [H] · Pied de planche : Darnell & Manassa Darnell 2018, p. 527 ; Darnell 2004, chap. 2*
 
@@ -6402,7 +6411,7 @@ LÉGENDE : « Formes du soleil selon les moments [E]. »
 
 **Case 4** (gros plan sur une citation) :
 
-LÉGENDE : « Darnell parle de "la tête de bélier, symbole du soleil nocturne" (Darnell 2004, chap. 2, vers p. 30 à 31 [RELEVÉ À FAIRE : page exacte]) [T]. »
+LÉGENDE : « Darnell parle de "la tête de bélier, symbole du soleil nocturne" (Darnell 2004, p. 31) [T]. »
 
 **Case 5** (la Pisteuse, prudente) :
 
@@ -6416,9 +6425,9 @@ BANA : « Alors "distingué", c'est… mis à part ? Marqué par la lumière ? �
 
 L'ANCIEN : « C'est la piste. Mais il faudra le mot égyptien pour en être sûr. »
 
-> **Savoir [E] [H]** : La tête de bélier est l'une des formes du dieu soleil pendant son voyage nocturne [E]. Sur la chapelle, quatre grands disques de la composition contiennent un oiseau-bâ à tête de bélier (Darnell & Manassa Darnell 2018, p. 526). Dans la scène 7, les auteurs voient un lion qui « préside à l'illumination » de dieux à tête de bélier, « distingués » par la lumière qui brille devant eux (p. 527) [H]. Le mot égyptien rendu par « distingué » reste à relever.
+> **Savoir [E] [H]** : La tête de bélier est l'une des formes du dieu soleil pendant son voyage nocturne [E]. Sur la chapelle, quatre grands disques de la composition contiennent un oiseau-bâ à tête de bélier (Darnell & Manassa Darnell 2018, p. 525). Dans la scène 7, les auteurs voient un lion qui « préside à l'illumination » de dieux à tête de bélier, « distingués » par la lumière qui brille devant eux (p. 527) [H]. Le mot égyptien rendu par « distingué » reste à relever.
 
-#### Planche 182 : quel mot se cache sous « distingué » ?
+#### Planche 182 : Quel mot se cache sous « distingué » ?
 
 *Fonction : Approfondir · Statut : [C] [?] · Pied de planche : Morsi 2019, p. 192 ; Darnell & Manassa Darnell 2018, p. 550*
 
@@ -6450,7 +6459,7 @@ LÉGENDE : « Ce qu'on sait : six noms "distingués de…" (2018). Ce qu'on supp
 
 > **Savoir [C] [?]** : En égyptien, *ḏsr* signifie « séparer, mettre à part », d'où « sacré » ou « distingué » [E]. L'Amdouat, neuvième heure, l'emploie pour des dieux « distingués » par leurs vêtements (Morsi 2019, p. 192, d'après Hornung). Le rapprochement avec les six béliers de la chapelle est tentant, car la scène 6 parle déjà de vêtement de lumière. Mais tant que l'étiquette cryptographique n'est pas relevée et lue, ce lien reste une hypothèse de travail de l'équipe [?].
 
-#### Planche 183 : chat, lion, Œil du soleil ?
+#### Planche 183 : Chat, lion, Œil du soleil ?
 
 *Fonction : Comparer et débattre · Statut : [H] [C] [?] · Pied de planche : Morsi 2019, p. 138 et 165, citant Darnell 2004, p. 113 ; Darnell & Manassa Darnell 2018, p. 545 et 550*
 
@@ -6484,9 +6493,9 @@ LA PISTEUSE : « Logique n'est pas prouvé. Personne ne l'a écrit pour ce lion,
 
 L'ANCIEN : « Notez-le comme question ouverte [?]. C'est une belle question pour un futur chercheur. »
 
-> **Savoir [C] [?]** : Le chat est lié au soleil dans plusieurs textes. Au chapitre 17 du Livre des Morts, le matou qui combat près de l'arbre *išd* à Héliopolis est identifié à Rê lui-même (Morsi 2019, citant Quirke) [T]. Darnell (2004, p. 113) identifie le chat de la scène 2 à l'Œil solaire [H]. Morsi (p. 138, n. 250) note que l'Œil solaire peut prendre la forme d'une chatte ou d'une lionne. Pour le lion de la scène 7, pourtant, la description de 2018 se contente du parallèle formel. Étendre l'identification serait un raisonnement par analogie, à signaler comme tel [?].
+> **Savoir [C] [?]** : Le chat est lié au soleil dans plusieurs textes. Au chapitre 17 du Livre des Morts, le matou auprès duquel l'arbre *išd* fut fendu à Héliopolis est identifié à Rê lui-même (Morsi 2019, citant Quirke) [T]. Darnell (2004, p. 113) identifie le chat de la scène 2 à l'Œil solaire [H]. Morsi (p. 138, n. 250) note que l'Œil solaire peut prendre la forme d'une chatte ou d'une lionne. Pour le lion de la scène 7, pourtant, la description de 2018 se contente du parallèle formel. Étendre l'identification serait un raisonnement par analogie, à signaler comme tel [?].
 
-#### Planche 184 : atelier, le tableau des correspondances
+#### Planche 184 : Atelier, le tableau des correspondances
 
 *Fonction : Atelier corrigé · Statut : [D] [T] · Pied de planche : Darnell & Manassa Darnell 2018, p. 545 et 550*
 
@@ -6520,7 +6529,7 @@ LA PISTEUSE : « Formule amusante. Pas une thèse. »
 
 > **Savoir [D]** : Comparer deux scènes parallèles est l'un des outils favoris des égyptologues face aux textes énigmatiques. Quand le dessin se répète avec des variantes, chaque variante devient un indice. Ici, le registre supérieur montre des corps sans tête que la lumière vise au cou ; le registre inférieur montre des corps à tête de bélier, « distingués ». Toute conclusion sur le sens de ce passage du haut au bas doit rester une hypothèse tant que les deux annotations ne sont pas relevées et comparées dans la langue d'origine.
 
-### Scène 8 : les six déesses de l'aube et les serpents « Mauvais de visage » (pl. 185 à 190 · CH2-F2-S08 · Darnell 2004, pl. 13B, p. 142 à 149 ; Darnell & Manassa Darnell 2018, scène 17, p. 550 à 551)
+### Scène 8 : Les six déesses de l'aube et les serpents « Mauvais de visage » (pl. 185 à 190 · CH2-F2-S08 · Darnell 2004, pl. 13B, p. 142 à 149 ; Darnell & Manassa Darnell 2018, scène 17, p. 550 à 551)
 
 **Dossier scientifique**
 
@@ -6543,15 +6552,15 @@ Noms des déesses, de gauche à droite [T, 2018, p. 550 à 551, trad. française
 
 *Débats et lectures concurrentes.*
 
-- Lumière ou eau ? Pour la première face, scène 3, Darnell voit dans des lignes en zigzag « une autre comparaison de l'eau et de la lumière » et propose un jeu de mots entre *sny.t*, « averse », et *sni*, « encercler, enchanter » (Darnell 2004, p. 56) [H].
+- Lumière ou eau ? Pour la première face, scène 3, Darnell voit dans des lignes en zigzag « une autre comparaison de l'eau et de la lumière » et propose un jeu de mots entre *šny.t*, « averse », et *šni*, « encercler, enchanter » (Darnell 2004, p. 56) [H].
 - Accueil ou châtiment ? Le geste *nyny* évoque un salut maternel ; les noms (feu, cuisson, brûlure) évoquent la punition. Les auteurs combinent les deux sans trancher explicitement [?].
 - Darnell 2004 (p. 37) situe « la destruction finale du chaos à l'est » **en bas à droite** de la seconde face. Notre rapprochement avec cette scène, située en bas à droite et dont la première déesse est « Celle du portail (oriental) », est une hypothèse de l'équipe [?].
 
-*Ce qui reste à vérifier.* Les pages 147 et 148 de Darnell 2004 ; la référence complète de Gaber 2015, Westendorf 1991 et Régen 2015 (bibliographie de Darnell & Manassa Darnell 2018) [RELEVÉ À FAIRE].
+*Ce qui reste à vérifier.* Les pages 147 et 148 de Darnell 2004 ; le contenu de Gaber 2015 (« Asperger ou brûler le serpent "au mauvais visage (ḏwy-ḥr)" ? », ENiM 8, p. 67 à 71), Westendorf 1991 (OLA 39, p. 351 à 362) et Régen 2015 (CENiM 13, p. 247 à 271) [RELEVÉ À FAIRE].
 
 *Références.* Darnell 2004, p. 37 et 56 ; Darnell & Manassa Darnell 2018, p. 527 et n. 7, p. 550 à 551.
 
-#### Planche 185 : six femmes et six serpents
+#### Planche 185 : Six femmes et six serpents
 
 *Fonction : Observer · Statut : [D] · Pied de planche : Darnell & Manassa Darnell 2018, p. 550 à 551 ; Piankoff & Rambova 1955, fig. 42*
 
@@ -6579,7 +6588,7 @@ L'ANCIEN : « Et ici, les serpents ont un nom peu aimable. Lisons. »
 
 > **Savoir [D]** : Darnell & Manassa Darnell (2018, p. 550) décrivent cette scène comme « semblable » à la scène 3 du registre supérieur. Dans les deux cas, six figures font face à six serpents. Mais les rapports s'inversent : en haut, les serpents portent et protègent des dieux qui se relèvent ; en bas, les serpents sortent du sol face à des déesses dont les mains font tomber sur eux des lignes de lumière. Ce jeu de reflets entre registres est typique de la seconde face.
 
-#### Planche 186 : feu, cuisson, brûlure
+#### Planche 186 : Feu, cuisson, brûlure
 
 *Fonction : Lire · Statut : [T] · Pied de planche : Darnell & Manassa Darnell 2018, p. 550 à 551*
 
@@ -6609,17 +6618,17 @@ L'ANCIEN : « Remarquez : ce ne sont pas leurs bâ, ni la lumière, qui entrent.
 
 > **Savoir [T]** : Chaque déesse porte dans le ventre un disque surmonté d'une étoile, que les auteurs lisent comme le mot « Heure » (Darnell & Manassa Darnell 2018, p. 551). L'annotation le confirme : « leurs heures » entrent dans leurs corps. Les serpents, eux, s'appellent tous « Mauvais de visage ». Les noms des déesses associent le feu et l'est, là où le soleil se lève. Nous traduisons ici de l'anglais : le sens exact de chaque nom égyptien reste à contrôler.
 
-#### Planche 187 : l'eau et la lumière
+#### Planche 187 : L'eau et la lumière
 
 *Fonction : Comprendre · Statut : [H] [R] · Pied de planche : Darnell 2004, p. 56 et n. 97 ; Darnell & Manassa Darnell 2018, p. 527*
 
 **Case 1** (flash sur la première face : relevé de la scène 3, lignes en zigzag sous des groupes de signes) :
 
-LÉGENDE : « Rappel : première face, scène 3 (CH2-F1-S03), lignes en zigzag [D]. »
+LÉGENDE : « Rappel : première face, scène 3 (CH2-F1-S03 ; scène 4 en 2018), lignes en zigzag [D]. »
 
 **Case 2** (l'Ancien lit Darnell) :
 
-L'ANCIEN : « Pour ces zigzags, Darnell parle d'"une autre comparaison de l'eau et de la lumière". Il propose un jeu de mots : *sny.t*, "averse", et *sni*, "encercler". »
+L'ANCIEN : « Pour ces zigzags, Darnell parle d'"une autre comparaison de l'eau et de la lumière". Jeu de mots proposé : *šny.t*, "averse", et *šni*, "encercler". »
 
 **Case 3** (Bana) :
 
@@ -6639,7 +6648,7 @@ L'ANCIEN : « Darnell et Manassa Darnell y voient la punition par le feu des for
 
 > **Savoir [H]** : Darnell rapproche, d'une face à l'autre, deux images où la lumière se comporte comme de l'eau : les zigzags de la première face, scène 3, et les lignes qui tombent des mains des déesses de la seconde face, scène 8 (Darnell 2004, p. 56 et n. 97). En 2018, Darnell & Manassa Darnell précisent que cette lumière serait une punition ardente contre les formes d'Apophis, le serpent du chaos (p. 527, d'après Gaber 2015) [H].
 
-#### Planche 188 : un geste de mère ?
+#### Planche 188 : Un geste de mère ?
 
 *Fonction : Approfondir · Statut : [H] [?] · Pied de planche : Darnell & Manassa Darnell 2018, p. 527, n. 7 ; Darnell 2004, p. 37*
 
@@ -6673,7 +6682,7 @@ LA PISTEUSE : « Probable. Mais Darnell n'a pas écrit "scène 8" à cette page.
 
 > **Savoir [H] [?]** : Le geste *nyny* est un salut rituel [E]. Darnell & Manassa Darnell (2018, p. 527, n. 7) y voient le salut de la mère céleste au fils qui revient, et rappellent que l'eau versée apparaît aussi dans des scènes de défaite d'Apophis (variantes tardives de l'Amdouat, 7e heure, d'après Régen 2015). Une même image peut donc accueillir le soleil et anéantir ses ennemis. Que la scène 8 soit la « destruction finale du chaos à l'est » mentionnée par Darnell 2004 (p. 37) est notre déduction [?].
 
-#### Planche 189 : six heures qui voyagent
+#### Planche 189 : Six heures qui voyagent
 
 *Fonction : Comparer et débattre · Statut : [C] [?] · Pied de planche : Darnell & Manassa Darnell 2018, p. 545 à 546, 550 à 551*
 
@@ -6701,7 +6710,7 @@ L'ANCIEN : « Bonne mémoire. Le livre tisse ses fils d'une scène à l'autre. �
 
 > **Savoir [C]** : La seconde face fonctionne par échos. Le mot « Voyageur » étiquette les oiseaux-bâ de la scène 1 et réapparaît devant les déesses de la scène 8 (Darnell & Manassa Darnell 2018, p. 544 et 551). Les six serpents de la scène 3 protègent ; les six de la scène 8 sont « Mauvais de visage ». Lire ces correspondances comme une opposition volontaire est tentant ; c'est une interprétation à présenter comme telle [?].
 
-#### Planche 190 : atelier, trier les noms
+#### Planche 190 : Atelier, trier les noms
 
 *Fonction : Atelier corrigé · Statut : [T] [E] · Pied de planche : Darnell & Manassa Darnell 2018, p. 550 à 551*
 
@@ -6729,21 +6738,21 @@ L'ANCIEN : « Vous voyez : on trie, on relie, mais on garde le point d'interroga
 
 > **Savoir [E]** : Les noms des dieux de l'au-delà décrivent souvent leur fonction ou leur lieu [E]. Trier ces noms est un bon premier pas pour comprendre une scène sans lire les signes. Mais ce tri repose sur une traduction anglaise retraduite en français : « cuisson » et « brûlure » peuvent rendre des mots égyptiens proches. Il faudra vérifier les termes sur Darnell 2004, p. 142 à 149 [RELEVÉ À FAIRE].
 
-### Scène 9 : la mandorle, fin ou recommencement ? (pl. 191 à 196 · CH2-F2-S09 · Darnell 2004, pl. 14, p. 149 à 162 ; Darnell & Manassa Darnell 2018, scène 18, p. 551 à 552)
+### Scène 9 : La mandorle, fin ou recommencement ? (pl. 191 à 196 · CH2-F2-S09 · Darnell 2004, pl. 14, p. 149 à 162 ; Darnell & Manassa Darnell 2018, scène 18, p. 551 à 552)
 
 **Dossier scientifique**
 
-*Identification.* Extrémité gauche de la seconde face, sur toute la hauteur des trois registres (Darnell & Manassa Darnell 2018, p. 551 : « Registres 1 à 3 ») [D]. Darnell 2004 la publie sur sa pl. 14 et indique que, dans cette section, le parallélisme se fait entre niveaux : on la lit **de haut en bas** (Darnell 2004, p. 37) [D]. Selon Darnell, les deux scènes d'ouverture qu'il propose (extrême droite de la première face, extrême gauche de la seconde) se trouvent toutes deux du côté des portes de la chapelle (p. 37) [D].
+*Identification.* Extrémité gauche de la seconde face, sur toute la hauteur des trois registres (Darnell & Manassa Darnell 2018, p. 551 : « Registres 1 à 3 ») [D]. Darnell 2004 la publie sur sa pl. 14 et indique que, dans cette section, le parallélisme se fait entre niveaux : on la lit **de haut en bas** (Darnell 2004, p. 37) [D]. Selon Darnell, les deux scènes d'ouverture qu'il propose (extrême droite de la première face, extrême gauche de la seconde) se trouvent toutes deux du côté des portes de la chapelle (p. 36) [D].
 
 *Description* [D] (Darnell 2004, p. 7 et 37 ; Darnell & Manassa Darnell 2018, p. 551 à 552) :
 
 - forme générale de **mandorle** aplatie en haut et en bas, bordée de doubles lignes courbes ;
 - au milieu de chaque côté, un disque solaire contenant un oiseau-bâ à tête de bélier, bras levés en adoration ;
 - des paires de bras sortent des lignes de sol, paumes vers l'extérieur, comme pour bercer les disques ; en bas, étiquette « Bras destructeurs » ;
-- deux avant-trains de taureaux allongés, tournés vers l'extérieur ; en bas, étiquette « Longue-corne » ; sur chaque tête, une déesse debout, bras levés ;
+- deux avant-trains de taureaux allongés par moitié (quatre en tout), tournés vers l'extérieur ; en bas, étiquette « Longue-corne » ; sur chaque tête, une déesse debout, bras levés ;
 - la moitié supérieure est **inversée** (Darnell 2004, p. 7) ;
 - en bas, au centre, un grand bras humain plié, « Bras de Rê », entouré par un serpent ;
-- en haut, un serpent forme une sorte de chapelle autour d'une figure momiforme barbue à couronne blanche, Osiris selon Darnell (« Osiris en haut pour la nuit, le bras et le disque de Rê en bas pour le matin », p. 37) [H].
+- en haut, un serpent forme une sorte de chapelle autour d'une figure momiforme barbue à couronne blanche, Osiris selon Darnell (« Osiris en haut pour la nuit, le bras et le disque de Rê en bas pour le matin », p. 36) [H].
 
 *Texte* [T, Darnell & Manassa Darnell 2018, p. 552, trad. française nôtre] :
 
@@ -6753,15 +6762,15 @@ L'ANCIEN : « Vous voyez : on trie, on relie, mais on garde le point d'interroga
 
 Translittérations : [RELEVÉ À FAIRE : Darnell 2004, p. 149 à 162].
 
-*Commentaire.* La scène réunit les deux pôles du cycle solaire : selon Darnell & Manassa Darnell, elle représente « les nœuds supérieur et inférieur, oriental et occidental » du cycle, « la totalité » des trajets souterrain et diurne du soleil (2018, p. 524) [H]. Les oiseaux-bâ dans des disques partent de cette scène vers la droite (Darnell 2004, p. 37) [D].
+*Commentaire.* La scène réunit les deux pôles du cycle solaire : selon Darnell & Manassa Darnell, elle représente « les nœuds supérieur et inférieur, oriental et occidental » du cycle, « la totalité » des trajets souterrain et diurne du soleil (2018, p. 524) [H]. Les oiseaux-bâ dans des disques partent de cette scène vers la droite (Darnell 2004, p. 36) [D].
 
-*Débats et lectures concurrentes.* Hornung (1981, MDAIK 37, p. 222 à 223) y voyait une **scène de clôture** (d'après Darnell 2004, p. 37, n. 3) [H]. Darnell 2004 y voit « au moins dans une certaine mesure une autre scène d'ouverture », car son plus proche parallèle ouvre la composition du plafond du couloir G de Ramsès VI [H]. En 2018, Darnell & Manassa Darnell l'appellent « image de conclusion », tout en maintenant qu'elle est « aussi, dans une certaine mesure, une autre scène d'ouverture », ce qui permet de lire le traité depuis chaque extrémité vers le Rê-Osiris central, « manifestation de *perpetuum mobile* » (p. 524 à 525) [H].
+*Débats et lectures concurrentes.* Hornung (1981, MDAIK 37, p. 222 à 223) y voyait une **scène de clôture** (d'après Darnell 2004, p. 36, n. 3) [H]. Darnell 2004 y voit « au moins dans une certaine mesure une autre scène d'ouverture », car son plus proche parallèle ouvre la composition du plafond du couloir G de Ramsès VI ; la scène « montre finalement à nouveau l'entrée du soleil dans la Douat » (p. 36 à 37) [H]. En 2018, Darnell & Manassa Darnell l'appellent « image de conclusion », tout en maintenant qu'elle est « aussi, dans une certaine mesure, une autre scène d'ouverture », ce qui permet de lire le traité depuis chaque extrémité vers le Rê-Osiris central, « manifestation de *perpetuum mobile* » (p. 524 à 525) [H].
 
-*Ce qui reste à vérifier.* Lecture de Hornung 1981 dans le texte ; le compte rendu critique de Quack (WdO 35, 2005, p. 22 à 47, signalé par Morsi 2019, p. 108, n. 45) [RELEVÉ À FAIRE]. La phrase de Darnell 2004 (p. 37) qui commence par « la scène de l'extrême gauche montre finalement à nouveau l'entrée… » est coupée dans notre copie numérisée ; la fin (p. 37 à 38) est à relire.
+*Ce qui reste à vérifier.* Lecture de Hornung 1981 dans le texte ; le compte rendu critique de Quack (WdO 35, 2005, p. 22 à 47, signalé par Morsi 2019, p. 108, n. 45) [RELEVÉ À FAIRE].
 
-*Références.* Darnell 2004, p. 6 à 7 et 37 à 38 ; Darnell & Manassa Darnell 2018, p. 491, 523 à 527, 546 à 547, 551 à 553 ; Morsi 2019, p. 108, n. 45 ; Piankoff & Rambova 1955, p. 94 et fig. 42.
+*Références.* Darnell 2004, p. 6 à 7 et 36 à 38 ; Darnell & Manassa Darnell 2018, p. 491, 523 à 527, 546 à 547, 551 à 553 ; Morsi 2019, p. 108, n. 45 ; Piankoff & Rambova 1955, p. 94 et fig. 42.
 
-#### Planche 191 : une scène à lire la tête en bas
+#### Planche 191 : Une scène à lire la tête en bas
 
 *Fonction : Observer · Statut : [D] [R] · Pied de planche : Darnell 2004, p. 7 et 37, pl. 14 ; Darnell & Manassa Darnell 2018, p. 551 à 552*
 
@@ -6793,7 +6802,7 @@ L'ANCIEN : « Vous anticipez. Mais vous anticipez comme Darnell. Patience. »
 
 > **Savoir [D]** : La scène 9 se lit de haut en bas, contrairement au reste de la seconde face, lue en bandes horizontales (Darnell 2004, p. 37 à 38). Elle a la forme d'une mandorle bordée de doubles lignes. Darnell & Manassa Darnell (2018, p. 551 à 552) y décrivent deux disques à oiseau-bâ, des « Bras destructeurs », des taureaux « Longue-corne » portant des déesses, un « Bras de Rê » en bas et, en haut, une momie à couronne blanche enfermée par un serpent.
 
-#### Planche 192 : trois petites phrases
+#### Planche 192 : Trois petites phrases
 
 *Fonction : Lire · Statut : [T] [D] · Pied de planche : Darnell & Manassa Darnell 2018, p. 552*
 
@@ -6823,9 +6832,9 @@ L'ANCIEN : « Toute la question de cette scène est là. Ouverture ou fin. »
 
 > **Savoir [T]** : Les trois textes de la scène 9 associent le roi à Osiris (« L'Osiris, le roi… ») et à l'Ennéade, le groupe des neuf grands dieux [E]. Le texte central salue un être qui « entre » en portant la lumière ; le texte du bas évoque des êtres qui ne peuvent voir sa lumière, protégés par les déesses (Darnell & Manassa Darnell 2018, p. 552). Traduction française établie sur l'anglais ; les signes restent à relever.
 
-#### Planche 193 : clôture ou seconde ouverture ?
+#### Planche 193 : Clôture ou seconde ouverture ?
 
-*Fonction : Comprendre (et ouverture du débat final de la Partie VI) · Statut : [H] [?] · Pied de planche : Darnell 2004, p. 37, n. 3 ; Darnell & Manassa Darnell 2018, p. 524 à 525*
+*Fonction : Comprendre (et ouverture du débat final de la Partie VI) · Statut : [H] [?] · Pied de planche : Darnell 2004, p. 36, n. 3 ; Darnell & Manassa Darnell 2018, p. 524 à 525*
 
 **Case 1** (plan large, une table coupée en deux par un ruban : à gauche une pancarte « FIN », à droite « DÉBUT ») :
 
@@ -6833,11 +6842,11 @@ RÉCITATIF : « Deux grands égyptologues, une même scène, deux lectures. »
 
 **Case 2** (vignette portrait, à gauche, d'après photographie publiée, droits à vérifier) : Erik Hornung, sans bulle.
 
-LÉGENDE : « Erik Hornung (1981, MDAIK 37, p. 222 à 223) : la partie gauche de la seconde face est une scène de clôture (d'après Darnell 2004, p. 37) [H]. »
+LÉGENDE : « Erik Hornung (1981, MDAIK 37, p. 222 à 223) : la partie gauche de la seconde face est une scène de clôture (d'après Darnell 2004, p. 36) [H]. »
 
 **Case 3** (vignette portrait, à droite) : John C. Darnell, sans bulle.
 
-LÉGENDE : « John C. Darnell (2004, p. 37) : son plus proche parallèle ouvre le plafond du couloir G de Ramsès VI ; c'est donc, « au moins dans une certaine mesure », une autre scène d'ouverture [H]. »
+LÉGENDE : « John C. Darnell (2004, p. 36) : son plus proche parallèle ouvre le plafond du couloir G de Ramsès VI ; c'est donc, « au moins dans une certaine mesure », une autre scène d'ouverture [H]. »
 
 **Case 4** (Bana, entre les deux pancartes) :
 
@@ -6853,11 +6862,11 @@ LÉGENDE : « Lecture de Darnell & Manassa Darnell 2018 (p. 525) : on entre dans
 
 LA PISTEUSE : « Donc la fin est aussi un début. C'est ce qu'on appelle *perpetuum mobile*. »
 
-L'ANCIEN : « Un mouvement perpétuel. Pour ce terme latin, Darnell renvoie à un article de Philippe Derchain. »
+L'ANCIEN : « Un mouvement perpétuel. Ce terme latin, Darnell l'emprunte ailleurs à Philippe Derchain. »
 
-> **Savoir [H] [?]** : Hornung lisait la scène 9 comme une fin. Darnell (2004, p. 37) y voit aussi un début : son meilleur parallèle ouvre une autre version du même livre, chez Ramsès VI, et les oiseaux-bâ à tête de bélier en partent vers la droite. En 2018, Darnell & Manassa Darnell la nomment scène de conclusion, tout en y voyant un *perpetuum mobile* : le traité se lit depuis chaque extrémité vers le Rê-Osiris géant. Pour la notion de *perpetuum mobile*, Darnell renvoie à Ph. Derchain, « Perpetuum mobile », OLP 6 à 7 (1975 à 1976), p. 153 à 161 [E].
+> **Savoir [H] [?]** : Hornung lisait la scène 9 comme une fin. Darnell (2004, p. 36) y voit aussi un début : son meilleur parallèle ouvre une autre version du même livre, chez Ramsès VI, et les oiseaux-bâ à tête de bélier en partent vers la droite. En 2018, Darnell & Manassa Darnell la nomment scène de conclusion, tout en y voyant un *perpetuum mobile* : le traité se lit depuis chaque extrémité vers le Rê-Osiris géant. Darnell emprunte la notion à Ph. Derchain, « Perpetuum mobile », OLP 6 à 7 (1975 à 1976), p. 153 à 161 (Darnell 2004, p. 46, n. 40) [E].
 
-#### Planche 194 : le cousin du couloir G
+#### Planche 194 : Le cousin du couloir G
 
 *Fonction : Approfondir · Statut : [C] [D] [H] · Pied de planche : Darnell 2004, p. 6 à 7 ; Darnell & Manassa Darnell 2018, p. 524 à 528, 553*
 
@@ -6889,9 +6898,9 @@ L'ANCIEN : « Oui. Et c'est par ces cousines que Darnell soutient que les deux f
 
 > **Savoir [C]** : Darnell (2004, p. 6 à 7) relève des éléments communs aux trois versions du « Livre de l'unité solaire-osirienne » : chapelle de Toutânkhamon, plafond du couloir G de Ramsès VI, paroi énigmatique de Ramsès IX. Têtes de taureau et déesses dos à dos se retrouvent à l'extrême gauche du couloir G, avec quatre têtes au lieu de deux. Pour Darnell & Manassa Darnell (2018, p. 523), ce ne sont pas des copies d'une même œuvre mais « trois constructions variantes » d'un même modèle.
 
-#### Planche 195 : le grand débat, qu'est-ce que ce livre ?
+#### Planche 195 : Le grand débat, qu'est-ce que ce livre ?
 
-*Fonction : Comparer et débattre (conclusion de la Partie VI) · Statut : [H] [T] [?] · Pied de planche : Piankoff & Rambova 1955, p. 94 et Barta 1985 (cités par Darnell 2004, p. 37, n. 1 et 2) ; Darnell 2004, p. 6 et 37 ; Darnell & Manassa Darnell 2018, p. 523 à 525 ; Morsi 2019, p. 108, n. 45*
+*Fonction : Comparer et débattre (conclusion de la Partie VI) · Statut : [H] [T] [?] · Pied de planche : Piankoff & Rambova 1955, p. 94 et Barta 1985 (cités par Darnell 2004, p. 36, n. 1 et 2) ; Darnell 2004, p. 6 et 37 ; Darnell & Manassa Darnell 2018, p. 523 à 525 ; Morsi 2019, p. 108, n. 45*
 
 **Case 1** (pleine largeur, une longue table de séminaire ; cinq chevalets portent cinq cartons, chacun avec un nom et une date) :
 
@@ -6899,11 +6908,11 @@ RÉCITATIF : « Fin du voyage sur la seconde face. Reste la grande question : qu
 
 **Case 2** (carton 1, portrait de Piankoff d'après photographie publiée, droits à vérifier ; aucune bulle pour lui) :
 
-LÉGENDE : « Piankoff (1955) : les deux faces représentent « probablement des extraits d'une composition cosmologique inconnue traitant de la création et du remplissage nocturne du disque solaire par le feu » (Piankoff & Rambova 1955, p. 94, cité par Darnell 2004, p. 37) [T] [H]. »
+LÉGENDE : « Piankoff (1955) : les deux faces représentent « probablement des extraits d'une composition cosmologique inconnue traitant de la création et du remplissage nocturne du disque solaire par le feu » (Piankoff & Rambova 1955, p. 94, cité par Darnell 2004, p. 36) [T] [H]. »
 
 **Case 3** (carton 2) :
 
-LÉGENDE : « Barta (1985) : un livre « conservé seulement de façon fragmentaire en deux sections », connu jusqu'ici uniquement par la tombe de Toutânkhamon (cité par Darnell 2004, p. 37, n. 1 ; trad. de l'allemand nôtre) [T] [H]. Hornung (article « Ein aenigmatisches Unterweltsbuch », JSSEA 13, 1983 ; et MDAIK 37, 1981) : la partie gauche de la seconde face est une scène de clôture [H]. »
+LÉGENDE : « Barta (1985) : un livre « conservé seulement de façon fragmentaire en deux sections », connu jusqu'ici uniquement par la tombe de Toutânkhamon (cité par Darnell 2004, p. 36, n. 1 ; trad. de l'allemand nôtre) [T] [H]. Hornung (MDAIK 37, 1981, cité par Darnell 2004, p. 36, n. 3) : la partie gauche de la seconde face est une scène de clôture [H]. »
 
 **Case 4** (carton 3, Darnell 2004) :
 
@@ -6921,9 +6930,9 @@ LA PISTEUSE : « Si. Darnell refuse certaines lectures de Quack, mot à mot, dan
 
 L'ANCIEN : « Voilà ce qu'on sait : un livre, deux faces, un roi. Voilà ce qu'on suppose : son nom, son début, sa fin. »
 
-> **Savoir [?]** : Aucune lecture n'a gagné définitivement. Piankoff voyait une cosmologie du feu solaire ; Barta et Hornung, un livre énigmatique propre à Toutânkhamon ; Darnell, la première version connue d'un modèle partagé avec Ramsès VI et Ramsès IX, lisible depuis ses deux extrémités. Le désaccord est parfois précis : en 2018, Darnell & Manassa Darnell jugent « intenable » une lecture de Quack pour un nom du couloir G (p. 553, n. 47). Un débat scientifique vivant se mesure à ces corrections argumentées.
+> **Savoir [?]** : Aucune lecture n'a gagné définitivement. Piankoff voyait une cosmologie du feu solaire ; Barta, un livre connu jusqu'alors par la seule tombe de Toutânkhamon ; Hornung, une scène finale de clôture ; Darnell, la première version connue d'un modèle partagé avec Ramsès VI et Ramsès IX, lisible depuis ses deux extrémités. Le désaccord est parfois précis : en 2018, Darnell & Manassa Darnell jugent « intenable » une lecture de Quack pour un nom du couloir G (p. 553, n. 47). Un débat scientifique vivant se mesure à ces corrections argumentées.
 
-#### Planche 196 : atelier final, classer les affirmations
+#### Planche 196 : Atelier final, classer les affirmations
 
 *Fonction : Atelier corrigé (clôture de la Partie VI) · Statut : [D] [T] [H] [?] [R] · Pied de planche : synthèse des scènes 6 à 9 ; Darnell 2004 ; Darnell & Manassa Darnell 2018*
 
@@ -6967,17 +6976,17 @@ Jusqu'ici, le lecteur a regardé deux grands panneaux dorés à plat. Mais la de
 | --- | --- | --- | --- |
 | Ensemble | Deuxième des quatre chapelles dorées ; forme du sanctuaire *pr-wr* de Haute-Égypte ; Musée du Caire n° 1321 (numéro donné par Darnell) ; numéro de fouille Carter 237 | Darnell 2004, p. 36 ; Griffith Institute, série TAA i.3.25 | [D] |
 | Face extérieure longue 1 (« panneau extérieur gauche » chez Darnell, p. 11 n. 42) | Première moitié du Livre de l'unité solaire-osirienne : neuf scènes lues en bandes verticales de droite à gauche ; grand Rê-Osiris central entouré par le serpent Mehen ; étiquette horizontale en écriture normale (pl. 4A) ; annotations en écriture normale (scènes 1 et 2) ; texte horizontal en écriture normale devant le grand personnage, sur la protection du roi défunt contre les messagers divins indésirables (Darnell p. 6) ; la plupart des extraits du Livre des Morts | Darnell 2004, p. 36 à 38, 45, 52, 78 à 80, pl. 2 et 4 à 8 ; Piankoff & Rambova 1955, fig. 41 | [D] [T] |
-| Face extérieure longue 2 (« panneau extérieur droit » chez Morsi 2019, fig. 84) | Seconde moitié, presque entièrement cryptographique ; lecture en bandes horizontales de gauche à droite ; thèmes du matin (têtes rendues, destruction du chaos à l'est, résurrection) ; étiquette au coin supérieur droit (pl. 6B) | Darnell 2004, p. 36 à 38, pl. 3, 6B, 9 à 14 ; Piankoff & Rambova 1955, fig. 42 | [D] ; texte de l'étiquette [RELEVÉ À FAIRE : Darnell 2004 pl. 6B et commentaire correspondant] |
-| Extraits du Livre des Morts sur l'extérieur | Présents, surtout sur la face 1, en écriture normale ; numéros de chapitres non identifiés dans les pages lues | Darnell 2004, p. 6 et 37 | [D] ; chapitres [RELEVÉ À FAIRE : Beinlich, GM 102, 1988, p. 7 à 18 ; Piankoff & Rambova 1955, p. 120 à 125 et 127 à 131] |
-| Petit côté des portes (extérieur) | Les deux scènes d'ouverture de la composition (extrême droite de la face 1, extrême gauche de la face 2) sont situées à l'extrémité où se trouvent les portes | Darnell 2004, p. 36 | [D] ; décor des battants [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Piankoff 1951-1952] |
+| Face extérieure longue 2 (« panneau extérieur droit » chez Morsi 2019, fig. 84) | Seconde moitié, presque entièrement cryptographique ; lecture en bandes horizontales de gauche à droite ; thèmes du matin (têtes rendues, destruction du chaos à l'est, résurrection) ; étiquette au coin supérieur droit (pl. 6B) | Darnell 2004, p. 36 à 38, pl. 3, 6B, 9 à 14 ; Piankoff & Rambova 1955, fig. 42 | [D] ; étiquette : probablement le texte de conclusion du registre 1, en clair, adressé au roi (2018, p. 546) [?] [RELEVÉ À FAIRE : Darnell 2004 pl. 6B] |
+| Extraits du Livre des Morts sur l'extérieur | Surtout sur la face 1, en écriture normale. Chapitres (numérotation des scènes de 2004) : 27 (à gauche de la scène 3), 17 (à gauche de la scène 4), 1 (à gauche de la scène 5), 29 (à gauche de la scène 8, contre les messagers divins), 26 (à droite de la scène 9) | Darnell 2004, p. 6 et 37 ; Darnell & Manassa Darnell 2018, p. 538 à 544 | [D] ; détail [RELEVÉ À FAIRE : Beinlich, GM 102, 1988, p. 7 à 18] |
+| Petit côté des portes (extérieur) | Les deux scènes d'ouverture de la composition (extrême droite de la face 1, extrême gauche de la face 2) sont situées à l'extrémité où se trouvent les portes | Darnell 2004, p. 36 | [D] ; décor des battants [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Piankoff 1951 à 1952] |
 | Battants des portes (faces intérieures) | Non documenté dans les sources lues | aucune | [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Darnell 2004 ne les édite pas dans les pages lues] |
 | Fermeture des portes | Sceau et cordelette du « second naos intérieur » (objet Carter 237.a ; Caire JE 60666) | Griffith Institute, fiche 237.a ; Carter 1927, vol. 2, p. 33 et 44, pl. LX | [D] |
-| Paroi du fond (extérieur et intérieur) | Non documenté dans les sources lues | aucune | [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Piankoff 1951-1952] |
-| Toit (dessus et plafond intérieur) | Non documenté dans les sources lues | aucune | [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Piankoff 1951-1952] |
+| Paroi du fond (extérieur et intérieur) | Non documenté dans les sources lues | aucune | [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Piankoff 1951 à 1952] |
+| Toit (dessus et plafond intérieur) | Non documenté dans les sources lues | aucune | [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Piankoff 1951 à 1952] |
 | Panneau intérieur droit | Une version du chapitre 148 du Livre des Morts | Darnell 2004, p. 72 et n. 170 à 171 (renvoie à Piankoff & Rambova 1955, pl. 42, colonnes 8 à 9 depuis la gauche) | [D] ; texte complet [RELEVÉ À FAIRE] |
 | Panneau intérieur gauche | Non documenté dans les sources lues | aucune | [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Beinlich 1988] |
 | Marques de montage | Existence d'une étude des signes de construction extérieurs des chapelles | Darnell 2004, p. 36 n. 1 (cite M. Bell, JEA 76, 1990, p. 107 à 124) | [D] ; contenu [RELEVÉ À FAIRE : Bell 1990] |
-| Photographies d'archives | Photographies de la deuxième chapelle par Harry Burton, prises au Musée égyptien du Caire, saison hiver 1932-1933 ; notes de Carter pour une publication scientifique | Griffith Institute, TAA i.3.25 (fiches i.3.25.25 et i.3.25.43) | [D] |
+| Photographies d'archives | Photographies de la deuxième chapelle par Harry Burton, prises au Musée égyptien du Caire, probablement à l'hiver 1932 à 1933 ; notes de Carter pour une publication scientifique | Griffith Institute, TAA i.3.25 (fiches i.3.25.25 et i.3.25.43) | [D] |
 
 ### Planche 197 : La chapelle tourne sur elle-même
 
@@ -7043,7 +7052,7 @@ L'ANCIEN : « Deux numéros, deux systèmes : celui du musée, celui du fouilleu
 
 **Case 1** (flash-back sépia, plan large) : une salle du Musée égyptien du Caire, hiver. Harry Burton derrière un grand appareil photographique sur trépied, face à un panneau doré dressé. Aucune bulle pour lui.
 
-RÉCITATIF : « Le Caire, saison d'hiver 1932-1933. Harry Burton photographie la deuxième chapelle au musée. »
+RÉCITATIF : « Le Caire, probablement l'hiver 1932 à 1933. Harry Burton photographie la deuxième chapelle au musée. »
 
 **Case 2** (sépia, gros plan) : un tirage photographique collé sur une feuille de carnet, avec une annotation manuscrite illisible au crayon.
 
@@ -7051,7 +7060,7 @@ LÉGENDE : « Fiche TAA i.3.25.25 : photographie de Burton, « note pour publica
 
 **Case 3** (présent, plan moyen) : la Pisteuse sur l'ordinateur, page du catalogue en ligne.
 
-LA PISTEUSE : « Soixante-treize pages dans cette série. Mais les légendes ne disent pas quelle face est photographiée. »
+LA PISTEUSE : « Soixante-treize numéros dans cette série. Rares sont les légendes qui disent quelle face est photographiée. »
 
 **Case 4** (plan rapproché) : l'Ancien montre une ligne à l'écran.
 
@@ -7065,19 +7074,19 @@ BANA : « Attends, attends… Même Carter se trompait dans ses chapelles ? »
 
 LA PISTEUSE : « Alors on suit le numéro, pas le nom. »
 
-> **Savoir [D] [?]** : Le Griffith Institute (Oxford) conserve les notes de Howard Carter et les photographies de Harry Burton. La série TAA i.3.25 concerne la deuxième chapelle (objet 237) ; la fiche i.3.25.25 décrit une photographie de Burton prise au Musée égyptien du Caire, saison hiver 1932-1933. Le catalogue signale que Carter utilise le bon numéro (237) mais nomme l'objet « troisième chapelle », et l'inverse se produit pour la série voisine (TAA i.3.26). Le dépouillement complet des 73 pages, face par face, reste [RELEVÉ À FAIRE : Griffith Institute, TAA i.3.25.1 à 73].
+> **Savoir [D] [?]** : Le Griffith Institute (Oxford) conserve les notes de Howard Carter et les photographies de Harry Burton. La série TAA i.3.25 concerne la deuxième chapelle (objet 237) ; la fiche i.3.25.25 décrit une photographie de Burton prise au Musée égyptien du Caire, probablement à l'hiver 1932 à 1933 ; le verso de i.3.25.43 renvoie à Piankoff, *Chapelles* 2, pl. IV. Le catalogue signale que Carter utilise le bon numéro (237) mais nomme l'objet « troisième chapelle », et l'inverse se produit pour la série voisine (TAA i.3.26). Le dépouillement complet des 73 pages, face par face, reste [RELEVÉ À FAIRE : Griffith Institute, TAA i.3.25.1 à 73].
 
 ### Planche 200 : Qui a publié quoi
 
 *Fonction : historiographie · Statut : [D] [H] · Pied de planche : Darnell 2004, p. 6, 11, 36*
 
-**Case 1** (plan large) : une étagère de bibliothèque ; cinq volumes mis en avant, dos lisibles mais sans titre inventé, simplement des dates : 1949, 1951-1952, 1955, 1983, 2004.
+**Case 1** (plan large) : une étagère de bibliothèque ; cinq volumes mis en avant, dos lisibles mais sans titre inventé, simplement des dates : 1949, 1951 à 1952, 1955, 1983, 2004.
 
 L'ANCIEN : « Cinq étapes. Je vous les donne dans l'ordre. »
 
 **Case 2** (vignette portrait, sépia) : Alexandre Piankoff, d'après photographie publiée [droits à vérifier]. Sans bulle.
 
-LÉGENDE : « Piankoff : *Les chapelles de Tout-Ankh-Amon* (Le Caire, 1951-1952), puis avec N. Rambova, *The Shrines of Tut-Ankh-Amon* (1955). »
+LÉGENDE : « Piankoff : *Les chapelles de Tout-Ankh-Amon* (Le Caire, 1951 à 1952), puis avec N. Rambova, *The Shrines of Tut-Ankh-Amon* (1955). »
 
 **Case 3** (vignette portrait) : Étienne Drioton [droits à vérifier]. Sans bulle.
 
@@ -7097,7 +7106,7 @@ BANA : « Et pour les portes et le toit, c'est lequel ? »
 
 LA PISTEUSE : « Piankoff et Rambova. Les seuls qui ont tout publié en planches. On ne les a pas encore ouverts. »
 
-> **Savoir [D]** : La publication de référence de l'ensemble des quatre chapelles reste Piankoff & Rambova (1955), qui reproduisent les deux faces énigmatiques en figures 41 et 42 ; Darnell (2004) reprend ces dessins comme planches 2 et 3. Drioton (1949) et Hornung (1983) ont abordé brièvement la cryptographie de la deuxième chapelle. Darnell précise dans sa préface que son livre reprend sa thèse de 1995, citée entre-temps par Hornung. Pour les surfaces autres que les longs côtés extérieurs, il faut revenir à Piankoff : [RELEVÉ À FAIRE : Piankoff 1951-1952 et Piankoff & Rambova 1955, planches des portes, du toit et de l'intérieur].
+> **Savoir [D]** : La publication de référence de l'ensemble des quatre chapelles reste Piankoff & Rambova (1955), qui reproduisent les deux faces énigmatiques en figures 41 et 42 ; Darnell (2004) reprend ces dessins comme planches 2 et 3. Drioton (1949) et Hornung (1983) ont abordé brièvement la cryptographie de la deuxième chapelle. Darnell précise dans sa préface que son livre reprend sa thèse de 1995, citée entre-temps par Hornung. Pour les surfaces autres que les longs côtés extérieurs, il faut revenir à Piankoff : [RELEVÉ À FAIRE : Piankoff 1951 à 1952 et Piankoff & Rambova 1955, planches des portes, du toit et de l'intérieur].
 
 ### Planche 201 : Face extérieure 1, vue d'ensemble
 
@@ -7111,7 +7120,7 @@ LÉGENDE : « Face 1, lue en quatre bandes verticales, de droite à gauche, chaq
 
 BANA : « Je commence à gauche, comme en français ! »
 
-LA PISTEUSE : « Raté. Les figures regardent vers la droite. On part de là. »
+LA PISTEUSE : « Raté. Darnell lit cette face de droite à gauche, en bandes verticales. »
 
 **Case 3** (gros plan sur le relevé) : le grand personnage momiforme central, serpent enroulé au-dessus de la tête et sous les pieds.
 
@@ -7153,7 +7162,7 @@ BANA : « Un Amdouat ? Mais tu m'as dit que ce n'était pas l'Amdouat ! »
 
 L'ANCIEN : « Le titre dit « ce qui est dans la Douat ». C'est une étiquette de genre, pas forcément le livre connu sous ce nom. »
 
-> **Savoir [T]** : Traduction française faite sur la traduction anglaise de Darnell (2004, p. 38) ; l'étiquette figure en pl. 4A. Le texte, en écriture normale, présente la composition comme un monument offert par le roi à « son père Rê-Horakhty » et l'appelle *imy.t-Dꜣ.t*, « ce qui est dans la Douat ». Darnell renvoie à Piankoff (1964) et Hornung (1961) pour l'emploi de cette formule comme titre de compositions religieuses. L'« Igeret » est un nom du monde inférieur [E]. Translittération complète : [RELEVÉ À FAIRE : Darnell 2004, p. 38, l'OCR consulté est illisible].
+> **Savoir [T]** : Traduction française faite sur la traduction anglaise de Darnell (2004, p. 38) ; l'étiquette figure en pl. 4A. Le texte, en écriture normale, présente la composition comme un monument offert par le roi à « son père Rê-Horakhty » et l'appelle *imy.t-Dꜣ.t*, « ce qui est dans la Douat ». Darnell renvoie à Piankoff (1964) et Hornung (1961) pour l'emploi de cette formule comme titre de compositions religieuses. L'« Igeret » est un nom du monde inférieur [E]. Translittération complète : [RELEVÉ À FAIRE : Darnell 2004, p. 38, OCR bruité, à contrôler sur le PDF].
 
 ### Planche 203 : Deux phrases en clair
 
@@ -7183,7 +7192,7 @@ BANA : « Donc au milieu du code secret, il y a des phrases que n'importe quel s
 
 L'ANCIEN : « Exactement. Et ces phrases claires servent de clés pour lire les phrases cryptées voisines. »
 
-> **Savoir [D] [T]** : Darnell (2004, p. 52) range ces deux annotations parmi les textes en écriture normale (*Normalschrift*) de la face 1. Traduction française d'après sa traduction anglaise. La déesse aux bras levés est écrite avec une variante graphique du signe A30 de la liste de Gardiner (homme debout en adoration), selon Darnell. Ces phrases claires sont précieuses : Darnell s'en sert pour vérifier la lecture d'un texte crypté voisin qui dit la même chose (voir planche 205).
+> **Savoir [D] [T]** : Darnell (2004, p. 52) range ces deux annotations parmi les textes en écriture normale (*Normalschrift*) de la face 1. Traduction française d'après son anglais ; Darnell & Manassa Darnell (2018, p. 537) inversent la position des deux déesses. La déesse aux bras levés est écrite avec une variante graphique du signe A30 de la liste de Gardiner (homme debout en adoration), selon Darnell. Ces phrases claires sont précieuses : Darnell s'en sert pour vérifier la lecture d'un texte crypté voisin qui dit la même chose (voir planche 205).
 
 ### Planche 204 : Les extraits du Livre des Morts
 
@@ -7199,17 +7208,17 @@ BANA : « Facile, on lit les numéros de chapitres et c'est réglé ! »
 
 **Case 3** (gros plan) : le carnet de la Pisteuse, colonne « chapitre » remplie de points d'interrogation.
 
-LA PISTEUSE : « Les pages qu'on a lues ne donnent pas les numéros. Donc je n'écris rien. »
+LA PISTEUSE : « Darnell 2004 ne les donne pas. Darnell et Manassa Darnell 2018, si : chapitres 27, 17, 1, 29 et 26. »
 
 **Case 4** (plan rapproché) : l'Ancien montre une note de bas de page.
 
-L'ANCIEN : « Darnell renvoie à Beinlich, 1988 : « Le Livre des Morts chez Toutânkhamon ». C'est là qu'il faut chercher. »
+L'ANCIEN : « Et Darnell renvoie à Beinlich, 1988 : « Le Livre des Morts chez Toutânkhamon ». Pour le détail, c'est là. »
 
 **Case 5** (plan moyen) : Bana boude un peu, puis sourit.
 
-BANA : « D'accord. Case vide, adresse notée. Je commence à aimer les cases vides. »
+BANA : « D'accord. Case remplie, adresse notée. Je commence à aimer les sources. »
 
-> **Savoir [D] [?]** : D'après Darnell (2004, p. 6 et 37), la composition de la deuxième chapelle est cryptographique, sauf quelques étiquettes et plusieurs citations du Livre des Morts en écriture normale, surtout sur la face 1 ; la face 2 est presque entièrement énigmatique. Il renvoie à H. Beinlich, « Das Totenbuch bei Tutanchamun », *GM* 102 (1988), p. 7 à 18, et à H. Guksch, *GM* 104 (1988). L'identification des chapitres reste : [RELEVÉ À FAIRE : Beinlich 1988 ; Piankoff & Rambova 1955, p. 120 à 125].
+> **Savoir [D] [?]** : D'après Darnell (2004, p. 6 et 37), la composition de la deuxième chapelle est cryptographique, sauf quelques étiquettes et plusieurs citations du Livre des Morts en écriture normale, surtout sur la face 1 ; la face 2 est presque entièrement énigmatique. Il renvoie à H. Beinlich, « Das Totenbuch bei Tutanchamun », *GM* 102 (1988), p. 7 à 18, et à H. Guksch, *GM* 104 (1988). Darnell & Manassa Darnell (2018, p. 538 à 544) identifient les chapitres 27, 17, 1, 29 et 26 (scènes 3, 4, 5, 8 et 9 de 2004). Détail : [RELEVÉ À FAIRE : Beinlich 1988].
 
 ### Planche 205 : Le cercle de texte
 
@@ -7221,11 +7230,11 @@ RÉCITATIF : « 1949. Drioton travaille sur une copie « nette », où les signe
 
 **Case 2** (gros plan sur la copie) : trois signes encadrés ensemble.
 
-RÉCITATIF : « Il y lit trois signes comme le mot *ı͗tn*, « disque solaire ». »
+RÉCITATIF : « Il y lit trois signes comme le mot *itn*, « disque solaire ». »
 
 **Case 3** (présent, gros plan sur le fac-similé) : les mêmes signes, mais disposés en cercle autour d'un poteau à tête de bélier encadré par Isis et Nephthys.
 
-LA PISTEUSE : « Sur le fac-similé, le troisième signe commence une autre ligne. Le mot n'existe pas. »
+LA PISTEUSE : « Sur le fac-similé, le troisième signe est le deuxième du premier mot d'une autre ligne. Le mot n'existe pas. »
 
 **Case 4** (plan rapproché) : flèche courbe dessinée par la Pisteuse, sens inverse des aiguilles d'une montre.
 
@@ -7237,7 +7246,7 @@ BANA : « Le texte tourne autour du dieu comme les déesses ! »
 
 **Case 6** (gros plan) : la Pisteuse écrit en majuscules dans son carnet : « TOUJOURS LE FAC-SIMILÉ ».
 
-> **Savoir [D] [H]** : Ce texte se trouve dans le coin supérieur droit du panneau extérieur gauche (face 1). Drioton (1949) l'avait lu sur une copie linéaire. Darnell (2004, p. 11) montre, fac-similé à l'appui, que le signe pris pour la fin de *ı͗tn* ouvre une nouvelle ligne. Il lit une annotation cryptée signifiant « elles sont autour de lui (en protection) », confirmée par la phrase parallèle en clair juste en dessous. La leçon : une copie qui « range » les signes peut détruire l'information.
+> **Savoir [D] [H]** : Ce texte se trouve dans le coin supérieur droit du panneau extérieur gauche (face 1). Drioton (1949) l'avait lu sur une copie linéaire. Darnell (2004, p. 11) montre, fac-similé à l'appui, que le signe pris pour la fin de *itn* est le deuxième signe du premier mot d'une nouvelle ligne. Il lit une annotation cryptée signifiant « elles sont autour de lui (en protection) », confirmée par la phrase parallèle en clair juste en dessous. La leçon : une copie qui « range » les signes peut détruire l'information.
 
 ### Planche 206 : Face extérieure 2, vue d'ensemble
 
@@ -7295,7 +7304,7 @@ BANA : « C'est ta devise ? »
 
 LA PISTEUSE : « C'est la nôtre, maintenant. »
 
-> **Savoir [D] [?]** : La liste des planches de Darnell (2004) mentionne pour la planche 6B : « Face 2, étiquette du coin supérieur droit ». Par comparaison avec l'étiquette de la face 1 (planche 202), on peut s'attendre à une formule d'en-tête, mais ce n'est qu'une attente [?], pas une lecture. Le contenu doit être relevé dans le commentaire de Darnell sur la face 2 (p. 102 et suivantes) et sur le dessin de Piankoff & Rambova (fig. 42). La planche est volontairement laissée ouverte.
+> **Savoir [D] [?]** : La liste des planches de Darnell (2004) mentionne pour la planche 6B : « Face 2, étiquette du coin supérieur droit ». La face 2 se lit de gauche à droite : ce coin est la fin du registre 1. Darnell & Manassa Darnell (2018, p. 546) y signalent deux colonnes en clair qui concluent le registre en s'adressant au roi ; l'identification avec la planche 6B est probable [?]. À relever dans le commentaire de Darnell (p. 102 et suivantes) et sur Piankoff & Rambova (fig. 42). La planche est volontairement laissée ouverte.
 
 ### Planche 208 : Le côté des portes
 
@@ -7315,13 +7324,13 @@ BANA : « Donc on entre par les portes, et les deux récits partent de là, chac
 
 **Case 4** (encart, deux vignettes portrait) : Hornung à gauche, Darnell à droite. Pas de bulles.
 
-LÉGENDE : « Hornung (1981) : la scène de gauche de la face 2 est une scène de clôture. Darnell (2004) : c'est au moins en partie une seconde scène d'ouverture. »
+LÉGENDE : « Hornung (1981, via Darnell) : scène de clôture. Darnell (2004) : au moins en partie une seconde ouverture. »
 
 **Case 5** (plan rapproché) : l'Ancien, ton prudent.
 
 L'ANCIEN : « L'emplacement près des portes est un argument de Darnell. Ce n'est pas une preuve à lui seul. »
 
-> **Savoir [D] [H] [?]** : Darnell (2004, p. 36) remarque que les deux scènes qu'il interprète comme ouvertures des deux moitiés de la composition se trouvent à l'extrémité de la chapelle qui porte les portes. Il ajoute que les oiseaux-*bꜣ* à tête de bélier, dans des disques, partent de la scène la plus à gauche de la face 2 vers la droite. Hornung (« Zu den Schlußszenen der Unterweltsbücher », *MDAIK* 37, 1981) voyait au contraire dans cette scène une clôture. Le débat reste ouvert [?].
+> **Savoir [D] [H] [?]** : Darnell (2004, p. 36) remarque que les deux scènes qu'il interprète comme ouvertures des deux moitiés de la composition se trouvent à l'extrémité de la chapelle qui porte les portes. Il ajoute que les oiseaux-*bꜣ* à tête de bélier, dans des disques, partent de la scène la plus à gauche de la face 2 vers la droite. Hornung (*MDAIK* 37, 1981, connu ici seulement par Darnell 2004, p. 36 n. 3) voyait au contraire dans cette scène une clôture. Le débat reste ouvert [?].
 
 ### Planche 209 : Les portes et leur sceau
 
@@ -7329,7 +7338,7 @@ L'ANCIEN : « L'emplacement près des portes est un argument de Darnell. Ce n'es
 
 **Case 1** (flash-back sépia, plan moyen) : chambre funéraire, lumière de lampe. Devant des portes dorées fermées, une cordelette nouée et un bouchon d'argile scellé. Carter et un assistant à distance, sans bulle.
 
-RÉCITATIF : « Chambre funéraire, deuxième saison de fouille, 1923-1924. »
+RÉCITATIF : « Chambre funéraire, deuxième saison de fouille, 1923 à 1924. »
 
 **Case 2** (sépia, gros plan) : le sceau d'argile intact sur la cordelette.
 
@@ -7347,9 +7356,9 @@ L'ANCIEN : « La fiche dit seulement : sceau et cordelette. Le récit de l'ouver
 
 **Case 5** (plan moyen) : deux battants dessinés en gris, sans décor.
 
-LÉGENDE : « Décor des battants : [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Piankoff 1951-1952]. »
+LÉGENDE : « Décor des battants : [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Piankoff 1951 à 1952]. »
 
-> **Savoir [D]** : Le catalogue en ligne du Griffith Institute enregistre sous le numéro 237.a un « sceau et cordelette du second naos intérieur », trouvé dans la chambre funéraire pendant la deuxième saison (1923-1924), aujourd'hui au Caire (JE 60666). Il renvoie au volume 2 de Carter (1927), pages 33 et 44, planche LX. Les sources lues ne décrivent pas le décor des battants : il ne sera dessiné qu'après consultation des planches de Piankoff. Le dessin des portes reste gris en maquette.
+> **Savoir [D]** : Le catalogue en ligne du Griffith Institute enregistre sous le numéro 237.a un « sceau et cordelette du second naos intérieur », trouvé dans la chambre funéraire pendant la deuxième saison (1923 à 1924), aujourd'hui au Caire (JE 60666). Il renvoie au volume 2 de Carter (1927), pages 33 et 44, planche LX. Les sources lues ne décrivent pas le décor des battants : il ne sera dessiné qu'après consultation des planches de Piankoff. Le dessin des portes reste gris en maquette.
 
 ### Planche 210 : Que mettre sur une case vide ?
 
@@ -7407,7 +7416,7 @@ BANA : « Deux possibilités. Zéro certitude. »
 
 LA PISTEUSE : « Trois cases dans mon tableau : contenu, source, statut. Les trois disent « à faire ». »
 
-> **Savoir [?]** : Pour la paroi du fond, extérieure comme intérieure, les sources lues pour cette bible (Darnell 2004 jusqu'à la page 81 environ, Morsi 2019, catalogue du Griffith Institute) ne fournissent aucune description. La case reste : [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Piankoff 1951-1952 ; photographies Burton TAA i.3.25]. Il ne faut pas transposer ici le décor d'une autre chapelle du même ensemble sans vérification.
+> **Savoir [?]** : Pour la paroi du fond, extérieure comme intérieure, les sources lues pour cette bible (Darnell 2004 jusqu'à la page 81 environ, Morsi 2019, catalogue du Griffith Institute) ne fournissent aucune description. La case reste : [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Piankoff 1951 à 1952 ; photographies Burton TAA i.3.25]. Il ne faut pas transposer ici le décor d'une autre chapelle du même ensemble sans vérification.
 
 ### Planche 212 : Le toit
 
@@ -7427,7 +7436,7 @@ L'ANCIEN : « Le décor céleste des plafonds existe ailleurs dans les tombes ro
 
 **Case 4** (insert) : deux colonnes dans le carnet : « toit, dessus » et « toit, plafond intérieur ». Les deux portent la mention « relevé à faire ».
 
-LÉGENDE : « [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Piankoff 1951-1952]. »
+LÉGENDE : « [RELEVÉ À FAIRE : Piankoff & Rambova 1955 ; Piankoff 1951 à 1952]. »
 
 **Case 5** (plan moyen) : Bana, mi-déçu, mi-amusé.
 
@@ -7463,7 +7472,7 @@ BANA : « Pourquoi il cite ça au milieu d'une scène de la face 1 ? »
 
 L'ANCIEN : « Parce qu'un dieu de la face 1 s'appelle « Rouge de visage ». Il cherche ailleurs le même rouge. »
 
-> **Savoir [D] [T]** : En commentant le nom qu'il traduit « Rouge de visage » (translittération : [RELEVÉ À FAIRE : Darnell 2004, p. 71 à 72, OCR consulté peu lisible]), dans la scène 5 de la face 1, Darnell (2004, p. 72) cite le chapitre 148 du Livre des Morts, « dont une version figure sur le panneau intérieur droit de cette deuxième chapelle », et renvoie à Piankoff & Rambova (1955), planche 42, colonnes 8 à 9. Traduction française de l'extrait d'après l'anglais de Darnell. Attention : Darnell appelle « pl. 42 » cette planche de l'intérieur, à ne pas confondre avec la « fig. 42 » de la face 2 extérieure.
+> **Savoir [D] [T]** : En commentant le nom qu'il traduit « Rouge de visage » (*Tms-ḥr* d'après l'OCR, [À VÉRIFIER : Darnell 2004, p. 72, PDF]), dans la scène 5 de la face 1, Darnell (2004, p. 72) cite le chapitre 148 du Livre des Morts, « dont une version figure sur le panneau intérieur droit de cette deuxième chapelle », et renvoie à Piankoff & Rambova (1955), planche 42, colonnes 8 à 9. Traduction française de l'extrait d'après l'anglais de Darnell. Attention : Darnell appelle « pl. 42 » cette planche de l'intérieur, à ne pas confondre avec la « fig. 42 » de la face 2 extérieure.
 
 ### Planche 214 : Le soleil rouge
 
@@ -7479,7 +7488,7 @@ L'ANCIEN : « Darnell lit le nom « Rouge de visage » comme une allusion au mou
 
 **Case 3** (plan rapproché) : la Pisteuse lit sa transcription.
 
-LA PISTEUSE : « Il cite la Litanie de Rê : « Jubilation à toi, toi le rouge, bâ rouge qui ouvre l'Occident ». »
+LA PISTEUSE : « Il cite la Litanie de Rê : « Jubilation à toi, toi de rougeur, bâ rouge qui ouvre l'Occident ». »
 
 **Case 4** (plan moyen) : Bana relie les deux cercles d'une flèche courbe.
 
@@ -7505,7 +7514,7 @@ LA PISTEUSE : « Elles ne sont pas « sans rien ». Elles sont « sans relevé d
 
 **Case 3** (plan rapproché) : l'Ancien montre une référence.
 
-L'ANCIEN : « Beinlich a étudié le Livre des Morts chez Toutânkhamon en 1988. S'il y a d'autres chapitres à l'intérieur, c'est là. »
+L'ANCIEN : « Beinlich a étudié le Livre des Morts chez Toutânkhamon en 1988. Pour d'autres chapitres intérieurs, c'est là. »
 
 **Case 4** (insert) : le tableau d'inventaire avec trois lignes surlignées en jaune.
 
@@ -7555,7 +7564,7 @@ L'ANCIEN : « Trois versions du même livre. Comparons la place de l'écriture c
 
 **Case 2** (gros plan, première photo) : nombreuses pastilles vertes « clair ».
 
-LA PISTEUSE : « Toutânkhamon : étiquettes et extraits du Livre des Morts en clair. Le plus de texte lisible. »
+LA PISTEUSE : « Toutânkhamon : étiquettes et extraits du Livre des Morts en clair, plus nombreux qu'ailleurs. »
 
 **Case 3** (gros plan, deuxième photo) : presque aucune pastille verte.
 
@@ -7569,9 +7578,9 @@ LA PISTEUSE : « Ramsès IX : le registre inférieur mélange les deux. »
 
 BANA : « Alors la chapelle, c'est la version la plus facile à lire ? »
 
-L'ANCIEN : « La plus aidée. Les phrases claires sont des rampes d'accès. »
+L'ANCIEN : « Pas forcément : Ramsès IX a de grandes parties en clair. Mais ses étiquettes aident. »
 
-> **Savoir [D] [C]** : Selon Darnell (2004, p. 33 à 34), les trois versions du Livre de l'unité solaire-osirienne sont presque entièrement cryptographiques, sans mélange de mots en clair à l'intérieur des textes énigmatiques, sauf dans le registre inférieur du mur de Ramsès IX. Les étiquettes et extraits du Livre des Morts non cryptés sont « plus nombreux » sur la deuxième chapelle de Toutânkhamon, et « presque absents » au plafond du couloir G de Ramsès VI. La chapelle offre donc le plus de points d'appui au déchiffreur.
+> **Savoir [D] [C]** : Selon Darnell (2004, p. 33 à 34), les trois versions du Livre de l'unité solaire-osirienne sont presque entièrement cryptographiques, sans mélange de mots en clair à l'intérieur des textes énigmatiques, sauf dans le registre inférieur du mur de Ramsès IX. Les étiquettes et extraits du Livre des Morts non cryptés sont « plus nombreux » sur la deuxième chapelle de Toutânkhamon, et « presque absents » au plafond du couloir G de Ramsès VI. Mais chez Ramsès IX, de grandes parties sont en cryptographie partielle ou en écriture normale (p. 33).
 
 ### Planche 218 : La carte complète
 
@@ -7597,7 +7606,7 @@ L'ANCIEN : « Voilà ce qu'on sait : les deux longs côtés. Voilà ce qu'on sup
 
 ### Planche 219 : Comment on comble un trou
 
-*Fonction : méthode · Statut : [E] · Pied de planche : Darnell 2004, p. 10 à 11*
+*Fonction : méthode · Statut : [E] · Pied de planche : Darnell 2004, p. 10 à 13*
 
 **Case 1** (plan large) : bibliothèque d'égyptologie, tables, lampes vertes. Le trio entre avec une liste.
 
@@ -7617,9 +7626,9 @@ BANA : « Étape quatre : les études spécialisées. Beinlich pour le Livre des
 
 **Case 5** (plan moyen) : l'Ancien pose la main sur la pile.
 
-L'ANCIEN : « Étape cinq, la plus dure : vérifier que la lecture colle à l'image. Darnell en fait son dernier critère. »
+L'ANCIEN : « Étape cinq : vérifier que la lecture s'accorde avec le genre du texte, et avec l'image. Darnell y insiste. »
 
-> **Savoir [E]** : Darnell (2004, p. 10 à 11) énonce quatre garde-fous pour lire un texte crypté : observer la fréquence des signes et de leurs valeurs ; comprendre comment une valeur dérive d'un signe ; respecter la position réelle des signes sur l'original, d'où l'importance des fac-similés ; enfin vérifier que le contenu s'accorde avec le genre de texte et avec l'image qu'il accompagne. Ce sont aussi les étapes que le lecteur devra suivre pour compléter l'inventaire de la chapelle.
+> **Savoir [E]** : Darnell (2004, p. 10 à 11) énonce quatre garde-fous pour lire un texte crypté : observer la fréquence des signes et de leurs valeurs ; comprendre comment une valeur dérive d'un signe ; respecter la position réelle des signes sur l'original, d'où l'importance des fac-similés ; enfin vérifier que le contenu s'accorde avec la composition et le genre de texte ; il ajoute (p. 12 à 13) que la lecture doit coïncider avec l'image accompagnée. Ce sont aussi les étapes que le lecteur devra suivre pour compléter l'inventaire de la chapelle.
 
 ### Planche 220 : Atelier, clair ou crypté ?
 
@@ -7645,15 +7654,15 @@ LA PISTEUSE : « Source ? Vérifie la 5. »
 
 **Case 5** (encart corrigé, fond crème) :
 
-LÉGENDE : « Corrigé : 1 clair (Darnell p. 38). 2 clair (p. 52). 3 crypté (p. 11). 4 clair, texte du Livre des Morts (p. 72). 5 crypté : signes surtout idéographiques (p. 78 à 80). 6 non vérifié : relevé à faire (pl. 6B). »
+LÉGENDE : « Corrigé : 1 clair (Darnell p. 38). 2 clair (p. 52). 3 crypté (p. 11). 4 clair, texte du Livre des Morts (p. 72). 5 crypté : signes surtout idéographiques (p. 78 à 80). 6 probablement clair (2018, p. 546), à vérifier (pl. 6B). »
 
 **Case 6** (plan rapproché) : Bana rit.
 
 BANA : « La 6, c'était un piège ! »
 
-L'ANCIEN : « Non. C'était la vraie réponse : on ne sait pas encore. »
+L'ANCIEN : « Non. La vraie réponse : probablement clair, mais pas encore vérifié. »
 
-> **Savoir [D]** : Darnell (2004, p. 78 à 80) note que la légende accompagnant le grand personnage central de la face 1 est « atypique » : seul un signe y est lu phonétiquement, les autres sont des idéogrammes. Il la lit *dwꜣ wnwn Rꜥ ı͗tn pw wnwn*, « Adoration du tournoyant : le tournoyant, c'est Rê, le disque solaire » (trad. française d'après l'anglais). Un exercice honnête peut contenir une réponse « on ne sait pas » : c'est même une compétence à part entière.
+> **Savoir [D]** : Darnell (2004, p. 78 à 80) note que la légende accompagnant le grand personnage central de la face 1 est « atypique » : seul un signe y est lu phonétiquement, les autres sont des idéogrammes. Il la lit *dwꜣ wnwn Rꜥ/itn pw wnwn*, « Adoration du tournoyant : le tournoyant, c'est Rê (ou : le disque solaire) » (trad. française d'après l'anglais). Un exercice honnête peut contenir une réponse « on ne sait pas » : c'est même une compétence à part entière.
 
 ## Partie VIII : L'union de Rê et d'Osiris (planches 221 à 244)
 
@@ -7743,7 +7752,7 @@ BANA : « Je peux choisir celle que je préfère ? »
 
 LA PISTEUSE : « Non. Tu peux dire qui défend laquelle, et avec quels textes. »
 
-> **Savoir [?]** : Ces quatre étiquettes sont une grille de lecture pédagogique construite pour cette bande dessinée [E] ; elles ne sont pas des écoles nommées ainsi par les chercheurs. Les planches suivantes rattachent chaque lecture à des textes et à des auteurs lus : Darnell (2004) pour l'union à l'horizon oriental ; Niwiński et Smith, cités par Morsi (2019, p. 106), pour l'union temporaire ou le « cycle » ; Morsi lui-même pour la distinction des deux dieux dans l'Amdouat. Certaines lectures peuvent se combiner.
+> **Savoir [?]** : Ces quatre étiquettes sont une grille de lecture pédagogique construite pour cette bande dessinée [E] ; elles ne sont pas des écoles nommées ainsi par les chercheurs. Les planches suivantes rattachent chaque lecture à des textes et à des auteurs lus : Darnell (2004) pour l'union à l'horizon oriental ; Niwiński et Smith, cités par Morsi (2019, p. 106), pour l'union temporaire ou le « cycle » ; Morsi lui-même pour la distinction des deux dieux dans l'Amdouat. La lecture « bâ et corps » est un rapprochement de la bible [C].
 
 ### Planche 224 : Le géant étiqueté « Rê »
 
@@ -7759,9 +7768,9 @@ LA PISTEUSE : « Légende du serpent du haut : *mḥn*, « Mehen ». Ça, c'est 
 
 **Case 3** (gros plan sur les colonnes devant et derrière la figure) :
 
-L'ANCIEN : « Légende de la figure, répétée deux fois : *dwꜣ wnwn Rꜥ ı͗tn pw wnwn*. »
+L'ANCIEN : « Légende de la figure, répétée deux fois : *dwꜣ wnwn Rꜥ/itn pw wnwn*. »
 
-L'ANCIEN : « « Adoration du tournoyant : le tournoyant, c'est Rê, le disque solaire. » »
+L'ANCIEN : « « Adoration du tournoyant : le tournoyant, c'est Rê (ou : le disque solaire). » »
 
 **Case 4** (plan moyen) : Bana pointe la silhouette.
 
@@ -7771,7 +7780,7 @@ BANA : « Mais il a le corps d'Osiris ! Momie, bandelettes… »
 
 L'ANCIEN : « Darnell en tire sa thèse : c'est Rê et Osiris au moment où ils se combinent, à l'horizon oriental. »
 
-> **Savoir [D] [T] [H]** : Selon Darnell (2004, p. 78 à 80), les légendes du grand personnage central sont difficiles, sauf celle du serpent Mehen. Il lit la légende de la figure *dwꜣ wnwn Rꜥ ı͗tn pw wnwn*, « Adoration du tournoyant : le tournoyant, c'est Rê / le disque solaire » (trad. française d'après l'anglais), et note que Piankoff lisait autrement le texte du serpent supérieur. Sa conclusion [H] : cette figure « osirienne d'apparence et étiquetée Rê » représente Rê et Osiris au moment de leur réunion à l'horizon oriental.
+> **Savoir [D] [T] [H]** : Selon Darnell (2004, p. 78 à 80), les légendes du grand personnage central sont difficiles, sauf celle du serpent Mehen. Il lit la légende de la figure *dwꜣ wnwn Rꜥ/itn pw wnwn*, « Adoration du tournoyant : le tournoyant, c'est Rê / le disque solaire » (trad. française d'après l'anglais), et note que Piankoff lisait autrement l'annotation placée dans l'ouroboros supérieur (*imn wnw.t*). Sa conclusion [H] : cette figure « osirienne d'apparence et étiquetée Rê » représente Rê et Osiris au moment de leur réunion à l'horizon oriental.
 
 ### Planche 225 : Le tournoyant dans ses serpents
 
@@ -7801,7 +7810,7 @@ L'ANCIEN : « La Partie IX vous parlera de Mehen. Ici, retenez le cercle. »
 
 ### Planche 226 : Les géants de Ramsès VI et de Ramsès IX
 
-*Fonction : Comparer · Statut : [D] [H] · Pied de planche : Darnell 2004, p. 6 à 7 et 12*
+*Fonction : Comparer · Statut : [D] [H] · Pied de planche : Darnell 2004, résumé, p. 6 à 7 et 12*
 
 **Case 1** (plan large) : trois silhouettes géantes côte à côte, en trait noir sur crème [R d'après les planches de Darnell].
 
@@ -7811,9 +7820,9 @@ L'ANCIEN : « Le même géant existe dans trois versions du livre. Regardez les 
 
 LÉGENDE : « Toutânkhamon, deuxième chapelle : momiforme, encerclé par Mehen. »
 
-**Case 3** (gros plan, silhouette 2) : momie debout, ithyphallique (traitée en silhouette sobre), un serpent dressé derrière elle.
+**Case 3** (gros plan, silhouette 2) : momie inclinée, ithyphallique (traitée en silhouette sobre), un serpent dressé derrière elle.
 
-LÉGENDE : « Ramsès IX, mur énigmatique : momiforme, ithyphallique ; le serpent Nehep en posture protectrice derrière lui. »
+LÉGENDE : « Ramsès IX, mur énigmatique : momiforme, incliné, ithyphallique ; le serpent Nehep en posture protectrice derrière lui. »
 
 **Case 4** (gros plan, silhouette 3, double) : un géant aux jambes de serpent ; un autre dont les bras sont formés par Isis et Nephthys.
 
@@ -7829,7 +7838,7 @@ BANA : « Des jambes de serpent… ça me rappelle quelque chose. »
 
 L'ANCIEN : « Abrasax. Darnell en fait l'ancêtre pharaonique. On y reviendra en Partie X. »
 
-> **Savoir [D] [H]** : D'après Darnell (2004, p. 6 à 7), chaque version porte une grande figure de Rê-Osiris : momiforme sur la chapelle de Toutânkhamon et sur le mur de Ramsès IX (où la divinité est ithyphallique, avec le serpent Nehep derrière elle) ; au plafond du couloir G de Ramsès VI, une fois à jambes de serpent, une fois avec Isis et Nephthys formant ses bras. Les pieds du géant sur la partie « linteau » de ce plafond sont des serpents dressés. Darnell (p. 12) identifie le géant à jambes de serpent comme l'ancêtre du magique Abrasax [H].
+> **Savoir [D] [H]** : D'après Darnell (2004, p. 6 à 7), chaque version porte une grande figure de Rê-Osiris : momiforme sur la chapelle de Toutânkhamon et sur le mur de Ramsès IX (où la divinité est ithyphallique, avec le serpent Nehep derrière elle) ; au plafond du couloir G de Ramsès VI, une fois à jambes de serpent, une fois avec Isis et Nephthys formant ses bras. Les pieds du géant sur la partie « linteau » de ce plafond sont des serpents dressés. Darnell (p. 12) nomme Abrasax le géant à jambes de serpent, et son résumé en fait l'ancêtre pharaonique [H].
 
 ### Planche 227 : Le nom du livre
 
@@ -7841,7 +7850,7 @@ LA PISTEUSE : « Ce titre, aucun Égyptien ne l'a écrit. C'est un nom moderne. 
 
 **Case 2** (plan rapproché) : l'Ancien.
 
-L'ANCIEN : « L'expression « unité solaire-osirienne » vient de Niwiński, en 1987-1988, pour la théologie thébaine de la XXIe dynastie. »
+L'ANCIEN : « L'expression « unité solaire-osirienne » vient de Niwiński, en 1987 à 1988, pour la théologie thébaine de la XXIe dynastie. »
 
 **Case 3** (plan moyen) : schéma en flèche : Nouvel Empire (trois versions royales) vers Troisième Période intermédiaire (papyrus funéraires).
 
@@ -7857,7 +7866,7 @@ L'ANCIEN : « C'est ce qu'il soutient : un livre « qui a engendré » les papyr
 
 LA PISTEUSE : « Hypothèse de Darnell. Et Quack a publié une recension critique en 2005. »
 
-> **Savoir [D] [H]** : Darnell (2004, p. 6 n. 22) emprunte l'expression « Solar-Osirian Unity » à A. Niwiński (*JEOL* 30, 1987-1988), qui l'employait pour une conception théologique surtout thébaine du début de la Troisième Période intermédiaire. Il appelle « Livre de l'unité solaire-osirienne » le modèle commun aux trois compositions royales, qu'il voit comme l'ancêtre de ces papyrus (p. 12) [H]. Morsi (2019, p. 107 n. 45) signale la recension critique de J. F. Quack (*WdO* 35, 2005, p. 22 à 47), dont le contenu reste [RELEVÉ À FAIRE].
+> **Savoir [D] [H]** : Darnell (2004, p. 6 n. 22) emprunte l'expression « Solar-Osirian Unity » à A. Niwiński (*JEOL* 30, 1987 à 1988), qui l'employait pour une conception théologique surtout thébaine du début de la Troisième Période intermédiaire. Il appelle « Livre de l'unité solaire-osirienne » le modèle commun aux trois compositions royales, qu'il voit comme l'ancêtre de ces papyrus (p. 12) [H]. Morsi (2019, p. 107 n. 45) signale la recension critique de J. F. Quack (*WdO* 35, 2005, p. 22 à 47), dont le contenu reste [RELEVÉ À FAIRE].
 
 ### Planche 228 : L'horizon oriental
 
@@ -7873,7 +7882,7 @@ RÉCITATIF : « Selon Darnell : lieu de l'union de Rê et d'Osiris, de la naissa
 
 **Case 3** (présent, plan rapproché) : l'Ancien lit le résumé de Darnell.
 
-L'ANCIEN : « Il écrit qu'Osiris et Rê, « hier et demain », y deviennent un au moment de la résurrection solaire. »
+L'ANCIEN : « Il écrirait qu'Osiris et Rê, « hier et demain », y deviennent un. Citation encore à vérifier. »
 
 **Case 4** (plan moyen) : Bana.
 
@@ -7883,7 +7892,7 @@ BANA : « Hier et demain ? Osiris, c'est hier ; Rê, c'est demain ? »
 
 LA PISTEUSE : « C'est sa formule. D'où il la tire, on le vérifiera dans le chapitre 17 du Livre des Morts. »
 
-> **Savoir [H]** : Dans le résumé de son livre, Darnell (2004) écrit que les traités se concentrent sur la « racine de l'horizon oriental », lieu de l'unification de Rê et d'Osiris, du triomphe final du soleil nocturne et du seigneur des morts, de la naissance ardente du nouveau soleil et de la destruction finale des damnés ; il y parle du pays où « Osiris et Rê, hier et demain, deviennent un ». Formulation exacte d'un éventuel texte source : [RELEVÉ À FAIRE : Livre des Morts, chapitre 17, éd. Allen 1974].
+> **Savoir [H]** : Dans le résumé de son livre, Darnell (2004) écrit que les traités se concentrent sur la « racine de l'horizon oriental », lieu de l'unification de Rê et d'Osiris, du triomphe final du soleil nocturne et du seigneur des morts, de la naissance ardente du nouveau soleil et de la destruction finale des damnés ; la formule « Osiris et Rê, hier et demain, deviennent un » lui est attribuée [?] [RELEVÉ À FAIRE : résumé complet de Darnell 2004, version imprimée ou ZORA]. Texte source éventuel : [RELEVÉ À FAIRE : Livre des Morts, chapitre 17, éd. Allen 1974].
 
 ### Planche 229 : Néfertari, la vignette
 
@@ -7935,11 +7944,11 @@ L'ANCIEN : « La préposition égyptienne *m* peut vouloir dire « dans » ou «
 
 **Case 5** (plan moyen) : la Pisteuse montre une base de données à l'écran.
 
-LA PISTEUSE : « Et la phrase est plus ancienne que Néfertari. Un papyrus du Louvre, règne d'Amenhotep II : *Rꜥw pw ḥtp m Wsı͗r*. »
+LA PISTEUSE : « Et la phrase est plus ancienne que Néfertari. Un papyrus du Louvre, XVIIIe dynastie : *Rꜥw pw ḥtp m Wsir*. »
 
 L'ANCIEN : « « C'est Rê qui repose en Osiris. » Chapitre 180. »
 
-> **Savoir [D] [T]** : McCarthy traduit les colonnes qui encadrent le Rê-Osiris de QV 66 : « This is Re who rests as/in Osiris, [this is] Osiris who rests as/in Re » ; elle précise qu'elles « déclarent sa nature syncrétique ». La base AES (éd. B. Backes, Thesaurus Linguae Aegyptiae) donne pour le chapitre 180 du papyrus Louvre N. 3073, daté d'Amenhotep II : *Rꜥ,w pw ḥtp m Wsjr*, traduit en allemand « Das ist Re, der in Osiris ruht ». Le verbe *ḥtp* signifie « reposer, être en paix, se coucher (pour le soleil) ».
+> **Savoir [D] [T]** : McCarthy traduit les colonnes qui encadrent le Rê-Osiris de QV 66 : « This is Re who rests as/in Osiris, [this is] Osiris who rests as/in Re » ; elle précise qu'elles « déclarent sa nature syncrétique ». La base AES (éd. B. Backes, Thesaurus Linguae Aegyptiae) donne pour le chapitre 180 du papyrus Louvre N. 3073 (Thoutmosis III ou Amenhotep II ; Louvre : Thoutmosis III) : *Rꜥw pw ḥtp m Wsir*, traduit en allemand « Das ist Re, der in Osiris ruht ». Le verbe *ḥtp* signifie « reposer, être en paix, se coucher (pour le soleil) ».
 
 ### Planche 231 : Litanie ou Livre des Morts ?
 
@@ -7983,7 +7992,7 @@ L'ANCIEN : « La Litanie de Rê dit : « Ta voix est juste contre tes ennemis, �
 
 **Case 3** (gros plan) : le mot translittéré au tableau.
 
-LA PISTEUSE : « *pn Wsı͗r dmḏw* : « ce Osiris, l'uni ». Le verbe *dmḏ* veut dire réunir, assembler. »
+LA PISTEUSE : « *pn Wsir dmḏw* : « ce Osiris, l'uni ». Le verbe *dmḏ* veut dire réunir, assembler. »
 
 **Case 4** (plan rapproché) : Bana, triomphant.
 
@@ -8025,7 +8034,7 @@ BANA : « Donc l'union serait devenue plus forte avec le temps ? »
 
 L'ANCIEN : « C'est la thèse de Niwiński, rapportée par Morsi. Je ne l'ai pas lue dans l'original. »
 
-> **Savoir [H] [T]** : Selon Morsi (2019, p. 106), A. Niwiński (*JEOL* 30, 1987-1988, p. 90 à 91) estime que l'Amdouat traite Rê et Osiris comme deux dieux séparés, que leur unité dans l'Amdouat et le Livre des Portes est temporaire, et qu'elle devient permanente dans le Livre des Cavernes et le Livre de la Terre. Morsi cite, d'après Roberson (2009), l'introduction d'une scène du Livre de la Terre : *ḏdw Rꜥ ꜥḳ=f ẖꜣt Imnty ḫnty Imntt*, « Parole de Rê quand il entre dans le cadavre de l'Occidental, premier de l'Occident » (trad. française d'après l'anglais).
+> **Savoir [H] [T]** : Selon Morsi (2019, p. 106), A. Niwiński (*JEOL* 30, 1987 à 1988, p. 90 à 91) estime que l'Amdouat traite Rê et Osiris comme deux dieux séparés, que leur unité dans l'Amdouat et le Livre des Portes est temporaire, et qu'elle devient permanente dans le Livre des Cavernes et le Livre de la Terre. Morsi cite, d'après Roberson (2009), l'introduction d'une scène du Livre de la Terre : *ḏdw Rꜥ ꜥq=f ẖꜣ.t Imn.ty ḫnty Imn.tt*, « Parole de Rê quand il entre dans le cadavre de l'Occidental, premier de l'Occident » (trad. française d'après l'anglais).
 
 ### Planche 234 : Lecture 3, deux dieux distincts
 
@@ -8051,7 +8060,7 @@ BANA : « Donc dans l'Amdouat, Rê passe à côté d'Osiris, sans fusionner ? »
 
 L'ANCIEN : « C'est la lecture de Morsi. À la deuxième heure, Rê parle à Osiris comme à un autre dieu. »
 
-> **Savoir [H] [T]** : Morsi (2019, p. 106) juge difficile de voir l'unité de Rê et d'Osiris dans les premières heures de l'Amdouat : à la deuxième heure, Rê s'adresse aux dieux, dont Osiris, qui sont donc distingués ; ce n'est qu'à la sixième heure que l'unité est évoquée, « de façon très indirecte ». Il cite le registre médian de cette heure : le grand dieu « rame dans ce champ, au voisinage du cadavre d'Osiris » (d'après Hornung, *Texte zum Amduat* II ; trad. française d'après l'anglais de Morsi). Ce constat rejoint, selon lui, la position de Niwiński.
+> **Savoir [H] [T]** : Morsi (2019, p. 106) juge difficile de voir l'unité de Rê et d'Osiris dans les premières heures de l'Amdouat : à la deuxième heure, Rê s'adresse aux dieux, dont Osiris, qui sont donc distingués ; ce n'est qu'à la sixième heure que l'unité est évoquée, « de façon très indirecte » (formule que Morsi tire de Smith, *Following Osiris*, p. 315). Il cite le registre médian de cette heure : le grand dieu « rame dans ce champ, au voisinage du cadavre d'Osiris » (d'après Hornung, *Texte zum Amduat* II ; trad. française d'après l'anglais de Morsi). Ce constat rejoint, selon lui, la position de Niwiński.
 
 ### Planche 235 : Lecture 4, un cycle plutôt qu'un super-dieu
 
@@ -8083,13 +8092,13 @@ L'ANCIEN : « Rapprochement intéressant. Mais c'est le vôtre : marquez-le [C].
 
 ### Planche 236 : Lecture 5, le bâ et le corps
 
-*Fonction : Comparer et débattre · Statut : [T] [E] · Pied de planche : Morsi 2019, p. 223 et 242 (Hornung, Conceptions of God)*
+*Fonction : Comparer et débattre · Statut : [T] [C] · Pied de planche : Morsi 2019, p. 222 et 242 (Assmann, Solar Religion, p. 141)*
 
 **Case 1** (plan large [R]) : un oiseau à tête humaine (le bâ) vole dans un ciel étoilé ; en bas, sous la terre, un corps momifié allongé.
 
 RÉCITATIF : « Reconstitution : le bâ en haut, le corps en bas. »
 
-**Case 2** (plan moyen) : l'Ancien lit un papyrus cité par Hornung.
+**Case 2** (plan moyen) : l'Ancien lit un hymne à Amon traduit par Assmann.
 
 L'ANCIEN : « Papyrus de Leyde I 350 : « son bâ est dans le ciel, son corps dans l'Occident, son image dans l'Héliopolis du Sud. » »
 
@@ -8105,21 +8114,21 @@ LÉGENDE : « Livre de la Terre : un bâ nommé « Bâ d'Osiris dans l'Occident 
 
 BANA : « Alors le soleil la nuit, c'est un bâ qui vient retrouver son corps ? »
 
-L'ANCIEN : « C'est une des lectures les plus répandues. Mais chaque texte la dit à sa façon. »
+L'ANCIEN : « C'est notre rapprochement, pas une thèse publiée sur Rê et Osiris. Marquez-le [C]. »
 
-> **Savoir [T] [E]** : Le bâ est une forme mobile de la personne, souvent figurée en oiseau à tête humaine [E]. Morsi (2019, p. 242) cite, d'après la traduction de Hornung, le papyrus Leyde I 350 : le bâ du dieu « est dans le ciel », son corps « dans l'Occident ». Il décrit aussi (p. 223) une scène du Livre de la Terre où un bâ nommé « Bâ d'Osiris dans l'Occident » fait face au « cadavre de Geb », au-dessus du « coffre mystérieux ». La lecture « bâ et corps » voit l'union comme la rencontre d'une âme solaire et d'un corps osirien.
+> **Savoir [T] [C]** : Le bâ, forme mobile de la personne, est souvent figuré en oiseau à tête humaine [E]. Morsi (2019, p. 242) cite, d'après la traduction d'Assmann, le papyrus Leyde I 350, hymne à Amon : le bâ du dieu « est dans le ciel », son corps « dans l'Occident » ; il s'en sert pour montrer qu'un dieu peut être lié à des lieux précis. Il décrit aussi (p. 222) une scène du Livre de la Terre où un « Bâ d'Osiris dans l'Occident » fait face au « cadavre de Geb », au-dessus du « coffre mystérieux ». Voir dans ces textes une lecture de l'union Rê-Osiris est un rapprochement de la bible [C].
 
 ### Planche 237 : La lumière qui habille les corps
 
 *Fonction : Approfondir · Statut : [D] [T] · Pied de planche : Morsi 2019, p. 120 et 191 (Darnell 2004, p. 132)*
 
-**Case 1** (relevé, trait noir sur crème) : face 2, registre inférieur : six dieux momiformes à couronne blanche ; devant chacun, un mât surmonté d'une étoile et d'un disque d'où sortent une tête de lion et un cobra crachant du feu vers la tête du dieu. [Décalque d'après Darnell pl. 12, droits à vérifier.]
+**Case 1** (relevé, trait noir sur crème) : face 2, registre inférieur : six dieux momiformes à couronne blanche ; devant chacun, une voile (un « mât » pour Morsi) portant étoile et disque, tête de félin et uraeus ; des lignes de lumière passent sur les couronnes. [Décalque d'après Darnell pl. 12, droits à vérifier.]
 
-LÉGENDE : « Face 2, scène 6 : les six dieux et leurs mâts de feu. »
+LÉGENDE : « Face 2, scène 6 (numérotation 2004) : les six dieux et leurs voiles (des « mâts » pour Morsi). »
 
 **Case 2** (encart texte) :
 
-LA PISTEUSE : « *nn n nṯrw m sḫr pn / ḥḏwt Rꜥ ḥbs(t) ẖꜣwt=sn / dwı͗=f bꜣw=sn / sn r=sn ꜥp=sn m-ḫtw(=f)*. »
+LA PISTEUSE : « *nn n nṯr.w m sḫr pn / ḥḏwt Rꜥ ḥbs(t) ẖꜣ.wt=sn / ḏwi=f bꜣ.w=sn / sn r=sn ꜥp=sn m-ḫtw(=f)*. »
 
 RÉCITATIF : « « Ces dieux sont sous cette forme : c'est la lumière de Rê qui habille leurs corps. Quand il appelle leurs bâ, ils passent derrière lui. » »
 
@@ -8135,7 +8144,7 @@ LÉGENDE : « Papyrus mythologiques des XXIe et XXIIe dynasties : la lumière de
 
 LA PISTEUSE : « Même idée, quelques siècles plus tard. Comparaison [C], pas preuve de filiation. »
 
-> **Savoir [D] [T]** : L'annotation de la face 2 (Darnell 2004, p. 132) est citée par Morsi (2019, p. 191) ; translittération de Morsi convertie en caractères Unicode, traduction française d'après son anglais. Morsi (p. 120) rapproche les papyrus mythologiques des XXIe et XXIIe dynasties : la lumière de Rê entre dans le corps d'Osiris dans sa chapelle, et une fois illuminé, le bâ d'Osiris peut suivre le dieu soleil. Il rappelle aussi l'épithète de Rê « celui qui illumine le cadavre » (p. 119).
+> **Savoir [D] [T]** : L'annotation de la face 2 (Darnell 2004, p. 132) est citée par Morsi (2019, p. 191) ; translittération de Morsi convertie en caractères Unicode, traduction française d'après son anglais. Morsi (p. 191) voit devant chaque dieu un « mât » et du feu ; Darnell & Manassa Darnell (2018, p. 549) y lisent une voile et des lignes de lumière. Dans un autre contexte, Morsi (p. 119 à 120) décrit les papyrus mythologiques où la lumière de Rê entre dans le corps d'Osiris : le rapprochement est nôtre [C].
 
 ### Planche 238 : La tête qui voyage
 
@@ -8161,11 +8170,11 @@ BANA : « Brrr. Perdre la tête, c'était un privilège ? »
 
 L'ANCIEN : « Pour Darnell, oui : la forme sans tête des morts bienheureux, qu'il appelle *akephalios*. Croyance « obscure », dit-il lui-même. »
 
-> **Savoir [H] [D]** : Darnell (2004, résumé) compte parmi les croyances « obscures » éclairées par ces textes la forme sans tête des morts bienheureux (*akephalios*), dont la tête voyage dans la barque du soleil jusqu'à être rattachée à la momie à l'extrémité orientale du monde inférieur. Dans l'introduction (p. 7), il décrit, au registre supérieur de la face 2, des momies sans tête avec des disques brillant dans leur cou, chacune avec une tête sur un disque devant elle. Le détail de sa démonstration (chap. 7) n'a pas été lu : [RELEVÉ À FAIRE : Darnell 2004, chap. 7].
+> **Savoir [H] [D]** : Darnell (2004, résumé) compte parmi les croyances « obscures » éclairées par ces textes la forme sans tête des morts bienheureux (*akephalios*), dont la tête voyage dans la barque du soleil jusqu'à être rattachée à la momie à l'extrémité orientale du monde inférieur. Dans l'introduction (p. 7), il décrit, au registre supérieur de la face 2, des momies sans tête avec des disques brillant dans leur cou, chacune avec une tête sur un disque devant elle. Le détail de sa démonstration n'a pas été lu : [RELEVÉ À FAIRE : Darnell 2004, chapitre à identifier ; le chap. 7 porte sur l'inversion] [?].
 
 ### Planche 239 : L'entrée à l'envers
 
-*Fonction : Approfondir · Statut : [H] [D] · Pied de planche : Darnell 2004, résumé et p. 7*
+*Fonction : Approfondir · Statut : [H] [D] · Pied de planche : Darnell 2004, résumé, p. 6 à 7*
 
 **Case 1** (fond bleu-noir [R]) : des silhouettes de défunts tombent dans la Douat tête en bas, comme des plongeurs.
 
@@ -8257,7 +8266,7 @@ L'ANCIEN : « Relisez l'étiquette : le roi fait ce livre comme monument « pour
 
 **Case 3** (gros plan sur la scène 2) :
 
-LA PISTEUSE : « Et le vœu en clair : « Puisses-tu vivre comme Rê, chaque jour ». Le « tu », c'est le roi défunt. »
+LA PISTEUSE : « Et le vœu en clair : « Puisses-tu vivre comme Rê, chaque jour ». Le « tu » serait-il le roi défunt ? »
 
 **Case 4** (fond bleu-noir [R]) : la silhouette du roi momifié dans ses quatre chapelles, et autour, le cycle du soleil qui tourne.
 
@@ -8331,7 +8340,7 @@ LA PISTEUSE : « Et si quelqu'un met C après F, il doit citer une source. »
 
 ## Partie IX : La science des serpents (planches 245 à 264)
 
-Sur la deuxième chapelle dorée de Toutânkhamon, deux serpents ferment un cercle autour de la tête et des pieds du grand dieu momiforme de la première face. Le serpent du haut porte un nom écrit en clair : Mehen (mḥn). C'est l'image que l'on présente souvent comme « le plus ancien ouroboros ». Cette partie enquête sur les serpents de l'au-delà égyptien (Mehen, Apophis, l'uræus), sur les vrais serpents d'Égypte que les artistes avaient sous les yeux, et sur la question qui fâche : ce cercle signifie-t-il vraiment « l'éternité » ? Bana veut une réponse simple. La Pisteuse veut des relevés. L'Ancien va leur montrer que la meilleure réponse tient en deux colonnes : ce qu'on sait, ce qu'on suppose. Sources principales : Darnell 2004 (pp. 6 à 7, 12, 23, 45, 78 à 80), Morsi 2019 (pp. 13 à 14, 43 à 44, 50, 95) et le résumé de la thèse de Reemes (UCLA, 2015).
+Sur la deuxième chapelle dorée de Toutânkhamon, deux serpents ferment un cercle autour de la tête et des pieds du grand dieu momiforme de la première face. Le serpent du haut porte un nom écrit en clair : Mehen (mḥn). C'est l'image que l'on présente souvent comme « le plus ancien ouroboros ». Cette partie enquête sur les serpents de l'au-delà égyptien (Mehen, Apophis, l'uræus), sur les vrais serpents d'Égypte que les artistes avaient sous les yeux, et sur la question qui fâche : ce cercle signifie-t-il vraiment « l'éternité » ? Bana veut une réponse simple. La Pisteuse veut des relevés. L'Ancien va leur montrer que la meilleure réponse tient en deux colonnes : ce qu'on sait, ce qu'on suppose. Sources principales : Darnell 2004 (pp. 6 à 7, 11 à 12, 23, 36 à 37, 45, 57, 78 à 80), Morsi 2019 (pp. 13 à 14, 43 à 44, 51, 96), Darnell & Manassa Darnell 2018 (pp. 13 à 14) et le résumé de la thèse de Reemes (UCLA, 2015).
 
 ### Planche 245 : Le bestiaire de la nuit
 
@@ -8415,7 +8424,7 @@ L'ANCIEN : « Elle a raison. Darnell écrit "Label to the upper uroboros : mḥn
 
 **Case 6** (insert, carnet) : deux lignes notées : « Haut : mḥn (lu, Darnell p. 78) [D] [T] » ; « Bas : même serpent ? [?] ».
 
-> **Savoir [T]** : Translittération et traduction données par Darnell (2004, p. 78) : étiquette du serpent supérieur, mḥn, « Mehen ». Le reste des légendes de la scène est, de son propre aveu, « quelque peu difficile à comprendre ». Dans l'introduction (p. 6), Darnell parle au singulier d'« un serpent Mehen » entourant la tête et les pieds du dieu. Que les deux anneaux soient un seul et même Mehen, ou deux serpents distincts, n'est donc pas tranché par l'étiquette elle-même : c'est une lecture d'ensemble [?]. Certains ouvrages de vulgarisation affirment que les deux serpents sont des manifestations de Mehen : à vérifier dans la source qu'ils citent.
+> **Savoir [T] [H]** : Translittération et traduction données par Darnell (2004, p. 78) : étiquette du serpent supérieur, mḥn, « Mehen ». Le reste des légendes de la scène est, de son propre aveu, « quelque peu difficile à comprendre ». Dans l'introduction (p. 6), Darnell parle au singulier d'« un serpent Mehen » entourant la tête et les pieds du dieu. Que les deux anneaux soient un seul et même Mehen, ou deux serpents distincts, n'est donc pas tranché par l'étiquette elle-même : c'est une lecture d'ensemble [?]. Darnell et Manassa Darnell (2018, pp. 13 à 14) estiment que les deux anneaux « semblent être » des serpents Mehen : c'est leur hypothèse [H].
 
 ### Planche 248 : Lire : « celui qui tourne, c'est Rê »
 
@@ -8427,7 +8436,7 @@ LÉGENDE : « Légende du grand personnage, écrite deux fois. »
 
 **Case 2** (plan rapproché, l'Ancien lit à voix haute ses notes) :
 
-L'ANCIEN : « Darnell propose : dwꜣ wnwn Rꜥ (ou ỉtn) pw wnwn. »
+L'ANCIEN : « Darnell propose : dwꜣ wnwn Rꜥ (ou itn) pw wnwn. »
 
 **Case 3** (bandeau de texte, style fiche) :
 
@@ -8449,7 +8458,7 @@ LA PISTEUSE : « Et Piankoff ? Il lisait pareil ? »
 
 L'ANCIEN : « Piankoff lisait le haut imn wnw.t, en rapprochant les signes du verbe wnwn. Le bas, il ne l'a pas expliqué. »
 
-> **Savoir [T] [?]** : Darnell (2004, pp. 78 à 79) rappelle que Piankoff lisait l'annotation supérieure « imn wnw.t », les deux signes du bas faisant allusion au verbe wnwn. Darnell juge la lecture wnwn raisonnable, mais estime que rien ne permet le petit saut vers wnw.t, « heure ». Il lit dans la partie basse le disque solaire suivi d'une bouche qui crache, puis wnwn, et rend l'ensemble par « Adoration de celui qui tourne : celui qui tourne est Rê / le disque ». Il signale lui-même une lecture concurrente (sni « tourner » ou sni « repousser ») qu'il écarte parce qu'elle briserait le parallélisme entre les deux moitiés du texte.
+> **Savoir [T] [?]** : Darnell (2004, pp. 78 à 79) rappelle que Piankoff lisait l'annotation supérieure « imn wnw.t », les deux signes du bas faisant allusion au verbe wnwn. Darnell juge la lecture wnwn raisonnable, mais estime que rien ne permet le petit saut vers wnw.t, « heure ». Il lit dans la partie basse le disque solaire suivi d'une bouche qui crache, puis wnwn, et rend l'ensemble par « Adoration de celui qui tourne : celui qui tourne est Rê / le disque ». Il écarte šni, « tourner » (faute du déterminatif des jambes), et šnꜥ, « repousser », qui briserait le parallélisme entre les deux moitiés du texte (p. 79, n. 201).
 
 ### Planche 249 : Comprendre : wnwn, le mouvement qui entoure
 
@@ -8461,9 +8470,9 @@ RÉCITATIF : « Pour les Égyptiens, le soleil ne disparaît pas le soir. Il fai
 
 **Case 2** (plan rapproché, l'Ancien, livre ouvert) :
 
-L'ANCIEN : « Darnell rapproche cette légende d'une expression égyptienne : snn.t ỉtn, "ce que le disque encercle". C'est une façon de dire : le cosmos. »
+L'ANCIEN : « Darnell rapproche cette légende d'une expression égyptienne : snn.t itn, "ce que le disque encercle". C'est une façon de dire : le cosmos. »
 
-**Case 3** (gros plan, carnet de la Pisteuse) : trois mots notés : « wnwn = tourner, onduler » ; « sni = encercler, enchanter » ; « snn.t ỉtn = ce que le disque encercle ».
+**Case 3** (gros plan, carnet de la Pisteuse) : trois mots notés : « wnwn = tourner en cercle » ; « šni = encercler, enchanter » ; « snn.t itn = ce que le disque encercle ».
 
 LA PISTEUSE : « Trois mots, une même idée : tourner autour, c'est aussi protéger, voire ensorceler. »
 
@@ -8479,11 +8488,11 @@ L'ANCIEN : « C'est l'hypothèse de Darnell. Il dit que la légende assimile les
 
 LÉGENDE : « Schéma pédagogique, pas une image égyptienne. »
 
-> **Savoir [H]** : Hypothèse de Darnell (2004, pp. 79 à 80) : le verbe wnwn convient à des serpents qui encerclent la tête et les pieds du dieu, et décrire le soleil comme « celui qui tourne » rappelle l'image du cosmos comme snn.t ỉtn, « ce que le disque encercle ». Il relie wnwn au mouvement circulaire « enchanteur » exprimé par sni, en s'appuyant sur Ritner (1993). Il ajoute (n. 203) que wnwn pourrait jouer sur wnwn.t, un lieu des étoiles situé au ciel comme dans la Douat, d'après Hornung. Conclusion de Darnell : la légende assimile les serpents encerclants au disque solaire. C'est une interprétation argumentée, pas un fait d'observation.
+> **Savoir [H]** : Hypothèse de Darnell (2004, pp. 79 à 80) : le verbe wnwn convient à des serpents qui encerclent la tête et les pieds du dieu, et décrire le soleil comme « celui qui tourne » rappelle l'image du cosmos comme snn.t itn, « ce que le disque encercle ». Il relie wnwn au mouvement circulaire « enchanteur » exprimé par šni, en s'appuyant sur Ritner (1993). Il ajoute (n. 203) que wnwn pourrait jouer sur wnwn.t, un lieu des étoiles situé au ciel comme dans la Douat, d'après Hornung. Conclusion de Darnell : la légende assimile les serpents encerclants au disque solaire. C'est une interprétation argumentée, pas un fait d'observation.
 
 ### Planche 250 : Approfondir : Mehen dans la barque de la nuit
 
-*Fonction : situer Mehen dans les autres livres de l'au-delà · Statut : [E] [D] · Pied de planche : Morsi 2019, pp. 43 et 95*
+*Fonction : situer Mehen dans les autres livres de l'au-delà · Statut : [E] [D] · Pied de planche : Morsi 2019, pp. 43 et 96*
 
 **Case 1** (pleine largeur, Douat [R]) : la barque nocturne. Rê à tête de bélier se tient dans sa cabine ; un serpent forme au-dessus de lui une voûte protectrice.
 
@@ -8495,7 +8504,7 @@ L'ANCIEN : « Morsi décrit Rê "à tête de bélier et encerclé par le serpent
 
 **Case 3** (plan moyen, la Pisteuse compare deux photocopies) : à gauche la septième heure de l'Amdouat, à droite la dixième heure du Livre des Portes.
 
-LA PISTEUSE : « Et dans le Livre des Portes, dixième heure : même chose. Rê est encerclé par Mehen dans sa barque. Morsi, page 95. »
+LA PISTEUSE : « Et dans le Livre des Portes, dixième heure : même chose. Rê est encerclé par Mehen dans sa barque. Morsi, page 96. »
 
 **Case 4** (plan rapproché, Bana) :
 
@@ -8509,11 +8518,11 @@ L'ANCIEN : « Une bonne image, si l'on ajoute qu'il ne combat pas : il enveloppe
 
 LÉGENDE : « Même fonction d'enveloppe ? Comparaison, pas identité. »
 
-> **Savoir [E]** : Morsi (2019) décrit deux scènes où Mehen protège le dieu solaire. Dans le registre médian de la septième heure de l'Amdouat, Rê, à tête de bélier, se tient dans sa barque nocturne, encerclé par le serpent Mehen ; devant lui, Isis, Hou et le « Magicien aîné » (p. 43). Dans la dixième heure du Livre des Portes, Rê est encerclé par Mehen dans sa barque, avec Heka derrière lui et Sia devant (p. 95). Sur la chapelle, Mehen n'enveloppe pas une cabine mais la tête et les pieds d'un dieu géant : le rôle protecteur semble comparable, mais la mise en scène est unique [C].
+> **Savoir [E]** : Morsi (2019) décrit deux scènes où Mehen protège le dieu solaire. Dans le registre médian de la septième heure de l'Amdouat, Rê, à tête de bélier, se tient dans sa barque nocturne, encerclé par le serpent Mehen ; devant lui, Isis, Hou et le « Magicien aîné » (p. 43). Dans la dixième heure du Livre des Portes, Rê est encerclé par Mehen dans sa barque, avec Heka derrière lui et Sia devant (p. 96). Sur la chapelle, Mehen n'enveloppe pas une cabine mais la tête et les pieds d'un dieu géant : le rôle protecteur semble comparable, mais la mise en scène est unique [C].
 
 ### Planche 251 : Mehen, « celui qui entoure »
 
-*Fonction : expliquer le nom et la famille d'images de Mehen · Statut : [E] [?] · Pied de planche : Darnell 2004, p. 6 ; Morsi 2019, pp. 43 et 95*
+*Fonction : expliquer le nom et la famille d'images de Mehen · Statut : [E] [?] · Pied de planche : Darnell 2004, p. 6 ; Morsi 2019, pp. 43 et 96*
 
 **Case 1** (plan moyen, salle du musée, vitrine) : la Pisteuse devant une vitrine contenant un plateau de jeu circulaire en forme de serpent enroulé. [RELEVÉ À FAIRE : choisir un exemplaire publié de plateau de jeu « mehen », avec numéro d'inventaire et droits photographiques.]
 
@@ -8535,7 +8544,7 @@ L'ANCIEN : « On traduit souvent Mehen par "l'Enroulé" ou "celui qui entoure". 
 
 LA PISTEUSE : « Je note : fonction attestée, entourer et protéger. Étymologie exacte : [?]. »
 
-> **Savoir [E] [?]** : Dans les livres de l'au-delà, Mehen est le serpent qui entoure et protège le dieu solaire pendant la nuit (Morsi 2019, pp. 43 et 95). En égyptologie, on rend couramment son nom par « l'Enroulé » ou « celui qui entoure » : c'est une explication admise de sa fonction, mais l'analyse précise du mot mḥn n'est pas fournie par nos sources lues [RELEVÉ À FAIRE : étymologie de mḥn dans le Wörterbuch (Wb. II) ou un dictionnaire de référence]. Un jeu de plateau en spirale, attesté dès les hautes époques, porte aussi le nom de « jeu du mehen » chez les égyptologues : ses liens avec le dieu sont discutés [?].
+> **Savoir [E] [?]** : Dans les livres de l'au-delà, Mehen est le serpent qui entoure et protège le dieu solaire pendant la nuit (Morsi 2019, pp. 43 et 96). En égyptologie, on rend couramment son nom par « l'Enroulé » ou « celui qui entoure » ; Darnell et Manassa Darnell (2018, p. 13) traduisent « Serpent qui encercle », mais l'analyse précise du mot mḥn n'est pas fournie par nos sources lues [RELEVÉ À FAIRE : étymologie de mḥn dans le Wörterbuch (Wb. II) ou un dictionnaire de référence]. Un jeu de plateau en spirale, attesté dès les hautes époques, porte aussi le nom de « jeu du mehen » chez les égyptologues : ses liens avec le dieu sont discutés [?].
 
 ### Planche 252 : Ressusciter depuis le serpent
 
@@ -8595,11 +8604,11 @@ L'ANCIEN : « Pas tout à fait. Seth recevait un culte. Apophis n'a jamais été
 
 LA PISTEUSE : « Et Seth défend même la barque de Rê contre Apophis dans l'Amdouat. Morsi, page 14. »
 
-> **Savoir [E] [T]** : Morsi (2019, pp. 13 à 14) présente Apophis comme le protagoniste du mal à l'échelle cosmique. Il est attesté pour la première fois dans l'autobiographie d'Ânkhtifi à Moalla. Les Textes des sarcophages (formule 414) évoquent le combat : ḫsft ꜥꜣpp m wỉꜣ n Rꜥ, « repousser Apophis de la barque de Rê » (translittération et traduction anglaise données par Morsi). À la Basse Époque, Seth et Apophis sont parfois identifiés. Mais Seth est nommé nṯr et a un culte, alors qu'Apophis n'en a jamais eu. Une tradition le fait naître du cordon ombilical de Rê ; à Esna, il naît de la salive de Neith.
+> **Savoir [E] [T]** : Morsi (2019, pp. 13 à 14) présente Apophis comme le protagoniste du mal à l'échelle cosmique. Il est attesté pour la première fois dans l'autobiographie d'Ânkhtifi à Moalla. Les Textes des sarcophages (formule 414) évoquent le combat : ḫsft ꜥꜣpp m wiꜣ n Rꜥ, « repousser Apophis de la barque de Rê » (translittération et traduction anglaise données par Morsi). À la Basse Époque, Seth et Apophis sont parfois identifiés. Mais Seth est nommé nṯr et a un culte, alors qu'Apophis n'en a jamais eu. Une tradition le fait naître du cordon ombilical de Rê ; à Esna, il naît de la salive de Neith.
 
 ### Planche 254 : Entraver, découper, cracher
 
-*Fonction : montrer comment Apophis est vaincu · Statut : [T] [E] [H] · Pied de planche : Morsi 2019, pp. 43 à 44 et 50*
+*Fonction : montrer comment Apophis est vaincu · Statut : [T] [E] [H] · Pied de planche : Morsi 2019, pp. 43 à 44 et 51*
 
 **Case 1** (pleine largeur, Douat [R]) : devant la barque, Apophis transpercé de couteaux ; une déesse à tête de scorpion lui passe un lasso à la tête ; un dieu le lie aux « jambes ».
 
@@ -8607,7 +8616,7 @@ RÉCITATIF : « Septième heure de l'Amdouat : Apophis est transpercé, puis ent
 
 **Case 2** (plan rapproché, la Pisteuse lit) :
 
-LA PISTEUSE : « Serqet lui met le lasso à la tête. Un dieu nommé Ḥrỉ-dsw=f, "Celui qui est sur ses couteaux", à ses jambes. »
+LA PISTEUSE : « Serqet lui met le lasso à la tête. Un dieu nommé Ḥri-dsw=f, "Celui qui est sur ses couteaux", à ses jambes. »
 
 **Case 3** (plan moyen, Bana fronce les sourcils) :
 
@@ -8625,11 +8634,11 @@ LA PISTEUSE : « Et Isis et le Magicien aîné lui ont d'abord retiré sa force 
 
 L'ANCIEN : « Même l'écriture le neutralise : son nom peut être déterminé par un serpent criblé de couteaux. »
 
-> **Savoir [T] [H]** : Le texte de la septième heure de l'Amdouat, traduit par Morsi (2019, pp. 43 à 44, d'après Hornung), décrit Apophis sur son banc de sable, entravé à la tête par Serqet et aux jambes par Ḥrỉ-dsw=f, après qu'Isis et le Magicien aîné lui ont pris sa force par leur magie. Morsi note que le nom ꜥꜣpp peut s'écrire avec un serpent percé de couteaux (p. 43, n. 5). Il propose aussi (p. 50) qu'un geste longtemps lu comme « verser de l'eau » sur Apophis soit plutôt un crachat rituel, parce qu'Apophis aurait été engendré par la salive [H].
+> **Savoir [T] [H]** : Le texte de la septième heure de l'Amdouat, traduit par Morsi (2019, pp. 43 à 44, d'après Hornung), décrit Apophis sur son banc de sable, entravé à la tête par Serqet et aux jambes par Ḥri-dsw=f, après qu'Isis et le Magicien aîné lui ont pris sa force par leur magie. Morsi note que le nom ꜥꜣpp peut s'écrire avec un serpent percé de couteaux (p. 43, n. 5). Il propose aussi (p. 51) qu'un geste longtemps lu comme « verser de l'eau » sur Apophis soit plutôt un crachat rituel, parce qu'Apophis aurait été engendré par la salive [H].
 
 ### Planche 255 : Apophis est-il sur la chapelle ?
 
-*Fonction : distinguer présence attestée et projection · Statut : [?] [E] · Pied de planche : Darnell 2004, pp. 6 à 7, 37 et 78 à 81 ; Morsi 2019, p. 42*
+*Fonction : distinguer présence attestée et projection · Statut : [?] [E] [H] · Pied de planche : Darnell 2004, pp. 6 à 7, 37, 57 et 78 à 81 ; Morsi 2019, p. 43*
 
 **Case 1** (plan moyen, la Pisteuse étale les relevés des deux faces) :
 
@@ -8643,7 +8652,7 @@ BANA : « Mais il y a forcément Apophis ! C'est la nuit, c'est l'au-delà ! »
 
 L'ANCIEN : « "Forcément" n'est pas une source. Pour la seconde face, Darnell parle de "destruction finale du chaos à l'est", sans nommer Apophis. »
 
-**Case 4** (insert, carnet) : tableau à deux colonnes. « Lu : Mehen (haut, scène 6). Non lu à ce stade : Apophis. »
+**Case 4** (insert, carnet) : tableau à deux colonnes. « Lu : Mehen (haut, scène 6). Non écrit : le nom d'Apophis. Allusion proposée par Darnell : scène 3 (numérotation 2004) [H]. »
 
 **Case 5** (plan rapproché, la Pisteuse) :
 
@@ -8651,9 +8660,9 @@ LA PISTEUSE : « Et Morsi remarque que le Livre des Cavernes ne montre pas le co
 
 **Case 6** (plan moyen, Bana tape du poing doucement sur la table, résigné) :
 
-BANA : « D'accord. Pas de nom, pas d'Apophis sur la chapelle. Jusqu'à preuve du contraire. »
+BANA : « D'accord. Son nom n'est pas écrit. Une allusion, peut-être, selon Darnell. Rien de plus. »
 
-> **Savoir [?]** : Dans les pages de Darnell lues pour cette bible (introduction, chapitre 2 et première face jusqu'à la scène 7, pp. 1 à 81), Apophis n'est pas nommé dans les légendes de la deuxième chapelle. Darnell évoque pour la seconde face « la destruction finale du chaos à l'est » (p. 37). Identifier ce chaos avec Apophis serait une hypothèse, pas une lecture. Morsi (2019, p. 42) rappelle que le combat contre Apophis figure dans l'Amdouat et le Livre des Portes, mais pas dans le Livre des Cavernes. [RELEVÉ À FAIRE : vérifier dans Darnell 2004, chapitre 3, seconde face (après p. 81), toute mention d'Apophis.]
+> **Savoir [?] [H]** : Dans les pages de Darnell lues (pp. 1 à 81), le nom d'Apophis n'est écrit dans aucune légende de la deuxième chapelle. Darnell (p. 57) voit toutefois dans les colonnes de la scène 3 de la première face (numérotation 2004) une allusion à l'arrêt de la barque sur l'échine d'Apep [H]. Il évoque pour la seconde face « la destruction finale du chaos à l'est » (p. 37). L'identifier à Apophis serait une hypothèse. Morsi (2019, p. 43) rappelle que le combat contre Apophis figure dans l'Amdouat et le Livre des Portes, mais pas dans le Livre des Cavernes. [RELEVÉ À FAIRE : Darnell 2004, seconde face, après p. 81.]
 
 ### Planche 256 : L'uræus, cobra du front
 
@@ -8811,7 +8820,7 @@ BANA : « Et sur la chapelle, Isis et Nephthys "sont autour de lui". Darnell lit
 
 L'ANCIEN : « Exact : une légende cryptée se lit en tournant, comme une protection. Darnell, page 11. »
 
-> **Savoir [H]** : Dans le résumé de sa thèse (Dana Michael Reemes, The Egyptian Ouroboros: An Iconological and Theological Study, PhD, University of California, Los Angeles, 2015 ; https://escholarship.org/uc/item/6c0153p7), l'auteur conclut que le serpent circulaire est d'abord associé à l'idée d'une enveloppe protectrice, conçue comme une force divine agissant à plusieurs niveaux : cosmique, solaire, funéraire et individuel. Darnell (2004, p. 11) décrit sur la même chapelle une légende énigmatique qui se lit en cercle, « ils sont autour de lui (en protection) », à côté d'Isis et Nephthys. Les deux analyses vont dans le même sens sans se citer.
+> **Savoir [H]** : Dans le résumé de sa thèse (Dana Michael Reemes, The Egyptian Ouroboros: An Iconological and Theological Study, PhD, University of California, Los Angeles, 2015 ; https://escholarship.org/uc/item/6c0153p7), l'auteur conclut que le serpent circulaire est d'abord associé à l'idée d'une enveloppe protectrice, conçue comme une force divine agissant à plusieurs niveaux : cosmique, solaire, funéraire et individuel. Darnell (2004, p. 11) décrit sur la même chapelle une légende énigmatique qui se lit en cercle, « ils sont autour de lui (en protection) », à côté d'Isis et Nephthys. Les deux analyses vont dans le même sens.
 
 ### Planche 261 : Le « premier ouroboros » ? Un mot qui piège
 
@@ -8831,7 +8840,7 @@ L'ANCIEN : « Remarquez d'abord le mot. "Ouroboros" est grec, il veut dire "qui 
 
 **Case 4** (insert, bandeau) :
 
-LÉGENDE : « Selon le résumé de Reemes, l'égyptien disait sed-em-ra, "queue dans la bouche". »
+LÉGENDE : « Nom usuel chez les égyptologues : sed-em-ra, "queue dans la bouche". Reemes conteste ce symbole distinct. »
 
 **Case 5** (plan rapproché, l'Ancien) :
 
@@ -8845,7 +8854,7 @@ BANA : « Alors notre serpent n'existe pas ? »
 
 LA PISTEUSE : « Le serpent existe : je l'ai dessiné. C'est l'étiquette "symbole à part" qui est discutée. »
 
-> **Savoir [H] [?]** : Reemes (2015, résumé) soutient que l'image d'un serpent en cercle, queue dans la gueule, n'était pas en Égypte un symbole distinct doté de sens fixes, mais une variante possible au sein d'une iconographie apparentée qui pouvait exprimer des idées voisines. Il propose de n'employer le mot « ouroboros » que de façon descriptive. Le résumé donne le nom égyptien sous la forme sed-em-ra, « queue dans la bouche » [RELEVÉ À FAIRE : translittération exacte et attestations dans le corps de la thèse]. Quant à l'expression « le plus ancien ouroboros connu », nos sources lues ne la démontrent pas : antécédents éventuels à vérifier [?].
+> **Savoir [H] [?]** : Reemes (2015, résumé) soutient que l'image d'un serpent en cercle, queue dans la gueule, n'était pas en Égypte un symbole distinct doté de sens fixes, mais une variante possible au sein d'une iconographie apparentée qui pouvait exprimer des idées voisines. Il propose de n'employer le mot « ouroboros » que de façon descriptive. Le résumé rapporte, pour la critiquer, l'idée courante d'un symbole égyptien nommé sed-em-ra, « queue dans la bouche » [?] [RELEVÉ À FAIRE : translittération exacte et attestations dans le corps de la thèse]. Quant à l'expression « le plus ancien ouroboros connu », nos sources lues ne la démontrent pas : antécédents éventuels à vérifier [?].
 
 ### Planche 262 : « Serpent de l'éternité » : une idée venue d'ailleurs ?
 
@@ -8869,7 +8878,7 @@ RÉCITATIF : « Selon Reemes, les égyptologues des XIXe et XXe siècles ont hé
 
 **Case 5** (plan rapproché, la Pisteuse) :
 
-LA PISTEUSE : « Et sur la chapelle, la seule légende lue parle de "celui qui tourne", le soleil. Pas d'éternité écrite. »
+LA PISTEUSE : « Et sur la chapelle, la légende du géant parle de "celui qui tourne", le soleil. Pas d'éternité écrite. »
 
 **Case 6** (plan moyen, les trois devant le tableau) :
 
@@ -8905,13 +8914,13 @@ BANA : « Je change de méthode : d'abord l'étiquette, ensuite l'idée. »
 | --- | --- | --- |
 | Deux serpents queue en gueule encerclent tête et pieds du géant | [D] | Darnell 2004, p. 78, pl. 6A |
 | Le serpent du haut est étiqueté mḥn, Mehen | [D] [T] | Darnell 2004, p. 78 |
-| Le serpent du bas est aussi Mehen | [?] | Darnell p. 6 (singulier) ; non étiqueté |
+| Le serpent du bas est aussi Mehen | [H] non étiqueté | Darnell & Manassa Darnell 2018, pp. 13 à 14 (« semblent être ») |
 | La légende dit « celui qui tourne est Rê / le disque » | [T] [?] | Darnell 2004, pp. 78 à 79 |
 | Les serpents équivalent au disque solaire | [H] | Darnell 2004, p. 80 |
 | L'image exprime une enveloppe protectrice | [H] | Reemes 2015, résumé |
 | L'image signifie « éternité » | [?] non démontré | Reemes 2015, résumé |
 | C'est le plus ancien ouroboros connu | [?] | à vérifier |
-| Apophis figure sur la chapelle | non attesté dans les pages lues | Darnell 2004, pp. 1 à 81 |
+| Apophis figure sur la chapelle | nom non écrit ; allusion proposée [H] | Darnell 2004, p. 57 |
 
 > **Savoir [?]** : Ce tableau sépare trois niveaux. Le document (deux anneaux de serpent, un nom écrit) ne fait pas débat. La traduction de la légende du géant repose sur une écriture énigmatique difficile : Darnell la propose avec prudence et signale des lectures concurrentes. L'interprétation (disque solaire, protection, éternité) dépend du chercheur. Le lecteur peut s'exercer à reconnaître ces niveaux dans n'importe quel livre sur l'Égypte : qui a lu le texte, qui l'a traduit, qui l'interprète ?
 
@@ -8937,9 +8946,9 @@ L'ANCIEN : « Question bonus : quelle affirmation est fausse ? "La chapelle dit 
 
 **Case 5** (plan rapproché, Bana, fier) :
 
-BANA : « Fausse ! La seule légende lue parle de "celui qui tourne". L'éternité, c'est une interprétation. »
+BANA : « Fausse ! La légende du géant parle de "celui qui tourne". L'éternité, c'est une interprétation. »
 
-> **Savoir [E] [D] (corrigé)** : 1 : Mehen (Morsi 2019, pp. 43 et 95). 2 : Apophis (Morsi 2019, pp. 43 à 44). 3 : l'uræus, œil du soleil (Darnell 2004, pp. 79 à 80) [E] [H]. 4 : Mehen, étiquette mḥn (Darnell 2004, p. 78) [D]. 5 : Apophis, jamais désigné nṯr ni honoré d'un culte (Morsi 2019, p. 14). 6 : vipère à cornes [E]. Bonus : affirmation fausse. La légende lue par Darnell dit « celui qui tourne est Rê / le disque solaire » ; « éternité » est une interprétation discutée (Reemes 2015). Barème suggéré : un point par bonne réponse, un point par source exacte.
+> **Savoir [E] [D] (corrigé)** : 1 : Mehen (Morsi 2019, pp. 43 et 96). 2 : Apophis (Morsi 2019, pp. 43 à 44). 3 : l'uræus, œil du soleil (Darnell 2004, pp. 79 à 80) [E] [H]. 4 : Mehen, étiquette mḥn (Darnell 2004, p. 78) [D]. 5 : Apophis, jamais désigné nṯr ni honoré d'un culte (Morsi 2019, p. 14). 6 : vipère à cornes [E]. Bonus : affirmation fausse. La légende lue par Darnell dit « celui qui tourne est Rê / le disque solaire » ; « éternité » est une interprétation discutée (Reemes 2015). Barème suggéré : un point par bonne réponse, un point par source exacte.
 
 ## Partie X : De l'Égypte pharaonique à l'alchimie (planches 265 à 284)
 
@@ -8973,7 +8982,7 @@ L'ANCIEN : « Comparer n'est pas descendre de. Entre deux images semblables, il 
 | --- | --- | --- |
 | Deuxième chapelle de Toutânkhamon | XIVe siècle av. J.-C. | [D] |
 | Tombes de Ramsès VI et Ramsès IX (versions du même livre selon Darnell) | XIIe siècle av. J.-C. | [D] [H] |
-| Égypte ptolémaïque puis romaine | 332 av. J.-C. à l'Antiquité tardive | [E] |
+| Conquête d'Alexandre, puis Égypte ptolémaïque et romaine | 332 av. J.-C. à l'Antiquité tardive | [E] |
 | Zosime de Panopolis | vers 300 apr. J.-C. | [E] |
 | Horapollon, Hieroglyphica | Ve siècle apr. J.-C. (datation discutée) | [?] |
 | Manuscrit de Venise (Chrysopée de Cléopâtre) | Xe à XIe siècle | [D] |
@@ -9040,7 +9049,7 @@ LA PISTEUSE : « Un objet publié, avec numéro d'inventaire. Pas un dessin "à 
 
 ### Planche 268 : Abrasax, le dieu aux jambes de serpent
 
-*Fonction : montrer un pont iconographique et ses limites · Statut : [H] [C] [?] · Pied de planche : Darnell 2004, pp. 6 et 12*
+*Fonction : montrer un pont iconographique et ses limites · Statut : [H] [?] · Pied de planche : Darnell 2004, pp. 6, 7 et 12 ; Darnell & Manassa Darnell 2018, p. 530, n. 12*
 
 **Case 1** (relevé trait noir sur crème) : le plafond du corridor G de Ramsès VI : un grand dieu dont les pieds sont des serpents dressés. [RELEVÉ À FAIRE : Piankoff & Rambova, The Tomb of Ramesses VI, 1954, pl. 178 à 182, cité par Darnell 2004, p. 6 ; droits à vérifier.]
 
@@ -9048,7 +9057,7 @@ LÉGENDE : « Tombe de Ramsès VI, corridor G : les pieds du géant sont des ser
 
 **Case 2** (plan rapproché, l'Ancien, livre ouvert à la p. 12) :
 
-L'ANCIEN : « Darnell appelle ce géant "l'Abrasax aux jambes de serpent". Le nom vient d'une époque bien plus tardive. »
+L'ANCIEN : « Darnell appelle ce géant "l'Abrasax aux jambes de serpent". Il y voit l'ancêtre pharaonique de l'Abrasax des gemmes. »
 
 **Case 3** (insert, gemme magique gréco-romaine [R]) : une figure à tête de coq, jambes en forme de serpents, tenant un fouet et un bouclier.
 
@@ -9060,13 +9069,13 @@ BANA : « Donc les graveurs romains connaissaient la tombe de Ramsès VI ! »
 
 **Case 5** (plan rapproché, la Pisteuse) :
 
-LA PISTEUSE : « Personne n'a écrit ça. Darnell emprunte un nom tardif pour décrire une image ancienne. »
+LA PISTEUSE : « Personne ne l'a montré. Darnell propose une origine égyptienne ; le chemin jusqu'aux graveurs reste inconnu. »
 
 **Case 6** (plan rapproché, l'Ancien) :
 
-L'ANCIEN : « C'est une comparaison suggestive. La transmission, elle, reste à démontrer. »
+L'ANCIEN : « C'est une hypothèse sérieuse. La transmission, elle, reste à démontrer. »
 
-> **Savoir [H] [?]** : Darnell (2004, p. 12) désigne le géant du plafond du corridor G de Ramsès VI comme « l'Abrasax aux jambes de serpent » ; il précise (p. 7) que les pieds de ce dieu sont des serpents dressés. Abrasax (ou Abraxas) est un nom divin connu des gemmes et papyrus magiques d'époque romaine, où il est souvent figuré avec un corps humain, une tête de coq et des jambes de serpent [E] [RELEVÉ À FAIRE : référence de catalogue de gemmes]. L'emploi du nom par Darnell est un rapprochement iconographique [C] : il ne prouve pas que les graveurs romains connaissaient les tombes royales [?].
+> **Savoir [H] [?]** : Darnell (2004, p. 12) désigne le géant du plafond du corridor G de Ramsès VI comme « l'Abrasax aux jambes de serpent » ; il précise (p. 7) que les pieds de ce dieu sont des serpents dressés. Abrasax (ou Abraxas) est un nom divin connu des gemmes et papyrus magiques d'époque romaine, où il est souvent figuré avec un corps humain, une tête de coq et des jambes de serpent [E] [RELEVÉ À FAIRE : référence de catalogue de gemmes]. Darnell y voit l'ancêtre pharaonique d'Abrasax (résumé de Darnell 2004 ; 2018, p. 530, n. 12) [H] : cela ne prouve pas que les graveurs romains connaissaient les tombes royales [?].
 
 ### Planche 269 : Les papyrus magiques grecs
 
@@ -9104,7 +9113,7 @@ RÉCITATIF : « À Rome, des commentateurs expliquent les poètes. Le serpent en
 
 **Case 2** (plan rapproché, la Pisteuse lit) :
 
-LA PISTEUSE : « Servius, dans sa note sur l'Énéide, livre 5, vers 85 : le serpent qui se mord la queue figurerait le cycle de l'année. »
+LA PISTEUSE : « Servius, note sur l'Énéide 5, 85 : selon les Égyptiens, le serpent qui se mord la queue figurait l'année. »
 
 **Case 3** (plan rapproché, l'Ancien) :
 
@@ -9122,7 +9131,7 @@ L'ANCIEN : « Ressemblant, oui. Mais Reemes situe cette idée d'année solaire c
 
 LA PISTEUSE : « Soleil qui tourne, année qui revient : même forme, idées différentes. Je mets [C]. »
 
-> **Savoir [C] [H]** : Le résumé de Reemes (2015) attribue à des auteurs latins l'idée que l'ouroboros serait d'abord un symbole de l'année solaire récurrente, et juge cette idée étrangère au matériel égyptien. L'article « Ouroboros » de Wikipédia cite en ce sens la note de Servius sur l'Énéide (5, 85), d'après Shanzer (1986, p. 159). Ce passage n'a pas été lu dans le texte latin pour cette bible [RELEVÉ À FAIRE]. Le rapprochement avec le « celui qui tourne » de la chapelle (Darnell 2004, p. 79) est une comparaison [C], non une filiation.
+> **Savoir [C] [H]** : Le résumé de Reemes (2015) attribue à des auteurs latins l'idée que l'ouroboros serait d'abord un symbole de l'année solaire récurrente, et juge cette idée étrangère au matériel égyptien. L'article « Ouroboros » de Wikipédia cite la note de Servius sur l'Énéide (5, 85), d'après Shanzer (1986, p. 159) : Servius attribue l'image « aux Égyptiens » (secundum Aegyptios), attribution tardive. Ce passage n'a pas été lu dans le texte latin pour cette bible [RELEVÉ À FAIRE]. Le rapprochement avec le « celui qui tourne » de la chapelle (Darnell 2004, p. 79) est une comparaison [C], non une filiation.
 
 ### Planche 271 : Le serpent des gnostiques
 
@@ -9176,7 +9185,7 @@ LÉGENDE : « Ses textes nous parviennent par des copies byzantines (Venise, Par
 
 **Case 6** (plan rapproché, l'Ancien) :
 
-L'ANCIEN : « Il vit en Égypte, mais quinze siècles après la chapelle. Proximité de lieu, pas de temps. »
+L'ANCIEN : « Il vit en Égypte, mais seize siècles après la chapelle. Proximité de lieu, pas de temps. »
 
 > **Savoir [E]** : Zosime de Panopolis (Akhmîm, Haute-Égypte romaine) aurait été actif vers 300 apr. J.-C. Il écrit en grec et passe pour l'auteur des plus anciens livres d'alchimie conservés. Ses œuvres, dont les Mémoires authentiques et des textes adressés à Théosébie, nous parviennent par des compilations byzantines et des traductions arabes. Ces informations viennent de l'article « Zosimos of Panopolis » de Wikipédia, qui renvoie à l'édition de M. Mertens (Les alchimistes grecs IV.1, 1995) [RELEVÉ À FAIRE : vérifier dans Mertens 1995].
 
@@ -9194,7 +9203,7 @@ BANA : « Voilà le maillon ! Zosime a lu l'Amdouat, donc il connaissait Mehen !
 
 **Case 3** (plan rapproché, l'Ancien) :
 
-L'ANCIEN : « Doucement. Qui le dit ? Quel motif ? Dans quel manuscrit ? L'encyclopédie ne donne pas ces détails. »
+L'ANCIEN : « Doucement. Qui le dit ? Quel motif ? Dans quel manuscrit ? L'encyclopédie renvoie à Abt, sans détailler. »
 
 **Case 4** (Douat [R] en surimpression sur une page de manuscrit) : une barque solaire à gauche, un vase alchimique à droite, un point d'interrogation rouge entre les deux.
 
@@ -9208,7 +9217,7 @@ LA PISTEUSE : « Je marque [?] en rouge. Et je cherche l'édition du Livre des i
 
 BANA : « Attends, attends… Je vérifie avant de crier "maillon". J'apprends. »
 
-> **Savoir [?]** : L'article « Zosimos of Panopolis » de Wikipédia affirme que le Livre des images, conservé dans un seul manuscrit arabe, est influencé par la pensée égyptienne et reprend des motifs de l'Amdouat. L'article ne précise pas, à l'endroit lu, quels motifs ni quel chercheur l'a montré. Rien, dans ce que nous avons lu, ne relie Zosime au serpent de la chapelle de Toutânkhamon. [RELEVÉ À FAIRE : identifier l'édition du Livre des images (traduction anglaise d'Abt, citée par l'article) et l'argument exact sur l'Amdouat.]
+> **Savoir [?]** : L'article « Zosimos of Panopolis » de Wikipédia affirme que le Livre des images, conservé dans un seul manuscrit arabe, est influencé par la pensée égyptienne et reprend des motifs de l'Amdouat. L'article ne précise pas quels motifs ; il s'appuie sur Th. Abt (2011, pp. 108 s. et 136). Rien, dans ce que nous avons lu, ne relie Zosime au serpent de la chapelle de Toutânkhamon. [RELEVÉ À FAIRE : identifier l'édition du Livre des images (traduction anglaise d'Abt, citée par l'article) et l'argument exact sur l'Amdouat.]
 
 ### Planche 274 : Un feuillet à Venise : la Chrysopée de Cléopâtre
 
@@ -9254,7 +9263,7 @@ LA PISTEUSE : « Dans le double anneau : "Un est le Serpent qui a son venin selo
 
 **Case 3** (plan rapproché, l'Ancien) :
 
-L'ANCIEN : « Et : "Un est le Tout, par lui est le Tout, vers lui est le Tout…" La suite et la traduction sont à contrôler. »
+L'ANCIEN : « Et : "Un est le Tout, par lui est le Tout, au moyen de lui est le Tout…" Traduction à contrôler. »
 
 **Case 4** (plan moyen, Bana, pensif) :
 
@@ -9268,7 +9277,7 @@ L'ANCIEN : « C'est une lecture répandue : l'unité de la matière à travers s
 
 LÉGENDE : « Même forme. Légendes différentes : "celui qui tourne est Rê" ; "Un est le Tout". »
 
-> **Savoir [T] [?]** : D'après l'article « Ouroboros » de Wikipédia, le serpent de la Chrysopée entoure les mots hen to pan (ἓν τὸ πᾶν), « le Tout est un » ou « Un est le Tout ». L'article « Cleopatra the Alchemist » donne en anglais l'inscription du double anneau : « Un est le Serpent qui a son venin selon deux compositions », puis « Un est le Tout, par lui est le Tout, vers lui est le Tout, et si tu n'as pas le Tout, le Tout n'est rien » (rendu français de la bible). Le texte grec complet et sa traduction doivent être vérifiés dans Berthelot (1887) ou sur le manuscrit [RELEVÉ À FAIRE].
+> **Savoir [T] [?]** : D'après l'article « Ouroboros » de Wikipédia, le serpent de la Chrysopée entoure les mots hen to pan (ἓν τὸ πᾶν), « le Tout est un » ou « Un est le Tout ». L'article « Cleopatra the Alchemist » donne en anglais l'inscription du double anneau : « Un est le Serpent qui a son venin selon deux compositions », puis « Un est le Tout, par lui est le Tout, au moyen de lui est le Tout, et si tu n'as pas le Tout, le Tout n'est rien » (rendu français de la bible). Le texte grec complet et sa traduction doivent être vérifiés dans Berthelot (1887) ou sur le manuscrit [RELEVÉ À FAIRE].
 
 ### Planche 276 : Ce que l'alchimie fait du serpent
 
@@ -9322,7 +9331,7 @@ BANA : « Enfin un texte ancien qui explique le serpent ! L'univers, pas l'éter
 
 **Case 5** (plan rapproché, l'Ancien) :
 
-L'ANCIEN : « Un texte ancien, oui. Mais égyptien ? Il est écrit en grec, plus de dix-huit siècles après la chapelle. »
+L'ANCIEN : « Un texte ancien, oui. Mais égyptien ? Il est écrit en grec, dix-sept à dix-huit siècles après la chapelle. »
 
 **Case 6** (plan rapproché, la Pisteuse) :
 
@@ -9392,7 +9401,7 @@ RÉCITATIF : « Selon Reemes, les premiers égyptologues ont grandi avec ces ima
 
 ### Planche 280 : Kircher, le dernier des symbolistes
 
-*Fonction : rappeler l'impasse de la lecture symbolique · Statut : [E] [C] · Pied de planche : article « Horapollo », Wikipédia ; renvoi à la planche 86*
+*Fonction : rappeler l'impasse de la lecture symbolique · Statut : [E] [C] · Pied de planche : article « Horapollo », Wikipédia ; renvoi à la planche 83*
 
 **Case 1** (plan large, reconstitution [R], Rome, XVIIe siècle) : un savant jésuite entouré d'obélisques gravés et de planches couvertes de traductions fleuries.
 
@@ -9406,9 +9415,9 @@ BANA : « Il a traduit les obélisques, non ? »
 
 L'ANCIEN : « Il en a proposé des lectures symboliques ingénieuses. Presque toutes fausses, car il ignorait que la plupart des signes notent des sons. »
 
-**Case 4** (plan rapproché, la Pisteuse, carnet ouvert sur la planche 86) :
+**Case 4** (plan rapproché, la Pisteuse, carnet ouvert sur la planche 83) :
 
-LA PISTEUSE : « Comme on l'a vu planche 86. Kircher hérite d'Horapollon l'idée d'une écriture purement magique et symbolique. »
+LA PISTEUSE : « Comme on l'a vu planche 83. Kircher hérite d'Horapollon l'idée d'une écriture purement magique et symbolique. »
 
 **Case 5** (plan rapproché, Bana, conclusion) :
 
@@ -9444,7 +9453,7 @@ BANA : « Et pourtant les égyptologues ont gardé le "serpent de l'éternité" 
 
 L'ANCIEN : « Selon Reemes, oui. Déchiffrer l'écriture ne suffit pas toujours à se défaire de ses habitudes. »
 
-> **Savoir [E]** : En 1822, dans sa Lettre à M. Dacier, Champollion expose le principe phonétique des hiéroglyphes, à partir des noms royaux en cartouche. Il ouvre la voie à la lecture véritable des textes [E]. Mais l'écriture énigmatique de la deuxième chapelle, avec ses valeurs de signes inhabituelles, a résisté bien plus longtemps : Drioton, Piankoff, Hornung puis Darnell (2004) y ont travaillé tout au long du XXe siècle (Darnell 2004, pp. 36 à 37).
+> **Savoir [E]** : En 1822, dans sa Lettre à M. Dacier, Champollion expose le principe phonétique des hiéroglyphes, à partir des noms royaux en cartouche. Il ouvre la voie à la lecture véritable des textes [E]. Mais l'écriture énigmatique de la deuxième chapelle, avec ses valeurs de signes inhabituelles, a résisté bien plus longtemps : Drioton (1949), Piankoff, Hornung (1983), puis Darnell (2004) y ont travaillé (Darnell 2004, p. 36, n. 1).
 
 ### Planche 282 : Emprunté, transformé, inventé
 
@@ -9464,7 +9473,7 @@ L'ANCIEN : « Et certaines cases restent vides. Elles sont aussi importantes que
 
 | Thème | Égypte pharaonique | Antiquité tardive | Époque moderne |
 | --- | --- | --- | --- |
-| Nom de l'image | mḥn (Mehen) pour l'anneau du haut [D] ; « sed-em-ra » selon Reemes [H] | ouroboros, « qui dévore sa queue » (grec) [E] | « ouroboros », « serpent de l'éternité » [H] Reemes |
+| Nom de l'image | mḥn (Mehen) pour l'anneau du haut [D] ; « sed-em-ra », nom usuel contesté par Reemes [?] | ouroboros, « qui dévore sa queue » (grec) [E] | « ouroboros », « serpent de l'éternité » [H] Reemes |
 | Sens proposé | soleil « qui tourne » [H] Darnell ; enveloppe protectrice [H] Reemes | univers étoilé (Horapollon) [T] ; « Un est le Tout » (Chrysopée) [T] [?] ; année (Servius) [?] | temps, éternité (Renaissance) [H] Reemes |
 | Support | chapelle royale, tombes [D] | gemmes, papyrus, manuscrits [?] | livres d'emblèmes, égyptologie [H] |
 | Transmission prouvée ? | sans objet | non démontrée [?] | par les livres imprimés [E] |
@@ -9503,7 +9512,7 @@ BANA : « La prochaine fois qu'on me dit "symbole éternel depuis l'Égypte", je
 
 LA PISTEUSE : « Bienvenue au club. »
 
-> **Savoir [C] [?]** : Maillons solides : la chapelle de Toutânkhamon et son serpent nommé Mehen (Darnell 2004) ; la Chrysopée connue par un manuscrit vénitien des Xe et XIe siècles ; le passage d'Horapollon sur le serpent-univers ; la redécouverte d'Horapollon en 1419 et son impression en 1505. Maillons supposés : passage par les papyrus magiques et les gemmes ; influence de l'Amdouat sur Zosime ; lien entre Abrasax et le géant de Ramsès VI. Thèse critique : selon Reemes (2015), le « serpent de l'éternité » est une lecture moderne projetée sur l'Égypte.
+> **Savoir [C] [?]** : Maillons solides : la chapelle de Toutânkhamon et son serpent nommé Mehen (Darnell 2004) ; la Chrysopée connue par un manuscrit vénitien des Xe et XIe siècles ; le passage d'Horapollon sur le serpent-univers ; la redécouverte d'Horapollon en 1419 et son impression en 1505. Maillons supposés : passage par les papyrus magiques et les gemmes ; influence de l'Amdouat sur Zosime ; lien, proposé par Darnell [H], entre Abrasax et le géant de Ramsès VI. Thèse critique : selon Reemes (2015), le « serpent de l'éternité » est une lecture moderne projetée sur l'Égypte.
 
 ### Planche 284 : Atelier : à quelle époque ?
 
@@ -9535,7 +9544,7 @@ BANA : « Moi, je vérifie avant de répondre. Maintenant. »
 
 ## Partie XI : Atlas, dictionnaire encyclopédique, ateliers et exercices corrigés (planches 285 à 308)
 
-Cette partie transforme l'album en outil. Le lecteur y trouve d'abord un atlas de six planches, conçu pour le dessinateur autant que pour l'élève : l'Égypte, Thèbes, la Vallée des Rois, le plan de KV62, l'emboîtement des chapelles et la deuxième chapelle dépliée avec sa grille de codes CH2. Vient ensuite un dictionnaire encyclopédique de plus de quatre-vingts entrées, chacune avec son code de statut et son renvoi aux planches. La partie se termine par des ateliers (QCM, déchiffrement, frise, « vrai, faux ou débattu ? ») et leurs corrigés, séparés des énoncés pour que le lecteur cherche avant de vérifier. Tout ce qui est demandé ici a été montré plus haut dans l'album, avec sa source. Aucune carte ne porte de coordonnées ni de mesures inventées : quand une distance ou une dimension manque, la case le dit.
+Cette partie transforme l'album en outil. Le lecteur y trouve d'abord un atlas de six planches, conçu pour le dessinateur autant que pour l'élève : l'Égypte, Thèbes, la Vallée des Rois, le plan de KV62, l'emboîtement des chapelles et la deuxième chapelle dépliée avec sa grille de codes CH2. Vient ensuite un dictionnaire encyclopédique de 99 entrées, chacune avec son code de statut et son renvoi aux planches. La partie se termine par des ateliers (QCM, déchiffrement, frise, « vrai, faux ou débattu ? ») et leurs corrigés, séparés des énoncés pour que le lecteur cherche avant de vérifier. Tout ce qui est demandé ici a été montré plus haut dans l'album, avec sa source. Aucune carte ne porte de coordonnées ni de mesures inventées : quand une distance ou une dimension manque, la case le dit.
 
 ### Planche 285 : La table de la Pisteuse
 
@@ -9569,7 +9578,7 @@ L'ANCIEN : « Non. C'est le lecteur qui y répond. »
 
 ### Planche 286 : Atlas 1, l'Égypte du Nouvel Empire
 
-*Fonction : carte de situation · Statut : [E] [R] · Pied de planche : carte schématique ; toponymes d'après Darnell 2004 (pl. 1, 38) et Zago 2021*
+*Fonction : carte de situation · Statut : [E] [R] · Pied de planche : carte schématique ; Louxor d'après Darnell 2004 (pl. 1A) ; Abydos d'après Zago 2021 (n. 24) ; autres sites [E]*
 
 **Case 1** (pleine largeur, carte) : CARTE À DESSINER. Fond crème, trait noir. Le Nil en un seul trait bleu, du sud (bas de la carte) vers le nord (haut), jusqu'au delta en éventail. La mer Méditerranée en haut ; le désert en grisé à gauche et à droite de la vallée. Aucune échelle chiffrée : une simple flèche « Nord ».
 
@@ -9593,7 +9602,7 @@ LA PISTEUSE : « Et Akhmîm, c'est la Panopolis de Zosime, en partie X. Mille an
 
 ### Planche 287 : Atlas 2, Thèbes, rive est et rive ouest
 
-*Fonction : carte régionale · Statut : [E] [R] · Pied de planche : sites d'après Darnell 2004, liste des planches (pl. 1, 38)*
+*Fonction : carte régionale · Statut : [E] [R] · Pied de planche : Louxor, Dra Abou el-Naga et Médinet Habou d'après Darnell 2004 (pl. 1, 38) ; autres sites [E]*
 
 **Case 1** (pleine largeur, carte) : CARTE À DESSINER. Le Nil vertical au centre. Rive est (à droite) : temple de Karnak au nord, temple de Louxor au sud. Rive ouest (à gauche) : bande cultivée verte le long du fleuve, puis la falaise thébaine en hachures, et derrière elle un oued ramifié : la Vallée des Rois.
 
@@ -9621,11 +9630,11 @@ L'ANCIEN : « Voilà ce qu'on sait : l'Occident est le côté des morts. »
 
 **Case 1** (pleine largeur, plan schématique) : PLAN À DESSINER. L'oued principal de la Vallée des Rois en tracé ramifié, sans échelle. Trois entrées de tombes marquées d'un carré or : KV62 (Toutânkhamon), KV9 (Ramsès VI), KV6 (Ramsès IX). Une quatrième en gris : KV12.
 
-LÉGENDE : « Trois tombes, trois versions du Livre de l'unité solaire-osirienne. »
+LÉGENDE : « Trois tombes, trois variantes d'un même modèle : le Livre de l'unité solaire-osirienne. »
 
 **Case 2** (vignette KV62) : silhouette de la deuxième chapelle.
 
-LÉGENDE : « KV62 : la deuxième chapelle dorée, Caire 1321. »
+LÉGENDE : « KV62 : la deuxième chapelle dorée (JE 60666 ; Exhib. 1321 ; GEM 14). »
 
 **Case 3** (vignette KV9) : un plafond de couloir couvert de figures.
 
@@ -9691,7 +9700,7 @@ L'ANCIEN : « Un linceul de lin sur un cadre de bois. Carter le décrit très ab
 
 **Case 5** (encart) : la mention « Dimensions : voir les notes de Carter, Griffith Institute, TAA i.3.25 (objet Carter 237) ».
 
-> **Savoir [D] [R]** : Darnell (2004, p. 36) écrit que la deuxième des quatre chapelles dorées qui entouraient le sarcophage porte aujourd'hui le numéro 1321 du Musée du Caire et qu'elle a la forme du sanctuaire *pr-wr* de Haute-Égypte. Carter (vol. II, 1927, p. 42 à 43) décrit le linceul de lin, orné de marguerites de métal, qui couvrait entièrement la deuxième chapelle, et dit celle-ci presque semblable à la première, sans l'incrustation de faïence bleue ; ses portes étaient verrouillées et liées d'une cordelette au sceau intact. Bell (*JEA* 76, 1990) a étudié les marques de montage. Le dossier Griffith TAA i.3.25 réunit les notes de Carter sur l'objet 237 (mesures, bois, construction, marques). Le schéma reste [R] ; dimensions et bois : [RELEVÉ À FAIRE : TAA i.3.25].
+> **Savoir [D] [R]** : Darnell (2004, p. 36) donne à la deuxième des quatre chapelles dorées le n° 1321 du Musée du Caire (fiche Griffith 237 : JE 60666, Exhib. 1321, GEM 14 ; emplacement actuel [RELEVÉ À FAIRE]) et la forme du sanctuaire *pr-wr* de Haute-Égypte. Carter (vol. II, 1927, p. 42 à 44) décrit le linceul de lin à marguerites de métal qui la couvrait entièrement, la dit presque semblable à la première, sans faïence bleue, et note ses portes verrouillées, liées d'une cordelette au sceau intact. Bell (*JEA* 76, 1990) a étudié les marques de montage. Le dossier Griffith TAA i.3.25 réunit les notes de Carter sur l'objet 237. Dimensions et bois : [RELEVÉ À FAIRE : TAA i.3.25].
 
 ### Planche 291 : Atlas 6, la deuxième chapelle dépliée et la grille CH2
 
@@ -9736,7 +9745,7 @@ L'ANCIEN : « C'est une belle idée. Marquez-la [H], elle est de vous. »
 | CH2-F2-S08 | Six déesses, serpents « Mauvais de visage » | pl. 13B ; 142 à 149 | scène 17 ; 550 à 551 | 185 à 190 |
 | CH2-F2-S09 | Scène finale en mandorle, bras et taureaux | pl. 14 ; 149 à 162 | scène 18 ; 551 à 552 | 191 à 196 |
 
-> **Savoir [D] [H]** : Les codes CH2 suivent la numérotation de Darnell 2004 (scènes 1 à 9 par face ; fac-similés de Piankoff et Rambova cités comme fig. 41 et 42). Darnell et Manassa Darnell (2018, p. 523 à 552, pl. 47 et 48) numérotent les 18 scènes en continu, registre par registre, et renvoient aux pl. 47 à 53 de Piankoff et Rambova. Sur la face 1, leurs scènes 3 et 4 correspondent aux scènes 4 et 3 de 2004 (vérifié par le contenu). Sur la face 2, leur scène 9 + k correspond à la scène k de 2004 : vérifié par le contenu pour les scènes 1, 2, 6, 8 et 9, déduit de l'ordre des pages pour les scènes 3, 4, 5 et 7 [H].
+> **Savoir [D] [H]** : Les codes CH2 suivent la numérotation de Darnell 2004 (scènes 1 à 9 par face). Darnell et Manassa Darnell (2018, p. 523 à 552, pl. 47 et 48) numérotent les 18 scènes en continu et renvoient aux pl. 47 à 53 de Piankoff et Rambova. Face 1 : leurs scènes 3 et 4 correspondent aux scènes 4 et 3 de 2004. Face 2 : leur scène 9 + k correspond à la scène k de 2004, vérifié pour les scènes 1, 2, 5, 6, 8 et 9 (contenu ; renvoi de 2018 à Darnell 2004, p. 129), déduit de l'ordre des pages pour 3, 4 et 7 [H]. Attention : leur introduction (p. 526) garde la numérotation de 2004 pour la face 2.
 
 ### Planche 292 : Dictionnaire (1), mode d'emploi et dieux majeurs
 
@@ -9764,14 +9773,14 @@ L'ANCIEN : « Parce que la source lue ne la donne pas. Nous ne la fabriquons pas
 | Rê-Horakhty | [RELEVÉ À FAIRE] | Forme de Rê liée à l'horizon. L'étiquette d'ouverture de la face 1 dit que le roi a fait ce monument « pour son père Rê-Horakhty » : un Amdouat, la naissance de Rê et les pistes du dieu dans Igeret (trad. Darnell 2004, p. 38). | [D] [T] | I (9 à 24) ; VII (197 à 220) |
 | Osiris | wsjr | Dieu mort et souverain des morts, tué par Seth selon le mythe. Le soleil de nuit rejoint son corps pour se régénérer. Le mythe suivi n'est raconté d'un seul tenant que tardivement, notamment par Plutarque. | [E] [C] | III ; VIII (221 à 244) |
 | Rê-Osiris | [RELEVÉ À FAIRE] | Nom donné par Darnell à la grande figure de la face 1 : une momie osirienne légendée comme Rê, image de Rê et d'Osiris « au moment de leur union à l'horizon oriental » (Darnell 2004, p. 80). Dans son ventre, un disque abrite un bâ à tête de bélier (2018, p. 541). Lecture savante, non inscrite telle quelle. | [H] [D] | F1-S06 (119 à 124) ; VIII |
-| Isis | Jst ; sur la chapelle jws selon Darnell | Sœur et épouse d'Osiris, protectrice. Face 1, scène 1 : Drioton et Hornung lisent le deuxième signe comme *t* ; Darnell lit le premier signe comme l'île *jw*, d'où *jws*, rapproché de la forme copte du nom (Darnell 2004, p. 39 à 40). | [T] [?] | IV (65 à 88) ; F1-S01 (89 à 94) |
-| Nephthys | Nb.t-ḥwt | Sœur d'Isis et d'Osiris, protectrice des morts. Sur la face 1, scène 1, elle encadre avec Isis la « tête de Rê ». Darnell note que la même graphie énigmatique du nom se retrouve au plafond du couloir G de Ramsès VI. | [E] [D] | F1-S01 (89 à 94) |
+| Isis | Jst ; sur la chapelle jws selon Darnell | Sœur et épouse d'Osiris, protectrice. Face 1, scène 1 : Drioton et Hornung lisent le deuxième signe *š* comme *t* ; Darnell lit le premier comme l'île *jw* et le second comme *s*, d'où *jws*, rapproché de la forme copte du nom (Darnell 2004, p. 39 à 40). | [T] [?] | IV (65 à 88) ; F1-S01 (89 à 94) |
+| Nephthys | Nb.t-ḥwt ; sur la chapelle Nb.t-ḥyt selon Darnell (p. 40) | Sœur d'Isis et d'Osiris, protectrice des morts. Sur la face 1, scène 1, elle encadre avec Isis la « tête de Rê ». Darnell note que la même graphie énigmatique du nom se retrouve au plafond du couloir G de Ramsès VI. | [E] [D] | F1-S01 (89 à 94) |
 | Khépri | ḫprj | Le soleil comme scarabée, forme du devenir et du matin. Nommé sur la face 1, scène 5 ; Darnell rapproche sa présence de l'ouverture de la deuxième litanie : « fais-moi un chemin, car je voyage à la suite du bâ de Rê » (Darnell 2004, p. 70). | [D] [T] | III ; F1-S05 (113 à 118) |
 | Tatenen | Tꜣ-ṯnn | Dieu de la terre émergée. Le nom « Bâ de Tatenen » figure sur la face 1, scène 5, en graphie plus cryptée que dans la septième heure de l'Amdouat. La Grande Litanie appelle aussi le soleil « Tatenen » et « cadavre de Tatenen » (Darnell 2004, p. 71). | [D] [T] | F1-S05 |
 | Anubis | [RELEVÉ À FAIRE] | Dieu à tête de chacal, gardien des nécropoles. Sur la chapelle, un être momiforme à tête de chacal est légendé « Anubis » (face 1, scène 5 ; 2018, p. 540). Dans le Livre de la Terre, il se tient à gauche du sanctuaire d'Osiris (Morsi 2019, citant Darnell p. 92 à 93). | [D] [T] [C] | F1-S05 ; F1-S09 |
 | Nout | [RELEVÉ À FAIRE] | Déesse du ciel, qui avale le soleil le soir et l'enfante le matin. Elle pouvait être assimilée au cercueil ou à la chambre funéraire, espace protecteur et régénérant (Zago 2021, p. 11). Beaucoup de chercheurs voient en Chetayet une désignation de Nout. | [E] [H] | III ; F1-S07 (125 à 130) |
 | Atoum | [RELEVÉ À FAIRE] | Dieu créateur d'Héliopolis, forme du soleil vieillissant du soir. Selon la tradition résumée par Morsi (2019), Chou et Tefnout représentaient les aspects *nḥḥ* et *ḏt* de l'Atoum androgyne. | [E] [H] | III (45 à 64) |
-| Heka | ḥkꜣ | Personnification de la puissance magique. Dans la septième heure de l'Amdouat, devant Rê enroulé dans Mehen, se tiennent le Magicien aîné (*ḥkꜣ smsw*), Hou et Isis, qui tend les bras vers la proue (Morsi 2019, chap. 1). | [E] [D] | IX (245 à 264) |
+| Heka | ḥkꜣ | Personnification de la puissance magique. Dans la septième heure de l'Amdouat, devant Rê enroulé dans Mehen, se tiennent le Magicien aîné (*ḥkꜣ smsw*), Hou et Isis, qui tend les bras vers la proue (Morsi 2019, p. 43). | [E] [D] | IX (245 à 264) |
 
 > **Savoir [E]** : Une translittération est une transcription savante des consonnes égyptiennes en lettres latines ; les voyelles n'étaient pas écrites. Le dictionnaire n'en donne une que si la source lue la fournit ou si elle relève de l'usage courant des manuels (*rꜥ*, *wsjr*). Les graphies propres à la chapelle, souvent énigmatiques, sont à recopier depuis l'ouvrage imprimé de Darnell par un relecteur, car la copie numérique consultée est une lecture optique imparfaite.
 
@@ -9795,7 +9804,7 @@ LA PISTEUSE : « Donc la deuxième pile est presque entièrement solaire. »
 
 | Terme | Translittération | Définition | Statut | Renvoi |
 | --- | --- | --- | --- | --- |
-| Mehen | mḥn | Serpent qui s'enroule autour de la cabine de Rê dans la barque de nuit ; l'Amdouat parle d'« Osiris qui est dans le Mehen » (Morsi 2019). Sur la chapelle, légende du seul serpent supérieur du géant (Darnell 2004, p. 78), rendue « Encircling Serpent » en 2018 (p. 541). La même traduction anglaise légende les six serpents de la face 2, scène 3 ; leur forme égyptienne est [RELEVÉ À FAIRE]. | [D] [T] | F1-S06 (119 à 124) ; IX (245 à 264) |
+| Mehen | mḥn | Serpent qui s'enroule autour de la cabine de Rê dans la barque de nuit ; l'Amdouat parle d'« Osiris qui est dans le Mehen » (Morsi 2019). Sur la chapelle, seul le serpent supérieur du géant est légendé (Darnell 2004, p. 78 ; « Encircling Serpent », 2018, p. 541) ; pour 2018 (p. 14), les deux ouroboros semblent être des Mehen [H]. Même traduction pour les six serpents de la face 2, scène 3 ; forme égyptienne [RELEVÉ À FAIRE]. | [D] [T] [H] | F1-S06 (119 à 124) ; IX (245 à 264) |
 | Le tournoyant | wnwn | Épithète lue par Darnell dans l'annotation du géant : « Adoration du tournoyant ; le tournoyant, c'est Rê / le disque ». Le verbe *wnwn* signifie tourner, circuler. Piankoff y voyait *wnw.t*, « heure » ; Darnell récuse ce saut (p. 78 à 79). En 2018 (p. 541), la traduction devient « le tournoyant, c'est Rê », sans « disque ». | [T] [H] [?] | F1-S06 ; IX |
 | Chetayet | Štꜣyt | « La mystérieuse » ; « Mysterious Place » en 2018 (p. 541). Personnification de la Douat nommée face 1, scène 7. Dans le Livre des Cavernes, le soleil voyage sur ses bras ; Zago (2021) la voit comme gardienne de la gestation nocturne du soleil, souvent identifiée à Nout. | [T] [H] | F1-S07 (125 à 130) |
 | Le Mystérieux | Štꜣy | Nom du soleil dans la 52e invocation de la Grande Litanie, présent face 1, scène 4. Selon Darnell (2004, p. 59), ces noms renvoient au cadavre du dieu, caché comme un mystère. | [T] [E] | F1-S04 (107 à 112) |
@@ -9807,9 +9816,9 @@ LA PISTEUSE : « Donc la deuxième pile est presque entièrement solaire. »
 | Ika (?) | [?] | Nom incertain d'un être à corps de scarabée et tête de chacal (face 1, scène 5). Darnell (2004, p. 71) juge la piste « Ika » très spéculative ; en 2018 (p. 540), il traduit « Celui qui se manifeste (?) » et garde Ika en variante. Exemple type d'une lecture [?]. | [?] | F1-S05 ; XI (300) |
 | Celui du chat | mjwty | Momie à tête de chat dans un groupe de huit dieux, face 1, scène 4 (« Cat-Like One », 2018, p. 538 ; son voisin à tête de lion est « Wild One »). Annotation : « Ces dieux sont sous cette forme dans leurs cavernes qui sont dans la Région supérieure. Leur cadavre (?) est dans l'obscurité » (Morsi 2019, d'après Darnell p. 64). | [T] | F1-S04 |
 | Celle de la caverne ; celle du sarcophage | Qrrt(y).t ; Ḏbꜣt(y).t | Formes féminines de deux noms du soleil de la Grande Litanie, « habitant de la caverne » (28e invocation) et « habitant du sarcophage » (35e) (Darnell 2004, p. 80). Elles font partie des sept déesses de la face 1, scène 7 : Région supérieure, Lieu mystérieux, caverne, sarcophage, puis feu, eau et terre (2018, p. 541 à 542). | [T] [E] | F1-S07 |
-| Le Vêtu | ḥbsy | « Clothed One » en 2018 (p. 544) : l'un de six dieux momiformes de la face 2, scène 1, chacun précédé d'un bâ « Voyageur ». L'annotation dit que la lumière de Rê entre dans leurs corps ; quand il appelle leurs bâ, ils passent à leur suite (Morsi 2019, suivant Darnell p. 102 à 104). | [T] | F2-S01 (143 à 148) |
+| Le Vêtu | ḥbsy | « Clothed One » en 2018 (p. 544) : le troisième (en partant de la gauche) de six dieux momiformes de la face 2, scène 1, chacun précédé d'un bâ « Voyageur ». L'annotation dit que la lumière de Rê entre dans leurs corps ; quand il appelle leurs bâ, ils passent à leur suite (Morsi 2019, suivant Darnell p. 102 à 104). | [T] | F2-S01 (143 à 148) |
 | Tpy | tpy | Serpent à tête humaine (Darnell 2004, p. 90, cité par Morsi 2019), « Human-Headed One » en 2018 (p. 543) : bras tendus, il encercle deux ovales où gisent des momies, près du « coffre (mystérieux) », face 1, scène 9. Sa lumière éclaire la caverne du Lieu de destruction. | [D] [T] | F1-S09 (137 à 142) |
-| Le chat solaire | [RELEVÉ À FAIRE] | Face 2, scène 2 : un chat, légendé « Chat » (variante « Celui en forme de chat », 2018, p. 545), fait face aux momies sans tête dont les têtes s'appellent « Tête d'Horus », « Visage d'Horus »… ; Darnell (2004, p. 113) l'identifie à l'Œil solaire. Au chapitre 17 du Livre des Morts, le chat près de l'arbre *jšd* est dit « Rê lui-même » (Morsi 2019). | [H] [C] | F2-S02 (149 à 154) |
+| Le chat solaire | [RELEVÉ À FAIRE] | Face 2, scène 2 : un chat, légendé « Chat » (variante « Celui en forme de chat », 2018, p. 545), fait face aux momies sans tête dont les têtes s'appellent « Tête d'Horus », « Visage d'Horus »… ; Darnell (2004, p. 113) l'identifie à l'Œil solaire (Morsi 2019, p. 138 n. 250). Au chapitre 17 du Livre des Morts, le chat près de l'arbre *jšd* est dit « Rê lui-même » (Morsi 2019). | [H] [C] | F2-S02 (149 à 154) |
 
 > **Savoir [T] [?]** : La plupart des noms de la chapelle ne désignent pas des dieux indépendants mais des appellations du soleil, déjà connues par la Grande Litanie de Rê (éditée par Hornung en 1975 et 1976). Darnell les identifie en cherchant ces parallèles. Quand aucun parallèle ne tient, la lecture reste marquée [?], comme pour « Ika ». Les traductions de 2018 (Darnell et Manassa Darnell) modifient parfois celles de 2004 : l'album date chaque traduction. Morsi (2019) décrit aussi un *mjwty* debout à tête de lion avec deux serpents ; la face 2 montre un lion « Celui en forme de chat » (2018, p. 550) : rapprochement [?].
 
@@ -9835,7 +9844,7 @@ L'ANCIEN : « Aucune légende de la chapelle ne le dit. On range la paire, pas l
 | --- | --- | --- | --- | --- |
 | Neheh | nḥḥ | Éternité du recommencement : la ronde des jours. Dans un passage du chapitre 17 du Livre des Morts cité par Morsi (2019, d'après Budge), Rê est *nḥḥ* et Osiris *ḏt* : « *nḥḥ*, c'est le jour ; *ḏt*, c'est la nuit ». | [E] [T] | III (45 à 64) ; IX |
 | Djet | ḏt | Éternité de la durée accomplie, stable, souvent liée à Osiris et à la momie. Le couple *nḥḥ* et *ḏt* exprime la dualité du temps ; Westendorf y a vu des termes de classement (cité par Morsi 2019). Leur rapport exact reste discuté. | [E] [?] | III ; IX |
-| Bâ | bꜣ | Forme de manifestation et de mouvement d'un être, figurée en oiseau à tête humaine. Sur la chapelle, le soleil est un bâ à tête de bélier ; les bâ des morts suivent la lumière tandis que leurs corps restent en place (Darnell 2004, p. 81). | [E] [T] | III ; F1-S07 ; VIII |
+| Bâ | bꜣ | Forme de manifestation et de mouvement d'un être, figurée en oiseau à tête humaine. Sur la chapelle, le soleil est un bâ à tête de bélier ; les bâ des sept déesses de la scène 7 entrent à sa suite, leurs corps restant en place (Darnell 2004, p. 81). | [E] [T] | III ; F1-S07 ; VIII |
 | Kâ | kꜣ | Puissance de vie d'un être, qui reçoit les offrandes. « Force vitale » n'est qu'une approximation : le mot n'a pas d'équivalent exact en français. | [E] [?] | III (45 à 64) |
 | Akh | ꜣḫ | État du mort devenu efficace et lumineux dans l'au-delà. Zago (2021) rappelle qu'après sa renaissance le soleil redevient *ꜣḫ* dans les bras de son père Osiris. | [E] [H] | III ; VIII |
 | Corps, cadavre | ẖꜣt | Le corps, nécessaire à l'existence après la mort. Les êtres de la Douat sont souvent appelés « cadavres » parce qu'ils y résident (Zago 2021). Le soleil doit rejoindre son propre corps la nuit. | [E] | III ; VIII |
@@ -9846,9 +9855,9 @@ L'ANCIEN : « Aucune légende de la chapelle ne le dit. On range la paire, pas l
 | Devenir | ḫpr | Verbe « advenir, se transformer », racine du nom de Khépri. La renaissance solaire est un devenir, pas un simple retour. | [E] | III ; F1-S05 |
 | Mystère | sštꜣ | Ce qui est caché et sacré. Zago (2021, p. 11) rappelle que le corps du défunt, enfermé dans le sarcophage, était « le plus grand mystère » ; les noms en *štꜣ* de la chapelle s'y rattachent. | [E] [H] | F1-S04 ; F1-S09 |
 | Régénération | [sans objet] | Renouvellement du soleil et du mort pendant la nuit. Le mot évite « résurrection » au sens chrétien, même si Darnell emploie *resurrection* pour la face 2. | [E] [C] | I ; VIII |
-| Perpetuum mobile | [sans objet] | Expression de Darnell (2004, p. 36) : la fin et le début de la nuit se rejoignent, le soleil entrant déjà sous la forme qui se lèvera. | [H] | III ; F2-S09 (191 à 196) |
+| Perpetuum mobile | [sans objet] | Expression de Darnell : la scène gauche de la face 2 réunit Osiris pour la nuit et le disque du matin (2004, p. 36) ; le soleil entre déjà sous la forme du bâ rouge du lever (p. 72). | [H] | III ; F2-S09 (191 à 196) |
 
-> **Savoir [E] [?]** : Le chapitre 17 du Livre des Morts fournit l'un des rares textes qui associent explicitement *nḥḥ* à Rê et *ḏt* à Osiris (Morsi 2019, p. 157, d'après l'édition de Budge). C'est un appui réel pour l'album, mais il ne concerne pas la chapelle : y lier chaque serpent du géant reste une hypothèse sans légende, à marquer [?]. Morsi date l'article de Westendorf de 1974 en note et de 1973 en bibliographie [RELEVÉ À FAIRE : vérifier l'année dans *ZÄS* 100].
+> **Savoir [E] [?]** : Le chapitre 17 du Livre des Morts fournit l'un des rares textes qui associent explicitement *nḥḥ* à Rê et *ḏt* à Osiris (Morsi 2019, p. 157, d'après l'édition de Budge). C'est un appui réel pour l'album, mais il ne concerne pas la chapelle : y lier chaque serpent du géant reste une hypothèse sans légende, à marquer [?]. Morsi date l'article de Westendorf de 1974 en note et de 1973 en bibliographie ; Darnell (2004, p. 16) donne 1974.
 
 ### Planche 295 : Dictionnaire (4), lieux de l'au-delà et du monde
 
@@ -9881,7 +9890,7 @@ L'ANCIEN : « Non. C'est le monde que le soleil traverse la nuit. Les morts bien
 | Caverne | qrrt | Division de l'au-delà dans le Livre des Cavernes et sur la chapelle. Dans le Livre des Portes, *mjwty* garde la porte d'une caverne (Morsi 2019). | [E] [T] | F1-S04 ; F1-S07 |
 | Lieu de destruction | ḥtmyt | Région où sont anéantis les ennemis du soleil. Le Livre des Cavernes invoque des serpents « portiers du Lieu de destruction » (Morsi 2019). Le « Bâ destructeur » en sort. | [E] [T] | F1-S05 ; F2 |
 | Vallée des Rois | [sans objet] | Oued de la rive ouest de Thèbes où sont creusées les tombes royales du Nouvel Empire, dont KV62, KV9 et KV6. | [E] | I ; XI (288) |
-| Abydos | [sans objet] | Grand centre du culte d'Osiris en Moyenne-Égypte. L'Osiréion, ou cénotaphe de Séthi Ier, porte une version du Livre des Cavernes et une image de Chetayet (Zago 2021, n. 24). | [E] [D] | III ; IX |
+| Abydos | [sans objet] | Grand centre du culte d'Osiris en Haute-Égypte. L'Osiréion, ou cénotaphe de Séthi Ier, porte une version du Livre des Cavernes et une image de Chetayet (Zago 2021, n. 24). | [E] [D] | III ; IX |
 
 > **Savoir [E]** : Les Égyptiens ne dessinaient pas une carte unique de l'au-delà. Chaque livre propose sa géographie : heures pour l'Amdouat, portes pour le Livre des Portes, cavernes pour le Livre des Cavernes. Les mêmes noms reviennent pourtant d'un livre à l'autre, ce qui permet à Darnell de lire la chapelle par parallèles. Les lieux deviennent parfois des personnes, comme la Douat ou la Région supérieure de la face 1.
 
@@ -9905,7 +9914,7 @@ L'ANCIEN : « Et notre chapelle s'annonce justement comme un Amdouat. »
 
 | Terme | Translittération | Définition | Statut | Renvoi |
 | --- | --- | --- | --- | --- |
-| Deuxième chapelle | [sans objet] | Deuxième des quatre chapelles dorées emboîtées autour du sarcophage de Toutânkhamon, aujourd'hui Caire 1321. Ses deux longs côtés extérieurs portent la composition énigmatique, avec quelques extraits du Livre des Morts en écriture normale (Darnell 2004, p. 36 à 37). | [D] | II (25 à 44) ; V et VI |
+| Deuxième chapelle | [sans objet] | Deuxième des quatre chapelles dorées emboîtées autour du sarcophage de Toutânkhamon : Caire 1321 selon Darnell ; JE 60666, GEM 14 selon le Griffith Institute. Ses deux longs côtés extérieurs portent la composition énigmatique, avec quelques extraits du Livre des Morts en écriture normale (Darnell 2004, p. 36 à 37). | [D] | II (25 à 44) ; V et VI |
 | Per-our | pr-wr | Sanctuaire traditionnel de Haute-Égypte, au toit bombé caractéristique. La deuxième chapelle en reprend la forme (Darnell 2004, p. 36). | [D] [E] | II |
 | Cou-ouser | wsr | Poteau en forme de cou, au centre de la face 1, scène 2, légendé « cou de Rê » et encadré par les déesses Douat et Nécropole (Darnell 2004, p. 52). | [D] [T] | F1-S02 (95 à 100) |
 | Coffre mystérieux | ꜥfdt štꜣt | Coffre au fond de la Douat. La légende est connue dans le Livre de la Terre (Morsi 2019, citant Darnell p. 92 à 93) ; la face 1 se termine sur ce coffre, d'où émerge une tête de bélier (2018, p. 543). Darnell et Manassa Darnell y voient probablement le coffre à canopes d'Osiris. | [D] [T] [H] | F1-S09 (137 à 142) |
@@ -9920,7 +9929,7 @@ L'ANCIEN : « Et notre chapelle s'annonce justement comme un Amdouat. »
 | Livre de l'unité solaire-osirienne | [sans objet] | Nom donné par Darnell (2004) au modèle commun des trois compositions énigmatiques (Toutânkhamon, Ramsès VI, Ramsès IX) : textes énigmatiques, extraits du Livre des Morts et figure géante de Rê-Osiris unifié. | [H] | II ; VIII |
 | Livre de la Vache céleste | [sans objet] | Récit mythologique édité par Hornung (OBO 46, 1982). Zago (2021) y relève un passage où un magicien fabrique une figure féminine proche de l'image de Chetayet. | [E] [C] | IX ; X |
 
-> **Savoir [E] [D]** : Les livres de l'au-delà du Nouvel Empire racontent, en textes et en images, le voyage nocturne du soleil et la régénération qu'il partage avec les morts. Leurs noms modernes (Portes, Cavernes, Terre) viennent souvent des chercheurs. La chapelle de Toutânkhamon emprunte à plusieurs d'entre eux sans en recopier un seul : c'est pourquoi Darnell la lit comme une composition propre, attestée en trois versions.
+> **Savoir [E] [D]** : Les livres de l'au-delà du Nouvel Empire racontent, en textes et en images, le voyage nocturne du soleil et la régénération qu'il partage avec les morts. Leurs noms modernes (Portes, Cavernes, Terre) viennent souvent des chercheurs. La chapelle de Toutânkhamon emprunte à plusieurs d'entre eux sans en recopier un seul : c'est pourquoi Darnell la lit comme une composition propre, l'une de trois variantes d'un modèle commun (2018, p. 523).
 
 ### Planche 297 : Dictionnaire (6), l'écriture et ses codes
 
@@ -9988,13 +9997,13 @@ L'ANCIEN : « Heureusement non. C'est comme ça que les lectures s'améliorent. 
 | H. W. Fairman | [sans objet] | Spécialiste des signes ptolémaïques (*ASAE* 43, 1943 ; *BIFAO* 43, 1945). Darnell lui emprunte le « principe consonantique ». | [D] | IV |
 | Alexandre Piankoff | [sans objet] | Publie *Les chapelles de Tout-Ankh-Amon* (Le Caire, 1952), puis avec N. Rambova *The Shrines of Tut-Ankh-Amon* (New York, 1955), dont les figures 41 et 42 restent les fac-similés de référence des deux faces. | [D] | II ; IV |
 | Natacha Rambova | [sans objet] | Co-autrice avec Piankoff de *The Tomb of Ramesses VI* (1954) et de *The Shrines of Tut-Ankh-Amon* (1955). | [D] | II ; XII |
-| Erik Hornung | [sans objet] | Égyptologue, éditeur de l'Amdouat, du Livre des Portes et de la Litanie de Rê. Il consacre en 1983 un article à la composition (*JSSEA* 13) et voit dans la partie gauche de la face 2 une scène de clôture. | [D] [?] | IV ; VI |
+| Erik Hornung | [sans objet] | Égyptologue, éditeur de l'Amdouat, du Livre des Portes et de la Litanie de Rê. Il traduit la composition en 1983 (*JSSEA* 13) ; dès 1981 (*MDAIK* 37), il voit dans la partie gauche de la face 2 une scène de clôture (Darnell 2004, p. 36 n. 3). | [D] [?] | IV ; VI |
 | John Coleman Darnell | [sans objet] | Égyptologue de Yale. Sa thèse (Chicago, acceptée en 1995) devient en 2004 *The Enigmatic Netherworld Books of the Solar-Osirian Unity* (OBO 198), première étude détaillée de la chapelle et du mur de Ramsès IX. | [D] | IV à IX |
 | Colleen Manassa Darnell | [sans objet] | Compile le glossaire, les index et l'appendice des valeurs cryptographiques de Darnell 2004, et encre les copies des planches (préface). Co-autrice de *The Ancient Egyptian Netherworld Books* (2018). | [D] | IV ; XII |
 | Silvia Zago | [sans objet] | Autrice de « Once Again on Shetayt » (2021), qui décrit le géant de la face 1 comme « enceint » d'un bâ à tête de bélier dans un disque et réexamine Chetayet. | [D] [H] | F1-S06 ; F1-S07 |
 | Hamada Hussein Morsi | [sans objet] | Auteur d'une thèse (Liverpool, 2019) sur les divinités punitives des livres de l'au-delà, qui cite et traduit plusieurs passages de la chapelle d'après Darnell. | [D] | V ; VI |
 | Martha Bell | [sans objet] | Autrice des « Notes on the Exterior Construction Signs from Tutankhamun's Shrines » (*JEA* 76, 1990), sur les marques de montage des chapelles. | [D] | II |
-| Nicholas Reeves | [sans objet] | Auteur de *The Complete Tutankhamun* (1990), que Darnell cite pour les chapelles. Il signe aussi l'avant-propos de la réédition du premier volume de Carter et Mace par le Griffith Institute. | [D] | I ; II |
+| Nicholas Reeves | [sans objet] | Auteur de *The Complete Tutankhamun* (1990), que Darnell cite pour les chapelles. Il signe aussi l'avant-propos de la réimpression du volume II de Carter (Duckworth, 2001, avec l'autorisation du Griffith Institute). | [D] | I ; II |
 | Champollion | [sans objet] | Jean-François Champollion annonce en 1822 le principe du déchiffrement des hiéroglyphes, qui met fin aux lectures purement symboliques. | [E] | X (265 à 284) |
 | Athanasius Kircher | [sans objet] | Érudit de l'époque moderne qui interprétait les hiéroglyphes comme des symboles. Darnell met en garde contre une cryptographie « thématique » qui irait trop loin dans l'interprétation (p. 31). | [E] [C] | IV ; X |
 
@@ -10012,7 +10021,7 @@ LA PISTEUSE : « Une seule règle : justifie chaque réponse par une planche. »
 
 **Case 2** (pleine largeur, page de cahier) : les questions.
 
-LÉGENDE : « 1. Quel numéro du Musée du Caire porte la deuxième chapelle ? a) 62 b) 1321 c) 198. »
+LÉGENDE : « 1. Quel numéro du Musée du Caire Darnell donne-t-il à la deuxième chapelle ? a) 62 b) 1321 c) 198. »
 
 LÉGENDE : « 2. Quelle forme a-t-elle ? a) pyramide b) sanctuaire *per-our* c) naos à colonnes. »
 
@@ -10024,7 +10033,7 @@ LÉGENDE : « 5. Selon Darnell, le principe de l'acrophonie dans ce texte est : 
 
 **Case 3** (suite de la page) :
 
-LÉGENDE : « 6. Sous quelle forme Rê apparaît-il face 1, scène 3 ? a) homme à tête de faucon b) bâ à tête de bélier dans un disque c) enfant. »
+LÉGENDE : « 6. Forme de Rê face 1, scène 3 ? a) homme à tête de faucon b) bâ à tête de bélier dans un disque c) enfant. »
 
 LÉGENDE : « 7. Combien de chapelles dorées entouraient le sarcophage ? a) deux b) trois c) quatre. »
 
@@ -10046,11 +10055,11 @@ L'ANCIEN : « Attention à la question 3. Elle teste ce que la source dit, et ce
 
 **Case 1** (gros plan) : un relevé au trait, emprunté au fac-similé de la face 1, scène 1 [RELEVÉ À FAIRE : décalque d'après Piankoff & Rambova 1955 fig. 41 et Darnell pl. 4B, droits à obtenir]. Deux signes encadrés et numérotés 1 et 2.
 
-LÉGENDE : « Exercice A. Le nom d'Isis. Le signe 2 est un *š* ordinaire. »
+LÉGENDE : « Exercice A. Le nom d'Isis. Les signes 1 et 2 sont deux *š* (bassin). »
 
 **Case 2** (texte de consigne) :
 
-LÉGENDE : « Drioton et Hornung lisent le signe 2 comme *t*. Darnell lit le signe 1 comme l'île *jw*. Quelle lecture obtient Darnell ? Pourquoi juge-t-il l'autre chemin "tortueux" ? »
+LÉGENDE : « Drioton et Hornung lisent le signe 2 *t* ; Darnell lit le signe 1 comme l'île *jw*. Sa lecture ? Pourquoi l'autre chemin est-il "tortueux" ? »
 
 **Case 3** (relevé face 1, scène 3) : un bras placé au-dessus de jambes qui marchent [RELEVÉ À FAIRE : décalque d'après Darnell pl. 5A].
 
@@ -10080,9 +10089,13 @@ LÉGENDE : « Placez chaque étiquette sur la frise. »
 
 **Case 2** (les étiquettes, en gros plan) :
 
-LÉGENDE : « A. Drioton, cryptographie de la chapelle (*JEA* 35). B. Darnell, OBO 198. C. Découverte de la tombe. D. Piankoff, *Les chapelles de Tout-Ankh-Amon*. E. Hornung, *JSSEA* 13. F. Champollion annonce le déchiffrement. »
+LÉGENDE : « A. Drioton, cryptographie de la chapelle (*JEA* 35). B. Darnell, OBO 198. C. Découverte de la tombe. »
 
-LÉGENDE : « G. Piankoff et Rambova, *The Shrines*. H. Carter, volume III. I. Darnell et Darnell, *The Ancient Egyptian Netherworld Books*. J. Morsi, thèse de Liverpool. K. Zago, « Once Again on Shetayt ». L. Thèse de Darnell acceptée à Chicago. »
+LÉGENDE : « D. Piankoff, *Les chapelles de Tout-Ankh-Amon*. E. Hornung, *JSSEA* 13. F. Champollion annonce le déchiffrement. »
+
+LÉGENDE : « G. Piankoff et Rambova, *The Shrines*. H. Carter, volume III. I. Darnell et Darnell, *The Ancient Egyptian Netherworld Books*. »
+
+LÉGENDE : « J. Morsi, thèse de Liverpool. K. Zago, « Once Again on Shetayt ». L. Thèse de Darnell acceptée à Chicago. »
 
 **Case 3** (la Pisteuse) :
 
@@ -10106,11 +10119,19 @@ LA PISTEUSE : « Douze affirmations. Trois boîtes. Une source par réponse. »
 
 **Case 2** (pleine largeur, liste) :
 
-LÉGENDE : « 1. La deuxième chapelle a la forme du sanctuaire *per-our*. 2. Le serpent du bas porte le nom de Djet. 3. Le serpent du haut est légendé Mehen. 4. Neheh est figuré en haut et djet en bas du géant. »
+LÉGENDE : « 1. La deuxième chapelle a la forme du sanctuaire *per-our*. 2. Le serpent du bas porte le nom de Djet. »
 
-LÉGENDE : « 5. Darnell lit la légende du géant "Adoration du tournoyant ; le tournoyant, c'est Rê / le disque". 6. La scène la plus à gauche de la face 2 est une scène de clôture. 7. Le code de la chapelle repose sur l'acrophonie. »
+LÉGENDE : « 3. Le serpent du haut est légendé Mehen. 4. Neheh est figuré en haut et djet en bas du géant. »
 
-LÉGENDE : « 8. Au chapitre 17 du Livre des Morts, Rê est *nḥḥ* et Osiris *ḏt*. 9. Les dieux de la chapelle parlent au lecteur. 10. La chapelle est la plus ancienne image connue d'un ouroboros. 11. Les deux faces forment une seule composition. 12. La déesse de droite, face 1, scène 2, s'appelle Smy.t. »
+LÉGENDE : « 5. Darnell lit la légende du géant "Adoration du tournoyant ; le tournoyant, c'est Rê / le disque". »
+
+LÉGENDE : « 6. La scène la plus à gauche de la face 2 est une scène de clôture. 7. Le code de la chapelle repose sur l'acrophonie. »
+
+LÉGENDE : « 8. Au chapitre 17 du Livre des Morts, Rê est *nḥḥ* et Osiris *ḏt*. 9. Les dieux de la chapelle parlent au lecteur. »
+
+LÉGENDE : « 10. La chapelle est la plus ancienne image connue d'un ouroboros. 11. Les deux faces forment une seule composition. »
+
+LÉGENDE : « 12. La déesse de droite, face 1, scène 2, s'appelle Smy.t. »
 
 **Case 3** (Bana, hésitant au-dessus de la boîte « DÉBATTU ») :
 
@@ -10132,9 +10153,13 @@ LÉGENDE : « [D] or, [T] bleu, [E] vert, [H] orange, [C] violet, [R] gris, [F] 
 
 **Case 2** (pleine largeur) : huit phrases, chacune avec un rond vide.
 
-LÉGENDE : « a. Le cartouche de la chapelle porte le nom Nebkheperourê. b. "Puisses-tu vivre comme Rê chaque jour" (annotation, face 1, scène 2). c. Le Nil coule du sud vers le nord. d. Le géant est Rê-Osiris au moment de leur union à l'horizon oriental. »
+LÉGENDE : « a. Le cartouche de la chapelle porte le nom Nebkheperourê. b. "Puisses-tu vivre comme Rê chaque jour" (annotation, face 1, scène 2). »
 
-LÉGENDE : « e. Zosime de Panopolis reprend des images égyptiennes. f. Dessin de la Douat en bleu-noir et or. g. Bana se trompe de couloir dans la Vallée. h. Le nom "Ika" sur la face 1, scène 5. »
+LÉGENDE : « c. Le Nil coule du sud vers le nord. d. Le géant est Rê-Osiris au moment de leur union à l'horizon oriental. »
+
+LÉGENDE : « e. Zosime de Panopolis reprend des images égyptiennes. f. Dessin de la Douat en bleu-noir et or. »
+
+LÉGENDE : « g. Bana se trompe de couloir dans la Vallée. h. Le nom "Ika" sur la face 1, scène 5. »
 
 **Case 3** (Bana, pastilles collées sur le doigt) :
 
@@ -10182,13 +10207,19 @@ BANA : « Huit sur dix. J'ai raté la 3 et la 5. »
 
 **Case 2** (pleine largeur, corrigé) :
 
-LÉGENDE : « 1 : b, Caire 1321 (Darnell p. 36). 2 : b, *per-our* (p. 36). 3 : a, seul le serpent de la tête porte une légende de nom ; dans le cercle des pieds, Darnell lit une partie de l'annotation du géant (p. 78). 4 : b, Mehen, *mḥn* (p. 78). »
+LÉGENDE : « 1 : b, 1321 (Darnell p. 36). 2 : b, *per-our* (p. 36). »
 
-LÉGENDE : « 5 : b, pratiquement absent (résumé de Darnell 2004 et p. 34). 6 : b, bâ à tête de bélier dans un disque (p. 56). 7 : c, quatre (p. 36). 8 : a, KV6, Ramsès IX. 9 : b, Drioton (*JEA* 35, 1949). 10 : b, le coffre mystérieux (p. 38). »
+LÉGENDE : « 3 : a, seul le serpent de la tête porte une légende ; dans le cercle des pieds, Darnell lit une partie de l'annotation (p. 78). »
+
+LÉGENDE : « 4 : b, Mehen, *mḥn* (p. 78). »
+
+LÉGENDE : « 5 : b, pratiquement absent (résumé de Darnell 2004 et p. 34). 6 : b, bâ à tête de bélier dans un disque (p. 56). »
+
+LÉGENDE : « 7 : c, quatre (p. 36). 8 : a, KV6, Ramsès IX. 9 : b, Drioton (*JEA* 35, 1949). 10 : b, le coffre mystérieux (p. 38). »
 
 **Case 3** (l'Ancien, sur la question 3) :
 
-L'ANCIEN : « Vous aviez répondu "les deux". La source ne nomme qu'un serpent. Le second reste sans nom connu. »
+L'ANCIEN : « Vous aviez répondu "les deux". Un seul serpent porte une légende. Pour le second, 2018 suppose aussi Mehen [H]. »
 
 **Case 4** (Bana, qui corrige au crayon) :
 
@@ -10196,7 +10227,7 @@ BANA : « Donc "pas de nom lu" n'est pas pareil que "pas de nom". »
 
 LA PISTEUSE : « Exactement. Darnell 2004 et le livre de 2018 sont d'accord là-dessus. »
 
-> **Savoir [D] [?]** : Darnell (2004, p. 78) donne une légende pour le serpent supérieur, *mḥn*, « Mehen » ; le livre de 2018 (p. 541) ne signale lui aussi qu'une « légende au serpent supérieur ». Il explique que les colonnes de texte du géant sont coupées entre les deux ouroboros, et il discute les signes placés dans le cercle inférieur comme une partie de l'annotation « … c'est Rê / le disque ». Aucune des deux publications ne lit de nom pour le serpent inférieur ; reste à collationner les signes sur l'édition imprimée [RELEVÉ À FAIRE : Darnell 2004, pl. 6A].
+> **Savoir [D] [H]** : Darnell (2004, p. 78) donne une légende pour le serpent supérieur, *mḥn*, « Mehen » ; le livre de 2018 (p. 541) ne signale lui aussi qu'une « légende au serpent supérieur ». Il explique que les colonnes de texte du géant sont coupées entre les deux ouroboros, et il discute les signes placés dans le cercle inférieur comme une partie de l'annotation « … c'est Rê / le disque ». Aucune ne lit de légende pour le serpent inférieur, mais 2018 (p. 14 ; glossaire, p. 645) voit dans les deux ouroboros des Mehen [H]. Collation : [RELEVÉ À FAIRE : Darnell 2004, pl. 6A].
 
 ### Planche 306 : Corrigé 2, déchiffrement et frise
 
@@ -10204,15 +10235,19 @@ LA PISTEUSE : « Exactement. Darnell 2004 et le livre de 2018 sont d'accord là-
 
 **Case 1** (gros plan sur le carnet) : la réponse de l'exercice A en grandes lettres : *jws*.
 
-LÉGENDE : « A. Signe 1 = île *jw* ; signe 2 = *š* : lecture *jws*, comparable aux graphies tardives *jwst* et au copte. Le chemin vers *t* exigerait une chaîne de substitutions non attestée : "tortueux et finalement inutile" (Darnell p. 39). »
+LÉGENDE : « A. Signe 1 (*š*) mis pour l'île *jw* ; signe 2 (*š*) lu *s* : *jws*, comme les graphies tardives *jwst* et le copte (Darnell p. 40). »
+
+LÉGENDE : « Le chemin vers *t* serait "tortueux et finalement inutile" (Darnell p. 39). »
 
 **Case 2** (relevé de la scène 3, annoté) :
 
-LÉGENDE : « B. *ꜥq*, "entrer" : "Entrer et sortir de la Douat", puis "Entrer dans la Douat" (trad. Darnell p. 56). »
+LÉGENDE : « B. *ꜥq*, "entrer" : "Entrer et sortir de l'Occident" (*jmn.t*), puis "Entrer dans l'Occident" ; Darnell (p. 56) rend *jmn.t* par "Netherworld". »
 
 **Case 3** (relevé de la scène 2, annoté) :
 
-LÉGENDE : « C. Darnell 2004 retient *Smy.t* à cause du Livre des Portes (Douat et Désert autour du cou de Rê). En 2018, il traduit "Mysterious One" et garde "Désert" en note : [?]. »
+LÉGENDE : « C. Darnell 2004 retient *Smy.t* à cause du Livre des Portes (Douat et Désert autour du cou de Rê). »
+
+LÉGENDE : « En 2018, il traduit "Mysterious One" et garde "Désert" en note : [?]. »
 
 **Case 4** (relevé de la scène 6, annoté) :
 
@@ -10220,7 +10255,9 @@ LÉGENDE : « D. *dwꜣ wnwn Rꜥ / jtn pw wnwn* : "Adoration du tournoyant ; le
 
 **Case 5** (la frise complétée) :
 
-LÉGENDE : « F 1822 · C 1922 · H 1933 · A 1949 · D 1952 · G 1955 · E 1983 · L 1995 · B 2004 · I 2018 · J 2019 · K 2021. Bonus : 82 ans entre 1922 et 2004. »
+LÉGENDE : « F 1822 · C 1922 · H 1933 · A 1949 · D 1952 · G 1955 · E 1983. »
+
+LÉGENDE : « L 1995 · B 2004 · I 2018 · J 2019 · K 2021. Bonus : 82 ans entre 1922 et 2004. »
 
 **Case 6** (la Pisteuse) :
 
@@ -10236,15 +10273,21 @@ LA PISTEUSE : « La lecture D est la seule où presque tous les signes sont des 
 
 **Case 2** (pleine largeur, corrigé de l'atelier 4) :
 
-LÉGENDE : « VRAI : 1 (Darnell p. 36), 3 (p. 78), 5 (p. 78, lecture traduite), 8 (Morsi 2019, d'après Budge), 11 (proposition de Darnell, p. 37, que l'album suit). »
+LÉGENDE : « VRAI : 1 (Darnell p. 36), 3 (p. 78), 5 (p. 78, lecture traduite), 8 (Morsi 2019, d'après Budge). »
+
+LÉGENDE : « VRAI aussi : 11 (proposition de Darnell, p. 37, que l'album suit). »
 
 LÉGENDE : « FAUX : 7 (Darnell : acrophonie absente), 9 (règle de l'album : les dieux ne parlent jamais). »
 
-LÉGENDE : « DÉBATTU : 6 (Hornung : clôture ; Darnell : seconde ouverture), 12 (*Smy.t* pour Darnell 2004 ; *Stꜣy.t* pour Drioton, Piankoff, Hornung ; « Mysterious One » chez Darnell et Darnell 2018). NON DÉMONTRÉ : 2 et 4 (aucune légende), 10 (affirmation non vérifiée). »
+LÉGENDE : « DÉBATTU : 6 (Hornung : clôture ; Darnell : seconde ouverture), 12 (*Smy.t* pour Darnell 2004 ; *Stꜣy.t* pour Drioton, Piankoff, Hornung ; « Mysterious One » en 2018). »
+
+LÉGENDE : « NON DÉMONTRÉ : 2 et 4 (aucune légende ; 2018 voit deux Mehen [H]), 10 (affirmation non vérifiée). »
 
 **Case 3** (corrigé de l'atelier 5) :
 
-LÉGENDE : « a [D] · b [D] [T] (annotation en écriture normale, trad. Darnell p. 52) · c [E] · d [H] (Darnell p. 80) · e [C] · f [R] · g [F] · h [T] [?] (Darnell p. 71). »
+LÉGENDE : « a [D] · b [D] [T] (annotation en écriture normale, trad. Darnell p. 52) · c [E] · d [H] (Darnell p. 80). »
+
+LÉGENDE : « e [C] · f [R] · g [F] · h [T] [?] (Darnell p. 71). »
 
 **Case 4** (Bana, sur la phrase 11) :
 
@@ -10260,17 +10303,31 @@ L'ANCIEN : « Bien vu. Vrai selon la meilleure étude disponible : gardez la pas
 
 **Case 1** (pleine page, décor) : la face 1 dépliée en fond pâle ; douze questions en surimpression, numérotées dans des disques solaires.
 
-LÉGENDE : « 1. Que signifie *dwꜣt* ? 2. Qui a écrit l'étiquette d'ouverture et pour quel dieu ? 3. Que garde le coffre mystérieux ? 4. Combien de versions du livre Darnell étudie-t-il ? »
+LÉGENDE : « 1. Que signifie *dwꜣt* ? 2. Pour qui et par qui le monument a-t-il été fait ? »
 
-LÉGENDE : « 5. Quel livre de l'au-delà ressemble au début de la face 1 ? 6. Que représentent les momies sans tête de la face 2 ? 7. Qu'est-ce qu'une "perturbation" ? 8. Quel mot égyptien désigne le Mystérieux ? »
+LÉGENDE : « 3. Que garde le coffre mystérieux ? 4. Combien de versions du livre Darnell étudie-t-il ? »
 
-LÉGENDE : « 9. Quel chercheur voit dans la scène gauche de la face 2 une clôture ? 10. Qui a photographié la fouille ? 11. Qui a nommé "Création du disque solaire" une composition apparentée ? 12. Quel ancêtre d'Abrasax Darnell voit-il chez Ramsès VI ? »
+LÉGENDE : « 5. Quel livre de l'au-delà ressemble au début de la face 1 ? 6. Que représentent les momies sans tête de la face 2 ? »
+
+LÉGENDE : « 7. Qu'est-ce qu'une "perturbation" ? 8. Quel mot égyptien désigne le Mystérieux ? »
+
+LÉGENDE : « 9. Quel chercheur voit dans la scène gauche de la face 2 une clôture ? 10. Qui a photographié la fouille ? »
+
+LÉGENDE : « 11. Qui a nommé "Création du disque solaire" une composition apparentée ? 12. Quel ancêtre d'Abrasax Darnell voit-il chez Ramsès VI ? »
 
 **Case 2** (bandeau inférieur, texte imprimé à l'envers) : le corrigé.
 
-LÉGENDE : « 1 Douat, monde nocturne du soleil (III). 2 Le roi, pour Rê-Horakhty (trad. Darnell p. 38). 3 Le corps d'Osiris (Morsi, d'après Darnell p. 92 à 93). 4 Trois. 5 Livre des Portes. 6 Des morts dont la tête voyage avec la barque et leur est rendue à l'est [H]. »
+LÉGENDE : « 1 Douat, monde nocturne du soleil (III). 2 Par le roi, pour Rê-Horakhty (trad. Darnell p. 38). »
 
-LÉGENDE : « 7 Signes disposés pour imiter ce que dit le texte. 8 *Štꜣy*. 9 Hornung. 10 Harry Burton. 11 Piankoff (1953). 12 Le géant omniprésent, puissance brûlante et vengeresse du soleil [H]. »
+LÉGENDE : « 3 Le coffre d'Osiris : cercueil pour Morsi (p. 222), coffre à canopes probable pour 2018 (p. 543 n. 36) [H]. »
+
+LÉGENDE : « 4 Trois (pour 2018, variantes d'un modèle commun). 5 Livre des Portes. »
+
+LÉGENDE : « 6 Des morts dont la tête voyage avec la barque et leur est rendue à l'est [H]. »
+
+LÉGENDE : « 7 Signes disposés pour imiter ce que dit le texte. 8 *Štꜣy*. 9 Hornung (*MDAIK* 37, 1981). »
+
+LÉGENDE : « 10 Harry Burton. 11 Piankoff (1953). 12 Le géant omniprésent, puissance brûlante et vengeresse du soleil [H]. »
 
 **Case 3** (vignette, le trio) :
 
@@ -10309,8 +10366,8 @@ L'ANCIEN : « Parce qu'on ne témoigne que de ce qu'on a vu. Le reste, on le rap
 **Références consultées pour cette bible**
 
 - **Darnell, John Coleman (2004).** *The Enigmatic Netherworld Books of the Solar-Osirian Unity: Cryptographic Compositions in the Tombs of Tutankhamun, Ramesses VI and Ramesses IX.* Orbis Biblicus et Orientalis 198. Fribourg, Academic Press ; Göttingen, Vandenhoeck & Ruprecht. ISBN 3-7278-1469-1 et 3-525-53055-2. Copie numérique en accès libre sur le dépôt ZORA de l'université de Zurich (doi:10.5167/uzh-152643), lue par reconnaissance de caractères : préface, table des matières, liste des planches, chapitres 1 à 3 jusqu'à la p. 81 environ. *Apport :* source principale de l'album, première étude détaillée de la chapelle, règles du code, lectures et traductions des scènes 1 à 7 de la face 1.
-- **Morsi, Hamada Hussein (2019).** *Deities of Punishment in the Ancient Egyptian Books of the Afterlife: The Amduat, the Book of Gates, the Book of Caverns and the Book of Earth.* Thèse de doctorat, University of Liverpool, School of Archaeology, Classics and Egyptology, mars 2019. *Apport :* relais vérifiable de Darnell pour les pages non lues (p. 64, 90, 92 à 93, 102 à 104, 113, 132) ; passage du Livre des Morts 17 sur *nḥḥ* et *ḏt* ; riche bibliographie des livres de l'au-delà.
-- **Zago, Silvia (2021).** « Once Again on Shetayt: a Reappraisal of the "Mysterious One" in the New Kingdom Netherworld Books ». Dans C. Geisen, J. Li, S. B. Shubert et K. Yamamoto (éd.), *His Good Name: Essays on Identity and Self-Presentation in Ancient Egypt in Honor of Ronald J. Leprohon*, Material and Visual Culture of Ancient Egypt 5. Atlanta, Lockwood Press, p. 9 à 21. doi:10.5913/2021372.CH02. Aperçu partiel lu. *Apport :* description du géant « enceint » d'un bâ solaire ; dossier sur Chetayet et la Douat comme espace de gestation du soleil.
+- **Morsi, Hamada Hussein (2019).** *Deities of Punishment in the Ancient Egyptian Books of the Afterlife: The Amduat, the Book of Gates, the Book of Caverns and the Book of Earth.* Thèse de doctorat, University of Liverpool, School of Archaeology, Classics and Egyptology, mars 2019. *Apport :* relais vérifiable de Darnell pour les pages non lues (p. 90, 92 à 93, 102 à 104, 113, 132) ; passage du Livre des Morts 17 sur *nḥḥ* et *ḏt* ; riche bibliographie des livres de l'au-delà.
+- **Zago, Silvia (2021).** « Once Again on Shetayt: a Reappraisal of the "Mysterious One" in the New Kingdom Netherworld Books ». Dans C. Geisen, J. Li, S. B. Shubert et K. Yamamoto (éd.), *His Good Name: Essays on Identity and Self-Presentation in Ancient Egypt in Honor of Ronald J. Leprohon*, Material and Visual Culture of Ancient Egypt 5. Atlanta, Lockwood Press, p. 9 à 21. doi:10.5913/2021372.CH02. Article lu en entier. *Apport :* description du géant « enceint » d'un bâ solaire ; dossier sur Chetayet et la Douat comme espace de gestation du soleil.
 - **Darnell, John Coleman, et Manassa Darnell, Colleen (2018).** *The Ancient Egyptian Netherworld Books.* Writings from the Ancient World 39 (dir. Theodore J. Lewis ; éditeur du volume Anthony Spalinger). Atlanta, SBL Press. ISBN 978-1-62837-127-7 (broché). Copie en libre accès : https://www.sbl-site.org/wp-content/uploads/2024/11/Netherworld.pdf. Chapitre 7 lu (p. 523 à 553). *Apport :* traduction anglaise complète des 18 scènes de la deuxième chapelle (face 1 = scènes 1 à 9, face 2 = scènes 10 à 18), avec les extraits du Livre des Morts ; comble les pages de Darnell 2004 non lues.
 - **Carter, Howard, et Mace, Arthur C. (1923).** *The Tomb of Tut.ankh.Amen*, vol. I. Londres, Cassell. Lu en OCR (archive.org), p. 89 à 96. *Apport :* récit du 26 novembre 1922 ; la réponse imprimée de Carter, « Yes, wonderful things », est à la p. 96.
 - **Carter, Howard (1927).** *The Tomb of Tut.ankh.Amen*, vol. II (*The Burial Chamber*), avec appendices de Derry, Lucas, Newberry, Scott et Plenderleith. Lu en OCR d'une réimpression (ISBN 0-7156-3075-X), passages sur la chambre funéraire. *Apport :* démontage des chapelles, linceul de la deuxième chapelle (p. 42 à 43), sceau intact sur ses portes.
@@ -10346,7 +10403,7 @@ L'ANCIEN : « Notez toujours qui vous transmet la référence. C'est sa garantie
 - **Piankoff, A., et Rambova, N. (1954).** *The Tomb of Ramesses VI.* New York. Cité par Darnell (pl. 179 à 182) et par Morsi. *Apport :* publication du plafond du couloir G et des livres de la tombe de Ramsès VI.
 - **Guilmant, Félix (1907).** *Le tombeau de Ramsès IX.* MIFAO 15, Le Caire. Cité par Darnell (pl. 63, 76, 77, 79, 92). *Apport :* relevés du « mur énigmatique ».
 - **Frankfort, H., de Buck, A., et Gunn, B. (1933).** *The Cenotaph of Seti I at Abydos.* Londres (Zago précise : MEES 39, Egypt Exploration Society, 2 vol.). Cité par Darnell, p. 40 n. 15, et Zago, n. 24. *Apport :* publication de l'Osiréion et de sa version du Livre des Cavernes.
-- **Abitz, Friedrich.** *Baugeschichte und Dekoration des Grabes Rameses' VI.* OBO 89 [année : RELEVÉ À FAIRE]. Cité par Darnell, pl. 26 (plan p. 30). *Apport :* histoire de la construction de KV9 et collision avec KV12.
+- **Abitz, Friedrich (1989).** *Baugeschichte und Dekoration des Grabes Ramses' VI.* OBO 89. Fribourg et Göttingen. Cité par Darnell, pl. 26 (plan p. 30), et par Darnell et Manassa Darnell 2018, p. 527. *Apport :* histoire de la construction de KV9 et collision avec KV12.
 
 > **Savoir [D]** : Un fac-similé est un relevé publié qui reproduit fidèlement les signes et les figures d'un monument. Pour la chapelle, les figures 41 et 42 de Piankoff et Rambova servent de base à toute l'étude de Darnell, qui en reproduit des détails avec autorisation. L'album suit le même chemin : aucun signe n'est dessiné sans décalque d'un fac-similé dont les droits ont été obtenus.
 
@@ -10375,7 +10432,7 @@ L'ANCIEN : « Avec chacun, sur un point. Contre chacun, sur un autre. Lisez les 
 - **Drioton, É. (1934).** « La cryptographie égyptienne ». *Chronique d'Égypte* 9, n° 18 (p. 194 citée). Cité par Darnell, p. 71 n. 160. *Apport :* exposé général du système de Drioton, dont l'acrophonie.
 - **Fairman, H. W. (1943).** « Notes on the Alphabetic Signs Employed in the Hieroglyphic Inscriptions of the Temple of Edfu ». *ASAE* 43. Cité par Darnell, p. 34 n. 94 et p. 40 n. 14. *Apport :* valeurs alphabétiques d'époque ptolémaïque.
 - **Fairman, H. W. (1945).** « An Introduction to the Study of Ptolemaic Signs and their Values ». *BIFAO* 43 (p. 62 à 67 citées). Cité par Darnell, p. 34 n. 94. *Apport :* « principe consonantique ».
-- **Hornung, Erik (1983).** « Ein aenigmatisches Unterweltsbuch ». *Journal of the Society for the Study of Egyptian Antiquities* 13 (p. 13 selon la note de Darnell). Cité par Darnell, p. 36 n. 1. *Apport :* lecture de la composition comme livre de l'au-delà ; interprétation de la scène gauche de la face 2 comme clôture.
+- **Hornung, Erik (1983).** « Ein aenigmatisches Unterweltsbuch ». *Journal of the Society for the Study of Egyptian Antiquities* 13, p. 29 à 34 (Darnell imprime « 13 » ; pages d'après la bibliographie de 2018, p. 668). Cité par Darnell, p. 36 n. 1. *Apport :* traduction de la composition (2018, p. 523). La thèse « clôture » vient de Hornung 1981 (planche 312).
 - **Darnell, J. C. (1994).** « Two Notes on Marginal Inscriptions at Medinet Habu ». Dans B. Bryan et D. Lorton (éd.), *Essays in Egyptology in Honor of Hans Goedicke*. San Antonio, p. 38 n. 19. Cité par Darnell 2004, p. 39 n. 11 et p. 53 n. 85. *Apport :* dossier des échanges entre signes de terre et d'eau.
 - **Ritner, Robert K. (1993).** *The Mechanics of Ancient Egyptian Magical Practice.* SAOC 54, Chicago. Cité par Darnell, p. 79 n. 201, et par Morsi. *Apport :* sens du mouvement circulaire qui enchante (*sni*), utile pour lire *wnwn*.
 
@@ -10418,7 +10475,7 @@ L'ANCIEN : « Hornung a édité la plupart de ces textes. Sans ces éditions, pa
 
 ### Planche 313 : Citées, non consultées (4), les chapelles, la religion, le contexte
 
-*Fonction : bibliographie raisonnée · Statut : [D] · Pied de planche : références citées par Darnell 2004 (p. 36 à 37, 71), Morsi 2019 et Zago 2021*
+*Fonction : bibliographie raisonnée · Statut : [D] · Pied de planche : références citées par Darnell 2004 (p. 36 à 37, 71), Darnell & Manassa Darnell 2018, Morsi 2019 et Zago 2021*
 
 **Case 1** (plan moyen) : la Pisteuse classe des fiches en piles : « chapelles », « dieux », « temps ».
 
@@ -10445,7 +10502,9 @@ L'ANCIEN : « Zago, qui s'appuie sur Billing. Remontez toujours d'un cran. »
 - **Schlögl, Hermann (1980).** *Der Gott Tatenen.* Fribourg et Göttingen (p. 163 citée). Cité par Darnell, p. 71 n. 166. *Apport :* monographie sur Tatenen.
 - **Billing, Nils (2002).** *Nut: The Goddess of Life in Text and Iconography.* Uppsala Studies in Egyptology 5, Uppsala. Cité par Zago et Morsi. *Apport :* Nout, ciel et cercueil. **Billing, N. (2006).** « The Secret One: An Analysis of a Core Motif in the Books of the Netherworld ». *SAK* 34. Cité par Zago, n. 20. *Apport :* le motif du « caché ».
 - **Leitz, Christian (1989).** « Die obere und die untere Dat ». *ZÄS* 116, p. 41 à 57. Cité par Morsi. *Apport :* les deux niveaux de la Douat.
-- **Westendorf, Wolfhart.** « Zweiheit, Dreiheit und Einheit in der altägyptischen Theologie ». *ZÄS* 100, p. 136 à 141 (1973 selon la bibliographie de Morsi, 1974 selon sa note). *Apport :* *nḥḥ* et *ḏt* comme catégories de classement.
+- **Westendorf, Wolfhart (1974).** « Zweiheit, Dreiheit und Einheit in der altägyptischen Theologie ». *ZÄS* 100, p. 136 à 141 (1974 chez Darnell 2004, p. 16, et dans la note de Morsi ; 1973 dans sa bibliographie). *Apport :* *nḥḥ* et *ḏt* comme catégories de classement.
+- **Gaber, Hanane (2015).** « Asperger ou brûler le serpent "au mauvais visage (ḏwy-ḥr)" ? L'interprétation d'une scène de la deuxième chapelle de Toutânkhamon ». *ENiM* 8, p. 67 à 71. Cité par Darnell et Manassa Darnell 2018, p. 527. *Apport :* la lumière des déesses de la face 2, scène 8, comme châtiment brûlant des serpents « Mauvais de visage ».
+- **Budge, E. A. W. (1967).** *The Book of the Dead: The Papyrus of Ani in the British Museum.* New York. Cité par Morsi, p. 157 n. 389. *Apport :* chapitre 17 (Rê *nḥḥ*, Osiris *ḏt*).
 - **Hornung, E. (1982).** *Conceptions of God in Ancient Egypt: The One and the Many.* Trad. J. Baines, Londres. Cité par Morsi. *Apport :* pensée égyptienne du divin, utile pour la partie I (débat sur le « monothéisme »).
 
 > **Savoir [D]** : Ces références replacent la chapelle dans son contexte : un objet de menuiserie dorée (Bell), un support de textes funéraires (Beinlich), un élément d'un programme royal (Barta). Elles servent surtout aux parties I, II et VII de l'album, où plusieurs données matérielles (dimensions, montage, chapitres du Livre des Morts) restent à vérifier dans ces travaux.
@@ -10460,11 +10519,11 @@ LA PISTEUSE : « Ces fiches-là, on ne les cite pas tant qu'on ne les a pas vues
 
 **Case 2** (Bana, lisant une fiche) :
 
-BANA : « "Articles de H. Gaber dans *ENiM*." Ça a l'air sérieux, pourtant. »
+BANA : « "Fiche Yale de l'ouvrage de Darnell." Ça a l'air sérieux, pourtant. »
 
 **Case 3** (la Pisteuse) :
 
-LA PISTEUSE : « Peut-être. Mais ma recherche n'a trouvé ni titre ni année. Donc : quarantaine. »
+LA PISTEUSE : « Peut-être. Mais personne n'a rouvert le lien. Donc : quarantaine. »
 
 **Case 4** (l'Ancien) :
 
@@ -10472,13 +10531,8 @@ L'ANCIEN : « Un faux plausible est pire qu'un trou signalé. »
 
 **Références et données en attente de vérification**
 
-- **Hanane Gaber, articles dans *ENiM*** (revue *Égypte nilotique et méditerranéenne*). Mentionnés par la V1.1 ; titre, année et pages non retrouvés. À vérifier sur le site de la revue avant toute citation.
 - **Yale, fiche de l'ouvrage de Darnell (NELC)** : lien signalé par la V1.1, non rouvert pour cette partie.
-- **Concordance de la face 2** entre Darnell 2004 et Darnell & Darnell 2018 pour les scènes 3, 4, 5 et 7 : déduite de l'ordre des pages, à confirmer sur Darnell 2004, p. 118 à 142.
-- **Budge, édition du Livre des Morts** citée par Morsi (2019, p. 157 n. 389, « Book of the Dead, 53 ») pour le chapitre 17 : édition et année à identifier.
-- **Westendorf, *ZÄS* 100** : année 1973 ou 1974, à trancher sur la revue.
-- **Hornung, *JSSEA* 13 (1983)** : pagination complète de l'article à relever.
-- **Abitz, OBO 89** : année de publication à relever.
+- **Concordance de la face 2** entre Darnell 2004 et Darnell & Darnell 2018 pour les scènes 3, 4 et 7 : déduite de l'ordre des pages, à confirmer sur Darnell 2004, p. 118 à 128 et 139 à 142.
 - **Sources de la partie X** (Horapollon, *Chrysopée de Cléopâtre*, Zosime) : éditions, passages et cotes de manuscrits non vérifiés dans les sources lues ; aucune référence n'est donnée ici.
 - **Réplique de Carter** : la version imprimée (« Yes, wonderful things », Carter et Mace 1923, p. 96) est vérifiée ; la comparaison avec le journal relève de la partie I.
 - **Stèle de la Restauration** : la notice Nederhof est vérifiée ; le numéro CG 34183 et le lieu d'exposition actuel sont repris de la partie I, à recouper.
@@ -10503,7 +10557,7 @@ LA PISTEUSE : « La version du livre, oui. Celle du journal, c'est une autre fic
 
 **Case 4** (gros plan sur les fiches encore rouges, recopiées ci-dessous) :
 
-- **Prologue (1 à 8)** : comparaison de la réplique imprimée (Carter et Mace 1923, p. 96, vérifiée) avec le journal ; date d'ouverture officielle de la chambre funéraire ; calendrier du démontage (Carter 1927 et journal des saisons 1 et 2) ; lieu d'exposition actuel de la chapelle Caire 1321.
+- **Prologue (1 à 8)** : comparaison de la réplique imprimée (Carter et Mace 1923, p. 96, vérifiée) avec le journal ; date d'ouverture officielle de la chambre funéraire ; calendrier du démontage (Carter 1927 et journal des saisons 1 et 2) ; lieu d'exposition actuel de la chapelle (JE 60666 ; Exhib. 1321 ; GEM 14).
 - **Partie I (9 à 24)** : chronologie de référence pour les dates de règne. La traduction de la stèle de la Restauration est désormais sourcée (Nederhof 2006) ; numéro et lieu actuel à recouper.
 - **Partie II (25 à 44)** : dimensions et essence du bois des chapelles (notes de Carter, Griffith TAA i.3.25) ; montage fautif éventuel (Bell 1990) ; programme décoratif des chapelles 1, 3 et 4 (Piankoff 1952 et 1955). Le linceul et son cadre sont décrits (Carter 1927, p. 42 à 43).
 - **Parties III et IV (45 à 88)** : formes égyptiennes exactes des noms divins sur la chapelle (Darnell 2004 imprimé : le livre de 2018 ne donne que des traductions) ; identification des deux cas de « perturbation » ; décalques de tous les signes des ateliers, avec droits.
@@ -10528,8 +10582,8 @@ LA PISTEUSE : « Il nous manque les signes et leurs translittérations. Donc : D
 
 **Case 4** (gros plan sur les fiches encore rouges, recopiées ci-dessous) :
 
-- **Partie V (89 à 142)** : relevé des signes, translittérations et collation des scènes 8 et 9 de la face 1 (Darnell 2004, p. 84 à 102, pl. 7B et 8) ; forme égyptienne de la légende du coffre et du nom *tpy* ; collation du cercle inférieur de la scène 6 (aucune légende de nom lue en 2004 ni en 2018).
-- **Partie VI (143 à 196)** : signes, translittérations et commentaires de Darnell 2004 pour les scènes 1 à 9 de la face 2 (p. 102 à 162) ; confirmation de la concordance 2004 et 2018 pour les scènes 3, 4, 5 et 7 ; forme égyptienne des serpents « Encircling Serpent » de la scène 3 ; étiquette de la face 2 (pl. 6B).
+- **Partie V (89 à 142)** : relevé des signes, translittérations et collation des scènes 8 et 9 de la face 1 (Darnell 2004, p. 84 à 102, pl. 7B et 8) ; forme égyptienne de la légende du coffre et du nom *tpy* ; collation du cercle inférieur de la scène 6 (aucune légende ; 2018, p. 14, y voit aussi Mehen [H]).
+- **Partie VI (143 à 196)** : signes, translittérations et commentaires de Darnell 2004 pour les scènes 1 à 9 de la face 2 (p. 102 à 162) ; confirmation de la concordance 2004 et 2018 pour les scènes 3, 4 et 7 ; forme égyptienne des serpents « Encircling Serpent » de la scène 3 ; étiquette de la face 2 (pl. 6B).
 - **Partie VII (197 à 220)** : inventaire des portes, de l'arrière, du toit et de l'intérieur ; collation des extraits du Livre des Morts de la face 1 (chapitres 17, 27, 1, 29 et 26 selon 2018) et des textes en écriture normale de la face 2.
 - **Parties VIII à X (221 à 284)** : traduction publiée de la formule de la tombe de Néfertari ; répartition des géants entre Ramsès VI et Ramsès IX (Darnell 2004, chap. 4 à 6 ; 2018, chap. 7) ; affirmation « plus ancien ouroboros connu » ; sources de la partie X.
 - **Partie XI (285 à 308)** : décalques des signes de l'atelier 2 ; plan publié de KV62 à choisir ; rapprochement du *mjwty* à tête de lion de Morsi avec le lion de la face 2 [?].
@@ -10550,7 +10604,7 @@ LÉGENDE : « "From A. Piankoff and N. Rambova, The Shrines of Tut-ankh-Amon, Co
 
 **Case 3** (la Pisteuse) :
 
-LA PISTEUSE : « Darnell crédite chaque planche, une par une. Princeton, le Virginia Museum, Guilmant, Abitz… »
+LA PISTEUSE : « Darnell crédite chaque planche empruntée : Princeton, le Virginia Museum, Guilmant, Abitz… »
 
 **Case 4** (écran du Griffith Institute, bas de page) :
 
@@ -10580,7 +10634,7 @@ LÉGENDE : « Image · Détenteur · Demande envoyée · Accord reçu. »
 
 LÉGENDE : « Fac-similés des deux faces (Piankoff & Rambova 1955, fig. 41 et 42) : détenteur à confirmer, Princeton University Press selon Darnell. »
 
-LÉGENDE : « Détails des scènes (Darnell 2004, pl. 2 à 14, copies encrées par C. Manassa) : éditeur OBO, à contacter. »
+LÉGENDE : « Détails des scènes (Darnell 2004, pl. 4 à 14, sections des fig. 41 et 42, copies encrées par C. Manassa) : OBO et Princeton. »
 
 LÉGENDE : « Clichés de Burton et fiches de Carter : Griffith Institute, Oxford. »
 
@@ -10602,7 +10656,7 @@ LÉGENDE : « Noms du comité scientifique et des relecteurs : [RELEVÉ À FAIRE
 
 **Case 1** (pleine largeur, plan large) : le trio de dos devant la vitrine de la deuxième chapelle, dans la même composition que la planche 1, mais à hauteur d'yeux et non plus en contre-plongée. La grande figure momiforme, un serpent en cercle autour de la tête, un autre autour des pieds.
 
-RÉCITATIF : « Deux serpents. Un dieu sans nom. Le même panneau qu'au premier jour. »
+RÉCITATIF : « Deux serpents. Un dieu géant. Le même panneau qu'au premier jour. »
 
 **Case 2** (gros plan sur le serpent du haut) :
 
@@ -10612,7 +10666,7 @@ LÉGENDE : « [T] *mḥn*, Darnell 2004, p. 78. »
 
 **Case 3** (gros plan sur la figure, entre les colonnes de texte) :
 
-LA PISTEUSE : « "Adoration du tournoyant ; le tournoyant, c'est Rê, le disque." Lecture de Darnell. Piankoff lisait autrement. »
+LA PISTEUSE : « "Adoration du tournoyant ; le tournoyant, c'est Rê / le disque." Lecture de Darnell. Piankoff lisait autrement. »
 
 **Case 4** (gros plan sur le serpent du bas) :
 
@@ -10630,7 +10684,7 @@ BANA : « C'est mieux ou c'est pire ? »
 
 LA PISTEUSE : « C'est plus juste. »
 
-> **Savoir [H] [?]** : Pour Darnell (2004, p. 80), la grande figure osirienne légendée comme Rê représente Rê et Osiris au moment de leur union à l'horizon oriental ; les deux ouroboros qui encerclent la tête et les pieds sont rapprochés, par l'annotation, du disque solaire qui tourne. Le texte du chapitre 17 du Livre des Morts qui fait de Rê *nḥḥ* et d'Osiris *ḏt* (Morsi 2019) éclaire la pensée égyptienne du temps, mais aucune légende de la chapelle ne lie un serpent à l'un ou l'autre.
+> **Savoir [H] [?]** : Pour Darnell (2004, p. 80), la grande figure osirienne légendée comme Rê représente Rê et Osiris au moment de leur union à l'horizon oriental ; les deux ouroboros qui encerclent la tête et les pieds sont rapprochés, par l'annotation, du disque solaire qui tourne. Le texte du chapitre 17 du Livre des Morts qui fait de Rê *nḥḥ* et d'Osiris *ḏt* (Morsi 2019) éclaire la pensée égyptienne du temps, mais aucune légende de la chapelle ne lie un serpent à l'un ou l'autre ; pour 2018 (p. 14), les deux semblent des Mehen [H].
 
 ### Planche 320 : Le contrat de lecture
 
