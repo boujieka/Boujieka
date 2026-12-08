@@ -221,7 +221,7 @@ Valeur de la dotation CIB : 1 500 L × 850 F × 12 = **15,3 M FCFA/an** [C].
 
 ## Recommandation [I]
 
-1. **Court terme, centrale communale : A2 en H1.** On garde le service actuel, on convertit la dotation et on met en place un opérateur sous contrat. L'opération est autofinancée par la valeur des 1 500 L.
+1. **Court terme, centrale communale : A2 en H1.** On garde le service actuel, on convertit la dotation et on met en place un opérateur sous contrat. La valeur des 1 500 L couvre l'exploitation et environ la moitié de l'investissement (à 8 % sur 15 ans) ; le reste vient d'une avance de la CIB sans intérêts, remboursée en ≈ 14 ans, d'un tarif plus élevé ou d'un don d'environ 57 M FCFA (voir `analyse_conversion_dotation_300menages.md`).
 2. **Moyen terme : passer à H2 ou H3 grâce à A5.** La subvention PEZor ou d'un autre bailleur représenterait environ 25 % de l'investissement à un tarif d'environ 150 F/kWh, ou davantage au tarif E2C.
 3. **En parallèle, sites CIB : diagnostic énergétique**, à partir du formulaire de collecte. Ensuite :
    - si la charge réelle dépasse environ 1 MW, consulter des développeurs de PPA (B2), en s'appuyant sur le précédent Olam–Husk ;

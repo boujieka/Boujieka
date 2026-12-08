@@ -1,6 +1,8 @@
 """Hybridation solaire de la centrale thermique d'Enyellé (250 kVA, 260 ménages, 1 500 L/mois fournis par la CIB).
 
-Usage : python3 -I hybridation_centrale_250kva.py <dossier data/solar> <dossier sortie>
+Usage : python3 -I hybridation_centrale_250kva.py <dossier data/solar> <dossier sortie> [nombre de ménages, défaut 260]
+
+Les profils de charge sont mis à l'échelle proportionnellement au nombre de ménages (référence : 260).
 
 Hypothèses (à remplacer par des mesures dès qu'elles existent) :
 - Groupe existant 250 kVA = 200 kW (cos phi 0,8), conservé ; pas de CAPEX diesel.
@@ -21,6 +23,8 @@ import sys, os, glob, itertools
 import numpy as np, pandas as pd
 
 SOLAR, OUT = sys.argv[1], sys.argv[2]
+MEN = int(sys.argv[3]) if len(sys.argv) > 3 else 260
+K = MEN/260.0
 os.makedirs(OUT, exist_ok=True)
 FX, R, N = 600.0, 0.08, 20
 CRF = R*(1+R)**N/((1+R)**N-1)
@@ -44,7 +48,7 @@ def profile(blocks):
     """blocks : liste de (heure_debut, heure_fin, kW)."""
     p = np.zeros(24)
     for a, b, kw in blocks:
-        for h in range(a, b): p[h % 24] = kw
+        for h in range(a, b): p[h % 24] = kw*K
     return p[hrs]
 
 SCEN = {
@@ -94,11 +98,11 @@ for name, load in SCEN.items():
         (pv, b), (capex, ann, om, fu) = best
         fl, dh, dkwh = sims[(pv, b)]
         saving = ann0 - (om + fu)
-        rows.append(dict(scenario=name, kwh_j=round(e/365), gasoil_fcfa_l=fp,
+        rows.append(dict(scenario=name, menages=MEN, kwh_j=round(e/365), gasoil_fcfa_l=fp,
             diesel_seul_L_mois=round(f0/12), diesel_seul_cout_FCFA_kwh=round(ann0/e*FX), diesel_seul_heures_groupe_an=round(h0),
             hyb_pv_kwc=pv, hyb_batt_kwh=b, hyb_capex_kusd=round(capex/1000), hyb_capex_MFCFA=round(capex*FX/1e6),
             hyb_L_mois=round(fl/12), hyb_heures_groupe_an=round(dh), hyb_part_solaire=round(1-dkwh/e, 2),
             hyb_cout_FCFA_kwh=round(ann/e*FX), economie_annuelle_MFCFA=round(saving*FX/1e6, 1),
             retour_simple_ans=round(capex/saving, 1) if saving > 0 else None))
         print(rows[-1])
-pd.DataFrame(rows).to_csv(os.path.join(OUT, "hybridation_250kva.csv"), index=False)
+pd.DataFrame(rows).to_csv(os.path.join(OUT, "hybridation_250kva.csv" if MEN == 260 else f"hybridation_250kva_{MEN}menages.csv"), index=False)

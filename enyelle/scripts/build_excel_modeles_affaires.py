@@ -298,7 +298,7 @@ for k, (lab, fm, fmt) in enumerate(links, 12):
     mx.cell(row=k, column=1, value=lab).font = BLACK
     c = mx.cell(row=k, column=2, value=fm); c.font = GREEN; c.number_format = fmt
 mx["A17"] = "Recommandation [I]"; mx["A17"].font = BOLD
-reco = ["1. Court terme : A2 en H1 (service actuel), autofinancé par la valeur des 1 500 L.",
+reco = ["1. Court terme : A2 en H1 (service actuel) ; la dotation couvre l'exploitation et ≈ la moitié de l'investissement, le reste par avance CIB sans intérêts (≈ 14 ans), tarif ou don.",
         "2. Moyen terme : passer à H2/H3 avec A5 (don ≈ 25 % de l'investissement à ≈ 150 F/kWh).",
         "3. En parallèle : diagnostic énergétique des sites CIB (formulaire) ; si charge ≥ ~1 MW → consultation PPA (B2) ; sinon B1.",
         "4. Si la CIB se solarise : étudier C1/C2 et regrouper les sites (C3)."]

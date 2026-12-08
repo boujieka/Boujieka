@@ -110,7 +110,7 @@ Hypothèses [H] : recouvrement 85 % ; tarif social E2C ≈ 47 F/kWh (fourchette 
 
 **Lecture [I]**
 1. **Dans tous les scénarios, la dotation suffit à payer l'exploitation de l'hybride**, y compris la provision pour remplacer les batteries. Le risque n°1 des mini-réseaux (maintenance non financée) est donc couvert si la dotation est maintenue sous forme financière.
-2. **H1 est quasi autofinançable par la dotation seule** : la CIB pourrait financer l'investissement sur ses fonds propres et le « rembourser » en ~8 ans avec le gasoil économisé — c'est le retour de 8,4 ans de la simulation. Mais le service reste de 3 h/jour.
+2. **H1 est largement, mais pas entièrement, financé par la dotation** : environ 80 % de l'annuité sur 20 ans avec le tarif E2C. *Correction (voir `analyse_conversion_dotation_300menages.md`)* : le retour de 8,4 ans de la simulation compare l'hybride à un service tout-diesel complet, entretien du groupe compris, et exclut le remplacement des batteries. Vu du budget réel de la CIB, une avance sans intérêts se rembourse en ≈ 14 ans (don + tarif E2C, 300 ménages). Le service reste de 3 h/jour.
 3. **H2 et H3 exigent soit un tarif proche des standards des mini-réseaux, soit un don de 55 à 190 M FCFA.** Au tarif E2C, la recette par ménage resterait ≈ 1 900 F/mois en H3 (≈ 3 $, en ligne avec la moyenne AMDA) ; à 150 F/kWh, elle serait ≈ 5 900 F/mois (≈ 10 $). **La capacité de payer des ménages d'Enyellé n'est pas connue** : c'est l'inconnue qui décide entre les deux colonnes.
 4. **Au prix officiel de 625 F/L**, la valeur de la dotation tombe à 11,2 M FCFA/an et tous les soldes se dégradent (voir CSV). À 1 000-1 200 F/L, H1 s'autofinance entièrement.
 
