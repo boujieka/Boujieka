@@ -1,0 +1,13 @@
+scenario,kwh_j,gasoil_fcfa_l,diesel_seul_L_mois,diesel_seul_cout_FCFA_kwh,diesel_seul_heures_groupe_an,hyb_pv_kwc,hyb_batt_kwh,hyb_capex_kusd,hyb_capex_MFCFA,hyb_L_mois,hyb_heures_groupe_an,hyb_part_solaire,hyb_cout_FCFA_kwh,economie_annuelle_MFCFA,retour_simple_ans
+H1 Service actuel 18h-21h (calé sur 1 500 L/mois),129,625,1526,313,1095,0,0,0,0,1526,1095,0.0,313,0.0,
+H1 Service actuel 18h-21h (calé sur 1 500 L/mois),129,850,1526,400,1095,40,200,227,136,109,63,0.92,382,16.2,8.4
+H1 Service actuel 18h-21h (calé sur 1 500 L/mois),129,1000,1526,459,1095,40,200,227,136,109,63,0.92,386,18.8,7.2
+H1 Service actuel 18h-21h (calé sur 1 500 L/mois),129,1200,1526,536,1095,40,200,227,136,109,63,0.92,392,22.2,6.1
+H2 Service prolongé 18h-06h (hyp.),252,625,4176,483,4380,70,350,347,208,324,187,0.88,317,39.2,5.3
+H2 Service prolongé 18h-06h (hyp.),252,850,4176,606,4380,80,350,362,217,214,123,0.92,324,50.8,4.3
+H2 Service prolongé 18h-06h (hyp.),252,1000,4176,688,4380,80,350,362,217,214,123,0.92,328,57.9,3.8
+H2 Service prolongé 18h-06h (hyp.),252,1200,4176,797,4380,90,350,378,227,148,86,0.94,333,68.4,3.3
+H3 Service 24 h/24 (hyp.),396,625,7563,574,8760,100,300,369,221,943,544,0.77,248,72.0,3.1
+H3 Service 24 h/24 (hyp.),396,850,7563,716,8760,120,400,449,269,278,160,0.93,255,97.1,2.8
+H3 Service 24 h/24 (hyp.),396,1000,7563,810,8760,120,400,449,269,278,160,0.93,258,110.2,2.4
+H3 Service 24 h/24 (hyp.),396,1200,7563,935,8760,130,400,464,279,212,123,0.95,262,128.7,2.2
