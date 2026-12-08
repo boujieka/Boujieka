@@ -61,6 +61,7 @@ LOADS = {
     "C1 Communauté, central 2030":        community(0.70*H30, 0.6, 700),
     "C2 Communauté, haut 2030":           community(0.80*H30, 0.9, 1000),
     "C3 Communauté centrale + CIB (hyp.)": community(0.70*H30, 0.6, 700) + cib(700, 120),
+    "C4 CIB seule (hyp., sans réseau public)": cib(700, 120),
 }
 
 # ---------- coûts unitaires (USD) ----------
@@ -94,13 +95,13 @@ def simulate(load, pv_kwp, bess_kwh, dg_unit):
     return dict(fuel_l=fuel/NY, dg_kwh=dg_kwh/NY, dg_hn=dg_hours_nom/NY, curtail=curtail/NY,
                 pv_kwh=pv.sum()/NY, served=load.sum()/NY)
 
-def cost(load, pv_kwp, bess_kwh, dg_unit, fuel_fcfa, sim):
+def cost(load, pv_kwp, bess_kwh, dg_unit, fuel_fcfa, sim, fixed=FIXED_COMMUNITY):
     peak = load.max()/NET
     dg_kw = np.ceil(peak*1.1/dg_unit)*dg_unit
     capex = pv_kwp*(C_PV+C_INV) + bess_kwh*C_BESS + dg_kw*C_DG
     pv_rep_bess = bess_kwh*C_BESS*0.6/(1+R)**10 + dg_kw*C_DG/(1+R)**10
-    capex_tot = (capex + FIXED_COMMUNITY)*1.10
-    om = pv_kwp*OM_PV + bess_kwh*OM_BESS + sim["dg_hn"]*OM_DG_H + 0.015*FIXED_COMMUNITY
+    capex_tot = (capex + fixed)*1.10
+    om = pv_kwp*OM_PV + bess_kwh*OM_BESS + sim["dg_hn"]*OM_DG_H + 0.015*fixed
     fuel_usd = sim["fuel_l"]*fuel_fcfa/FX
     ann = capex_tot*CRF + pv_rep_bess*CRF + om + fuel_usd
     gen_ann = (capex*1.10 + pv_rep_bess)*CRF + pv_kwp*OM_PV + bess_kwh*OM_BESS + sim["dg_hn"]*OM_DG_H + fuel_usd
@@ -113,6 +114,7 @@ rows = []
 for name, load in LOADS.items():
     daily = load.sum()/NY/365
     dg_unit = 100.0 if "CIB" not in name else 250.0
+    fixed = 0.0 if name.startswith("C4") else FIXED_COMMUNITY
     pv_grid = [0] + list(np.round(np.linspace(0.3, 2.2, 9)*daily/3.375/100)*100)
     bess_grid = [0] + list(np.round(np.linspace(0.2, 1.2, 6)*daily/1000)*1000)
     cache = {}
@@ -121,10 +123,10 @@ for name, load in LOADS.items():
     for fp in FUEL_PRICES:
         best = None
         for (pv, b), sim in cache.items():
-            c = cost(load, pv, b, dg_unit, fp, sim)
+            c = cost(load, pv, b, dg_unit, fp, sim, fixed)
             if best is None or c["lcoe"] < best[2]["lcoe"]:
                 best = (pv, b, c)
-        base = cost(load, 0, 0, dg_unit, fp, cache[(0, 0)])
+        base = cost(load, 0, 0, dg_unit, fp, cache[(0, 0)], fixed)
         pv, b, c = best
         rows.append(dict(scenario=name, demande_kwh_j=round(daily), gasoil_fcfa_l=fp,
                          diesel_seul_lcoe_usd=round(base["lcoe"], 3), diesel_seul_fcfa=round(base["lcoe"]*FX),

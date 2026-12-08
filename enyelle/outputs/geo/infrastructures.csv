@@ -1,0 +1,73 @@
+categorie,type,nom,source,detail,lon,lat,dist_enyelle_km,zone_principale
+aerodrome,runway,Airport Enyelle,OSM Overpass way/871445830,,18.02504,2.82926,2.83,True
+aerodrome,runway,,OSM Overpass way/584487022,,18.48182,2.71803,53.27,True
+aerodrome,aerodrome,Kala Airport - CLOSED,OSM Overpass node/1042040045,,18.65472,3.38342,95.86,True
+aerodrome,aerodrome,Libenge Airport,OSM Overpass node/1042039994,,18.63893,3.62368,114.19,False
+aerodrome,runway,,OSM Overpass way/48836261,,18.63848,3.62672,114.43,False
+aerodrome,aerodrome,Impfondo Airport,OSM Overpass way/997117833,,18.05052,1.59156,134.66,False
+aerodrome,runway,,OSM Overpass way/48894778,,18.04668,1.58949,134.87,False
+education,school,École privée la colombe,HOTOSM export (OSM),,18.51523,3.05912,62.59,True
+education,school,École primaire,HOTOSM export (OSM),,18.51835,3.0589,62.89,True
+education,school,,HOTOSM export (OSM),,18.51805,3.05961,62.9,True
+education,school,École Marc MAYINGA,HOTOSM export (OSM),,18.51777,3.07283,63.53,True
+education,school,,HOTOSM export (OSM),,18.62405,3.18332,79.86,True
+industriel,landuse=industrial,,Overture 2026-11-18.0 land_use 897fa8c5-9ea3-37ae-aaa1-960fa64443ed,,18.04932,2.85217,6.48,True
+industriel,works,Likouala Timber,OSM Overpass way/547118573,industrial=timber,18.5206,3.05896,63.12,True
+industriel,landuse=industrial,Likouala Timber,Overture 2026-11-18.0 land_use afbb8104-5349-3fd1-b805-b5eb4d48e999,,18.5206,3.05896,63.12,True
+industriel,industrial,,OSM Overpass way/594750895,,18.56829,2.64436,64.55,True
+industriel,landuse=industrial,,Overture 2026-11-18.0 land_use 4ba2cd06-c1a0-395f-9b81-2e4ac20400b0,,18.56829,2.64436,64.55,True
+industriel,industrial,,OSM Overpass way/558031405,,18.02624,3.64768,93.01,False
+industriel,landuse=industrial,,Overture 2026-11-18.0 land_use 8ba60935-c6bd-31d7-b824-bdd5ba71bba1,,18.02624,3.64768,93.01,False
+industriel,industrial,,OSM Overpass way/1497708040,,17.19938,3.02465,93.51,False
+industriel,industrial,,OSM Overpass way/885942703,,18.45627,3.67671,108.2,False
+industriel,landuse=industrial,,Overture 2026-11-18.0 land_use c501da64-483d-38e8-9676-24918e0e828f,,18.45627,3.67671,108.2,False
+sante,Centre de Santé Intégré,Enyellé Centre de Santé Intégré,WHO/KEMRI 2019 (HDX),Congo; LL_source=Geonames,18.0138,2.8134,0.69,True
+sante,Centre de Santé Intégré,Boyelé Centre de Santé Intégré,WHO/KEMRI 2019 (HDX),Congo; LL_source=Geonames,18.2159,2.5128,39.76,True
+sante,Centre de Santé Intégré,Betou Centre de Santé Intégré,WHO/KEMRI 2019 (HDX),Congo; LL_source=Geonames,18.5172,3.055,62.59,True
+sante,hospital,Hôpital MDA,HOTOSM export (OSM),,18.51519,3.06289,62.78,True
+sante,hospital,Centre de Sante,HOTOSM export (OSM),,18.52204,3.05518,63.08,True
+sante,hospital,Centre de Santé Intégré,HOTOSM export (OSM),,18.62353,3.18243,79.76,True
+sante,hospital,Centre de Santé Intégré,HOTOSM export (OSM),,18.62358,3.18244,79.77,True
+sante,Centre de Santé,Su Bokozo Centre de Santé,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=GPS,18.7268,2.943,81.02,False
+sante,Centre de Santé,Su Mbongo Centre de Santé,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=GPS,18.6956,3.0982,82.66,True
+sante,Centre de Santé Intégré,Dongou Centre de Santé Intégré,WHO/KEMRI 2019 (HDX),Congo; LL_source=Geonames,18.0502,2.0441,84.61,False
+sante,Hôpital Général de Référence,Mawuya Hôpital Général de Référence,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=Google Earth,18.675,3.2273,87.25,True
+sante,Centre de Santé,Su Mawuya Cite Centre de Santé,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=GPS,18.6779,3.2301,87.69,True
+sante,Centre de Santé,Su Izato Centre de Santé,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=GPS,18.6482,3.2931,88.94,True
+sante,Centre de Santé,Su Bombili Centre de Santé,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=GPS,18.8103,3.0086,91.66,False
+sante,"Centre de Santé ""E""","Zoméa Centre de Santé ""E""",WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=Other,18.0033,3.6409,92.25,False
+sante,"Centre de Santé ""E""","Loko Centre de Santé ""E""",WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=GeoNames,18.0693,3.645,92.92,False
+sante,Poste de santé,Bossarangba Poste de santé,WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=Combination,18.0218,3.6508,93.35,False
+sante,"Centre de Santé ""E""","SCAD Centre de Santé ""E""",WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=Other,18.0246,3.6534,93.64,False
+sante,Poste de santé,Bombale Poste de santé,WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=Other,18.03,3.67,95.49,False
+sante,Centre de Santé,Su Kala Centre de Santé,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=GPS,18.6553,3.3812,95.74,True
+sante,Centre de Santé,Su Mogombo Centre de Santé,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=GPS,18.8191,3.1537,97.72,False
+sante,Poste de santé,Mongo Poste de santé,WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=Other,18.35,3.65,100.58,False
+sante,Poste de santé,Zinga Poste de santé,WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=Combination,18.599,3.4999,100.75,True
+sante,"Centre de Santé ""E""","Molangué Centre de Santé ""E""",WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=Combination,18.1651,3.706,100.91,False
+sante,"Centre de Santé ""E""","Safa Centre de Santé ""E""",WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=Other,18.0839,3.7374,103.24,False
+sante,Poste de santé,Ikoumba Poste de santé,WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=GeoNames,18.6001,3.5349,103.8,False
+sante,"Centre de Santé ""E""","Bouchia Centre de Santé ""E""",WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=GeoNames,18.2249,3.7271,104.53,False
+sante,"Centre de Santé ""E""","Bagandou Centre de Santé ""E""",WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=Other,17.8486,3.7457,105.41,False
+sante,Poste de santé,Bangui Bouchia Poste de santé,WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=Other,18.1667,3.75,105.75,False
+sante,"Centre de Santé ""E""","Bagandou Centre de Santé ""E""",WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=GeoNames,17.8391,3.7483,105.88,False
+sante,Hôpital Général de Référence,Bangabola Hôpital Général de Référence,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=Google Earth,18.8973,2.4232,107.42,False
+sante,"Centre de Santé ""E""","Batalimon Centre de Santé ""E""",WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=Other,18.4591,3.6816,108.83,False
+sante,Centre de Santé,Su Lebo Centre de Santé,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=GPS,18.6494,3.5541,108.95,False
+sante,"Centre de Santé ""A""","Mongoumba Centre de Santé ""A""",WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=GeoNames,18.5936,3.6415,112.78,False
+sante,Centre de Santé,Su Libanda Centre de Santé,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=GPS,18.7252,3.5364,113.23,False
+sante,Poste de santé,Safafaveres Poste de santé,WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=Other,18.5231,3.6997,114.0,False
+sante,Centre de Santé,Su Tipo Centre de Santé,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=GPS,18.8062,3.4639,114.47,False
+sante,Hôpital Général de Référence,Libenge Hôpital Général de Référence,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=Google Earth,18.6223,3.6505,115.45,False
+sante,Centre de Santé,Su Kwala Centre de Santé,WHO/KEMRI 2019 (HDX),Democratic Republic of the Congo; LL_source=GPS,18.6912,3.599,115.76,False
+sante,Poste de santé,Bakota Poste de santé,WHO/KEMRI 2019 (HDX),Central African Republic; LL_source=Other,17.55,3.7666,117.91,False
+sante,Centre de Santé Intégré,Elikia Centre de Santé Intégré,WHO/KEMRI 2019 (HDX),Congo; LL_source=Combination,17.994,1.6248,130.92,False
+sante,Centre de Santé Intégré,Colombe Centre de Santé Intégré,WHO/KEMRI 2019 (HDX),Congo; LL_source=Combination,18.0645,1.6194,131.64,False
+sante,Hôpital Comboutique,Impfondo Hôpital Comboutique,WHO/KEMRI 2019 (HDX),Congo; LL_source=Google Earth,18.0577,1.6135,132.26,False
+sante,Centre de Santé Intégré,Moungougui Centre de Santé Intégré,WHO/KEMRI 2019 (HDX),Congo; LL_source=Combination,18.0591,1.5969,134.1,False
+sante,Centre de Santé Intégré,Help Centre de Santé Intégré,WHO/KEMRI 2019 (HDX),Congo; LL_source=Combination,18.0575,1.58,135.96,False
+sante,Centre de Santé Intégré,Mokengui Centre de Santé Intégré,WHO/KEMRI 2019 (HDX),Congo; LL_source=Geonames,17.3583,1.6494,147.35,False
+telecom,mast,Airtel,OSM Overpass node/5305117983,operator=Airtel Congo B; tower:type=communication,18.51771,3.06092,62.93,True
+telecom,communication_tower,Airtel,Overture 2026-11-18.0 infrastructure,,18.51771,3.06092,62.93,True
+telecom,tower,,OSM Overpass node/5386020249,tower:type=communication,18.02438,3.6495,93.21,False
+telecom,communication_tower,,Overture 2026-11-18.0 infrastructure,,18.02438,3.6495,93.21,False

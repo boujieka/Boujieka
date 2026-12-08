@@ -1,0 +1,164 @@
+{
+ "buildings_ctx": 128738,
+ "buildings_main": 43613,
+ "buildings_main_by_source": {
+  "Google Open Buildings": 36435,
+  "OpenStreetMap": 6266,
+  "Microsoft ML Buildings": 912
+ },
+ "clusters_main_all": 3400,
+ "clusters_main_ge10": 417,
+ "ratio_pers_par_bat_wp2023_COG_main": 5.23,
+ "classes_taille_main": {
+  "250-1000": {
+   "n": 16,
+   "bat": 7008,
+   "pop_wp2023": 6401.0,
+   "pop_retenue": 31322.0
+  },
+  "50-250": {
+   "n": 92,
+   "bat": 10639,
+   "pop_wp2023": 13167.0,
+   "pop_retenue": 52986.0
+  },
+  "<50": {
+   "n": 3287,
+   "bat": 12425,
+   "pop_wp2023": 25579.0,
+   "pop_retenue": 68245.0
+  },
+  ">1000": {
+   "n": 5,
+   "bat": 14326,
+   "pop_wp2023": 55162.0,
+   "pop_retenue": 82525.0
+  }
+ },
+ "classes_dist_main": {
+  "20-50 km": {
+   "n": 825,
+   "bat": 10572,
+   "pop_wp2023": 26188.0,
+   "pop_retenue": 48308.0
+  },
+  "5-20 km": {
+   "n": 91,
+   "bat": 306,
+   "pop_wp2023": 2717.0,
+   "pop_retenue": 2717.0
+  },
+  "<5 km": {
+   "n": 41,
+   "bat": 1297,
+   "pop_wp2023": 11217.0,
+   "pop_retenue": 11217.0
+  },
+  ">50 km": {
+   "n": 2443,
+   "bat": 32223,
+   "pop_wp2023": 60187.0,
+   "pop_retenue": 172836.0
+  }
+ },
+ "classes_dist_main_COG": {
+  "20-50 km": {
+   "n": 511,
+   "bat": 6326,
+   "pop_wp2023": 26171.0
+  },
+  "5-20 km": {
+   "n": 91,
+   "bat": 306,
+   "pop_wp2023": 2717.0
+  },
+  "<5 km": {
+   "n": 41,
+   "bat": 1297,
+   "pop_wp2023": 11217.0
+  },
+  ">50 km": {
+   "n": 616,
+   "bat": 10599,
+   "pop_wp2023": 60131.0
+  }
+ },
+ "wp_pixel_rings_main_COG": {
+  "2020": {
+   "<5 km": 10454,
+   "5-20 km": 2908,
+   "20-50 km": 25591,
+   ">50 km": 59328,
+   "total_main": 98281
+  },
+  "2023": {
+   "<5 km": 11299,
+   "5-20 km": 3056,
+   "20-50 km": 27647,
+   ">50 km": 66273,
+   "total_main": 108275
+  },
+  "2025": {
+   "<5 km": 11921,
+   "5-20 km": 3161,
+   "20-50 km": 29157,
+   ">50 km": 71143,
+   "total_main": 115384
+  }
+ },
+ "buildings_main_COG": 18507,
+ "wp_total_ctx": {
+  "2020": 252030,
+  "2023": 270234,
+  "2025": 283027
+ },
+ "wp_unassigned_ctx": {
+  "2020": 8997,
+  "2023": 9396,
+  "2025": 9692
+ },
+ "enyelle": {
+  "cluster_id": 3427,
+  "n_batiments": 1179,
+  "surface_bati_m2": 91603,
+  "surface_mediane_bat_m2": 60.5,
+  "enveloppe_convexe_km2": 1.87,
+  "zone_batie_tampon50m_km2": 1.49,
+  "densite_bat_par_km2_enveloppe": 629,
+  "densite_bat_par_km2_tampon50m": 790,
+  "pop_wp2020": 8933.0,
+  "pop_wp2023": 9716.0,
+  "pop_wp2025": 10292.0,
+  "pers_par_batiment_wp2023": 8.24,
+  "rgph5_2023_communaute_urbaine": 14674,
+  "rgph5_2023_district": 51188,
+  "mst_centroides_km": 24.9,
+  "longueur_routes_osm_dans_enveloppe_km": 16.3,
+  "bat_sup_500m2": 9,
+  "bat_sup_1000m2": 0,
+  "wp2020_rayon_3km": 10139,
+  "wp2020_rayon_5km": 10454,
+  "wp2020_rayon_10km": 11489,
+  "wp2020_rayon_20km": 13362,
+  "wp2023_rayon_3km": 10981,
+  "wp2023_rayon_5km": 11299,
+  "wp2023_rayon_10km": 12384,
+  "wp2023_rayon_20km": 14356,
+  "wp2025_rayon_3km": 11601,
+  "wp2025_rayon_5km": 11921,
+  "wp2025_rayon_10km": 13039,
+  "wp2025_rayon_20km": 15083,
+  "bat_COG_rayon_3km": 1264,
+  "bat_COG_rayon_5km": 1297,
+  "bat_COG_rayon_10km": 1397,
+  "bat_COG_rayon_20km": 1600,
+  "bat_COG_rayon_30km": 1794,
+  "bat_COG_rayon_50km": 7958,
+  "sens_eps100_nclusters_main_ge10bat": 417,
+  "sens_eps100_enyelle_nbat": 1177,
+  "sens_eps120_nclusters_main_ge10bat": 415,
+  "sens_eps120_enyelle_nbat": 1179,
+  "sens_eps150_nclusters_main_ge10bat": 399,
+  "sens_eps150_enyelle_nbat": 1190
+ }
+}
