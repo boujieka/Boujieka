@@ -19,10 +19,10 @@
 
 | N° | Question | Réponse |
 |---|---|---|
-| A1 | La scierie / l'usine d'Enyellé est-elle construite et en exploitation ? (Oui / Non / En construction) – date de mise en service | |
+| A1 | Unité de transformation d'Enyellé (UFA Mimbeli-Ibenga, inaugurée en 2021 selon Olam) : en exploitation ? Production réelle (m³ grumes / sciages par an), effectif actuel, phase 2 (séchoirs, moulurage) réalisée ? | |
 | A2 | La CIB produit-elle sa propre électricité à Enyellé ? (Oui / Non) | |
 | A3 | Si non : comment le site est-il alimenté (réseau E2C, autre) ? | |
-| A4 | La base-vie / cité des travailleurs d'Enyellé est-elle alimentée par la CIB ? Nombre de logements | |
+| A4 | Logements des employés (75 annoncés en 2021, 125 visés) : nombre réel, occupation, alimentés par la CIB ? kWh/mois | |
 | A5 | La CIB fournit-elle de l'électricité à des tiers (ville, écoles, centre de santé, eau) ? Lesquels, combien d'heures/jour ? | |
 | A6 | Existe-t-il un contrat / une convention avec E2C, la mairie ou l'État pour cette fourniture ? (joindre copie si possible) | |
 
@@ -99,7 +99,8 @@ Extension de capacité, nouvelles lignes, séchoirs, électrification prévue de
 | D3 | Capacité de stockage de gasoil sur site (m³) | |
 | D4 | Coût annuel de maintenance des groupes (FCFA) | |
 | D5 | Consommation spécifique mesurée (L/kWh) | |
-| D6 | Les 1 500 L/mois de gasoil remis à la communauté sont-ils toujours fournis ? À qui (E2C, mairie) ? Depuis quand ? | |
+| D6 | Don de 1 500 L/mois de gasoil pour le groupe de la SNE / E2C (cahier des charges de la convention Mimbeli-Ibenga, depuis mars 2016) : toujours fourni ? Volumes réellement livrés par an de 2016 à 2026, bénéficiaire actuel | |
+| D7 | Consommation de gasoil des groupes, distincte de celle des engins (l'EIES prévoyait 300 000 L/mois au total) | |
 
 ---
 
@@ -112,6 +113,7 @@ Extension de capacité, nouvelles lignes, séchoirs, électrification prévue de
 | E3 | Humidité estimée des résidus (%) | |
 | E4 | Usages actuels (séchoirs, vente, charbon, don à la population, brûlage, mise en décharge) et part de chaque usage | |
 | E5 | Besoins thermiques de l'usine (vapeur, séchage) | |
+| E6 | La chaudière à résidus de bois prévue en phase II par l'EIES de 2016 (p. 207) a-t-elle été installée ? Puissance, production électrique éventuelle | |
 
 ---
 
@@ -119,7 +121,7 @@ Extension de capacité, nouvelles lignes, séchoirs, électrification prévue de
 
 | N° | Question | Réponse |
 |---|---|---|
-| F1 | Matériels fournis par la CIB pour l'extension du réseau urbain (liste, quantités, année) | |
+| F1 | Matériels fournis pour l'extension du réseau urbain (10 M FCFA prévus au 1er trimestre 2016) : liste, km de lignes, transformateurs, date de livraison | |
 | F2 | Ces matériels ont-ils été installés ? Par qui ? | |
 | F3 | Plans du réseau (lignes MT/BT, transformateurs, poteaux) disponibles ? Format (papier, SIG, KML) | |
 | F4 | Distance entre l'usine / base-vie et la centrale E2C et le centre-ville (km) | |
@@ -149,7 +151,8 @@ Extension de capacité, nouvelles lignes, séchoirs, électrification prévue de
 | H4 | Disposition à co-investir ou à apporter un financement RSE (montant indicatif) | |
 | H5 | Engagements sociaux en cours liés à l'énergie (cahier des charges, convention) – joindre | |
 | H6 | Contraintes de certification (FSC, objectifs carbone du groupe Olam Agri) pouvant favoriser le projet | |
-| H7 | Interlocuteur désigné pour le suivi | |
+| H7 | Retour d'expérience de Pokola (centrale de cogénération biomasse) : puissance réelle, part fournie à la ville, nombre de clients, tarif, mode de gestion | |
+| H8 | Interlocuteur désigné pour le suivi | |
 
 ---
 

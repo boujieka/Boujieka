@@ -1,0 +1,292 @@
+{
+ "nasa_daily_mean": 4.837614464978325,
+ "nasa_annual_min": [
+  2013,
+  4.710482739726027
+ ],
+ "nasa_annual_max": [
+  2001,
+  4.958703835616438
+ ],
+ "nasa_annual_std": 0.06879654707482429,
+ "nasa_worst_yearmonth": [
+  [
+   "2024-08",
+   3.57
+  ],
+  [
+   "2021-07",
+   3.77
+  ],
+  [
+   "2013-07",
+   3.83
+  ],
+  [
+   "2020-07",
+   3.87
+  ],
+  [
+   "2010-07",
+   3.9
+  ]
+ ],
+ "pct_days_lt3": 8.601414556240018,
+ "pct_days_lt2": 2.760666210358202,
+ "nasa_p10_day": 3.1542,
+ "low_runs": {
+  "50%": {
+   "threshold": 2.42,
+   "days_pct": 4.81,
+   "days_per_year": 17.6,
+   "longest_run": 2,
+   "longest_run_start": "2002-08-01",
+   "runs_ge2_per_year": 0.5,
+   "runs_ge2_max_year": 2,
+   "runs_ge3_per_year": 0.0,
+   "runs_ge3_max_year": 0,
+   "runs_total": 410
+  },
+  "60%": {
+   "threshold": 2.9,
+   "days_pct": 7.95,
+   "days_per_year": 29.0,
+   "longest_run": 3,
+   "longest_run_start": "2014-07-16",
+   "runs_ge2_per_year": 1.54,
+   "runs_ge2_max_year": 4,
+   "runs_ge3_per_year": 0.04,
+   "runs_ge3_max_year": 1,
+   "runs_total": 659
+  }
+ },
+ "nasa_min_3day_mean": [
+  "2005-08-16",
+  2.25
+ ],
+ "nasa_min_5day_mean": [
+  "2011-06-25",
+  2.6
+ ],
+ "nasa_min_7day_mean": [
+  "2002-08-07",
+  2.85
+ ],
+ "nasa_hourly_mean": 4.8275670572132485,
+ "nasa_hourly_clearsky_mean": 6.423951782096907,
+ "nasa_hourly_T2M_mean": 25.40570832192718,
+ "nasa_hourly_WS10M_mean": 0.7618553243909114,
+ "nasa_hourly_peak_Wm2": 1012.42,
+ "nasa_hourly_annual": {
+  "2015": 4.927,
+  "2016": 4.796,
+  "2017": 4.822,
+  "2018": 4.868,
+  "2019": 4.866,
+  "2020": 4.83,
+  "2021": 4.818,
+  "2022": 4.723,
+  "2023": 4.779,
+  "2024": 4.846
+ },
+ "nasa_daily_2015_2024_mean": 4.827569395017793,
+ "nasa_clim_ann": 4.8468,
+ "nasa_clim_clrsky_ann": 6.4546,
+ "pvgis_SARAH3_ghi_mean": 5.38122784262862,
+ "pvgis_SARAH3_period": [
+  2005,
+  2023
+ ],
+ "pvgis_SARAH3_annual_min": [
+  2023,
+  5.232630136986301
+ ],
+ "pvgis_SARAH3_annual_max": [
+  2015,
+  5.494027397260274
+ ],
+ "pvgis_ERA5_ghi_mean": 5.224863813229573,
+ "pvgis_ERA5_period": [
+  2005,
+  2023
+ ],
+ "pvgis_ERA5_annual_min": [
+  2009,
+  5.0884109589041095
+ ],
+ "pvgis_ERA5_annual_max": [
+  2022,
+  5.394712328767124
+ ],
+ "pvgis_SARAH2_ghi_mean": 5.3796475017111565,
+ "pvgis_SARAH2_period": [
+  2005,
+  2020
+ ],
+ "pvgis_SARAH2_annual_min": [
+  2013,
+  5.250657534246575
+ ],
+ "pvgis_SARAH2_annual_max": [
+  2015,
+  5.4946027397260275
+ ],
+ "pvcalc_SARAH3": {
+  "E_y": 1447.48,
+  "E_d": 3.97,
+  "SD_y": 21.02,
+  "l_total": -26.68,
+  "l_tg": -12.94,
+  "Hi_d": 5.41,
+  "slope": 5,
+  "azimuth": 41,
+  "worst_month": 7,
+  "worst_Ed": 3.39
+ },
+ "pvcalc_ERA5": {
+  "E_y": 1415.61,
+  "E_d": 3.88,
+  "SD_y": 21.37,
+  "l_total": -25.92,
+  "l_tg": -12.19,
+  "Hi_d": 5.24,
+  "slope": 2,
+  "azimuth": -28,
+  "worst_month": 7,
+  "worst_Ed": 3.52
+ },
+ "pvcalc_SARAH2": {
+  "E_y": 1448.88,
+  "E_d": 3.97,
+  "SD_y": 20.52,
+  "l_total": -26.62,
+  "l_tg": -12.88,
+  "Hi_d": 5.41,
+  "slope": 5,
+  "azimuth": 41,
+  "worst_month": 7,
+  "worst_Ed": 3.38
+ },
+ "series_SARAH3": {
+  "mean_kWh_kWp_day": 3.9331289004179277,
+  "annual_min": [
+   2023,
+   1391.46206
+  ],
+  "annual_max": [
+   2015,
+   1468.40695
+  ],
+  "worst_yearmonth": [
+   [
+    "2023-06",
+    3.16
+   ],
+   [
+    "2016-06",
+    3.2
+   ],
+   [
+    "2010-07",
+    3.21
+   ]
+  ],
+  "p10_day": 2.3244559999999996,
+  "pct_days_lt_half": 6.946245856751693,
+  "min7": 2.04,
+  "min3": 0.5,
+  "y2023": 1391.46206
+ },
+ "series_ERA5": {
+  "mean_kWh_kWp_day": 3.8467545972042076,
+  "annual_min": [
+   2009,
+   1368.50091
+  ],
+  "annual_max": [
+   2022,
+   1446.64513
+  ],
+  "worst_yearmonth": [
+   [
+    "2023-06",
+    3.11
+   ],
+   [
+    "2007-09",
+    3.23
+   ],
+   [
+    "2020-07",
+    3.23
+   ]
+  ],
+  "p10_day": 2.754156,
+  "pct_days_lt_half": 2.1040495748666954,
+  "min7": 2.36,
+  "min3": 1.77,
+  "y2023": 1408.98541
+ },
+ "series_SARAH3_2023_kWh_kWp": 1391.47851,
+ "tmy_ghi_kwh_m2_day": 5.394542465753425,
+ "tmy_months": [
+  {
+   "month": 1,
+   "year": 2022
+  },
+  {
+   "month": 2,
+   "year": 2019
+  },
+  {
+   "month": 3,
+   "year": 2005
+  },
+  {
+   "month": 4,
+   "year": 2013
+  },
+  {
+   "month": 5,
+   "year": 2005
+  },
+  {
+   "month": 6,
+   "year": 2009
+  },
+  {
+   "month": 7,
+   "year": 2005
+  },
+  {
+   "month": 8,
+   "year": 2006
+  },
+  {
+   "month": 9,
+   "year": 2013
+  },
+  {
+   "month": 10,
+   "year": 2020
+  },
+  {
+   "month": 11,
+   "year": 2009
+  },
+  {
+   "month": 12,
+   "year": 2009
+  }
+ ],
+ "gsa": {
+  "GHI_y": 1902.734375,
+  "GHI_d": 5.212970890410959,
+  "PVOUT_y": 1506.195556640625,
+  "PVOUT_d": 4.126563168878425,
+  "OPTA": 6,
+  "DIF_frac": 0.5248450010264832,
+  "worst_month": 7,
+  "worst_PVOUT_d": 3.462000693044355
+ }
+}

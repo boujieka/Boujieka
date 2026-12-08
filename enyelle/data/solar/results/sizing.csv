@@ -1,0 +1,16 @@
+case,kWh_kWp_day_delivered,kWp
+GHI x 0.75 | Note GHI 4.5 (4.50),3.375,1548
+GHI x 0.75 | NASA mean (4.84),3.628,1440
+GHI x 0.75 | NASA worst month (4.13),3.097,1687
+GHI x 0.75 | PVGIS-SARAH3 GHI mean (5.38),4.036,1295
+GHI x 0.75 | PVGIS-SARAH3 GHI worst month (4.65),3.491,1497
+GHI x 0.75 | GSA GHI mean (5.21),3.91,1337
+GHI x 0.75 | GSA GHI worst month (4.47),3.355,1558
+Yield x 0.85 | PVGIS-SARAH3 annual (3.97),3.375,1549
+Yield x 0.85 | PVGIS-SARAH3 worst month (3.39),2.882,1814
+Yield x 0.85 | PVGIS-ERA5 annual (3.88),3.298,1585
+Yield x 0.85 | PVGIS-ERA5 worst month (3.52),2.992,1747
+Yield x 0.85 | GSA PVOUT annual (4.13),3.508,1490
+Yield x 0.85 | GSA PVOUT worst month (3.46),2.943,1776
+Note 3.2,3.2,1633
+Note 3.6,3.6,1452
