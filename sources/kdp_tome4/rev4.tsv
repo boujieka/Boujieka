@@ -1,0 +1,83 @@
+page	zone	texte_imprime	correction	type	justification
+P34	encadré, Notions, puce 1	remèdes qui provocquent le vomissement (Br § 24, 28, 32).	remèdes qui provoquent le vomissement (Br § 28, 32).	typo	« provocquent » ; et § 24 ne prescrit pas d'émétique (« s'il ne vomit pas, il vivra ») : bible pl. 34 c.1, émétiques Br § 28, 32
+P34	À retenir, puce 2	D'autres serpents sont traités par des émétiques (Br § 24, 28, 32).	D'autres serpents sont traités par des émétiques (Br § 28, 32).	fond	Br § 24 (Henep rouge) : « s'il ne vomit pas, il vivra » ; émétiques en § 28, 32 (bible pl. 34 c.1, table des gestes)
+P34	encadré Deux gestes, ligne 1	Vipère, cobra, autres (selon le recueil)	Vipère à cornes, Ârâr (selon le catalogue)	fond	§ 28 = vipère à cornes, § 32 = Ârâr ; aucun cobra ; ces notices sont du catalogue, pas du recueil
+P34	encadré Deux gestes, ligne 1, Référence	Br § 24, § 28, § 32	Br § 28, § 32	fond	§ 24 ne prescrit pas d'émétique (bible pl. 25 c.5)
+P34	encadré, Esprit critique, puce 2	Comment, distingue-t-on, aujourd'hui, des traitements	Comment distingue-t-on aujourd'hui des traitements	typo	virgules parasites
+P34	encadré Prudence	consulter immédiatement un centre, de santé.	consulter immédiatement un centre de santé.	typo	virgule parasite
+P36	case 1, étiquette	Crochet « dent » venimeuse)	Crochet (« dent » venimeuse)	typo	parenthèse ouvrante manquante
+P36	case 5, étiquette du dernier scribe	Le copiste du IVe siècle (ap. J.-C.)	Le copiste du IVe siècle (av. J.-C.)	fond	bible pl. 36 c.5 et pl. 31 : copie de Brooklyn au IVe siècle av. J.-C.
+P36	case 5, étiquette du scribe central	Un copiste de génération	Des copistes, de génération en génération	typo	formule tronquée ; bible pl. 36 c.5 « de génération en génération »
+P36	case 5, cartouche RÉCIT	recopiait le texte des Anciens sans corriger.	recopiait le texte des Anciens sans corriger ses erreurs.	fond	bible pl. 36 c.5 : « sans corriger ses erreurs »
+P36	case 6, bulle Dompteur	Sur ume patte de caméléon, oui.	Sur une patte de caméléon, oui.	typo	« une » imprimé avec des lettres déformées (« ume »), à relettrer
+P36	encadré, Esprit critique, puce 1	Cette prescription est-elle un protocole strict ou une règle de prudence ?	Pourquoi le texte n'a-t-il pas été corrigé au fil des copies ?	fond	question recopiée de la planche 34 : aucune prescription sur cette planche
+P36	encadré, Esprit critique, puce 2	Comment, distinque-t-on, aujourd'hui, des traitements spécifiques selon le type d'envenimation ?	Que sait-on aujourd'hui de l'oreille des serpents ?	fond	question recopiée de la planche 34 (hors sujet) ; en outre « distinque » et virgules parasites
+P36	encadré Le mot jmn, ligne 1	Crochet, dard	Crochet resté planté	fond	contredit la case 1 (« pas de mot pour le crochet qui injecte ») ; bible pl. 36 c.2 : jmn = crochet resté planté (Br § 85a)
+P36	encadré Le mot jmn, ligne 3, Statut	Possible (à confirmer)	Possible	marque	mention de travail « à confirmer » non prévue par la bible
+P49	encadré pédagogique, titre	Encadré pédagogique Séquence 4 Le recueil du dompteur-de-Selkis	Encadré pédagogique. Planche 49. La rubrique rouge	fond	titre d'encadré de séquence à la place de « Planche N. Titre » ; contenu = encadré de la séquence 4 (bible) : le titrer « Séquence 4. » avec point s'il est conservé
+P49	case 4, cartouche PAPYRUS	« . . . qui est à la disposition du dompteur-de-Selkis. »	« …qui est à la disposition du dompteur-de-Selkis. »	typo	points espacés au lieu de points de suspension (bible pl. 49 c.4)
+P51	encadré Les usages de l'oignon, § 41, But	Émetic dépuratif (à éviter pour le Henep)	Émétique (à éviter pour le Henep)	typo	mot déformé ; « dépuratif » absent de la bible (Golding : à boire puis vomir)
+P51	encadré Les usages de l'oignon, § 42b	à répandre autour de la maison.	à asperger dans toute la maison.	fond	bible pl. 52 Notes (Golding 2020) : « en asperge toute la maison »
+P51	encadré Attention	car le recueil interdit de faire vomir le patient (§ 23).	car le catalogue interdit de faire vomir le patient (§ 23).	fond	§ 23 appartient au catalogue des serpents (premier traité), pas au recueil
+P52	numérotation des cases	(image)	Les répliques de la mère et du Dompteur (cases 1 et 2 de la bible) sont réunies en case 1 : la planche passe de la case 1 à la case 3 ; séparer la case 2 ou renuméroter 1 à 6.	image	bible pl. 52 : case 1 (mère), case 2 (Dompteur sourit)
+P52	case 3	(image)	Le Dompteur verse la bière dans un mortier au lieu de verser le mélange le long du seuil.	image	bible pl. 52 c.3
+P52	case 1, bulle Dompteur	Pas pour lui. Pour leseuil.	Pas pour lui. Pour le seuil.	typo	mots collés ; bible pl. 52 c.2
+P52	case 3, cartouche RÉCIT	tout serpent mâle ťout de serpent femelle.	tout serpent mâle et tout serpent femelle.	typo	lettre parasite et mot manquant ; bible pl. 52 c.3 « tout serpent mâle et tout serpent femelle »
+P53	case 7, graphique, légende	Total : 148 recettes	148 recettes (Aufrère)	fond	67 + 86 = 153 : ce sont des occurrences, pas un total de 148 (bible pl. 53 c.7)
+P53	À retenir, puce 3	Aufrère compte 148 recettes : 67 à boire et 86 à appliquer.	Aufrère compte 148 recettes ; 67 occurrences à boire, 86 à appliquer.	fond	bible pl. 53 c.7 : il s'agit d'occurrences (67 + 86 ne fait pas 148)
+P55	case 2, encadré Deux fumigations, liste du § 100	– dattes séchées,	• dattes séchées,	tiret	tirets demi-cadratins en puces (5 lignes : dattes, natron, plante nbh, gousse de caroube, mèche de lampe) ; remplacer chacun par une puce
+P57	encadré, Esprit critique, puce 2	(résumé d'Aufrère, texte à confirmer) ?	(connu par le seul résumé d'Aufrère) ?	marque	mention de travail ; la bible le place en notes de production, pas dans le texte imprimé
+P57	encadré Prudence	Il doit être confronté au texte de la statue (Jelínková-Reymond, 1956) avant la version définitive.	Le texte de la statue (Jelínková-Reymond, 1956) reste à étudier.	marque	consigne de production imprimée (bible pl. 57, Notes de production : « doit être lu avant le dessin définitif »)
+P59	encadré, Esprit critique, puce 2	les lacunes par l 'imagination ?	les lacunes par l'imagination ?	typo	espace parasite dans l'élision
+P59	À retenir, puce 1	Le recueil prévoit neuf jours de fièvre, sans préciser l'issue.	Le catalogue prévoit neuf jours de fièvre, sans préciser l'issue.	fond	les neuf jours viennent de la notice du Henep (Br § 23, catalogue), pas du recueil (second traité)
+P59	encadré Point Pisteurs	Cette jarre scellée fait le lien avec le destin moderne du papyrus de Brooklyn	(encadré à supprimer)	marque	bible pl. 59 : « [Point Pisteurs] possible » en note seulement ; les Pisteurs restent hors du tome (bible, fin)
+P60	encadré, Objectifs, puce 3	Préparer la séquence 5 (le mythe de Mét et le soleil arrêté).	Préparer la séquence 5 (le mythe d'Horus et le soleil arrêté).	fond	« Met » est l'abréviation de la stèle Metternich, pas un personnage
+P60	encadré, Notions, puce 3	mythique (Mét, le soleil arrêté).	mythique (stèle Metternich, le soleil arrêté).	fond	« Met » = stèle Metternich (Met 50.85), pas un personnage
+P60	À retenir, puce 4	le soleil arrêté par les larmes de Mét, qui sera développé	le soleil arrêté par le cri d'Isis, qui sera développé	fond	bible pl. 69 : c'est le cri d'Isis qui arrête le soleil ; « Mét » n'existe pas
+P61	case 1, cartouche RÉCIT 2	Le massage du troisième jour aété fait.	Le massage du troisième jour a été fait.	typo	mots collés ; bible pl. 61 c.1
+P61	case 2, bulle Mère	Ilne mange plus. Il parle àdes gens	Il ne mange plus. Il parle à des gens	typo	mots collés (deux fois) ; bible pl. 61 c.2
+P61	case 1	(image)	Ajouter le bandeau chronologique en haut de planche.	image	bible pl. 61 c.1 : « Bandeau chronologique en haut de planche » absent
+P62	en-tête, sous le logo BANA !	Les Pasteurs du Temps	Les Pisteurs du Temps	typo	nom de la collection : Les Pisteurs du Temps
+P62	en-tête de planche	(image)	Ajouter l'en-tête « Séquence 5. Horus piqué, le soleil arrêté », l'intention et l'encadré pédagogique, comme aux planches 61 et 63.	image	gabarit incomplet ; bible pl. 62 : Intention « Entrer dans le mythe par la naissance d'Horus et la peur de la mère cachée. »
+P62	case 2, étiquette de certitude	Met ✔ · ✔ iconographie d'Isis à vérifier sur la stèle Met 50.85	Met ✔	marque	note de travail (« à vérifier ») imprimée ; indice ✔ contradictoire avec « à vérifier »
+P62	bandeau Notes en bas de page	ne pas lui donner de décor spécifique.	(bandeau Notes à supprimer)	marque	consigne au dessinateur (bible pl. 62, Notes), pas un texte à imprimer
+P63	case 3, crédit	(Bndz350)	(Budge)	typo	crédit illisible (lettres déformées, lecture approximative) sous « …de ses lèvres. » ; bible pl. 63 c.3 : Budge
+P63	case 2, crédit	l'orphelin de père. » (Budge)	l'orphelin de père. » (Budge, révisé sur Sander-Hansen, Z. 170)	fond	référence de la bible pl. 63 c.2
+P63	encadré, Esprit critique, puce 1	Comment distinque-t-on, dans le récit	Comment distingue-t-on, dans le récit	typo	« distinque » pour « distingue »
+P64	case 1, crédit manquant	trop faible pour répondre. »	trop faible pour répondre. » (Budge, révisé sur Sander-Hansen, Z. 171)	fond	crédit absent ; bible pl. 64 c.1
+P64	case 2, crédit	mais le ventre était vide. » (Budge)	mais le ventre était vide. » (Budge, rév. Sander-Hansen, Z. 171)	fond	référence de la bible pl. 64 c.2
+P64	case 3, cartouche PAPYRUS	et mon frére aîné est dans	et mon frère aîné est dans	typo	accent : « frère »
+P64	case 4, cartouche PAPYRUS	tandis que “la plus jeune que moi” était dans	tandis que « la plus jeune que moi » était dans	typo	guillemets anglais ; charte : guillemets français (bible pl. 64 c.4)
+P64	case 4, crédit manquant	était dans sa maison. »	était dans sa maison. » (Budge, rév. Sander-Hansen, Z. 175)	fond	crédit absent ; bible pl. 64 c.4
+P64	case 5, crédit manquant	qu'ils me servent aussitôt. »	qu'ils me servent aussitôt. » (Budge, rév. Sander-Hansen, Z. 176-177)	fond	crédit absent ; bible pl. 64 c.5
+P64	encadré, Notions, puce 6	La plus jeune (Népthys, selon la tradition égyptienne).	La plus jeune (Nephthys, selon Budge).	fond	graphie « Nephthys » (pl. 68) ; identification de Budge, comme le dit l'encadré Prudence
+P64	encadré Prudence	« la plus jeune » (Népthys) suivent	« la plus jeune » (Nephthys) suivent	typo	graphie « Nephthys » (bible pl. 68)
+P64	À retenir, puce 2	Son père, sa mère et sn frère aîné	Son père, sa mère et son frère aîné	typo	lettre manquante
+P65	encadré, Esprit critique, puce 1	est hypothétique (scorpion)?	est hypothétique (scorpion) ?	typo	espace manquante avant le point d'interrogation
+P65	case 7, crédit	Z. 189–190)	Z. 189-190)	tiret	demi-cadratin interdit ; trait d'union (bible pl. 65 c.7)
+P65	encadré, Esprit critique, puce 1	pleurs, venue dela dame) et ce qui	pleurs, venue de la dame) et ce qui	typo	mots collés et lettres déformées
+P65	encadré Prudence	hypothèse et « un perfide 'a blessé ».	hypothèse et « un perfide l'a blessé ».	typo	lettre manquante ; bible pl. 65 Notes
+P65	encadré Prudence	On ne doit pasreprésenter ﬁ d'animal dans cette planche.	Aucun animal n'est représenté dans cette planche.	typo	mots collés, caractère parasite ; consigne de dessin reformulée (bible pl. 65 Notes)
+P67	en-tête, sous le logo BANA !	Les Pasteurs du Temps	Les Pisteurs du Temps	typo	nom de la collection : Les Pisteurs du Temps
+P67	en-tête de planche	(image)	Ajouter l'en-tête « Séquence 5. Horus piqué, le soleil arrêté », l'intention et l'encadré pédagogique, comme aux planches 66 et 68.	image	gabarit incomplet ; bible pl. 67 : Intention « Planche-litanie : la lamentation rythme toute la page. »
+P67	cases 1 à 6, cartouches	(image)	Ajouter l'étiquette « PAPYRUS : » et les crédits (Budge, ou Budge, révisé sur Sander-Hansen, Z. 194, 195, 196, 201-202) sous chaque citation.	fond	charte PAPYRUS et références de la bible pl. 67 absentes
+P68	case 1, crédit	(Budge, révisé sur Sander-Hansen,	(Budge, révisé sur Sander-Hansen, Z. 203)	typo	crédit tronqué ; bible pl. 68 c.1
+P68	encadré, Notions, puce 1	déesse de la lamentation et dœ soutien.	déesse de la lamentation et du soutien.	typo	lettres déformées
+P68	encadré, Questions, puce 2	Que demande Selkis à Rê, et pourquoi ?	Que demande Selkis à Isis, et pourquoi ?	fond	bible pl. 68 c.4 : Selkis demande à Isis de prier le ciel
+P68	encadré Prudence	La forme « Serqet » est celle de Budge	La forme « Serq » est celle de Budge	fond	bible pl. 68 Notes : Budge écrit « Serq »
+P68	encadré Point Pisteurs !	Serqet / Selkis : qui est-elle ?	(encadré à supprimer ou à verser dans l'encadré pédagogique)	marque	bible pl. 68 : « [Point Pisteurs] possible » en note seulement ; les Pisteurs restent hors du tome
+P70	cases 3, 4 et 6, crédits	(Budge).	(Budge)	typo	point parasite après le crédit (trois cases)
+P70	case 1, crédit	Budge/Budge	(Budge)	typo	crédit dédoublé et superposé
+P70	case 5, cartouche PAPYRUS	guérisse pour sa mére Isis… »	guérisse pour sa mère Isis… »	typo	accent : « mère » ; bible pl. 70 c.5
+P70	case 6, cartouche PAPYRUS	qui est sous le couteau de méme. »	qui est sous le couteau de même. »	typo	accent : « même » ; bible pl. 70 c.6
+P70	À retenir, puce 4	couteau de méme ».	couteau de même ».	typo	accent : « même »
+P71	case 4, bulle Mère	Qu'attends- u ?	Qu'attends-tu ?	typo	lettre manquante ; bible pl. 71 c.4
+P71	encadré, Notions, puce 3	thérapeutique attesté plusloin dans le papyrus (Brooklyn, § 23).	thérapeutique attesté par le papyrus de Brooklyn (§ 23).	typo	mots collés ; « plus loin » inexact (autre source que la stèle)
+P72	case 3	(image)	Remplacer Padiousir par l'enfant Horus dans le marais : Thot pose le bec près du front de l'enfant.	image	bible pl. 72 c.3 : registre mythique ; l'image montre Padiousir au chevet, bec sur la bouche
+P72	encadré, Notions, puce 1	efficace et dla guérison.	efficace et de la guérison.	typo	mot déformé
+P72	encadré, Notions, puce 3	le malade (Sander-Hansen: : der Kranke	le malade (Sander-Hansen : der Kranke	typo	deux-points doublé
+P72	encadré, Questions, puce 3	« et celui qui est sous le couteau ?	« et celui qui est sous le couteau » ?	typo	guillemet fermant manquant
+P72	À retenir, puce 3	La litanie protége Horus et,	La litanie protège Horus et,	typo	accent : « protège »
+P72	encadré Prudence	sous un traitement (injections, incisions, cataplasmes, etc.	sous un traitement (incisions, pansements, fumigations, etc.	anachronisme	pas d'injections dans les textes médicaux égyptiens ; la bible cite incisions, pansements, fumigations
+P73	encadré, Objectifs, puce 1	la litanie de protection récité par Thot.	la litanie de protection récitée par Thot.	typo	accord avec « litanie »
+P73	cases 2 et 3	(image)	Redessiner sans attributs identifiants : pas de couronne atef ni de crosse d'Osiris (case 2), pas de Bès armé de couteaux (case 3).	image	bible pl. 73 Notes : les identifications de Budge vont dans l'appareil, pas dans l'image

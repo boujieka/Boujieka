@@ -1,0 +1,71 @@
+page	zone	texte_imprime	correction	type	justification
+P14	encadré, Questions pour la classe, ligne 1	Planche 3 : pourquoi Rê accepte-t-il	Case 3 : pourquoi Rê accepte-t-il	renvoi	il s'agit de la case 3 de la planche 14
+P14	encadré, Questions pour la classe, ligne 2	Planche 5 : que signifie le trône vide ?	Case 5 : que signifie le trône vide ?	renvoi	il s'agit de la case 5 de la planche 14
+P14	encadré, Questions pour la classe, ligne 3	Planche 6 : que représente le don	Case 6 : que représente le don	renvoi	il s'agit de la case 6 de la planche 14
+P14	case 6, cartouche PAPYRUS	grand dieu se liera par un serment à un serment à donner	grand dieu se liera par un serment à donner	typo	doublon ; bible pl. 14 case 6
+P15	titre de planche	« Que Rê vive, et qe le poison meure »	« Que Rê vive, et que le poison meure »	typo	mot déformé ; bible pl. 15
+P15	encadré, Notions	guérison comme retour àa vie.	guérison comme retour à la vie.	typo	article tronqué et accent parasite
+P15	case 6, bulle du Dompteur	Padiousir, fils de [nom du père à fixer], vivra,	Padiousir, que voici, vivra,	marque	marque de travail de la bible (nom du père à fixer par le philologue) ; à défaut de nom validé, supprimer le patronyme
+P15	encadré, Vrai déduit ou inventé, ligne 2	le nom du malade (✓.).	le nom du malade (✓ formule, ? nom).	fond	bible pl. 15 case 6 : Tur ✔ formule · ? noms fictifs
+P15	notes, puce 3	de Brooklyn (Br § 23) prévoit souvent une durée de fièvre de neuf jours.	de Brooklyn (Br § 23) prévoit pour le Henep une fièvre de neuf jours.	fond	Br § 23 donne une durée unique pour un seul serpent, pas une règle générale
+P15	cases 6 et 7, vignette Principe d'analogie	(image)	Padiousir est dessiné en adolescent ; le redessiner en homme mûr, bouvier, père de Tamit (comme pl. 23, 24, 26)	image	distribution de la bible ; incohérence entre planches
+P16	case 1, cartouche PAPYRUS	image d'Horus. » (Budge).	image d'Horus. » (Budge)	typo	point final parasite ; les autres cartouches n'en ont pas
+P16	case 3, légende d'Horus-Hekenou	(Horus d'Hékénou, forme protectrice du Delta)	(Horus d'Hékénou, dieu du Delta oriental)	fond	bible pl. 16 : attributs mal définis selon Budge ; seul le Delta oriental est donné
+P16	encadré, Vrai déduit ou inventé, ligne 3	sont une mise en scène fonctionnelle (?).	sont une mise en scène fictionnelle (?).	typo	mot déformé (fictionnelle)
+P16	notes, puce 2	sa représentation est une restitution plausible,	sa représentation est une restitution plausible (?).	typo	virgule finale suivie d'un signe parasite
+P16	encadré Les quatre images (repères), Isis	La Grande Magicienne, maitresse des paroles	La Grande Magicienne, maîtresse des paroles	typo	accent circonflexe manquant (graphie Maîtres du titre)
+P16	encadré Les quatre images (repères), Horus-Hekenou	Horus du Delta, protecteur	Horus du Delta oriental	fond	bible pl. 16 notes : attributs mal définis, rôle protecteur non attesté
+S2	case 2, bulle de Tamit	Près du grenier, vers le midi. Il était brun-rouge, au cou fin, et s'est enfui vers les pierres.	Au bord du canal, à l'aube. Il était tout blanc, au cou fin, et a filé dans un trou.	fond	morsure à l'aube près du canal (chronologie ; pl. 17 case 5) ; serpent blanc (Br § 23) ; queue dans un trou (pl. 18 case 4)
+S2	case 3, bulle du Dompteur	La plaie montre deux marques nettes, avec un gonflement	La plaie est petite, à peine rouge, avec un gonflement	fond	pl. 19 : plusieurs petites piqûres, disposition cachée ; clé des quatre dents de chat réservée à la suite
+S2	case 4, bulle du Dompteur	consultons la notice après notice du papyrus de Brooklyn.	consultons, notice après notice, le livre de mon art.	anachronisme	« papyrus de Brooklyn » est un nom moderne dans la bouche d'un personnage antique ; « la notice après notice » agrammatical
+S2	case 5, colonne 1, titre	Ihy (Br § 21)	Nebed (Br § 21)	fond	bible pl. 24 : Br § 21 est le serpent Nebed
+S2	case 5, colonne 1, légende de la vignette	Anubis	Hathor	fond	bible pl. 24 case 3 : vignette Hathor pour § 21
+S2	case 5, colonne 1, ligne 1	Morsure : douleur vive.	Aspect : vert, une coudée et demie.	fond	Br § 21 ne décrit pas la morsure ; serpent vert d'une coudée et demie (pl. 24)
+S2	case 5, colonne 1, ligne 2	Signes : enflure rapide.	Milieu : prairie verdoyante.	fond	aucun signe donné en § 21 ; « tout est verdoyant » (pl. 24)
+S2	case 5, colonne 1, ligne 4	Conduite : formule et onguent.	Conduite : pas d'enchantement.	fond	Br § 21 : pas d'enchantement (pl. 24 case 3)
+S2	case 5, colonne 2, titre	Apet (Br § 22)	Vipère (Br § 22)	fond	bible pl. 24 : Br § 22 est la vipère asiatique
+S2	case 5, colonne 2, légende de la vignette	Wadjet	Geb	fond	bible pl. 24 case 4 : vignette Geb pour § 22
+S2	case 5, colonne 2, ligne 1	Morsure : brûlante.	Aspect : petite et grêle.	fond	Br § 22 : petite et grêle ; rien sur la morsure
+S2	case 5, colonne 2, ligne 2	Signes : soif, fièvre.	Signes : sept jours de fièvre.	fond	Br § 22 : sept jours de fièvre
+S2	case 5, colonne 2, ligne 3	Pronostic : incertain.	Pronostic : il vivra.	fond	Br § 22 : « il vivra » (pl. 24 case 4)
+S2	case 5, colonne 3 Henep, légende de la vignette	Ré	Selkis	fond	bible : la divinité associée au Henep est Selkis (Br § 23), pas Rê ; graphie Ré fautive en outre
+S2	case 5, colonne 3 Henep, ligne 1	Morsure : vive, douloureuse.	Morsure : petite, quatre dents de chat.	fond	Br § 23 : morsure petite, comme quatre dents de chat
+S2	case 5, colonne 3 Henep, ligne 2	Signes : fièvre de neuf jours, transpiration, tremblements.	Signes : fièvre de neuf jours.	fond	transpiration et tremblements absents de Br § 23
+S2	case 5	(image)	Henep dessiné brun-rouge à écailles : le redessiner entièrement blanc, cou étroit, yeux protubérants, queue épaisse ; remplacer les vignettes Anubis, Wadjet, Rê par Hathor, Geb, Selkis	image	Br § 23 ; bible pl. 24
+S2	case 6, bulle du Dompteur	au Henep du paragraphe 23 :	au Henep du livre :	anachronisme	numérotation des paragraphes moderne (Sauneron 1989) dans la bouche du Dompteur
+S2	case 6, bulle du Dompteur	fièvre, sueur, tremblements, évolution en neuf jours.	tout blanc, petite morsure, fièvre de neuf jours.	fond	sueur et tremblements non attestés en Br § 23 ; critères réels : blanc, morsure petite, fièvre de neuf jours
+S2	case 3	(image)	Pied montrant deux trous nets qui saignent : montrer plusieurs petites piqûres à peine rouges, sans sang, disposition dans l'ombre	image	bible pl. 19 case 3
+S2	case 8	(image)	Padiousir allongé dessiné en adolescent : le redessiner en homme mûr, père de Tamit	image	distribution de la bible
+P18	encadré À retenir, vignette 1	Tête (décrite, de forme indifférente)	Couleur (entièrement blanc)	fond	Br § 23 ne décrit pas la tête ; le quatrième trait est la couleur « entièrement blanc comme un lézard blanc »
+P18	encadré À retenir, vignettes Tête et Queue	(image)	La queue est dessinée effilée et pointue alors que la légende dit épaisse, sans pointe ; vignette Tête à remplacer par une plage de couleur blanche	image	Br § 23 ; bible pl. 18 case 4
+P19	encadré, Notions, puce 3	(§§ 15–17 : mort	(§§ 15 à 17 : mort	tiret	demi-cadratin interdit par la charte
+P19	encadré, Notions, puce 2	(§ 23 : « petite»).	(§ 23 : « petite »).	typo	espace manquante avant le guillemet fermant
+P19	notes, puce 1	indique une morsure « petite » (« comme un petit raisin sec »).	indique une morsure « petite », sans plus de détail ici.	fond	le petit raisin sec est l'orifice du Ka-en-âm (Br § 18) ; la clé de § 23 est réservée à la pl. 32
+P19	notes, puce 2	Les notices §§ 15–17 mentionnent	Les notices §§ 15 à 17 mentionnent	tiret	demi-cadratin interdit par la charte
+P19	notes, puce 2	pouvant tuer « sur le champ»,	pouvant tuer « sur le champ »,	typo	espace manquante avant le guillemet fermant
+P19	encadré La plaie : ce que l'on observe ; case 3	(image)	Trois ponctures nettes en triangle : cela évoque le Henep rouge (trois ponctures, Br § 24) et livre la disposition ; laisser la disposition dans l'ombre du pouce	image	bible pl. 19 case 3 et pl. 25 case 4
+P19	case 2	(image)	Padiousir dessiné en adolescent : le redessiner en homme mûr, père de Tamit	image	distribution de la bible
+P20	case 1, cartouche RÉCIT	le livre de sσn art.	le livre de son art.	typo	lettre o déformée
+P20	case 3, cartouche RÉCIT	il ne reste qes fragments.	il ne reste que des fragments.	typo	mot déformé ; bible pl. 20 case 3
+P20	encadré, Notions, puce 1	Papyrus de Brooklyn (2ᵉ traité)	Papyrus de Brooklyn (1er traité)	fond	la Symptomatologie des morsures est le premier traité (encadré de séquence 2)
+P20	encadré Point Pisteurs	Cette planche est un bon point d'entrée pour un personnage moderne	Les lacunes datent d'après l'Antiquité : le Dompteur lit un rouleau complet.	marque	[Point Pisteurs] est une note interne de la bible ; les Pisteurs n'apparaissent pas (Distribution) ; supprimer l'encadré ou le remplacer
+P21	en-tête de l'encadré pédagogique	Encadré pédagogique – Planche 21. La notice	Encadré pédagogique Planche 21. La notice	tiret	demi-cadratin interdit ; même présentation que les autres planches
+P21	encadré, Esprit critique	de Tamit (Pl. 18–19) et justifier	de Tamit (pl. 18 et 19) et justifier	tiret	demi-cadratin interdit par la charte
+P21	notes, puce 2	les cinq catégories d'Aufrère : nom du serpent, aspect (couleur et forme), morsure (orifice), pronostic, techniques médico-magiques (avertissement) et divinité associée.	les cinq catégories d'Aufrère : diagnose, séméiologie, pronostics, techniques médico-magiques et divinité associée.	fond	bible pl. 21 notes : les cinq termes d'Aufrère ; la liste imprimée en compte six et n'est pas la sienne
+P21	case 5	(image)	L'accolade « 9 jours (fièvre) » ne couvre que six lunes : l'étendre aux neuf lunes ou la placer au-dessus de toute la frise	image	Br § 18 : fièvre de neuf jours
+P22	case 1, cartouche RÉCIT	Ceux dont on meurt sűr le champ.	Ceux dont on meurt sur le champ.	typo	accent parasite ; bible pl. 22 case 1
+P22	case 4, cartouche RÉCIT	l'homme quand ill'aperçoit.	l'homme quand il l'aperçoit.	typo	mots collés
+P22	case 4, cartouche RÉCIT	Mort sur le champ ; mais si à'on parvient	Mort sur le champ ; mais si l'on parvient	typo	lettre déformée
+P22	case 4, légende de la vignette	Ré	Rê	typo	graphie Rê partout ailleurs dans l'album
+P22	case 5, cartouche PAPYRUS	« Tiens-toi àà grande distance de lui ! »	« Tiens-toi à grande distance de lui ! »	typo	doublon ; Br § 19
+P22	cases 1 et 5	(image)	Le Djou-qed est dessiné en vrai lézard à pattes : c'est un serpent ; le dessiner en petit serpent trapu d'allure de lézard, sans pattes, en grisaille	image	bible pl. 22 case 5 ; Br § 19
+P22	case 6	(image)	Padiousir dessiné en adolescent : le redessiner en homme mûr, père de Tamit	image	distribution de la bible
+P23	titre de planche	Ceux qu'on peut sauver, si l'oı attend	Ceux qu'on peut sauver, si l'on attend	typo	lettre n déformée ; bible pl. 23
+P26	case 4, cartouche PAPYRUS	« Une [tache] (ayant l'apparence) d'une	« Une [tach]e (ayant l'apparence) d'une	fond	bible pl. 26 case 4 : seule la partie « tach » est restituée
+P26	case 6, bulle du Dompteur	Chaque serpent est lié ȁ une puissance.	Chaque serpent est lié à une puissance.	typo	caractère parasite sur à
+P26	encadré, Questions pour la classe, puce 2	Pourquoi le Neki a-t-il autant de recettes?	Pourquoi le Neki a-t-il autant de recettes ?	typo	espace manquante avant le point d'interrogation
+P26	notes, puce 2	signale treize recettescontre le Neki.	signale treize recettes contre le Neki.	typo	mots collés
+P27	encadré Note, titre	Note – Tension du texte	Note. Tension du texte	tiret	demi-cadratin interdit par la charte
+P27	encadré Note, texte	Or, Bernadette Aufrère le range ailleurs	Or, Aufrère le range ailleurs	fond	confusion avec Bernadette Letellier (pl. 20) ; l'auteur est S. H. Aufrère
+P27	encadré, Questions pour la classe, puce 2	deux voies de traitement?	deux voies de traitement ?	typo	espace manquante avant le point d'interrogation
+P27	encadré, Esprit critique	réellement « sauvable »?	réellement « sauvable » ?	typo	espace manquante avant le point d'interrogation

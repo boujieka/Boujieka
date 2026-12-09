@@ -1,0 +1,68 @@
+page	zone	texte_imprime	correction	type	justification
+couverture	illustration centrale, stèle	(image)	Remplacer le bâton entouré d'un serpent (bâton d'Asclépios) par un attribut égyptien, ou le retirer.	image	Symbole médical grec, étranger à l'Égypte du IVe siècle av. J.-C. et aux sources du tome.
+P01	case 1, cartouche RÉCIT	Le quatrième siécle avant notre ère.	Le quatrième siècle avant notre ère.	typo	Accent fautif (bible pl. 1, case 1).
+P01	encadré, Questions pour la classe	Pourquoi comprent-ii plus qu'un nom d'espèce ?	Pourquoi comptent-ils plus qu'un nom d'espèce ?	typo	Mot déformé et lettres parasites (comptent-ils).
+P01	case 7	(image)	Redessiner le serpent avec un cou nettement étroit derrière la tête et une queue épaisse visible.	image	Bible pl. 1, case 7 et Br § 23 : cou étroit, queue épaisse ; ici corps uniforme effilé.
+P02	intention	Lntention. L'enfant devient le témoin dont tout	Intention. L'enfant devient le témoin dont tout	typo	Lettrine L au lieu de I.
+P02	case 4	(image)	Montrer quatre petites marques rapprochées, discrètes, sans sang.	image	Bible pl. 2, case 4 et Br § 23 : « quatre dents de chat » ; l'image montre deux plaies sanglantes.
+P03	encadré, Vrai, déduit ou inventé ?	Les cases 1, 3, 4, 5 et 8 relèvent du choix du récit.	Les cases 3, 4 et 8 relèvent du récit ; 1, 5 et 6 sont déduites.	fond	Bible pl. 3 : cases 1, 5 et 6 notées ~ (Aufrère), pas ?.
+P03	encadré La jarre à rouleaux, puce 1	✓ Usage attesté dans les sources (roman de Setné II ; Deir el-Médina).	~ Usage déduit des sources (roman de Setné II ; Deir el-Médina).	fond	Indice contraire à la bible : conservation en jarre notée ~ (pl. 3, cases 5 et 6).
+P03	encadré La jarre à rouleaux, puce 2	✓ Protection contre les rongeurs et l'humidité.	~ Protection contre les rongeurs.	fond	Bible pl. 3, case 6 : ~ Aufrère, rongeurs seulement ; l'humidité n'est pas dans la source.
+P03	encadré La jarre à rouleaux, puce 3	~ Scène de la case 5 : reconstitution (choix du récit).	? Scène de la case 5 : reconstitution (choix du récit).	fond	Un choix du récit porte l'indice ?, pas ~.
+P03	case 7	(image)	Remplacer les pseudo-lettres latines du rouleau par une écriture hiératique (ligne rouge puis noire).	image	Bible pl. 3, case 7 : rubrique rouge puis texte noir ; l'image montre de faux caractères latins.
+P04	encadré, Vrai, déduit ou inventé ?	personnages et l'ırdre des gestes relèvent	personnages et l'ordre des gestes relèvent	typo	Lettre déformée (ordre).
+P04	encadré, Vrai, déduit ou inventé ?	(Br § 23) est attestée. Les paroles des	(Br § 23) est attestée. Les autres paroles des	fond	Bible pl. 4 : cases 2 (~) et 3 (✓) reposent sur Br § 23 ; toutes les paroles ne sont pas inventées.
+P04	notes, puce 3	selon la traduction de Budge : autorisation nécessaire.	selon la traduction de Budge (Budge 1912).	fond	Bible : seule la traduction d'Aufrère demande une autorisation ; Budge n'en demande pas.
+P05	texte d'introduction	la légende de Rê et Isis d'aprés le papyrus de	la légende de Rê et Isis d'après le papyrus de	typo	Accent fautif.
+P05	texte d'introduction	est identifié à un dieu qui a connu la même dauleur	est identifié à un dieu qui a connu la même douleur	typo	Lettre déformée (douleur).
+P05	case 1, cartouche PAPYRUS	qui ést créé lui-même, qui a fait	qui s'est créé lui-même, qui a fait	typo	Citation Tur (Budge), bible pl. 5, case 1 : « qui s'est créé lui-même ».
+P05	case 1, cartouche PAPYRUS	(Bor ecutuure, »	(ligne à supprimer)	typo	Ligne parasite illisible sous la référence (Budge).
+P05	case 1	(image)	Remplacer la galaxie spirale du ciel par le fond or prévu, ou un ciel étoilé simple.	image	Bible pl. 5, case 1 : frise sur fond or ; une galaxie spirale est un motif d'astronomie moderne.
+P05	cases 2 et 3	(image)	Vider les cartouches de leurs signes.	image	Bible pl. 5, cases 2 et 3 : cartouches vides, puisque nul ne connaît les noms de Rê.
+P05	encadré Les trois formes de Rê	(image)	Coiffer Atoum de la double couronne.	image	Bible pl. 13, case 5 : Atoum porte la double couronne ; ici couronne blanche seule.
+P06	encadré Les trois formes du soleil	(image)	Coiffer Atoum de la double couronne.	image	Bible pl. 13, case 5 : double couronne ; ici couronne blanche seule.
+P07	encadré, Questions pour la classe	Planche 3 : pourquoi Isis recueille-t-elle la salive ?	Case 3 : pourquoi Isis recueille-t-elle la salive ?	renvoi	Renvoi à la case 3 de cette planche.
+P07	encadré, Questions pour la classe	Planche 5 : que signifie « comme un dard » ?	Case 5 : que signifie « comme un dard » ?	renvoi	Renvoi à la case 5 de cette planche.
+P07	encadré, Questions pour la classe	Planche 6 : que représentent les « deux terres » ?	Case 6 : que représentent les « deux terres » ?	renvoi	Renvoi à la case 6 de cette planche.
+P07	encadré, Vrai, déduit ou inventé ?	la scène de pétrissage (3) et le bref dialogue (7) sont des reconstitutions du récit.	le recueil de la terre (3) est déduit de Tur (~), le dialogue (7) est inventé (?).	fond	Bible pl. 7 : case 3 = ~ Tur (Isis recueille la terre ; le pétrissage est la case 4) ; case 7 = ?.
+P07	case 6, cartouche PAPYRUS	selon son désir, à travers les deux terres. »	selon son désir, à travers les deux terres. » (Budge)	fond	Référence (Budge) manquante (bible pl. 7, case 6).
+P07	notes, puce 1	cette interprétation. peut être reprise	cette interprétation peut être reprise	typo	Point parasite.
+P07	case 5	(image)	Montrer le serpent de terre tendu comme une flèche, tête pointue, non lové.	image	Bible pl. 7, case 5 : forme de dard ; l'image montre un serpent réaliste enroulé.
+P07	case 6	(image)	Border le chemin de cèdres plutôt que de palmiers.	image	Bible pl. 7, case 6 : chemin bordé de cèdres (épithète « celui qui demeure parmi les cèdres »).
+P08	intention	IIntention. Le moment du drame : Rê, comme	Intention. Le moment du drame : Rê, comme	typo	Lettrine I suivie du mot complet : I doublé.
+P08	case 1, cartouche PAPYRUS	double maison, parmi ceux fie formaient sa suite. »	double maison, parmi ceux qui formaient sa suite. »	typo	Mot déformé (bible pl. 8, case 1).
+P08	encadré, Questions pour la classe	Planche 4 : que signifie le « feu vivant » ?	Case 4 : que signifie le « feu vivant » ?	renvoi	Renvoi à la case 4 de cette planche.
+P08	encadré, Questions pour la classe	Planche 5 : pourquoi le cri de Rê est-il important ?	Case 5 : pourquoi le cri de Rê est-il important ?	renvoi	Renvoi à la case 5 de cette planche.
+P08	encadré, Vrai, déduit ou inventé ?	Les cases 2 et 6 sont des choix de mise en scène ( ~ ).	La case 2 est déduite (~), la case 6 est un montage (?).	fond	Bible pl. 8 : case 2 = ~ Tur, case 6 = ? montage parallèle.
+P08	encadré Le parallèle des morsures, légende de droite	Morsure rapportée par Tamit, « petite comme	Morsure observée par le Dompteur, « petite comme	fond	Contredit pl. 2 et 4 : Tamit décrit le serpent ; c'est le Dompteur qui juge la morsure petite (Br § 23).
+P08	encadré Le parallèle des morsures, image de droite	(image)	Montrer quatre petites marques sans sang sur le pied de Padiousir.	image	Br § 23 : quatre dents de chat ; l'image montre trois plaies sanglantes.
+P08	cases 2 et 3	(image)	Donner au serpent l'aspect d'une figure de terre façonnée, pas d'un serpent réaliste écailleux.	image	Bible pl. 7 et 8 : serpent de terre pétri par Isis.
+P09	intention	IIntention. Le désarroi des dieux et	Intention. Le désarroi des dieux et	typo	Lettrine I suivie du mot complet : I doublé.
+P09	intention	l'action du pison. La planche dècrit les effets	l'action du poison. La planche décrit les effets	typo	Mot tronqué (poison) et accent fautif (décrit).
+P09	case 1, cartouche PAPYRUS	dit : "Qu'est-ce ?” et ses dieux dirent	dit : “Qu'est-ce ?” et ses dieux dirent	typo	Guillemet droit ouvrant au lieu du guillemet anglais, comme dans la bible pl. 9, case 1.
+P09	encadré, Questions pour la classe	Planche 4 : que suggère la comparaison avec Hâpy ?	Case 4 : que suggère la comparaison avec Hâpy ?	renvoi	Renvoi à la case 4 de cette planche.
+P09	encadré, Questions pour la classe	Planche 5 : en quoi les symptômes de Rê ressemblent-ils	Case 5 : en quoi les symptômes de Rê ressemblent-ils	renvoi	Renvoi à la case 5 de cette planche.
+P09	cases 1 à 6	(image)	Harmoniser l'aspect de Rê : tête de faucon coiffée du disque, comme aux planches 5, 6 et 8 (même problème planches 7, 10, 12, 13).	image	Bible pl. 5, case 2 et notes : Rê à tête de faucon ; ici vieillard à visage humain.
+P10	intention	un nom prononcé à l a naissance et caché	un nom prononcé à la naissance et caché	typo	Espace parasite dans « la ».
+P10	encadré, Questions pour la classe	Planche 4 : que signifie « cacher le nom dans son corps » ?	Case 4 : que signifie « cacher le nom dans son corps » ?	renvoi	Renvoi à la case 4 de cette planche.
+P10	encadré, Questions pour la classe	Planche 5 : comment le nom protège-t-il Rê ?	Case 5 : comment le nom protège-t-il Rê ?	renvoi	Renvoi à la case 5 de cette planche.
+P10	encadré, Questions pour la classe	Planche 7 : pourquoi Rê fait-il appel à ses enfants les dieux ?	Case 7 : pourquoi Rê fait-il appel à ses enfants les dieux ?	renvoi	Renvoi à la case 7 de cette planche.
+P10	cases 1 à 5 et 7	(image)	Lettrer les citations dans des cartouches PAPYRUS ocre (étiquette « PAPYRUS : » au lieu de « Rê : »), pas en bulles.	image	Bible, conventions : parole traduite d'une source = cartouche PAPYRUS, typographie A.
+P11	intention	IIntention. Entrée d'Isis parmi les dieux,	Intention. Entrée d'Isis parmi les dieux,	typo	Lettrine I suivie du mot complet : I doublé.
+P11	encadré, titre	Encadré pédagogique — Planche 11. Isis arrive	Encadré pédagogique. Planche 11. Isis arrive	tiret	Tiret cadratin interdit par la charte.
+P11	case 4, bulle Isis	Qu'est-ce ? Un serpent t'a-t-il lancé son venin ?	Qu'est-ce ? Un serpent t'a-t-il lancé son venin ? » (Budge)	fond	Citation Tur (bible pl. 11, case 4) : PAPYRUS avec guillemets et référence (Budge), absents ici.
+P11	case 5, bulle Isis	Elle sera renversée par de bienfaisantes paroles de puissance.	Elle sera renversée par de bienfaisantes paroles de puissance. » (Budge)	fond	Citation Tur (bible pl. 11, case 5) : guillemets et référence (Budge) absents.
+P11	case 6	(image)	Montrer Padiousir (bouvier barbu) dans sa maison paysanne, le Dompteur penché comme Isis, sans plaie à l'épaule.	image	Bible pl. 11, case 6 et pl. 1 : morsure au pied, maison d'une seule pièce ; ici décor de palais et marques sur l'épaule.
+P11	cases 2 à 5 et encadré de rappel	(image)	Harmoniser la coiffure d'Isis avec les planches 6 et 7 (signe du trône).	image	Bible pl. 6, case 1 : signe du trône ; ici disque et ailes.
+P12	titre de planche	Plus froid que l'eau, plus chaud dé le feu	Plus froid que l'eau, plus chaud que le feu	typo	Titre de la bible pl. 12.
+P12	case 4, cartouche PAPYRUS	comme au temps de lel'Inondation. »	comme au temps de l'Inondation. »	typo	Lettres parasites (bible pl. 12, case 4).
+P12	case 7, encadré d'appareil	Fièvre (Br § 22–28 : durées de fièvre).	Fièvre (Br § 22 à 28 : durées de fièvre).	tiret	Tiret demi-cadratin interdit par la charte.
+P12	case 7, cartouche RÉCIT	les tremblɛments, le visage en sueur.	les tremblements, le visage en sueur.	typo	Lettre déformée au milieu de « tremblements » : à relettrer.
+P12	encadré, Notions	tremblements, sueur, atteinte génerale ;	tremblements, sueur, atteinte générale ;	typo	Accent manquant.
+P12	encadré, Vrai, déduit ou inventé ?	La case 7 s'appuie sur des passages des traités de Brooklyn (✓).	La case 7 s'appuie sur des passages des traités de Brooklyn (~).	fond	Bible pl. 12, case 7 : indice ~ (relevé résumé de Br § 20 à 29).
+P13	intention	IIntention. Rê énumère ses œuvres,	Intention. Rê énumère ses œuvres,	typo	Lettrine I suivie du mot complet : I doublé.
+P13	encadré, Objectifs	et la triade solaire Khepri – Rê – Atoum.	et la triade solaire Khepri, Rê, Atoum.	tiret	Tirets demi-cadratins interdits par la charte.
+P13	encadré, Questions pour la classe	Que représente la triade Khepri – Rê – Atoum ?	Que représente la triade Khepri, Rê, Atoum ?	tiret	Tirets demi-cadratins interdits par la charte.
+P13	encadré, Vrai, déduit ou inventé ?	Les paroles de Rê (cases 2, 3, 4, 5 et 6) sont attestées	Les cases 1 à 6 (Isis, Rê, récit du poison) sont attestées	fond	Bible pl. 13 : case 1 (Isis) aussi ✓ ; case 6 n'est pas une parole de Rê.
+P13	case 4	(image)	Vider les cartouches de leurs signes.	image	Bible pl. 13, case 4 : cartouches vides (nom inconnu des dieux).
+P13	encadré Repère	(image)	Remplacer le pictogramme de tour à flèches (château européen) par un obélisque ou un pylône.	image	Pictogramme anachronique pour Héliopolis.
