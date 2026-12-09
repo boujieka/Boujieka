@@ -67,22 +67,6 @@ P16	notes, puce 2	sa représentation est une restitution plausible,	sa représen
 P16	encadré Les quatre images (repères), Isis	La Grande Magicienne, maitresse des paroles	La Grande Magicienne, maîtresse des paroles	NON LOCALISE 0.59
 P16	encadré Les quatre images (repères), Horus-Hekenou	Horus du Delta, protecteur	Horus du Delta oriental	NON LOCALISE 0.71
 P16	folio		20	OK
-S2	case 2, bulle de Tamit	Près du grenier, vers le midi. Il était brun-rouge, au cou fin, et s'est enfui vers les pierres.	Au bord du canal, à l'aube. Il était tout blanc, au cou fin, et a filé dans un trou.	OK 1.00 « Près du grenier, vers le midi. Il était brun- -rouge, au cou fin, et s'est enfui vers les pierres. » -> « Au bord du canal, à l'aube. Il était tout blanc, au cou fin, et a filé dans un trou. »
-S2	case 3, bulle du Dompteur	La plaie montre deux marques nettes, avec un gonflement	La plaie est petite, à peine rouge, avec un gonflement	OK 0.99 « montre deux marques nettes, » -> « est petite, à peine rouge, »
-S2	case 5, colonne 1, titre	Ihy (Br § 21)	Nebed (Br § 21)	NON LOCALISE 0.67
-S2	case 5, colonne 1, légende de la vignette	Anubis	Hathor	NON LOCALISE 0.60
-S2	case 5, colonne 1, ligne 1	Morsure : douleur vive.	Aspect : vert, une coudée et demie.	TROP LONG « Na : douleur vive. »
-S2	case 5, colonne 1, ligne 2	Signes : enflure rapide.	Milieu : prairie verdoyante.	OK 1.00 « Signes : enflure rapide. » -> « Milieu : prairie verdoyante. »
-S2	case 5, colonne 2, titre	Apet (Br § 22)	Vipère (Br § 22)	OK 0.94 « Apet (Br $ 22) » -> « Vipère (Br § 22) »
-S2	case 5, colonne 2, légende de la vignette	Wadjet	Geb	OK 1.00 « Wadjet » -> « Geb »
-S2	case 5, colonne 2, ligne 1	Morsure : brûlante.	Aspect : petite et grêle.	OK 1.00 « Morsure : brülante. » -> « Aspect : petite et grêle. »
-S2	case 5, colonne 2, ligne 2	Signes : soif, fièvre.	Signes : sept jours de fièvre.	TROP LONG « soif, fièvre. »
-S2	case 5, colonne 2, ligne 3	Pronostic : incertain.	Pronostic : il vivra.	OK 1.00 « incertain. » -> « il vivra. »
-S2	case 5, colonne 3 Henep, légende de la vignette	Ré	Selkis	TROP LONG « RE »
-S2	case 5, colonne 3 Henep, ligne 1	Morsure : vive, douloureuse.	Morsure : petite, quatre dents de chat.	TROP LONG « vive, douloureuse. »
-S2	case 5, colonne 3 Henep, ligne 2	Signes : fièvre de neuf jours, transpiration, tremblements.	Signes : fièvre de neuf jours.	OK 1.00 « jours, transpiration, tremblements. » -> « jours. »
-S2	case 6, bulle du Dompteur	fièvre, sueur, tremblements, évolution en neuf jours.	tout blanc, petite morsure, fièvre de neuf jours.	OK 1.00 « fièvre, sueur, tremblements, évolution en » -> « tout blanc, petite morsure, fièvre de »
-S2	folio		21	OK
 P18	en-tête de séquence	Séquence 2. Reconnaître de serpent	Séquence 2. Reconnaître le serpent	OK 1.00 « de » -> « le »
 P18	encadré À retenir, vignette 1	Tête (décrite, de forme indifférente)	Couleur (entièrement blanc)	NON LOCALISE 0.69
 P18	folio		22	OK
@@ -188,7 +172,6 @@ P42	case 3, cartouche PAPYRUS	la dame, et in'y avait pas d'eau	la dame, et il n'
 P42	encadré, Questions, puce 1	Pourquoi la punition atteint- -elle le fils	Pourquoi la punition atteint-elle le fils	TROP LONG « atteint- -elle le fils et »
 P42	À retenir, puce 3	Le ciel verse la pluie sur cette seule maison, hors saison des pluies.	Selon Budge, il pleut sur cette seule maison, hors saison des pluies.	OK 1.00 « Le ciel verse la pluie » -> « Selon Budge, il pleut »
 P42	folio		44	OK
-P49	encadré pédagogique, titre	Encadré pédagogique Séquence 4 Le recueil du dompteur-de-Selkis	Encadré pédagogique. Planche 49. La rubrique rouge	TROP LONG « pédagogique Séquence 4 Le recueil du Séquence 4. Le »
 P49	case 4, cartouche PAPYRUS	« . . . qui est à la disposition du dompteur-de-Selkis. »	« …qui est à la disposition du dompteur-de-Selkis. »	DOUTE « recueil »
 P49	folio		45	OK
 P51	encadré Les usages de l'oignon, § 41, But	Émetic dépuratif (à éviter pour le Henep)	Émétique (à éviter pour le Henep)	NON LOCALISE 0.58
@@ -252,3 +235,6 @@ P72	encadré Prudence	sous un traitement (injections, incisions, cataplasmes, et
 P72	folio		64	OK
 P73	encadré, Objectifs, puce 1	la litanie de protection récité par Thot.	la litanie de protection récitée par Thot.	NON LOCALISE 0.60
 P73	folio		65	OK
+P17	case 2, bulle du Dompteur	pas ce que ucrains.	pas ce que tu crains.	OK 0.97 « ucrains. » -> « tu crains. »
+P17	folio		21	OK
+P17	case 2, bulle du Dompteur	Tu l’as wu.	Tu l’as vu.	OK 1.00 « wu. » -> « vu. »

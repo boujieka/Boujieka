@@ -46,6 +46,8 @@ def key(p):
 rev = []
 for fn in sorted(glob.glob('rev*.tsv')):
     rev += list(csv.DictReader(open(fn, encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE))
+_pg = {l.split('\t')[0] for l in open('pages.tsv', encoding='utf-8') if l.strip()} | {'couverture'}
+rev = [r for r in rev if r['page'] in _pg]
 log = [l.rstrip('\n').split('\t') for l in open('patchlog.tsv', encoding='utf-8') if l.strip()]
 applied = [l for l in log if l[1] != 'folio' and l[4].startswith('OK')]
 applied_keys = {(l[0], l[2]) for l in applied}
@@ -57,7 +59,7 @@ nhead = sum(1 for l in applied if l[1] == 'en-tête de séquence')
 nfol = sum(1 for l in log if l[1] == 'folio' and l[4] == 'OK')
 pages = [l.split('\t')[0] for l in open('pages.tsv', encoding='utf-8') if l.strip()]
 nums = sorted(int(p[1:]) for p in pages if p.startswith('P'))
-missing = [n for n in range(1, 93) if n not in nums and n != 17]
+missing = [n for n in range(1, 93) if n not in nums]
 
 def reason(r):
     k = (r['page'], r['texte_imprime'])
@@ -86,8 +88,7 @@ S.append(Paragraph(f'Il manque {len(missing)} planches sur les 92 de la bible : 
                    'Le livre n’est donc pas publiable en l’état. Les PDF fournis sont une version de travail complète pour les planches reçues. '
                    'Une fois toutes les planches livrées, la pagination, le sommaire, les folios et la largeur du dos seront recalculés.', P))
 S.append(Paragraph('Doublons et versions écartées. Les planches 40, 41, 42, 66 et 67 ont été reçues deux fois, et les deux exemplaires sont identiques au pixel près. '
-                   'Pour la planche 21, la version B a été retenue et la version A écartée. La page de format paysage « Séquence 2 » (S2) a été placée en position 17 et pivotée. '
-                   'Son contenu (témoin, plaie, notices) semble correspondre à la planche 17 « Le témoin », mais il contredit largement la bible : à confirmer.', P))
+                   'Pour la planche 21, la version B a été retenue et la version A écartée. La planche 17 « Le témoin » a remplacé la page de format paysage « Séquence 2 » reçue auparavant, qui contredisait la bible ; les relevés de cette ancienne page ont été retirés du rapport.', P))
 S.append(Paragraph('Normes KDP appliquées', H2))
 S.append(Paragraph('Format 8,5 x 11 pouces (21,59 x 27,94 cm), fond perdu de 0,125 pouce, intérieur couleur premium. '
                    'Marges de sécurité : 0,5 pouce côté reliure, 0,4 pouce ailleurs. Les planches ont été agrandies deux fois (réseau FSRCNN) pour dépasser 300 ppp à l’impression : '
