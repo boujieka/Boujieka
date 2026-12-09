@@ -87,7 +87,7 @@ S.append(Paragraph('Ce que le livre ne permet pas encore', H2))
 S.append(Paragraph(f'Il manque {len(missing)} planches sur les 92 de la bible : {", ".join(map(str, missing))}. '
                    'Le livre n’est donc pas publiable en l’état. Les PDF fournis sont une version de travail complète pour les planches reçues. '
                    'Une fois toutes les planches livrées, la pagination, le sommaire, les folios et la largeur du dos seront recalculés.', P))
-S.append(Paragraph('Doublons et versions écartées. Les planches 40, 41, 42, 66 et 67 ont été reçues deux fois, et les deux exemplaires sont identiques au pixel près. '
+S.append(Paragraph('Doublons et versions écartées. Les planches 17, 40, 41, 42, 66, 67, 70, 71, 72, 73 et 80 ont été reçues deux fois, et les deux exemplaires sont identiques au pixel près. '
                    'Pour la planche 21, la version B a été retenue et la version A écartée. La planche 17 « Le témoin » a remplacé la page de format paysage « Séquence 2 » reçue auparavant, qui contredisait la bible ; les relevés de cette ancienne page ont été retirés du rapport.', P))
 S.append(Paragraph('Normes KDP appliquées', H2))
 S.append(Paragraph('Format 8,5 x 11 pouces (21,59 x 27,94 cm), fond perdu de 0,125 pouce, intérieur couleur premium. '

@@ -67,6 +67,22 @@ P16	notes, puce 2	sa représentation est une restitution plausible,	sa représen
 P16	encadré Les quatre images (repères), Isis	La Grande Magicienne, maitresse des paroles	La Grande Magicienne, maîtresse des paroles	NON LOCALISE 0.59
 P16	encadré Les quatre images (repères), Horus-Hekenou	Horus du Delta, protecteur	Horus du Delta oriental	NON LOCALISE 0.71
 P16	folio		20	OK
+S2	case 2, bulle de Tamit	Près du grenier, vers le midi. Il était brun-rouge, au cou fin, et s'est enfui vers les pierres.	Au bord du canal, à l'aube. Il était tout blanc, au cou fin, et a filé dans un trou.	OK 1.00 « Près du grenier, vers le midi. Il était brun- -rouge, au cou fin, et s'est enfui vers les pierres. » -> « Au bord du canal, à l'aube. Il était tout blanc, au cou fin, et a filé dans un trou. »
+S2	case 3, bulle du Dompteur	La plaie montre deux marques nettes, avec un gonflement	La plaie est petite, à peine rouge, avec un gonflement	OK 0.99 « montre deux marques nettes, » -> « est petite, à peine rouge, »
+S2	case 5, colonne 1, titre	Ihy (Br § 21)	Nebed (Br § 21)	NON LOCALISE 0.67
+S2	case 5, colonne 1, légende de la vignette	Anubis	Hathor	NON LOCALISE 0.60
+S2	case 5, colonne 1, ligne 1	Morsure : douleur vive.	Aspect : vert, une coudée et demie.	TROP LONG « Na : douleur vive. »
+S2	case 5, colonne 1, ligne 2	Signes : enflure rapide.	Milieu : prairie verdoyante.	OK 1.00 « Signes : enflure rapide. » -> « Milieu : prairie verdoyante. »
+S2	case 5, colonne 2, titre	Apet (Br § 22)	Vipère (Br § 22)	OK 0.94 « Apet (Br $ 22) » -> « Vipère (Br § 22) »
+S2	case 5, colonne 2, légende de la vignette	Wadjet	Geb	OK 1.00 « Wadjet » -> « Geb »
+S2	case 5, colonne 2, ligne 1	Morsure : brûlante.	Aspect : petite et grêle.	OK 1.00 « Morsure : brülante. » -> « Aspect : petite et grêle. »
+S2	case 5, colonne 2, ligne 2	Signes : soif, fièvre.	Signes : sept jours de fièvre.	TROP LONG « soif, fièvre. »
+S2	case 5, colonne 2, ligne 3	Pronostic : incertain.	Pronostic : il vivra.	OK 1.00 « incertain. » -> « il vivra. »
+S2	case 5, colonne 3 Henep, légende de la vignette	Ré	Selkis	TROP LONG « RE »
+S2	case 5, colonne 3 Henep, ligne 1	Morsure : vive, douloureuse.	Morsure : petite, quatre dents de chat.	TROP LONG « vive, douloureuse. »
+S2	case 5, colonne 3 Henep, ligne 2	Signes : fièvre de neuf jours, transpiration, tremblements.	Signes : fièvre de neuf jours.	OK 1.00 « jours, transpiration, tremblements. » -> « jours. »
+S2	case 6, bulle du Dompteur	fièvre, sueur, tremblements, évolution en neuf jours.	tout blanc, petite morsure, fièvre de neuf jours.	OK 1.00 « fièvre, sueur, tremblements, évolution en » -> « tout blanc, petite morsure, fièvre de »
+S2	folio		21	OK
 P18	en-tête de séquence	Séquence 2. Reconnaître de serpent	Séquence 2. Reconnaître le serpent	OK 1.00 « de » -> « le »
 P18	encadré À retenir, vignette 1	Tête (décrite, de forme indifférente)	Couleur (entièrement blanc)	NON LOCALISE 0.69
 P18	folio		22	OK
@@ -172,6 +188,7 @@ P42	case 3, cartouche PAPYRUS	la dame, et in'y avait pas d'eau	la dame, et il n'
 P42	encadré, Questions, puce 1	Pourquoi la punition atteint- -elle le fils	Pourquoi la punition atteint-elle le fils	TROP LONG « atteint- -elle le fils et »
 P42	À retenir, puce 3	Le ciel verse la pluie sur cette seule maison, hors saison des pluies.	Selon Budge, il pleut sur cette seule maison, hors saison des pluies.	OK 1.00 « Le ciel verse la pluie » -> « Selon Budge, il pleut »
 P42	folio		44	OK
+P49	encadré pédagogique, titre	Encadré pédagogique Séquence 4 Le recueil du dompteur-de-Selkis	Encadré pédagogique. Planche 49. La rubrique rouge	TROP LONG « pédagogique Séquence 4 Le recueil du Séquence 4. Le »
 P49	case 4, cartouche PAPYRUS	« . . . qui est à la disposition du dompteur-de-Selkis. »	« …qui est à la disposition du dompteur-de-Selkis. »	DOUTE « recueil »
 P49	folio		45	OK
 P51	encadré Les usages de l'oignon, § 41, But	Émetic dépuratif (à éviter pour le Henep)	Émétique (à éviter pour le Henep)	NON LOCALISE 0.58
@@ -235,6 +252,35 @@ P72	encadré Prudence	sous un traitement (injections, incisions, cataplasmes, et
 P72	folio		64	OK
 P73	encadré, Objectifs, puce 1	la litanie de protection récité par Thot.	la litanie de protection récitée par Thot.	NON LOCALISE 0.60
 P73	folio		65	OK
-P17	case 2, bulle du Dompteur	pas ce que ucrains.	pas ce que tu crains.	OK 0.97 « ucrains. » -> « tu crains. »
-P17	folio		21	OK
-P17	case 2, bulle du Dompteur	Tu l’as wu.	Tu l’as vu.	OK 1.00 « wu. » -> « vu. »
+P74	en-tête de séquence	Séquence 5. Horus piqué, le soleil arrête	Séquence 5. Horus piqué, le soleil arrêté	OK 1.00 « arrête » -> « arrêté »
+P74	intention	Litanéon. Deuxième moitié	Intention. Seconde moitié	OK 1.00 «  Litanéon. Deuxième » -> « Intention. Seconde »
+P74	intention	de la litanie : six formes divines qui protègent Horus et, par extension, le malade.	de la litanie : la protection passe des formes divines au corps, aux noms et aux larmes.	OK 1.00 « six formes divines qui protègent Horus et, par extension, le malade. » -> « la protection passe des formes divines au corps, aux noms et aux larmes. »
+P74	case 6, ligne de source	Met ✓ • ? image du chevet et interruption du récit	Met ✓	NON LOCALISE 0.50
+P74	folio		66	OK
+P75	folio		67	OK
+P76	case 5, cartouche PAPYRUS	Le venin est entré das son corps et a	Le venin est entré dans son corps et a	OK 1.00 « das » -> « dans »
+P76	encadré Limite à signaler, puce 1	récit ; formule est authentique (stèle Metternich).	récit ; la formule est authentique (stèle Metternich).	OK 1.00 « ; : formule est authentique » -> « ; la formule est authentique »
+P76	folio		68	OK
+P77	en-tête, sous le logo BANA !	Les Tisseurs du Temps	Les Pisteurs du Temps	NON LOCALISE 0.60
+P77	titre de planche	« Le corps divin (1) : de la tête au cœur »	Le corps divin (1) : de la tête au cœur	NON LOCALISE 0.50
+P77	case 8, cartouche	du dieu Ptah, qui guérit ton çœur du	du dieu Ptah, qui guérit ton cœur du	OK 1.00 « cœur » -> « cœur »
+P77	folio		69	OK
+P78	folio		70	OK
+P79	en-tête, sous le logo BANA !	Des Pisteurs du Temps	Les Pisteurs du Temps	TROP LONG « Les »
+P79	case 1, cartouche PAPYRUS	« Il n’y aucun membre en toi	« Il n’y a aucun membre en toi	OK 0.93 « n’y aucun en toi » -> « n’y a aucun membre en toi »
+P79	case 1, cartouche PAPYRUS du bas	contre le venin. »(Budge)	contre le venin. » (Budge)	DOUTE « | »
+P79	folio		71	OK
+P80	case 3, titre de l'encadré	Point Pisteurs	Mise en regard	NON LOCALISE 0.67
+P80	case 3, titre de colonne bleue	L’hymne de Thot pour Horus (Papyrus)	L’hymne de Thot pour Horus (Stèle Metternich)	SPAN VIDE
+P80	encadré, À retenir, puce 2	Elle s’applique aussi bien à un chat qu’à un homme, selon la source.	Elle s’applique aussi bien à un chat qu’à un homme : même logique.	DOUTE « Montrer que la »
+P80	folio		72	OK
+P81	case 1, bulle PAPYRUS	établie. Rends · heureux le cœur	établie. Rends heureux le cœur	OK 1.00 « : » -> «  »
+P81	case 4, bulle PAPYRUS	que léquipage du ciel fasse « voile. » ·	que l’équipage du ciel fasse voile. »	NON LOCALISE 0.68
+P81	case 7, bulle de Padiousir	(Padiousir) « ...mère. »	…mère.	NON LOCALISE 0.70
+P81	encadré, Objectifs, puce 2	protection – expulsion du venin – reprise du cosmos.	protection, expulsion du venin, reprise du cosmos.	OK 1.00 « protection - expulsion du venin - » -> « protection, expulsion du venin, »
+P81	folio		73	OK
+P82	case 1, bulle PAPYRUS	« Ô vous, nourices de Pe,	« Ô vous, nourrices de Pe,	OK 1.00 « nourices » -> « nourrices »
+P82	case 4, bulle PAPYRUS	« La puissance magique • de sa mère est sa	« La puissance magique de sa mère est sa	OK 1.00 « + » -> «  »
+P82	case 5, cartouche RÉCIT	circuler sous plusieurs formes.»	circuler sous plusieurs formes. »	NON LOCALISE 0.70
+P82	encadré, Notions, puce 4	des variantes (Budge ; Sander-Hansen).	des variantes (stèle Metternich).	OK 1.00 « (Budge ; Sander-Hansen). » -> « (stèle Metternich). »
+P82	folio		74	OK
