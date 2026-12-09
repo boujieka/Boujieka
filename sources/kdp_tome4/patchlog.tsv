@@ -284,3 +284,38 @@ P82	case 4, bulle PAPYRUS	« La puissance magique • de sa mère est sa	« La p
 P82	case 5, cartouche RÉCIT	circuler sous plusieurs formes.»	circuler sous plusieurs formes. »	NON LOCALISE 0.70
 P82	encadré, Notions, puce 4	des variantes (Budge ; Sander-Hansen).	des variantes (stèle Metternich).	OK 1.00 « (Budge ; Sander-Hansen). » -> « (stèle Metternich). »
 P82	folio		74	OK
+P83	encadré, Questions pour la classe	(Réponse attendue : non, ĺà guérison est inventée par Ie récit.)	(Réponse attendue : non, la guérison est inventée par le récit.)	OK 0.95 « Jà guérison est inventée par Le » -> « la guérison est inventée par le »
+P83	encadré, Limite à signaler	aucune architecture ne doit 're tenue pour certaine	aucune architecture ne doit être prise pour certaine	OK 0.98 « ‘fe tenue » -> « être prise »
+P83	case 7, titre de l'encadré	Point Pisteurs	Transition	NON LOCALISE 0.52
+P83	case 7, encadré	au chevet à l ĕau versée sur une stèle	au chevet à l'eau versée sur une stèle	OK 0.94 « l’eau » -> « l'eau »
+P83	folio		75	OK
+P84	folio		76	OK
+P85	case 5, récitatif	Près detrois cents figures divines	Près de trois cents figures divines	NON LOCALISE 0.48
+P85	encadré i, ligne 1	Met 50.85 • 360–343 av. J.-C. • Métagrauwacke	Met 50.85 • 360 à 343 av. J.-C. • Méta-grauwacke	OK 1.00 « 360-343 av. J.-C. + Métagrauwacke » -> « 360 à 343 av. J.-C. • Méta-grauwacke »
+P85	folio		77	OK
+P86	folio		78	OK
+P87	encadré, Objectifs, puce 3	Relier la stèle au temple des taureaux Mnévis d' Héliopolis.	Relier la stèle au temple des Mnévis, sans doute à Héliopolis.	DOUTE « taureaux e Transmission : les textes survivent »
+P87	encadré, Notions, puce 1	le texte dit qu'elle a été retrouvée hors du temple d'Osiris-Mnévis et gravée de nouveau.	le texte dit que le livre, emporté hors du temple d'Osiris-Mnévis, fut retrouvé puis regravé.	NON LOCALISE 0.69
+P87	encadré, Notions, puce 3	Datation : Nectanébo II (360–343 av. J.-C.).	Datation : Nectanébo II (360 à 343 av. J.-C.).	OK 1.00 « (360-343 av. J.-C). » -> « (360 à 343 av. J.-C.). »
+P87	À retenir, puce 3	Elle est liée au temple des taureaux Mnévis d'Héliopolis, sous Nectanébo II.	Elle vient du temple des Mnévis, sans doute à Héliopolis, sous Nectanébo II.	NON LOCALISE 0.68
+P87	folio		79	OK
+P88	encadré Médecine et magie, puce 3	Pour Aufrèrefé, ces deux registres se complètent	Pour Aufrère, ces deux registres se complètent	OK 0.95 « Aufréaf®, » -> « Aufrère, »
+P88	encadré pédagogique, Objectifs, puce 1	guérison : « le soin au chevet et l’eau de la stèle.	guérison : le soin au chevet et l’eau de la stèle.	OK 0.88 « « » -> «  »
+P88	folio		80	OK
+P89	case 4, récitatif	Méhémet-Ali, pacha d’ Égypte, l’offre	Méhémet-Ali, pacha d’Égypte, l’offre	NON LOCALISE 0.67
+P89	case 4, récitatif	au prince de Metternich, chancelier d’ Autriche.	au prince de Metternich, chancelier d’Autriche.	NON LOCALISE 0.56
+P89	case 6, cartel du musée	Third–Late Period	Late Period	OK 1.00 « Third-Late » -> « Late »
+P89	case 6, cartel du musée	(360–343 B.C.)	(360 to 343 B.C.)	OK 1.00 « (360-343 B.C.) » -> « (360 to 343 B.C.) »
+P89	case 6, cartel du musée	Meta-grauwacke	Metagraywacke	OK 1.00 « Meta-grauwacke » -> « Metagraywacke »
+P89	folio		81	OK
+P90	intention	dont le début et la fin perdus.	dont le début et la fin sont perdus.	OK 1.00 « fin perdus. » -> « fin sont perdus. »
+P90	case 2, récitatif	Le rouleau a été coupé en deux dans hauteur.	Le rouleau a été coupé en deux dans sa hauteur.	TROP LONG « dans sa hauteur. »
+P90	case 4, récitatif	La fin aussi : les remèdes contre scorpions ont disparu.	La fin aussi : les remèdes contre les scorpions ont disparu.	OK 1.00 « contre » -> « contre les »
+P90	encadré Repères, puce Lacunes	Lacunes : d:but perdu (13 notices de serpents) ;	Lacunes : début perdu (13 notices de serpents) ;	OK 1.00 « d:but » -> « début »
+P90	encadré Repères, puce Lacunes	fin perdue (remédes co tre les scorpions),	fin perdue (remèdes contre les scorpions),	OK 0.85 « (remèdes contre » -> « (remèdes contre »
+P90	encadré À retenir, puce 4	Étudié par Serge Saune:on, il est publié	Étudié par Serge Sauneron, il est publié	OK 1.00 « Saune-on, » -> « Sauneron, »
+P90	folio		82	OK
+P91	case 1, récitatif	Trente-huit noms. Combien d’e espèces ?	Trente-huit noms. Combien d’espèces ?	NON LOCALISE 0.53
+P91	encadré Repères, puce 1	38 notices de serpents dans lœ papyrus de	38 notices de serpents dans le papyrus de	NON LOCALISE 0.54
+P91	folio		83	OK
+P92	folio		84	OK

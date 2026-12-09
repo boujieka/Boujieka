@@ -93,7 +93,7 @@ S.append(Paragraph('Normes KDP appliquées', H2))
 S.append(Paragraph('Format 8,5 x 11 pouces (21,59 x 27,94 cm), fond perdu de 0,125 pouce, intérieur couleur premium. '
                    'Marges de sécurité : 0,5 pouce côté reliure, 0,4 pouce ailleurs. Les planches ont été agrandies deux fois (réseau FSRCNN) pour dépasser 300 ppp à l’impression : '
                    'cet agrandissement lisse les contours mais ne crée pas de détail. La couverture est une maquette complète (quatrième, dos, première) '
-                   'avec une zone libre pour le code-barres. Le dos est trop fin pour porter un titre (moins de 79 pages). '
+                   'avec une zone libre pour le code-barres. Le livre dépasse 79 pages, seuil à partir duquel KDP accepte un texte sur le dos ; mais une fois retirées les marges de 0,0625 pouce de chaque côté, il reste moins de 0,08 pouce, trop peu pour un titre lisible : le dos reste sans texte. '
                    'Aucun ISBN n’a été ajouté : KDP en attribue un gratuitement, ou vous pouvez saisir le vôtre.', P))
 S.append(PageBreak())
 S.append(Paragraph(f'1. Corrections appliquées dans les planches ({len(applied)})', H1))

@@ -110,6 +110,8 @@ def interior():
     for i, (pid, sec, lab) in enumerate(PL):
         entries.append((sec, lab, folio(i)))
     half = (len(entries) + 1) // 2
+    dense = len(entries) > 70
+    LS, FS, SG = (13, 10.5, 17) if dense else (15, 11, 19)
     # coupe propre : ne pas couper au milieu d'une séquence si possible
     for part, n in ((entries[:half], 3), (entries[half:], 4)):
         bg(c, CREAM); x0, y0, x1, y1, _ = page_box(n)
@@ -121,19 +123,20 @@ def interior():
         cur = None
         for sec, lab, fo in part:
             if sec != cur:
-                y -= 6; c.setFont('CalB', 13); c.setFillColorRGB(*GOLD); c.drawString(x0, y, sec); y -= 19; cur = sec
-            c.setFont('Cal', 11); c.setFillColorRGB(*INK)
+                y -= 6; c.setFont('CalB', 13); c.setFillColorRGB(*GOLD); c.drawString(x0, y, sec); y -= SG; cur = sec
+            c.setFont('Cal', FS); c.setFillColorRGB(*INK)
             lab_w = x1 - x0 - 0.6*inch
-            lines = wrap(lab, 'Cal', 11, lab_w)
+            lines = wrap(lab, 'Cal', FS, lab_w)
             for k, ln in enumerate(lines):
                 c.drawString(x0 + 0.15*inch, y, ln)
                 if k == len(lines) - 1:
-                    tw = pdfmetrics.stringWidth(ln, 'Cal', 11)
+                    tw = pdfmetrics.stringWidth(ln, 'Cal', FS)
                     c.setFillColorRGB(0.55, 0.5, 0.42)
                     dots = x0 + 0.15*inch + tw + 4
                     while dots < x1 - 0.35*inch: c.drawString(dots, y, '.'); dots += 4
                     c.setFillColorRGB(*INK); c.drawRightString(x1, y, str(fo))
-                y -= 15
+                y -= LS
+            assert y > y0, 'sommaire trop long'
         c.showPage()
     # planches
     for i, (pid, sec, lab) in enumerate(PL):
