@@ -111,7 +111,7 @@ def interior():
         entries.append((sec, lab, folio(i)))
     half = (len(entries) + 1) // 2
     dense = len(entries) > 70
-    LS, FS, SG = (13, 10.5, 17) if dense else (15, 11, 19)
+    LS, FS, SG = ((11.5, 9.5, 15) if len(entries) > 86 else (13, 10.5, 17)) if dense else (15, 11, 19)
     # coupe propre : ne pas couper au milieu d'une séquence si possible
     for part, n in ((entries[:half], 3), (entries[half:], 4)):
         bg(c, CREAM); x0, y0, x1, y1, _ = page_box(n)

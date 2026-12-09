@@ -83,17 +83,24 @@ S.append(Paragraph(f'Ce rapport accompagne les deux PDF d’impression (intérie
                    f'{len(applied) - nhead} de ces corrections ont été retouchées directement dans les planches, auxquelles s’ajoutent {nhead} en-têtes « Reconnaître de serpent » rectifiés en « Reconnaître le serpent ». Chaque retouche a été contrôlée visuellement, avant et après. '
                    f'{len(pending)} restent à faire dans les fichiers sources, de même que les {len(images)} erreurs de dessin. Les {nfol} folios ont été refaits '
                    'pour suivre la pagination réelle du livre.', P))
-S.append(Paragraph('Ce que le livre ne permet pas encore', H2))
-S.append(Paragraph(f'Il manque {len(missing)} planches sur les 92 de la bible : {", ".join(map(str, missing))}. '
-                   'Le livre n’est donc pas publiable en l’état. Les PDF fournis sont une version de travail complète pour les planches reçues. '
-                   'Une fois toutes les planches livrées, la pagination, le sommaire, les folios et la largeur du dos seront recalculés.', P))
-S.append(Paragraph('Doublons et versions écartées. Les planches 17, 40, 41, 42, 66, 67, 70, 71, 72, 73 et 80 ont été reçues deux fois, et les deux exemplaires sont identiques au pixel près. '
+S.append(Paragraph('Complétude', H2))
+S.append(Paragraph((f'Il manque {len(missing)} planches sur les 92 de la bible : {", ".join(map(str, missing))}.' if missing else
+                   'Les 92 planches de la bible ont été reçues et assemblées dans l’ordre du sommaire. ') +
+                   'Les corrections listées en section 2 (texte non retouchable sans risque) et en section 3 (dessin) restent à faire dans les fichiers sources avant publication. '
+                   'Note : les rapports précédents omettaient deux corrections appliquées sur la planche 17 ; elles sont de nouveau comptées ici.', P))
+S.append(Paragraph('Doublons et versions écartées. Les planches 12, 17, 39, 40, 41, 42, 50, 57, 66, 67, 70, 71, 72, 73 et 80 ont été reçues deux fois, et les deux exemplaires sont identiques au pixel près. '
                    'Pour la planche 21, la version B a été retenue et la version A écartée. La planche 17 « Le témoin » a remplacé la page de format paysage « Séquence 2 » reçue auparavant, qui contredisait la bible ; les relevés de cette ancienne page ont été retirés du rapport.', P))
+import glob as _g
+from pypdf import PdfReader as _R
+_n=len(_R(sorted(_g.glob('out/*interieur_KDP.pdf'))[0]).pages)
+_w=_n*0.002347
+_fr=lambda v,d: f'{v:.{d}f}'.replace('.',',')
+SPINE=(f'Le livre compte {_n} pages, soit un dos de {_fr(_w,3)} pouce ({_fr(_w*25.4,1)} mm). KDP accepte un texte sur le dos à partir de 79 pages ; une fois retirées les marges de 0,0625 pouce de chaque côté, il reste {_fr(_w-0.125,3)} pouce ({_fr((_w-0.125)*25.4,1)} mm), trop peu pour un titre lisible : le dos reste sans texte. ')
 S.append(Paragraph('Normes KDP appliquées', H2))
 S.append(Paragraph('Format 8,5 x 11 pouces (21,59 x 27,94 cm), fond perdu de 0,125 pouce, intérieur couleur premium. '
                    'Marges de sécurité : 0,5 pouce côté reliure, 0,4 pouce ailleurs. Les planches ont été agrandies deux fois (réseau FSRCNN) pour dépasser 300 ppp à l’impression : '
                    'cet agrandissement lisse les contours mais ne crée pas de détail. La couverture est une maquette complète (quatrième, dos, première) '
-                   'avec une zone libre pour le code-barres. Le livre dépasse 79 pages, seuil à partir duquel KDP accepte un texte sur le dos ; mais une fois retirées les marges de 0,0625 pouce de chaque côté, il reste moins de 0,08 pouce, trop peu pour un titre lisible : le dos reste sans texte. '
+                   'avec une zone libre pour le code-barres. ' + SPINE + ''
                    'Aucun ISBN n’a été ajouté : KDP en attribue un gratuitement, ou vous pouvez saisir le vôtre.', P))
 S.append(PageBreak())
 S.append(Paragraph(f'1. Corrections appliquées dans les planches ({len(applied)})', H1))

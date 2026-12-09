@@ -67,22 +67,6 @@ P16	notes, puce 2	sa représentation est une restitution plausible,	sa représen
 P16	encadré Les quatre images (repères), Isis	La Grande Magicienne, maitresse des paroles	La Grande Magicienne, maîtresse des paroles	NON LOCALISE 0.59
 P16	encadré Les quatre images (repères), Horus-Hekenou	Horus du Delta, protecteur	Horus du Delta oriental	NON LOCALISE 0.71
 P16	folio		20	OK
-S2	case 2, bulle de Tamit	Près du grenier, vers le midi. Il était brun-rouge, au cou fin, et s'est enfui vers les pierres.	Au bord du canal, à l'aube. Il était tout blanc, au cou fin, et a filé dans un trou.	OK 1.00 « Près du grenier, vers le midi. Il était brun- -rouge, au cou fin, et s'est enfui vers les pierres. » -> « Au bord du canal, à l'aube. Il était tout blanc, au cou fin, et a filé dans un trou. »
-S2	case 3, bulle du Dompteur	La plaie montre deux marques nettes, avec un gonflement	La plaie est petite, à peine rouge, avec un gonflement	OK 0.99 « montre deux marques nettes, » -> « est petite, à peine rouge, »
-S2	case 5, colonne 1, titre	Ihy (Br § 21)	Nebed (Br § 21)	NON LOCALISE 0.67
-S2	case 5, colonne 1, légende de la vignette	Anubis	Hathor	NON LOCALISE 0.60
-S2	case 5, colonne 1, ligne 1	Morsure : douleur vive.	Aspect : vert, une coudée et demie.	TROP LONG « Na : douleur vive. »
-S2	case 5, colonne 1, ligne 2	Signes : enflure rapide.	Milieu : prairie verdoyante.	OK 1.00 « Signes : enflure rapide. » -> « Milieu : prairie verdoyante. »
-S2	case 5, colonne 2, titre	Apet (Br § 22)	Vipère (Br § 22)	OK 0.94 « Apet (Br $ 22) » -> « Vipère (Br § 22) »
-S2	case 5, colonne 2, légende de la vignette	Wadjet	Geb	OK 1.00 « Wadjet » -> « Geb »
-S2	case 5, colonne 2, ligne 1	Morsure : brûlante.	Aspect : petite et grêle.	OK 1.00 « Morsure : brülante. » -> « Aspect : petite et grêle. »
-S2	case 5, colonne 2, ligne 2	Signes : soif, fièvre.	Signes : sept jours de fièvre.	TROP LONG « soif, fièvre. »
-S2	case 5, colonne 2, ligne 3	Pronostic : incertain.	Pronostic : il vivra.	OK 1.00 « incertain. » -> « il vivra. »
-S2	case 5, colonne 3 Henep, légende de la vignette	Ré	Selkis	TROP LONG « RE »
-S2	case 5, colonne 3 Henep, ligne 1	Morsure : vive, douloureuse.	Morsure : petite, quatre dents de chat.	TROP LONG « vive, douloureuse. »
-S2	case 5, colonne 3 Henep, ligne 2	Signes : fièvre de neuf jours, transpiration, tremblements.	Signes : fièvre de neuf jours.	OK 1.00 « jours, transpiration, tremblements. » -> « jours. »
-S2	case 6, bulle du Dompteur	fièvre, sueur, tremblements, évolution en neuf jours.	tout blanc, petite morsure, fièvre de neuf jours.	OK 1.00 « fièvre, sueur, tremblements, évolution en » -> « tout blanc, petite morsure, fièvre de »
-S2	folio		21	OK
 P18	en-tête de séquence	Séquence 2. Reconnaître de serpent	Séquence 2. Reconnaître le serpent	OK 1.00 « de » -> « le »
 P18	encadré À retenir, vignette 1	Tête (décrite, de forme indifférente)	Couleur (entièrement blanc)	NON LOCALISE 0.69
 P18	folio		22	OK
@@ -112,50 +96,53 @@ P23	titre de planche	Ceux qu'on peut sauver, si l'oı attend	Ceux qu'on peut sau
 P23	folio		27	OK
 P24	en-tête de séquence	Séquence 2. Reconnaître de serpent	Séquence 2. Reconnaître le serpent	OK 1.00 « de » -> « le »
 P24	folio		28	OK
+P25	case 1, fiche du serpent, ligne Longueur	(≈ 75–80 cm)	(≈ 75 à 80 cm)	NON LOCALISE 0.29
+P25	encadré À retenir, titre	Ã retenir	À retenir	NON LOCALISE 0.62
+P25	folio		29	OK
 P26	en-tête de séquence	Séquence 2. Reconnaître de serpent	Séquence 2. Reconnaître le serpent	OK 1.00 « de » -> « le »
 P26	case 4, cartouche PAPYRUS	« Une [tache] (ayant l'apparence) d'une	« Une [tach]e (ayant l'apparence) d'une	SPAN VIDE
 P26	case 6, bulle du Dompteur	Chaque serpent est lié ȁ une puissance.	Chaque serpent est lié à une puissance.	OK 0.86 « à » -> « à »
 P26	encadré, Questions pour la classe, puce 2	Pourquoi le Neki a-t-il autant de recettes?	Pourquoi le Neki a-t-il autant de recettes ?	SPAN VIDE
 P26	notes, puce 2	signale treize recettescontre le Neki.	signale treize recettes contre le Neki.	OK 0.90 « recettes contre » -> « recettes contre »
-P26	folio		29	OK
+P26	folio		30	OK
 P27	en-tête de séquence	Séquence 2. Reconnaître de serpent	Séquence 2. Reconnaître le serpent	OK 1.00 « de » -> « le »
 P27	encadré Note, titre	Note – Tension du texte	Note. Tension du texte	OK 1.00 « Note - » -> « Note. »
 P27	encadré, Questions pour la classe, puce 2	deux voies de traitement?	deux voies de traitement ?	OK 1.00 « traitement » -> « traitement ? »
 P27	encadré, Esprit critique	réellement « sauvable »?	réellement « sauvable » ?	OK 1.00 « »? » -> « » ? »
-P27	folio		30	OK
+P27	folio		31	OK
 P28	en-tête de séquence	Séquence 2. Reconnaître de serpent	Séquence 2. Reconnaître le serpent	OK 1.00 « de » -> « le »
-P28	folio		31	OK
+P28	folio		32	OK
 P29	en-tête de séquence	Séquence 2. Reconnaître de serpent	Séquence 2. Reconnaître le serpent	OK 1.00 « de » -> « le »
 P29	intention	notices courtes (§ 29–32) avec l'introduction du scalpel	notices courtes (§ 29-32) avec l'introduction du scalpel	NON LOCALISE 0.47
 P29	case 4, cartouche PAPYRUS	« Tu lui applique(ra)s le bistouri. »	« Tu lui applique(ra)s le bis[touri]. »	NON LOCALISE 0.52
 P29	case 7, étiquette du vase	Émétiques (vomitif)	Émétiques (vomitifs)	DOUTE « et »
 P29	encadré, Questions	En quoi § 31 renvoie-t-il à la notice du Henep ?	En quoi § 31 renvoie-t-il au Henep rouge ?	OK 0.97 « à la notice du Henep » -> « au Henep rouge »
 P29	notes, puce 2	Henep rouge : ɗeja présenté (Planche 25)	Henep rouge : déjà présenté (Planche 25)	OK 0.82 « à présenté » -> « déjà présenté »
-P29	folio		32	OK
+P29	folio		33	OK
 P30	en-tête de séquence	Séquence 2. Reconnaître de serpent	Séquence 2. Reconnaître le serpent	OK 1.00 « de » -> « le »
 P30	case 6, RÉCIT	« unmal qu'onne traitera pas ».	« un mal qu'on ne traitera pas ».	OK 1.00 « unmal qu'onne traitera pas ». » -> « un mal qu'on ne traitera pas ». »
 P30	case 6, étiquette de la flèche	≈ > 1 000 ans	> 1 000 ans	NON LOCALISE 0.62
 P30	encadré, Questions, puce 3	indispensable avant de soigner?	indispensable avant de soigner ?	OK 1.00 « soigner? » -> « soigner ? »
-P30	folio		33	OK
+P30	folio		34	OK
 P31	en-tête de séquence	Séquence 2. Reconnaître de serpent	Séquence 2. Reconnaître le serpent	OK 1.00 « de » -> « le »
 P31	encadré, titre	Planche 31. Notices § 34 – § 37	Planche 31. Notices § 34 à § 37	NON ALIGNE
 P31	À retenir, puce 1	membres qui tressaunt.	membres qui tressautent.	OK 1.00 « tressaunt. » -> « tressautent. »
-P31	folio		34	OK
+P31	folio		35	OK
 P32	en-tête de séquence	Séquence 2. Reconnaître de serpent	Séquence 2. Reconnaître le serpent	OK 1.00 « de » -> « le »
 P32	case 5, catalogue	… (§ 1–37) … (§ 1–37) … (§ 1–37)	… (§ 1-13) … (§ 14-25) … (§ 26-37)	NON LOCALISE 0.16
 P32	case 5, RÉCIT	le mot égyptien ḫf englobait	le mot égyptien ḥf englobait	NON LOCALISE 0.65
-P32	folio		35	OK
+P32	folio		36	OK
 P33	en-tête de séquence	Séquence 2. Reconnaître de serpent	Séquence 2. Reconnaître le serpent	OK 1.00 « de » -> « le »
 P33	À retenir, puce 5	le patient peut être sauvé.	le papyrus ne dit pas s'il survit.	OK 1.00 « patient peut être sauvé. » -> « papyrus ne dit pas s'il survit. »
 P33	notes, puce 1	identification la plus solide du traité.	notice qui recoupe témoignage et plaie.	OK 0.87 « identification la plus solide du traité. » -> « notice qui recoupe témoignage et plaie. »
 P33	encadré, Objectifs	permet d'identifier avec certitude le serpent responsable	permet d'identifier par critères le serpent responsable	OK 0.94 « avec certitude » -> « par critères »
-P33	folio		36	OK
+P33	folio		37	OK
 P34	encadré, Notions, puce 1	remèdes qui provocquent le vomissement (Br § 24, 28, 32).	remèdes qui provoquent le vomissement (Br § 28, 32).	TROP LONG « pro- vocquent le vomissement (Br $ 24, 28, 32). | »
 P34	À retenir, puce 2	D'autres serpents sont traités par des émétiques (Br § 24, 28, 32).	D'autres serpents sont traités par des émétiques (Br § 28, 32).	OK 0.97 « 24, » -> «  »
 P34	encadré Deux gestes, ligne 1	Vipère, cobra, autres (selon le recueil)	Vipère à cornes, Ârâr (selon le catalogue)	NON LOCALISE 0.55
 P34	encadré, Esprit critique, puce 2	Comment, distingue-t-on, aujourd'hui, des traitements	Comment distingue-t-on aujourd'hui des traitements	TROP LONG « Comment, distingue-t-on, aujourd hui, »
 P34	encadré Prudence	consulter immédiatement un centre, de santé.	consulter immédiatement un centre de santé.	OK 1.00 « centre, » -> « centre »
-P34	folio		37	OK
+P34	folio		38	OK
 P35	en-tête de séquence	Séquence 2. Reconnaître de serpent	Séquence 2. Reconnaître le serpent	OK 1.00 « de » -> « le »
 P35	case 5, RÉCIT	peuvent être rattachées à une espèce ou à ue famille avec une probabilité grande.	peuvent être rattachées à une espèce ou à une famille avec une probabilité grande.	OK 0.99 « une » -> « une »
 P35	encadré, Esprit critique, puce 1	de cequi est probable (Sedebou) ou seulementfamilial (Henep).	de ce qui est probable (Sedebou) ou seulement familial (Henep).	OK 1.00 « cequi est probable (Sedebou) ou seulement familial (Henep). » -> « ce qui est probable (Sedebou) ou seulement familial (Henep). »
@@ -163,7 +150,7 @@ P35	encadré, Esprit critique, puce 2	identification peut evoluer avec de nouvel
 P35	À retenir, puce 2	(probabilité très probable selon Aufrère).	(« très probable » selon Aufrère).	OK 1.00 « (probabilité très probable » -> « (« très probable » »
 P35	À retenir, puce 3	Caméléon : identification sûre.	Caméléon : identification quasi certaine.	TROP LONG « sûre. »
 P35	notes, puce 3	avec certitude ou forte probabilité  :	avec certitude ou forte probabilité :	IDENTIQUE
-P35	folio		38	OK
+P35	folio		39	OK
 P36	case 1, étiquette	Crochet « dent » venimeuse)	Crochet (« dent » venimeuse)	NON LOCALISE 0.65
 P36	case 5, étiquette du dernier scribe	Le copiste du IVe siècle (ap. J.-C.)	Le copiste du IVe siècle (av. J.-C.)	NON LOCALISE 0.56
 P36	case 5, étiquette du scribe central	Un copiste de génération	Des copistes, de génération en génération	NON LOCALISE 0.51
@@ -173,51 +160,96 @@ P36	encadré, Esprit critique, puce 1	Cette prescription est-elle un protocole s
 P36	encadré, Esprit critique, puce 2	Comment, distinque-t-on, aujourd'hui, des traitements spécifiques selon le type d'envenimation ?	Que sait-on aujourd'hui de l'oreille des serpents ?	NON LOCALISE 0.54
 P36	encadré Le mot jmn, ligne 1	Crochet, dard	Crochet resté planté	TROP LONG « Crochet, dard »
 P36	encadré Le mot jmn, ligne 3, Statut	Possible (à confirmer)	Possible	NON LOCALISE 0.71
-P36	folio		39	OK
-P37	folio		40	OK
+P36	folio		40	OK
+P37	folio		41	OK
 P38	intention	Montrer comment  Isis, enfermée par Seth,	Montrer comment Isis, enfermée par Seth,	IDENTIQUE
-P38	folio		41	OK
+P38	folio		42	OK
+P39	folio		43	OK
 P40	case 1, référence sous le cartouche	(Badgo)	(Budge)	NON LOCALISE 0.60
 P40	case 6, carte	BRNTO	(supprimer)	NON LOCALISE 0.60
 P40	encadré, Notions, puce 2	« Le Noir » et « le Rouge», (Tesherou) : ennemis/	« Le Noir » et « le Rouge » (Tesherou) : ennemis/	TROP LONG « Rouge», »
-P40	folio		42	OK
+P40	folio		44	OK
 P41	intention	cœur moral de l'épisode, et  la mise en œuvre	cœur moral de l'épisode, et la mise en œuvre	IDENTIQUE
 P41	encadré, Notions, puce 2	Les sept scorpions et leur “conseil”.	Les sept scorpions et leur « conseil ».	OK 1.00 « “conseil”. » -> « « conseil ». »
-P41	folio		43	OK
+P41	folio		45	OK
 P42	case 3, cartouche PAPYRUS	la dame, et in'y avait pas d'eau	la dame, et il n'y avait pas d'eau	DOUTE « saison »
 P42	encadré, Questions, puce 1	Pourquoi la punition atteint- -elle le fils	Pourquoi la punition atteint-elle le fils	TROP LONG « atteint- -elle le fils et »
 P42	À retenir, puce 3	Le ciel verse la pluie sur cette seule maison, hors saison des pluies.	Selon Budge, il pleut sur cette seule maison, hors saison des pluies.	OK 1.00 « Le ciel verse la pluie » -> « Selon Budge, il pleut »
-P42	folio		44	OK
-P49	encadré pédagogique, titre	Encadré pédagogique Séquence 4 Le recueil du dompteur-de-Selkis	Encadré pédagogique. Planche 49. La rubrique rouge	TROP LONG « pédagogique Séquence 4 Le recueil du Séquence 4. Le »
+P42	folio		46	OK
+P43	case 2, cartouche PAPYRUS	et personne ne vint: à sa voix. »	et personne ne vint à sa voix. »	OK 1.00 « vint: » -> « vint »
+P43	encadré pédagogique, Notions, puce 4	La transmission du savoir par lepère d’Isis.	La transmission du savoir par le père d’Isis.	OK 1.00 « lepère » -> « le père »
+P43	notes, puce 1	Texte principal : Budge, révisé sur Sander-Hansen (Z. 57-58).	Texte : Budge ; case 6 révisée sur Sander-Hansen (Z. 57-58).	OK 1.00 « principal : Budge, révisé » -> « : Budge ; case 6 révisée »
+P43	folio		47	OK
+P44	encadré pédagogique, titre	Planche 44. L’appel des venins	Planche 44. Les deux mains	OK 1.00 « L'appel des venins » -> « Les deux mains »
+P44	case 4, cartouche PAPYRUS	la maîtresse des paroles de puissance; je sais	la maîtresse des paroles de puissance ; je sais	OK 1.00 « puissance; » -> « puissance ; »
+P44	case 6, cartouche PAPYRUS	Petet et Thetet, ne pénétrez pas !»	Petet et Thetet, ne pénétrez pas ! »	OK 1.00 « !» » -> « ! » »
+P44	case 8, cartouche PAPYRUS	Tu tomberas à terre !»	Tu tomberas à terre ! »	OK 1.00 « !» » -> « ! » »
+P44	encadré, Objectifs	paroles (ḥekâ) dans la mé-	paroles (heka) dans la mé-	OK 1.00 « (hekä) » -> « (heka) »
+P44	encadré, Notions	(ḥekâ) : des formules qui	(heka) : des formules qui	OK 0.94 « (bekä) » -> « (heka) »
+P44	encadré, Esprit critique	d’une connaissance reélle du poison ?	d’une connaissance réelle du poison ?	OK 1.00 « reélle » -> « réelle »
+P44	notes, puce 2	sont lettrés ici en gris clair: [Venin de]	sont lettrés ici en gris clair : [Venin de]	OK 1.00 « clair: » -> « clair : »
+P44	folio		48	OK
+P47	case 5, RÉCIT	Le mot hnm désigne peut-être partie de ’ail.	Le mot hnm désigne peut-être une partie de l’ail.	DOUTE « Sander-Hansen »
+P47	encadré pédagogique, Objectifs, puce 2	cités : pain d’épeautre et hnm (ail).	cités : pain d’épeautre et hnm (ail ?).	DOUTE « partie »
+P47	encadré pédagogique, Objectifs, puce 3	chasser le venin et éteindre le feu (la douleur).	chasser le venin et chasser le feu hors du corps.	OK 0.77 « éendre le feu (la douleur). » -> « chasser le feu hors du corps. »
+P47	encadré pédagogique, Notions, puce 1	Épeautre : céréale ancienne (t3yt, triticum dicoccum), très utilisée en Égypte.	Épeautre : céréale ancienne (Triticum dicoccum), cultivée en Égypte.	NON LOCALISE 0.70
+P47	encadré pédagogique, Notions, puce 2	hnm : terme gyptien probablement lié à l’ail.	hnm : terme égyptien probablement lié à l’ail.	SPAN VIDE
+P47	encadré pédagogique, Esprit critique, puce 1	Le hnm est il bien l’ail, ou	Le hnm est-il bien l’ail, ou	TROP LONG « est il bien l'ail, ou »
+P47	À retenir, puce 1	et le hnm (probablement ’ail).	et le hnm (probablement l’ail).	OK 0.98 « ail). » -> « l’ail). »
+P47	notes, puce 3	(le « sel » ’apparaît que dans une	(le « sel » n’apparaît que dans une	OK 1.00 « ‘apparaît » -> « n’apparaît »
+P47	folio		51	OK
+P48	en-tête, sous le logo BANA !	Lec Pisteurs du Temps	Les Pisteurs du Temps	DOUTE « montrer »
+P48	case 2, cartouche PAPYRUS	Rê vit et le venin meurt !»	Rê vit et le venin meurt ! »	OK 0.72 « ! » -> « ! » »
+P48	case 5, bulle de l'Apprenti	sera en bon etat de même…	sera en bon état de même…	NON LOCALISE 0.56
+P48	folio		52	OK
 P49	case 4, cartouche PAPYRUS	« . . . qui est à la disposition du dompteur-de-Selkis. »	« …qui est à la disposition du dompteur-de-Selkis. »	DOUTE « recueil »
-P49	folio		45	OK
+P49	folio		53	OK
+P50	case 4, bulle du Dompteur	Souviens-toi de ce qu’ on a lu sur le Henep.	Souviens-toi de ce qu’on a lu sur le Henep.	NON LOCALISE 0.49
+P50	case 5, cartouche PAPYRUS	(d’après Aufrère)	(Aufrère)	OK 1.00 « (d’après Aufrère) » -> « (Aufrère) »
+P50	case 7, RÉCIT	Aufrère appelle àla plus grande prudence sur ce test.	Aufrère appelle à la plus grande prudence sur ce test.	OK 0.99 « äla » -> « à la »
+P50	notes, puce 1	papyrus de Brooklyn, second traité, § 40 et § 23, trad.	papyrus de Brooklyn, § 40 (second traité) et § 23 (premier), trad.	OK 0.96 « second traité, $ 40 et 8& 23, trad. » -> « § 40 (second traité) et § 23 (premier), trad. »
+P50	notes, puce 3	djas : rue sauvage (Ruta sp.), identification probable.	djas : rue sauvage ?, identification incertaine.	OK 1.00 « (Ruta sp.), identification probable. » -> « ?, identification incertaine. »
+P50	encadré Sécurité, titre	Sécurité – Ne pas reproduire	Sécurité : ne pas reproduire	NON LOCALISE 0.57
+P50	folio		54	OK
 P51	encadré Les usages de l'oignon, § 41, But	Émetic dépuratif (à éviter pour le Henep)	Émétique (à éviter pour le Henep)	NON LOCALISE 0.58
 P51	encadré Attention	car le recueil interdit de faire vomir le patient (§ 23).	car le catalogue interdit de faire vomir le patient (§ 23).	OK 0.87 « recueil interdit de faire vomir le » -> « catalogue interdit de faire vomir le »
-P51	folio		46	OK
+P51	folio		55	OK
 P52	case 1, bulle Dompteur	Pas pour lui. Pour leseuil.	Pas pour lui. Pour le seuil.	NON LOCALISE 0.58
 P52	case 3, cartouche RÉCIT	tout serpent mâle ťout de serpent femelle.	tout serpent mâle et tout serpent femelle.	DOUTE « et »
-P52	folio		47	OK
-P53	folio		48	OK
+P52	folio		56	OK
+P53	folio		57	OK
+P54	À retenir, puce 2	Le remède de § 79a arrête le sang	Le remède du § 79a arrête le sang	OK 0.98 « de » -> « du »
+P54	encadré Sécurité, titre	Sécurité – Ne pas reproduire	Sécurité : ne pas reproduire	NON LOCALISE 0.55
+P54	case 6, tableau, colonne Remède	(1 part) – en pansement	(1 part), en pansement	OK 1.00 « part), » -> « part), »
+P54	case 6, RÉCIT	d'ocre rouge, posées en pansement.	d'ocre rouge, en pansement. Ne jamais l'imiter.	TROP LONG « en pansement). »
+P54	tableau Les trois remèdes, § 78a, Contenu	Matières animales et minérales (neuf éléments env. *)	Matières animales, minérales, végétales (quatre éléments *)	NON LOCALISE 0.57
+P54	tableau Les trois remèdes, § 78b, But	Poursuivre le soin	Redonner des forces	NON LOCALISE 0.58
+P54	folio		58	OK
 P55	case 2, encadré Deux fumigations, liste du § 100	– dattes séchées,	• dattes séchées,	OK 1.00 « — » -> « • »
-P55	folio		49	OK
+P55	folio		59	OK
 P57	encadré Prudence	Il doit être confronté au texte de la statue (Jelínková-Reymond, 1956) avant la version définitive.	Le texte de la statue (Jelínková-Reymond, 1956) reste à étudier.	OK 0.98 « Il doit être confronté au texte de la statue (Jelinkovä-Re ond, 1956) avant la version définitive. » -> « Le texte de la statue (Jelínková-Reymond, 1956) reste à étudier. »
-P57	folio		50	OK
+P57	folio		61	OK
+P58	en-tête de séquence	Séquence 4. Soigner le morsu	Séquence 4. Le recueil du dompteur-de-Selkis	OK 1.00 « Soigner le morsu » -> « Le recueil du dompteur-de-Selkis »
+P58	encadré pédagogique, titre	Soigner le morsu	Le recueil du dompteur-de-Selkis	TROP LONG « Soigner le morsu »
+P58	encadré Repères, puce Formule	(traduction d'après Aufrèe).	(traduction d'après Aufrère).	OK 0.98 « Aufirèe). » -> « Aufrère). »
+P58	encadré À retenir, puce 4	ni toutes les parties du corps à masser.	ni la partie du corps à masser.	NON LOCALISE 0.51
+P58	folio		62	OK
 P59	encadré, Esprit critique, puce 2	les lacunes par l 'imagination ?	les lacunes par l'imagination ?	OK 1.00 « l'imagination » -> « l'imagination »
 P59	À retenir, puce 1	Le recueil prévoit neuf jours de fièvre, sans préciser l'issue.	Le catalogue prévoit neuf jours de fièvre, sans préciser l'issue.	OK 1.00 « recueil prévoit neuf jours de » -> « catalogue prévoit neuf jours de »
-P59	folio		51	OK
+P59	folio		63	OK
 P60	encadré, Objectifs, puce 3	Préparer la séquence 5 (le mythe de Mét et le soleil arrêté).	Préparer la séquence 5 (le mythe d'Horus et le soleil arrêté).	TROP LONG « de Mét et le soleil »
 P60	encadré, Notions, puce 3	mythique (Mét, le soleil arrêté).	mythique (stèle Metternich, le soleil arrêté).	TROP LONG « (Mét, le soleil arrêté). »
 P60	À retenir, puce 4	le soleil arrêté par les larmes de Mét, qui sera développé	le soleil arrêté par le cri d'Isis, qui sera développé	OK 1.00 « les larmes de Mét, » -> « le cri d'Isis, »
-P60	folio		52	OK
+P60	folio		64	OK
 P61	case 2, bulle Mère	Ilne mange plus. Il parle àdes gens	Il ne mange plus. Il parle à des gens	TROP LONG « Ihe mange pl parle ädes gens »
-P61	folio		53	OK
+P61	folio		65	OK
 P62	en-tête, sous le logo BANA !	Les Pasteurs du Temps	Les Pisteurs du Temps	NON LOCALISE 0.53
 P62	bandeau Notes en bas de page	ne pas lui donner de décor spécifique.	(bandeau Notes à supprimer)	NON LOCALISE 0.47
-P62	folio		54	OK
+P62	folio		66	OK
 P63	case 3, crédit	(Bndz350)	(Budge)	NON LOCALISE 0.44
 P63	case 2, crédit	l'orphelin de père. » (Budge)	l'orphelin de père. » (Budge, révisé sur Sander-Hansen, Z. 170)	NON LOCALISE 0.65
 P63	encadré, Esprit critique, puce 1	Comment distinque-t-on, dans le récit	Comment distingue-t-on, dans le récit	OK 1.00 « distinque-t-on, » -> « distingue-t-on, »
-P63	folio		55	OK
+P63	folio		67	OK
 P64	case 1, crédit manquant	trop faible pour répondre. »	trop faible pour répondre. » (Budge, révisé sur Sander-Hansen, Z. 171)	TROP LONG « » »
 P64	case 2, crédit	mais le ventre était vide. » (Budge)	mais le ventre était vide. » (Budge, rév. Sander-Hansen, Z. 171)	NON LOCALISE 0.64
 P64	case 3, cartouche PAPYRUS	et mon frére aîné est dans	et mon frère aîné est dans	OK 0.84 « frère » -> « frère »
@@ -226,96 +258,113 @@ P64	case 4, crédit manquant	était dans sa maison. »	était dans sa maison. »
 P64	case 5, crédit manquant	qu'ils me servent aussitôt. »	qu'ils me servent aussitôt. » (Budge, rév. Sander-Hansen, Z. 176-177)	NON LOCALISE 0.56
 P64	encadré, Notions, puce 6	La plus jeune (Népthys, selon la tradition égyptienne).	La plus jeune (Nephthys, selon Budge).	NON LOCALISE 0.68
 P64	À retenir, puce 2	Son père, sa mère et sn frère aîné	Son père, sa mère et son frère aîné	OK 1.00 « sn » -> « son »
-P64	folio		56	OK
+P64	folio		68	OK
 P65	encadré, Esprit critique, puce 1	est hypothétique (scorpion)?	est hypothétique (scorpion) ?	OK 1.00 « (scorpion)? » -> « (scorpion) ? »
 P65	case 7, crédit	Z. 189–190)	Z. 189-190)	OK 1.00 « 189-190) » -> « 189-190) »
 P65	encadré, Esprit critique, puce 1	pleurs, venue dela dame) et ce qui	pleurs, venue de la dame) et ce qui	OK 0.92 « dei2 » -> « de la »
 P65	encadré Prudence	hypothèse et « un perfide 'a blessé ».	hypothèse et « un perfide l'a blessé ».	OK 1.00 « ’a » -> « l'a »
 P65	encadré Prudence	On ne doit pasreprésenter ﬁ d'animal dans cette planche.	Aucun animal n'est représenté dans cette planche.	OK 0.98 « On ne doit pasreprésenter « d’animal » -> « Aucun animal n'est représenté »
-P65	folio		57	OK
-P66	folio		58	OK
-P67	folio		59	OK
+P65	folio		69	OK
+P66	folio		70	OK
+P67	folio		71	OK
 P68	case 1, crédit	(Budge, révisé sur Sander-Hansen,	(Budge, révisé sur Sander-Hansen, Z. 203)	OK 1.00 « Sander-Hansen. » -> « Sander-Hansen, Z. 203) »
 P68	encadré Point Pisteurs !	Serqet / Selkis : qui est-elle ?	(encadré à supprimer ou à verser dans l'encadré pédagogique)	TROP LONG « Serget / Selkis : qui est-elle ? »
-P68	folio		60	OK
-P69	folio		61	OK
+P68	folio		72	OK
+P69	folio		73	OK
 P70	case 1, crédit	Budge/Budge	(Budge)	NON LOCALISE 0.71
 P70	case 5, cartouche PAPYRUS	guérisse pour sa mére Isis… »	guérisse pour sa mère Isis… »	TROP LONG « mére »
-P70	folio		62	OK
+P70	folio		74	OK
 P71	encadré, Notions, puce 3	thérapeutique attesté plusloin dans le papyrus (Brooklyn, § 23).	thérapeutique attesté par le papyrus de Brooklyn (§ 23).	OK 0.99 « plusloin dans le papyrus (Brooklyn, & » -> « par le papyrus de Brooklyn (§ »
-P71	folio		63	OK
+P71	folio		75	OK
 P72	encadré, Notions, puce 1	efficace et dla guérison.	efficace et de la guérison.	OK 1.00 « dla guérison. » -> « de la guérison. »
 P72	encadré, Notions, puce 3	le malade (Sander-Hansen: : der Kranke	le malade (Sander-Hansen : der Kranke	OK 1.00 «  (Sander-Hansen: » -> « (Sander-Hansen »
 P72	encadré, Questions, puce 3	« et celui qui est sous le couteau ?	« et celui qui est sous le couteau » ?	OK 1.00 « couteau ? » -> « couteau » ? »
 P72	À retenir, puce 3	La litanie protége Horus et,	La litanie protège Horus et,	OK 1.00 « protége » -> « protège »
 P72	encadré Prudence	sous un traitement (injections, incisions, cataplasmes, etc.	sous un traitement (incisions, pansements, fumigations, etc.	OK 1.00 « (injections, incisions, cataplasmes, » -> « (incisions, pansements, fumigations, »
-P72	folio		64	OK
+P72	folio		76	OK
 P73	encadré, Objectifs, puce 1	la litanie de protection récité par Thot.	la litanie de protection récitée par Thot.	NON LOCALISE 0.60
-P73	folio		65	OK
+P73	folio		77	OK
 P74	en-tête de séquence	Séquence 5. Horus piqué, le soleil arrête	Séquence 5. Horus piqué, le soleil arrêté	OK 1.00 « arrête » -> « arrêté »
 P74	intention	Litanéon. Deuxième moitié	Intention. Seconde moitié	OK 1.00 «  Litanéon. Deuxième » -> « Intention. Seconde »
 P74	intention	de la litanie : six formes divines qui protègent Horus et, par extension, le malade.	de la litanie : la protection passe des formes divines au corps, aux noms et aux larmes.	OK 1.00 « six formes divines qui protègent Horus et, par extension, le malade. » -> « la protection passe des formes divines au corps, aux noms et aux larmes. »
 P74	case 6, ligne de source	Met ✓ • ? image du chevet et interruption du récit	Met ✓	NON LOCALISE 0.50
-P74	folio		66	OK
-P75	folio		67	OK
+P74	folio		78	OK
+P75	folio		79	OK
 P76	case 5, cartouche PAPYRUS	Le venin est entré das son corps et a	Le venin est entré dans son corps et a	OK 1.00 « das » -> « dans »
 P76	encadré Limite à signaler, puce 1	récit ; formule est authentique (stèle Metternich).	récit ; la formule est authentique (stèle Metternich).	OK 1.00 « ; : formule est authentique » -> « ; la formule est authentique »
-P76	folio		68	OK
+P76	folio		80	OK
 P77	en-tête, sous le logo BANA !	Les Tisseurs du Temps	Les Pisteurs du Temps	NON LOCALISE 0.60
 P77	titre de planche	« Le corps divin (1) : de la tête au cœur »	Le corps divin (1) : de la tête au cœur	NON LOCALISE 0.50
 P77	case 8, cartouche	du dieu Ptah, qui guérit ton çœur du	du dieu Ptah, qui guérit ton cœur du	OK 1.00 « cœur » -> « cœur »
-P77	folio		69	OK
-P78	folio		70	OK
+P77	folio		81	OK
+P78	folio		82	OK
 P79	en-tête, sous le logo BANA !	Des Pisteurs du Temps	Les Pisteurs du Temps	TROP LONG « Les »
 P79	case 1, cartouche PAPYRUS	« Il n’y aucun membre en toi	« Il n’y a aucun membre en toi	OK 0.93 « n’y aucun en toi » -> « n’y a aucun membre en toi »
 P79	case 1, cartouche PAPYRUS du bas	contre le venin. »(Budge)	contre le venin. » (Budge)	DOUTE « | »
-P79	folio		71	OK
+P79	folio		83	OK
 P80	case 3, titre de l'encadré	Point Pisteurs	Mise en regard	NON LOCALISE 0.67
 P80	case 3, titre de colonne bleue	L’hymne de Thot pour Horus (Papyrus)	L’hymne de Thot pour Horus (Stèle Metternich)	SPAN VIDE
 P80	encadré, À retenir, puce 2	Elle s’applique aussi bien à un chat qu’à un homme, selon la source.	Elle s’applique aussi bien à un chat qu’à un homme : même logique.	DOUTE « Montrer que la »
-P80	folio		72	OK
+P80	folio		84	OK
 P81	case 1, bulle PAPYRUS	établie. Rends · heureux le cœur	établie. Rends heureux le cœur	OK 1.00 « : » -> «  »
 P81	case 4, bulle PAPYRUS	que léquipage du ciel fasse « voile. » ·	que l’équipage du ciel fasse voile. »	NON LOCALISE 0.68
 P81	case 7, bulle de Padiousir	(Padiousir) « ...mère. »	…mère.	NON LOCALISE 0.70
 P81	encadré, Objectifs, puce 2	protection – expulsion du venin – reprise du cosmos.	protection, expulsion du venin, reprise du cosmos.	OK 1.00 « protection - expulsion du venin - » -> « protection, expulsion du venin, »
-P81	folio		73	OK
+P81	folio		85	OK
 P82	case 1, bulle PAPYRUS	« Ô vous, nourices de Pe,	« Ô vous, nourrices de Pe,	OK 1.00 « nourices » -> « nourrices »
 P82	case 4, bulle PAPYRUS	« La puissance magique • de sa mère est sa	« La puissance magique de sa mère est sa	OK 1.00 « + » -> «  »
 P82	case 5, cartouche RÉCIT	circuler sous plusieurs formes.»	circuler sous plusieurs formes. »	NON LOCALISE 0.70
 P82	encadré, Notions, puce 4	des variantes (Budge ; Sander-Hansen).	des variantes (stèle Metternich).	OK 1.00 « (Budge ; Sander-Hansen). » -> « (stèle Metternich). »
-P82	folio		74	OK
+P82	folio		86	OK
 P83	encadré, Questions pour la classe	(Réponse attendue : non, ĺà guérison est inventée par Ie récit.)	(Réponse attendue : non, la guérison est inventée par le récit.)	OK 0.95 « Jà guérison est inventée par Le » -> « la guérison est inventée par le »
 P83	encadré, Limite à signaler	aucune architecture ne doit 're tenue pour certaine	aucune architecture ne doit être prise pour certaine	OK 0.98 « ‘fe tenue » -> « être prise »
 P83	case 7, titre de l'encadré	Point Pisteurs	Transition	NON LOCALISE 0.52
 P83	case 7, encadré	au chevet à l ĕau versée sur une stèle	au chevet à l'eau versée sur une stèle	OK 0.94 « l’eau » -> « l'eau »
-P83	folio		75	OK
-P84	folio		76	OK
+P83	folio		87	OK
+P84	folio		88	OK
 P85	case 5, récitatif	Près detrois cents figures divines	Près de trois cents figures divines	NON LOCALISE 0.48
 P85	encadré i, ligne 1	Met 50.85 • 360–343 av. J.-C. • Métagrauwacke	Met 50.85 • 360 à 343 av. J.-C. • Méta-grauwacke	OK 1.00 « 360-343 av. J.-C. + Métagrauwacke » -> « 360 à 343 av. J.-C. • Méta-grauwacke »
-P85	folio		77	OK
-P86	folio		78	OK
+P85	folio		89	OK
+P86	folio		90	OK
 P87	encadré, Objectifs, puce 3	Relier la stèle au temple des taureaux Mnévis d' Héliopolis.	Relier la stèle au temple des Mnévis, sans doute à Héliopolis.	DOUTE « taureaux e Transmission : les textes survivent »
 P87	encadré, Notions, puce 1	le texte dit qu'elle a été retrouvée hors du temple d'Osiris-Mnévis et gravée de nouveau.	le texte dit que le livre, emporté hors du temple d'Osiris-Mnévis, fut retrouvé puis regravé.	NON LOCALISE 0.69
 P87	encadré, Notions, puce 3	Datation : Nectanébo II (360–343 av. J.-C.).	Datation : Nectanébo II (360 à 343 av. J.-C.).	OK 1.00 « (360-343 av. J.-C). » -> « (360 à 343 av. J.-C.). »
 P87	À retenir, puce 3	Elle est liée au temple des taureaux Mnévis d'Héliopolis, sous Nectanébo II.	Elle vient du temple des Mnévis, sans doute à Héliopolis, sous Nectanébo II.	NON LOCALISE 0.68
-P87	folio		79	OK
+P87	folio		91	OK
 P88	encadré Médecine et magie, puce 3	Pour Aufrèrefé, ces deux registres se complètent	Pour Aufrère, ces deux registres se complètent	OK 0.95 « Aufréaf®, » -> « Aufrère, »
 P88	encadré pédagogique, Objectifs, puce 1	guérison : « le soin au chevet et l’eau de la stèle.	guérison : le soin au chevet et l’eau de la stèle.	OK 0.88 « « » -> «  »
-P88	folio		80	OK
+P88	folio		92	OK
 P89	case 4, récitatif	Méhémet-Ali, pacha d’ Égypte, l’offre	Méhémet-Ali, pacha d’Égypte, l’offre	NON LOCALISE 0.67
 P89	case 4, récitatif	au prince de Metternich, chancelier d’ Autriche.	au prince de Metternich, chancelier d’Autriche.	NON LOCALISE 0.56
 P89	case 6, cartel du musée	Third–Late Period	Late Period	OK 1.00 « Third-Late » -> « Late »
 P89	case 6, cartel du musée	(360–343 B.C.)	(360 to 343 B.C.)	OK 1.00 « (360-343 B.C.) » -> « (360 to 343 B.C.) »
 P89	case 6, cartel du musée	Meta-grauwacke	Metagraywacke	OK 1.00 « Meta-grauwacke » -> « Metagraywacke »
-P89	folio		81	OK
+P89	folio		93	OK
 P90	intention	dont le début et la fin perdus.	dont le début et la fin sont perdus.	OK 1.00 « fin perdus. » -> « fin sont perdus. »
 P90	case 2, récitatif	Le rouleau a été coupé en deux dans hauteur.	Le rouleau a été coupé en deux dans sa hauteur.	TROP LONG « dans sa hauteur. »
 P90	case 4, récitatif	La fin aussi : les remèdes contre scorpions ont disparu.	La fin aussi : les remèdes contre les scorpions ont disparu.	OK 1.00 « contre » -> « contre les »
 P90	encadré Repères, puce Lacunes	Lacunes : d:but perdu (13 notices de serpents) ;	Lacunes : début perdu (13 notices de serpents) ;	OK 1.00 « d:but » -> « début »
 P90	encadré Repères, puce Lacunes	fin perdue (remédes co tre les scorpions),	fin perdue (remèdes contre les scorpions),	OK 0.85 « (remèdes contre » -> « (remèdes contre »
 P90	encadré À retenir, puce 4	Étudié par Serge Saune:on, il est publié	Étudié par Serge Sauneron, il est publié	OK 1.00 « Saune-on, » -> « Sauneron, »
-P90	folio		82	OK
+P90	folio		94	OK
 P91	case 1, récitatif	Trente-huit noms. Combien d’e espèces ?	Trente-huit noms. Combien d’espèces ?	NON LOCALISE 0.53
 P91	encadré Repères, puce 1	38 notices de serpents dans lœ papyrus de	38 notices de serpents dans le papyrus de	NON LOCALISE 0.54
-P91	folio		83	OK
-P92	folio		84	OK
+P91	folio		95	OK
+P92	folio		96	OK
+P17	case 2, bulle du Dompteur	pas ce que ucrains.	pas ce que tu crains.	OK 0.97 « ucrains. » -> « tu crains. »
+P17	folio		21	OK
+P17	case 2, bulle du Dompteur	Tu l’as wu.	Tu l’as vu.	OK 1.00 « wu. » -> « vu. »
+P45	case 1, cartouche PAPYRUS	des paroles . « de puissance, à qui	des paroles de puissance, à qui	OK 0.88 « . « » -> «  »
+P45	encadré, Notions	de puissance (hekâ).	de puissance (heka).	OK 1.00 « (hekä). » -> « (heka). »
+P45	encadré, Notions	Khebt (chemmis) : ville du Delta	Khebt (Chemmis) : ville du Delta	OK 1.00 « (chemmis) » -> « (Chemmis) »
+P45	À retenir, puce 2	de ne pas faire disparaître leurs noms.	de ne pas faire disparaître « nos noms ».	OK 0.98 « leurs noms. » -> « « nos noms ». »
+P45	notes, puce 2	lu par Budge comme Chemmis (à confirmer).	lu par Budge comme Chemmis (identification probable).	INCOHERENT
+P45	notes, puce 4	il n’est pas utilisé ici tant que son sens :'est pas validé par le philologue.	il n’est pas utilisé ici, faute d'un sens établi.	NON LOCALISE 0.69
+P45	folio		49	OK
+P46	À retenir, puce 4	L’hospitalité attire la bénédiction et la guérison.	L’hospitalité est récompensée, le refus est puni.	OK 1.00 « attire la bénédiction et la guérison. » -> « est récompensée, le refus est puni. »
+P46	notes, puce 3	« Taha » et« Usert » sont des noms de travail;	« Taha » et « Usert » sont des noms de travail ;	OK 1.00 « et« Usert » sont des noms de travail; » -> « et « Usert » sont des noms de travail ; »
+P46	folio		50	OK
+P56	encadré pédagogique, Notions, puce 3	Scarification après désenflement de l’œdème (Br § 81).	Scarification après désenflement (serpent mâle, Br § 81).	OK 0.99 « de l’œdème (Br & 81). » -> « (serpent mâle, Br § 81). »
+P56	À retenir, puce 1	un dard/ crochet resté planté (Br § 85a-d).	un dard ou crochet resté planté (Br § 85a-d).	OK 0.93 « dard/ crochet resté planté (Br 8 85a-d). » -> « dard ou crochet resté planté (Br § 85a-d). »
+P56	À retenir, puce 3	On scarifie la plaie après désenflement de l’œdème (Br § 81).	Serpent mâle : on scarifie la plaie après désenflement (Br § 81).	TROP LONG « On scarifie la plaie après désenflement | »
+P56	folio		60	OK
