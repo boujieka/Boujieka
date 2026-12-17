@@ -1,66 +1,36 @@
+// Note de travaux n° 1 au gabarit des livrables de l'étude.
 const fs = require('fs');
-const {
-  Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, HeadingLevel,
-  AlignmentType, WidthType, ShadingType, BorderStyle, LevelFormat, PageBreak,
-  Header, Footer, PageNumber,
-} = require('docx');
-
-const FONT = 'Arial';
-const W = 9638;
-const ACCENT = '1F5B4F';
-const LIGHT = 'E3EEEA';
-const GREY = 'F2F2F2';
-
-function runs(text, opts = {}) {
-  const parts = String(text).split(/(\*\*[^*]+\*\*)/g).filter(Boolean);
-  return parts.map(p => p.startsWith('**')
-    ? new TextRun({ text: p.slice(2, -2), bold: true, font: FONT, size: opts.size || 20, color: opts.color })
-    : new TextRun({ text: p, font: FONT, size: opts.size || 20, italics: opts.italics, color: opts.color, bold: opts.bold }));
-}
-const P = (t, o = {}) => new Paragraph({ children: runs(t, o), spacing: { after: 120, line: 276 }, alignment: o.align || AlignmentType.JUSTIFIED });
-const Note = t => new Paragraph({ children: runs(t, { italics: true, size: 18, color: '404040' }), spacing: { after: 120 },
-  border: { left: { style: BorderStyle.SINGLE, size: 12, color: ACCENT, space: 6 } }, indent: { left: 200 } });
-const H1 = t => new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRun({ text: t })] });
-const H2 = t => new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun({ text: t })] });
-const B = t => new Paragraph({ numbering: { reference: 'bul', level: 0 }, children: runs(t), spacing: { after: 60 } });
-let numCount = 0;
-const numRefs = [];
-const newList = () => { const r = 'n' + (++numCount); numRefs.push(r); return r; };
-const N = (t, ref) => new Paragraph({ numbering: { reference: ref, level: 0 }, children: runs(t), spacing: { after: 60 } });
-const BR = () => new Paragraph({ children: [new PageBreak()] });
-const R = (t, align = AlignmentType.LEFT) => new Paragraph({ children: runs(t), alignment: align, spacing: { after: 40 } });
-const Blank = () => new Paragraph({ children: [], spacing: { after: 120 } });
-
-const border = { style: BorderStyle.SINGLE, size: 4, color: 'A6A6A6' };
-const borders = { top: border, bottom: border, left: border, right: border };
-function T(header, rows, widths) {
-  const total = widths.reduce((a, b) => a + b, 0);
-  const cw = widths.map(w => Math.floor(w * W / total));
-  cw[cw.length - 1] += W - cw.reduce((a, b) => a + b, 0);
-  const mk = (txt, i, head, shade) => new TableCell({
-    width: { size: cw[i], type: WidthType.DXA }, borders,
-    shading: head ? { fill: ACCENT, type: ShadingType.CLEAR, color: 'auto' } : (shade ? { fill: shade, type: ShadingType.CLEAR, color: 'auto' } : undefined),
-    margins: { top: 60, bottom: 60, left: 90, right: 90 },
-    children: String(txt).split('\n').map(line => new Paragraph({ children: runs(line, { size: 17, color: head ? 'FFFFFF' : undefined, bold: head }), spacing: { after: 20 } })),
-  });
-  const trs = [new TableRow({ tableHeader: true, children: header.map((h, i) => mk(h, i, true)) })];
-  rows.forEach((r, ri) => trs.push(new TableRow({ cantSplit: true, children: r.map((c, i) => mk(c, i, false, ri % 2 ? GREY : undefined)) })));
-  return [new Table({ width: { size: W, type: WidthType.DXA }, columnWidths: cw, rows: trs }), Blank()];
-}
-
-const { ImageRun } = require('docx');
 const path = require('path');
+const { Paragraph, TextRun, HeadingLevel, AlignmentType, ImageRun } = require('docx');
+const { createKit, NAVY, TEAL } = require('./gabarit_vipro');
+const k = createKit({ code: 'NT1', dateShort: '17 DÉC. 2026', status: 'DOCUMENT DE TRAVAIL INTERNE' });
 const ROOT = path.resolve(__dirname, '..');
 const C = [];
 const add = (...x) => x.flat().forEach(e => C.push(e));
-const lst = () => newList();
+const lst = () => k.list();
+const P = (t, o = {}) => k.P(t, o);
+const Note = t => [k.Callout(t), k.Gap(120)];
+const H2 = t => k.H2(t);
+const B = t => k.B(t);
+const N = (t, ref) => k.N(t, ref);
+const T = (h, r, w, o) => k.T(h, r, w, o);
+const BR = () => k.Gap(0);
+const LABELS = { 1: 'Synthèse', 2: 'Volet V1', 3: 'Volet V2', 4: 'Volet V3', 5: 'Volet V4', 6: 'Suite de la tranche T1' };
+const H1 = t => {
+  const m = t.match(/^(\d+)\. (.*)$/);
+  return [k.Eyebrow(m[1].padStart(2, '0'), LABELS[+m[1]]), new Paragraph({ heading: HeadingLevel.HEADING_1, spacing: { after: 160 }, children: [
+    new TextRun({ text: m[1] + '   ', font: 'Calibri', size: 44, bold: true, color: TEAL }),
+    new TextRun({ text: m[2], font: 'Calibri', size: 44, bold: true, color: NAVY })] })];
+};
 
 // ---------- Couverture
 add(
-  new Paragraph({ spacing: { before: 1400, after: 200 }, alignment: AlignmentType.CENTER, children: [new TextRun({ text: 'VIPRO S.A', font: FONT, size: 24, bold: true, color: '595959' })] }),
-  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 400 }, children: [new TextRun({ text: 'Étude de faisabilité détaillée Kia Mona II, tranche T1', font: FONT, size: 22, color: '595959' })] }),
-  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, children: [new TextRun({ text: 'NOTE DE TRAVAUX N° 1', font: FONT, size: 44, bold: true, color: ACCENT })] }),
-  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 800 }, children: [new TextRun({ text: 'Premiers enseignements des sources publiques : cadre juridique, gisement de déchets, site de Maluku et technologie', font: FONT, size: 26 })] }),
+  k.Eyebrow('NT1', 'Tranche T1  •  Travaux sur sources publiques', false),
+  k.Title('Note de travaux n° 1'),
+  k.Subtitle('Premiers enseignements des sources publiques : cadre juridique, gisement de déchets, site de Maluku et technologie'),
+  k.Small('Grand Projet Kinshasa Kia Mona, commune de Maluku'),
+  k.Small('Ville de Kinshasa  •  République démocratique du Congo'),
+  k.Gap(120),
   ...T(['Rubrique', 'Information'], [
     ['Date', '17 décembre 2026'],
     ['Statut', 'Document de travail interne à VIPRO S.A, avant toute donnée du CSSPEVK et tout travail de terrain'],
@@ -129,7 +99,7 @@ add(
   P('**Le raccordement.** Un bulletin de la SNEL d’octobre 2025 confirme un poste de 220 kV à Maluku, équipé de deux transformateurs de 75 MVA, relié à Kimwenza et à Kimbanseke. C’est le seul poste de transport cartographié dans la commune. La ligne à courant continu Inga-Kolwezi qui traverse la commune ne permet pas de raccordement : elle constitue une servitude.'),
   P('**La distance aux déchets.** Par la route, Maluku se trouve à environ 77 km de la Gombe et à 55 à 62 km des communes très peuplées de l’est (Masina, Kimbanseke, N’djili). Le coût du transport des déchets pèsera lourd dans l’économie du projet ; une station de transfert intermédiaire sera probablement nécessaire.'),
   P('**Les contraintes.** Les aires protégées de Bombo-Lumene et le parc de la vallée de la N’sele couvrent environ 30 % de la commune, surtout au sud. Un aérodrome se trouve à 2,6 km du poste électrique, ce qui interdit d’y implanter une activité qui attire les oiseaux. Les vallées et les berges du fleuve sont à traiter comme inondables jusqu’à preuve du contraire.'),
-  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 80 }, children: [new ImageRun({ type: 'png', data: mapBuf, transformation: { width: 600, height: Math.round(600 * 1430 / 1690) }, altText: { title: 'Carte de Maluku', description: 'Réseau électrique, routes, eau et aires protégées de la commune de Maluku', name: 'carte' } })] }),
+  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 80 }, children: [new ImageRun({ type: 'png', data: mapBuf, transformation: { width: 500, height: Math.round(500 * 1430 / 1690) }, altText: { title: 'Carte de Maluku', description: 'Réseau électrique, routes, eau et aires protégées de la commune de Maluku', name: 'carte' } })] }),
   Note('Carte établie à partir d’OpenStreetMap, extraction du 17 décembre 2026. Données © contributeurs OpenStreetMap, ODbL. Données contributives et probablement incomplètes, non validées par la SNEL.'),
   P('Cinq zones de recherche sont proposées pour la présélection d’au moins huit sites : les abords du poste 220 kV et de la zone économique spéciale, deux tronçons de la route nationale 1 longés par la ligne vers Bandundu, le secteur de Kingakati et la zone industrielle du plan du CSSPEVK, dès que ce plan sera communiqué.'),
 );
@@ -162,29 +132,4 @@ add(
   ], [500, 4800, 2400, 1900]),
   Note('Ces constats reposent uniquement sur des sources publiques consultées le 17 décembre 2026. Les points marqués B ou C restent à confirmer par les documents officiels, les mesures de terrain ou les fournisseurs.'),
 );
-const doc = new Document({
-  creator: 'VIPRO S.A',
-  title: 'Kia Mona II, note de travaux n° 1',
-  styles: {
-    default: { document: { run: { font: FONT, size: 20 } } },
-    paragraphStyles: [
-      { id: 'Heading1', name: 'Heading 1', basedOn: 'Normal', next: 'Normal', quickFormat: true, run: { size: 28, bold: true, font: FONT, color: ACCENT }, paragraph: { spacing: { before: 360, after: 160 }, outlineLevel: 0, keepNext: true } },
-      { id: 'Heading2', name: 'Heading 2', basedOn: 'Normal', next: 'Normal', quickFormat: true, run: { size: 23, bold: true, font: FONT, color: ACCENT }, paragraph: { spacing: { before: 240, after: 120 }, outlineLevel: 1, keepNext: true } },
-    ],
-  },
-  numbering: { config: [
-    { reference: 'bul', levels: [{ level: 0, format: LevelFormat.BULLET, text: '•', alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 500, hanging: 280 } } } }] },
-    ...numRefs.map(r => ({ reference: r, levels: [{ level: 0, format: LevelFormat.DECIMAL, text: '%1.', alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 500, hanging: 320 } } } }] })),
-  ] },
-  sections: [{
-    properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 1134, bottom: 1134, left: 1134, right: 1134 } } },
-    headers: { default: new Header({ children: [new Paragraph({ alignment: AlignmentType.RIGHT, children: [new TextRun({ text: 'Kia Mona II, note de travaux n° 1, 17 décembre 2026', font: FONT, size: 16, color: '808080' })] })] }) },
-    footers: { default: new Footer({ children: [new Paragraph({ alignment: AlignmentType.CENTER, children: [
-      new TextRun({ text: 'VIPRO S.A, document interne. Page ', font: FONT, size: 16, color: '808080' }),
-      new TextRun({ children: [PageNumber.CURRENT], font: FONT, size: 16, color: '808080' }),
-      new TextRun({ text: ' / ', font: FONT, size: 16, color: '808080' }),
-      new TextRun({ children: [PageNumber.TOTAL_PAGES], font: FONT, size: 16, color: '808080' }) ] })] }) },
-    children: C,
-  }],
-});
-Packer.toBuffer(doc).then(b => { fs.writeFileSync(process.argv[2], b); console.log('written', process.argv[2]); });
+k.save(k.build(C, { title: 'Kia Mona II, note de travaux n° 1', description: 'Premiers enseignements des sources publiques' }), process.argv[2] || 'docs/Kia_Mona_II_Note_Travaux_01.docx');
