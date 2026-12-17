@@ -10,3 +10,4 @@
 | 2026-12-17 | Réserve X5 : le Biodrum documenté n'est qu'un prétraitement ; aucune référence de 16 MW sur ordures ménagères ; Biocrude sans chiffre d'affaires et en doute de continuité | reports/V4_technologie.md | Dossier fournisseur ; variante de référence éprouvée |
 | 2026-12-17 | Réserve X2 : aucun pouvoir calorifique mesuré à Kinshasa | reports/V2_gisement.md | Mesure du PCI dès la campagne pilote |
 | 2026-12-17 | Étude d'impact à confier à un bureau agréé (décret n° 14/019, art. 21) | reports/V1_cadre_juridique.md | Mettre à jour le budget avant G1 |
+| 2026-12-17 | L1 v0.2 et modèle corrigé : avec les coûts d'élimination, de tri et de collecte, le scénario B (16 MW) a une VAN de -25 M EUR aux prix testés ; équilibre vers 18,5 EUR/t ou 132 EUR/MWh | docs/Kia_Mona_II_L1_Prefaisabilite_v0.2.docx | Identifier le payeur et les niveaux de prix ; clarifier l'article 8 |
