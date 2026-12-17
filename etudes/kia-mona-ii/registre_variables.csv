@@ -1,0 +1,11 @@
+id;libelle;unite;valeur;plage;date;geographie;source;droit_usage;methode;niveau;responsable;version
+P-001;Date de signature du protocole (M0);date;2026-10-28;;2026-10-28;Kinshasa;Communiqué du CSSPEVK sur la signature;Public;Déclaration;B;Directeur d'étude;1
+P-002;Capacité de l'unité du Jalon 1;MW;16;;2026-07;Maluku;Protocole, articles 2 et 4;Confidentiel (art. 16);Déclaration contractuelle;C;Directeur d'étude;1
+P-003;Capacité cumulée avec la seconde unité facultative;MW;32;;2026-07;Maluku;Protocole, articles 2 et 4;Confidentiel (art. 16);Déclaration contractuelle;C;Directeur d'étude;1
+P-004;Production annuelle de déchets solides municipaux de Kinshasa;t/an;4000000;2555000-3285000 selon le chiffre journalier du même texte;2026-07;Kinshasa;Protocole, préambule;Confidentiel (art. 16);Déclaration non sourcée, incohérente avec P-005;C;Expert déchets;1
+P-005;Production journalière de déchets solides municipaux de Kinshasa;t/j;8000;7000-9000;2026-07;Kinshasa;Protocole, préambule;Confidentiel (art. 16);Déclaration non sourcée;C;Expert déchets;1
+P-006;Part des déchets collectée et traitée formellement;%;5;inférieure à 5;2026-07;Kinshasa;Protocole, préambule;Confidentiel (art. 16);Déclaration non sourcée;C;Expert déchets;1
+P-007;Population de Kinshasa;habitants;17000000;plus de 17 millions;2026-07;Kinshasa;Protocole, préambule;Confidentiel (art. 16);Déclaration non sourcée;C;Expert déchets;1
+P-008;Superficie du Projet d'Extension de la Ville de Kinshasa;ha;43323;;2026-07;Kinshasa Kia Mona;Protocole, préambule;Confidentiel (art. 16);Déclaration;C;Expert SIG;1
+P-009;Durée de la concession;ans;25;depuis le bouclage financier, construction incluse (art. 4) ou depuis la mise en service (annexe C);2026-07;Projet;Protocole, article 4 et annexe C;Confidentiel (art. 16);Déclaration contractuelle;C;Expert financement;1
+P-010;Budget de l'étude, tranches T1 à T4, aléas compris;EUR HT;1907500;1430600-2575100;2026-11-13;Projet;TdR V3.0, § 16.5;Interne VIPRO;Estimation sans devis;C;Directeur d'étude;1
