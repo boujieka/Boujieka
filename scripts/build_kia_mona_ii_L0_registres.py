@@ -10,12 +10,15 @@ from openpyxl.worksheet.datavalidation import DataValidation
 ROOT = Path(__file__).resolve().parent.parent
 OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / 'docs' / 'Kia_Mona_II_L0_Registres_v0.2.xlsx'
 
-GREEN = '1F5B4F'
-HEAD = Font(bold=True, color='FFFFFF', name='Arial', size=10)
-BODY = Font(name='Arial', size=10)
-FILL = PatternFill('solid', fgColor=GREEN)
-TOTAL = PatternFill('solid', fgColor='E3EEEA')
-THIN = Side(style='thin', color='A6A6A6')
+GREEN = '007369'
+NAVY = '14344B'
+HEAD = Font(bold=True, color='FFFFFF', name='Calibri', size=10)
+BODY = Font(name='Calibri', size=10)
+FILL = PatternFill('solid', fgColor=NAVY)
+ROW1 = PatternFill('solid', fgColor='E9F2F2')
+ROW2 = PatternFill('solid', fgColor='F6F8FA')
+TOTAL = PatternFill('solid', fgColor='D5E6E6')
+THIN = Side(style='thin', color='FFFFFF')
 BOX = Border(left=THIN, right=THIN, top=THIN, bottom=THIN)
 WRAP = Alignment(wrap_text=True, vertical='top')
 
@@ -41,6 +44,10 @@ def sheet(name, headers, rows, widths, statuses=None, status_col=None, blank_row
             cell.font = HEAD if cell.row == 1 else BODY
             if cell.row == 1:
                 cell.fill = FILL
+            elif cell.row <= len(rows) + 1:
+                cell.fill = ROW1 if cell.row % 2 == 0 else ROW2
+                if cell.column == 1:
+                    cell.font = Font(name='Calibri', size=10, bold=True)
     ws.freeze_panes = 'A2'
     if statuses and status_col:
         dv = DataValidation(type='list', formula1='"' + ','.join(statuses) + '"', allow_blank=True)
@@ -70,7 +77,7 @@ lines = [
 ]
 for t, bold in lines:
     ws.append([t])
-    ws.cell(ws.max_row, 1).font = Font(name='Arial', size=12 if bold else 10, bold=bold, color=GREEN if bold else '000000')
+    ws.cell(ws.max_row, 1).font = Font(name='Calibri', size=13 if bold else 11, bold=bold, color=NAVY if bold else '1F2A30')
 ws.column_dimensions['A'].width = 130
 
 STAT = ['À faire', 'En cours', 'Fait', 'Bloqué', 'Sans objet']
@@ -168,7 +175,7 @@ ws = sheet('Sites', ['Code', 'Zone de recherche', 'Polygone et projection', 'Sur
            [(f'KM-0{i}', '', 'À identifier') for i in range(1, 9)], [9, 26, 22, 10, 16, 14, 14, 14, 18, 18, 10, 28])
 ws.append([])
 ws.append(['Zones de recherche proposées (sources ouvertes, sans coordonnées de sites)'])
-ws.cell(ws.max_row, 1).font = Font(name='Arial', bold=True, color=GREEN)
+ws.cell(ws.max_row, 1).font = Font(name='Calibri', bold=True, color=GREEN)
 for z in [
     ('Z1', 'Abords du poste 220 kV de Maluku et de la zone économique spéciale, hors abords de l’aérodrome'),
     ('Z2', 'Route nationale 1 entre Kimpoko et Menkao, près de la ligne 220 kV vers Bandundu'),
@@ -241,13 +248,15 @@ for row in ws.iter_rows(min_row=2, max_row=ws.max_row, max_col=10):
     for cell in row:
         cell.border = BOX
         cell.alignment = WRAP
-        cell.font = BODY
+        cell.font = Font(name='Calibri', size=10, bold=cell.column == 1)
+        if cell.row <= last:
+            cell.fill = ROW1 if cell.row % 2 == 0 else ROW2
         if cell.column in (4, 5, 6, 7, 8):
             cell.number_format = '# ##0'
 for r in (r_pl, r_tot, r_tot + 1):
     for c in range(1, 11):
         ws.cell(r, c).fill = TOTAL
-        ws.cell(r, c).font = Font(name='Arial', size=10, bold=True)
+        ws.cell(r, c).font = Font(name='Calibri', size=10, bold=True)
 dv = DataValidation(type='list', formula1='"Oui,Non"', allow_blank=True)
 ws.add_data_validation(dv)
 dv.add(f'C2:C{last + 20}')
@@ -264,5 +273,19 @@ sheet('Décisions', ['Date', 'Décision ou réserve', 'Source', 'Suite à donner
 
 order = ['Lisez-moi', 'G0', 'Arbitrages', 'Planning', 'Données', 'Risques', 'Livrables', 'Sites', 'Visites', 'Variables', 'Budget T1', 'Observations', 'Journal des outils', 'Décisions']
 wb._sheets = [wb[n] for n in order]
+for ws in wb.worksheets:
+    ws.page_setup.orientation = 'landscape'
+    ws.page_setup.paperSize = ws.PAPERSIZE_A4
+    ws.sheet_properties.pageSetUpPr.fitToPage = True
+    ws.page_setup.fitToWidth = 1
+    ws.page_setup.fitToHeight = 0
+    ws.print_options.horizontalCentered = True
+    ws.oddHeader.left.text = 'KIA MONA II  /  KINSHASA  •  RDC'
+    ws.oddHeader.right.text = 'ÉTUDE DE FAISABILITÉ  /  L0'
+    ws.oddFooter.left.text = 'CSSPEVK  /  VIPRO S.A.'
+    ws.oddFooter.center.text = '&A'
+    ws.oddFooter.right.text = 'Page &P / &N'
+    if ws.max_row > 1:
+        ws.print_title_rows = '1:1'
 wb.save(OUT)
 print('written', OUT)
