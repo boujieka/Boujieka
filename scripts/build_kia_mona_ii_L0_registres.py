@@ -60,14 +60,14 @@ def sheet(name, headers, rows, widths, statuses=None, status_col=None, blank_row
 ws = wb.create_sheet('Lisez-moi')
 lines = [
     ('Kia Mona II, registres de l’étude de faisabilité', True),
-    ('Version 0.2 du 17 décembre 2026, associée au livrable L0 (rapport de démarrage, version 0.2).', False),
+    ('Version 0.2 du 17 décembre 2026, associée au livrable L0 (rapport de démarrage, version 0.2) et aux termes de référence V4.0.', False),
     ('Ce classeur est le registre unique de l’étude. Il remplace le classeur de la version 0.1 et le fichier registre_variables.csv du dossier de l’étude.', False),
     ('', False),
     ('Ordre d’utilisation', True),
     ('1. G0, Arbitrages et Données : à mettre à jour à chaque réunion, avec dates et preuves.', False),
     ('2. Planning : dates cibles fixées sur une mobilisation au 4 janvier 2027 ; renseigner les dates réelles.', False),
     ('3. Variables : provenance et niveau de fiabilité de chaque donnée (A, B ou C). Une case vide signifie une valeur inconnue.', False),
-    ('4. Budget T1 : estimation des TdR V3.0 à remplacer par les devis ; la colonne de contrôle signale les devis manquants.', False),
+    ('4. Budget T1 : estimation des TdR (V3.0, reprise en V4.0) à remplacer par les devis ; la colonne de contrôle signale les devis manquants.', False),
     ('5. Sites, Visites, Observations, Journal des outils et Décisions : à tenir au fil de l’étude.', False),
     ('', False),
     ('Règles', True),
@@ -154,10 +154,10 @@ sheet('Risques', ['ID', 'Risque', 'Criticité', 'Réponse', 'Pilote', 'Échéanc
 sheet('Livrables', ['Code', 'Livrable', 'Échéance', 'Terrain', 'Validation', 'Responsable', 'Référence du visa'], [
     ('L0', 'Rapport de démarrage', 'G0 (S4)', 'Visite de démarrage', 'Comité d’investissement, Comité de Suivi'),
     ('L1', 'Préfaisabilité et diagnostic juridique', 'G1 (S12)', 'Entretiens, dépôt des TdR à l’ACE', 'Avocat congolais, Comité de Suivi'),
-    ('L1-A', 'Emprises candidates', 'G1', 'Visite', 'Comité de Suivi'),
-    ('L1-B', 'Revue technologique', 'G1', 'Entretiens fournisseur', 'Ingénieur indépendant (à désigner)'),
-    ('L1-C', 'Exigences financières des prêteurs', 'G1', 'Consultations', 'Comité d’investissement'),
-    ('L1-D', 'TdR de l’étude d’impact', 'G1', 'Dépôt à l’ACE', 'ACE, bureau agréé'),
+    ('L1-A', 'Liste élargie des sites potentiels', 'G1', 'Visite', 'Comité de Suivi'),
+    ('L1-B', 'Revue documentaire de la technologie Biodrum', 'G1', 'Entretiens fournisseur', 'Comité de Suivi ; ingénieur indépendant à désigner'),
+    ('L1-C', 'Seuils financiers des prêteurs', 'G1', 'Consultations', 'Comité de Suivi'),
+    ('L1-D', 'TdR de l’EIES (réception sans valeur d’approbation par l’ACE)', 'G1', 'Dépôt à l’ACE', 'Comité de Suivi'),
     ('L2', 'Protocole et rapport de campagne pilote', 'G1 (S12)', 'Campagne pilote', 'Statisticien'),
     ('L3', 'Gisement et logistique', 'M5 et M8', 'Déterminant', 'Laboratoire, statisticien'),
     ('L4', 'Sélection du site', 'G2', 'Déterminant', 'Comité de Suivi, services fonciers'),
@@ -205,7 +205,7 @@ sheet('Observations', ['ID', 'Document', 'Observation', 'Niveau', 'Réponse', 'C
     ('O-05', 'L0 v0.1', 'Démarches à long délai trop tardives', 'Mineur', 'Accepté', 'Avancées en S1', 'Directeur d’étude', '2026-12-17', 'Clos', 'L0 v0.2, section 5'),
     ('O-06', 'L0 v0.1', 'Pilote sans priorité sur le pouvoir calorifique', 'Majeur', 'Accepté', 'Mesure sur le résidu après tri', 'Expert déchets', '2026-12-17', 'Clos', 'L0 v0.2, section 7'),
     ('O-07', 'L0 v0.1', 'Classeur vide et double registre', 'Mineur', 'Accepté', 'Classeur unique prérempli', 'Directeur d’étude', '2026-12-17', 'Clos', 'Présent classeur'),
-    ('O-08', 'L0 v0.1', 'Référence à des TdR V4.0 non communiqués', 'Majeur', 'Accepté', 'Base V3.0 retenue ; à réconcilier', 'Directeur d’étude', 'G0', 'Ouvert', 'L0 v0.2, couverture'),
+    ('O-08', 'L0 v0.1', 'Référence à des TdR V4.0 non communiqués', 'Majeur', 'Accepté', 'V4.0 reçue le 17 décembre 2026 ; L0 aligné sur ses annexes L1-A à L1-D', 'Directeur d’étude', '2026-12-17', 'Clos', 'L0 v0.2, sections 00 et 08'),
 ], [7, 10, 45, 9, 10, 36, 20, 12, 9, 26], ['Ouvert', 'Clos'], 'I')
 
 # Budget T1
@@ -269,6 +269,7 @@ sheet('Décisions', ['Date', 'Décision ou réserve', 'Source', 'Suite à donner
     ('2026-12-17', 'Réserve X2 : aucun pouvoir calorifique mesuré à Kinshasa', 'Note de travaux n° 1', 'Mesure dès le pilote'),
     ('2026-12-17', 'Étude d’impact à confier à un bureau agréé', 'Décret n° 14/019, art. 21', 'Devis en S3'),
     ('2026-12-17', 'L0 version 0.2 et classeur unique établis', 'Directeur d’étude', 'Examen à G0'),
+    ('2026-12-17', 'TdR V4.0 adoptés comme référence : annexes obligatoires L1-A à L1-D précisées', 'TdR V4.0', 'L0 et classeur alignés'),
 ], [12, 70, 30, 30])
 
 order = ['Lisez-moi', 'G0', 'Arbitrages', 'Planning', 'Données', 'Risques', 'Livrables', 'Sites', 'Visites', 'Variables', 'Budget T1', 'Observations', 'Journal des outils', 'Décisions']
