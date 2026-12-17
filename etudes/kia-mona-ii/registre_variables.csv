@@ -12,10 +12,10 @@ P-010;Budget de l'étude, tranches T1 à T4, aléas compris;EUR HT;1907500;14306
 G-001;Production de déchets de Kinshasa (repère récent);t/j;12000;7800-12750 selon ratio 0,46 à 0,75 kg/hab/j;2026-04-28;Kinshasa;Banque mondiale, communiqué Kin la Belle (vérifié);Public;Déclaration, méthode non indiquée;B;Expert déchets;1
 G-002;Part des déchets déversée ou brûlée à l'air libre;%;98;;2026-04-28;Kinshasa;Banque mondiale, communiqué Kin la Belle (vérifié);Public;Déclaration;B;Expert déchets;1
 G-003;Production par habitant, ménages, district de Lukunga;kg/hab/j;0,64;;2024-10;Kinshasa, Lukunga;Pembi et al. 2025, pesée 3 jours, 384 ménages;Public;Mesure locale, une saison;A;Expert déchets;1
-G-004;Part organique des déchets;%;65;64-65;2019;Kinshasa;ACCP/JICA 2019 ; ONUDI/FEM 2018;Public;Méthode non publiée;B;Expert déchets;1
-G-005;Part des plastiques;%;15;14-15;2019;Kinshasa;ACCP/JICA 2019 ; ONUDI/FEM 2018;Public;Méthode non publiée;B;Expert déchets;1
+G-004;Part organique des déchets;%;65;64-65;2019;Kinshasa;ACCP/JICA 2019, ONUDI/FEM 2018;Public;Méthode non publiée;B;Expert déchets;1
+G-005;Part des plastiques;%;15;14-15;2019;Kinshasa;ACCP/JICA 2019, ONUDI/FEM 2018;Public;Méthode non publiée;B;Expert déchets;1
 G-006;Humidité des déchets;%;65;60-70;2019;Kinshasa;ONU-Habitat, fiche Kinshasa;Public;Méthode non publiée;B;Expert déchets;1
-G-007;Pouvoir calorifique inférieur des déchets de Kinshasa;MJ/kg;;non mesuré ; plancher prêteurs 6, moyenne minimale 7;;Kinshasa;Aucune mesure publiée ; Banque mondiale 1999, ISWA 2013;Public;À mesurer;C;Expert déchets;1
+G-007;Pouvoir calorifique inférieur des déchets de Kinshasa;MJ/kg;;non mesuré, plancher des prêteurs 6, moyenne minimale 7;;Kinshasa;Aucune mesure publiée, repères Banque mondiale 1999 et ISWA 2013;Public;À mesurer;C;Expert déchets;1
 G-008;Tonnage mis en décharge à Mpasa;t/an;22100;;2018;Mpasa;ONUDI/FEM, document d'approbation;Public;Bilan de flux;B;Expert déchets;1
 S-001;Poste 220 kV de Maluku, transformation;MVA;150;2 x 75;2025-10;Maluku;Bulletin SNEL relayé par l'ACP;Public;Déclaration;B;Ingénieur réseau;1
 S-002;Distance routière Gombe à Maluku;km;77;;2026-12-17;Kinshasa;Calcul sur graphe OpenStreetMap;ODbL;Routage à vide;B;Expert SIG;1
