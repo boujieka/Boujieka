@@ -1,55 +1,32 @@
-const fs = require('fs');
-const {
-  Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, HeadingLevel,
-  AlignmentType, WidthType, ShadingType, BorderStyle, LevelFormat, PageBreak,
-  Header, Footer, PageNumber, TableOfContents, PageOrientation,
-} = require('docx');
+// Termes de référence V4.1 au gabarit des livrables de l'étude.
+const { Paragraph, TextRun, HeadingLevel, TableOfContents } = require('docx');
+const { createKit, NAVY, TEAL } = require('./gabarit_vipro');
+const k = createKit({ code: 'TDR V4.1', dateShort: '17 DÉC. 2026', status: 'PROJET POUR VALIDATION' });
 
-const FONT = 'Arial';
-const W = 9638; // largeur utile A4 avec marges 2 cm (11906 - 2*1134)
-const ACCENT = '1F4E79';
-const LIGHT = 'DCE6F1';
-const GREY = 'F2F2F2';
-
-// ---------- helpers ----------
-function runs(text, opts = {}) {
-  // **gras** en ligne
-  const parts = String(text).split(/(\*\*[^*]+\*\*)/g).filter(Boolean);
-  return parts.map(p => p.startsWith('**')
-    ? new TextRun({ text: p.slice(2, -2), bold: true, font: FONT, size: opts.size || 20, color: opts.color })
-    : new TextRun({ text: p, font: FONT, size: opts.size || 20, italics: opts.italics, color: opts.color, bold: opts.bold }));
-}
-const P = (t, o = {}) => new Paragraph({ children: runs(t, o), spacing: { after: 120, line: 276 }, alignment: o.align || AlignmentType.JUSTIFIED });
-const Note = t => new Paragraph({ children: runs(t, { italics: true, size: 18, color: '404040' }), spacing: { after: 120 },
-  border: { left: { style: BorderStyle.SINGLE, size: 12, color: ACCENT, space: 6 } }, indent: { left: 200 } });
-const H1 = t => new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRun({ text: t })], pageBreakBefore: false });
-const H2 = t => new Paragraph({ heading: HeadingLevel.HEADING_2, children: [new TextRun({ text: t })] });
-const H3 = t => new Paragraph({ heading: HeadingLevel.HEADING_3, children: [new TextRun({ text: t })] });
-const B = (t, lvl = 0) => new Paragraph({ numbering: { reference: 'bul', level: lvl }, children: runs(t), spacing: { after: 60 } });
-const N = (t, ref = 'num') => new Paragraph({ numbering: { reference: ref, level: 0 }, children: runs(t), spacing: { after: 60 } });
-const BR = () => new Paragraph({ children: [new PageBreak()] });
-
-const border = { style: BorderStyle.SINGLE, size: 4, color: 'A6A6A6' };
-const borders = { top: border, bottom: border, left: border, right: border };
-
-function T(header, rows, widths, o = {}) {
-  const total = widths.reduce((a, b) => a + b, 0);
-  const scale = W / total;
-  const cw = widths.map(w => Math.floor(w * scale));
-  cw[cw.length - 1] += W - cw.reduce((a, b) => a + b, 0);
-  const mk = (txt, i, head, shade) => new TableCell({
-    width: { size: cw[i], type: WidthType.DXA }, borders,
-    shading: head ? { fill: ACCENT, type: ShadingType.CLEAR, color: 'auto' } : (shade ? { fill: shade, type: ShadingType.CLEAR, color: 'auto' } : undefined),
-    margins: { top: 60, bottom: 60, left: 90, right: 90 },
-    children: String(txt).split('\n').map(line => new Paragraph({ children: runs(line, { size: 17, color: head ? 'FFFFFF' : undefined, bold: head }), spacing: { after: 20 } })),
-  });
-  const trs = [new TableRow({ tableHeader: true, children: header.map((h, i) => mk(h, i, true)) })];
-  rows.forEach((r, ri) => {
-    const isTotal = o.totalLast && ri === rows.length - 1;
-    trs.push(new TableRow({ cantSplit: true, children: r.map((c, i) => mk(isTotal ? `**${c}**` : c, i, false, isTotal ? LIGHT : (ri % 2 ? GREY : undefined))) }));
-  });
-  return [new Table({ width: { size: W, type: WidthType.DXA }, columnWidths: cw, rows: trs }), new Paragraph({ spacing: { after: 120 }, children: [] })];
-}
+// Correspondance avec les fonctions de mise en forme de la version précédente
+const P = (t, o = {}) => k.P(t, o);
+const Note = t => [k.Callout(t), k.Gap(120)];
+const H2 = t => k.H2(t);
+const H3 = t => new Paragraph({ spacing: { before: 160, after: 80 }, keepNext: true, children: [new TextRun({ text: t, font: 'Calibri', size: 21, bold: true, color: NAVY })] });
+const B = t => k.B(t);
+const refs = {};
+const N = (t, ref = 'num') => k.N(t, refs[ref] || (refs[ref] = k.list()));
+const BR = () => k.Gap(0);
+const T = (h, r, w, o) => k.T(h, r, w, o);
+const LABELS = { 1: 'Contexte', 2: 'Protocole', 3: 'Objectifs', 4: 'Périmètre', 5: 'Répartition des travaux', 6: 'Organisation', 7: 'Données', 8: 'Volets d’études',
+  9: 'Échantillonnage', 10: 'Site', 11: 'Puissance', 12: 'Modélisation financière', 13: 'Bancabilité', 14: 'Calendrier', 15: 'Livrables', 16: 'Moyens et budget',
+  17: 'Gouvernance', 18: 'Validation indépendante', 19: 'Confidentialité', 20: 'Santé et sécurité', 21: 'Risques de l’étude', 22: 'Décision', 23: 'Questions ouvertes' };
+const heading = (num, text) => new Paragraph({ heading: HeadingLevel.HEADING_1, spacing: { after: 160 }, children: [
+  ...(num ? [new TextRun({ text: num + '   ', font: 'Calibri', size: 44, bold: true, color: TEAL })] : []),
+  new TextRun({ text, font: 'Calibri', size: 44, bold: true, color: NAVY })] });
+// Chaque chapitre et chaque annexe ouvre une nouvelle page, avec un surtitre
+const H1 = t => {
+  let m;
+  if ((m = t.match(/^(\d+)\. (.*)$/))) return [k.Eyebrow(String(m[1]).padStart(2, '0'), LABELS[+m[1]]), heading(m[1], m[2])];
+  if ((m = t.match(/^Annexe ([A-Z])\. (.*)$/))) return [k.Eyebrow('Annexe ' + m[1], 'Termes de référence'), heading(m[1], m[2])];
+  if (t.startsWith('Note de décision')) return [k.Eyebrow('00', 'Note interne à VIPRO S.A'), heading('', t)];
+  return [k.Eyebrow('00', 'Préambule'), heading('', t)];
+};
 
 // ---------- budget ----------
 const J = 20; // jours facturables par homme-mois
@@ -84,7 +61,7 @@ const BUD = [
   ['C10', 'C', 'Relevés hydrologiques de terrain', 'forfait', 1, 10000, false, SP.t3],
   ['D1', 'D', 'Ingénieur procédés, signataire de l’analyse technologique (H3)', '3 h-m', 3, J * RATE.c1, false, SP.t23],
   ['D2', 'D', 'Analyse technologique, bilans masse-énergie, comparaison des options (travaux d’analyse au bureau)', '2 h-m éq.', 2, J * RATE.c1, true, SP.t23],
-  ['D3', 'D', 'Essais de traitement sur déchets représentatifs (Annexe J)', '2 essais', 2, 60000, false, SP.t23],
+  ['D3', 'D', 'Essais de traitement sur déchets représentatifs (Annexe I)', '2 essais', 2, 60000, false, SP.t23],
   ['D4', 'D', 'Visites de références industrielles', '2 visites', 2, 15000, false, SP.t2],
   ['E1', 'E', 'Ingénieur électricien, interface avec le gestionnaire de réseau (H4)', '1,5 h-m', 1.5, J * RATE.c2, false, SP.t3],
   ['E2', 'E', 'Études de raccordement (travaux d’analyse au bureau)', '1,5 h-m éq.', 1.5, J * RATE.c2, true, SP.t3],
@@ -132,11 +109,13 @@ const add = (...x) => x.flat().forEach(e => C.push(e));
 
 // Page de garde
 add(
-  new Paragraph({ spacing: { before: 1800, after: 200 }, alignment: AlignmentType.CENTER, children: [new TextRun({ text: 'RÉPUBLIQUE DÉMOCRATIQUE DU CONGO', font: FONT, size: 22, bold: true, color: '595959' })] }),
-  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 600 }, children: [new TextRun({ text: 'Protocole d’accord CSSPEVK-VIPRO S.A (version de juillet 2026)', font: FONT, size: 20, color: '595959' })] }),
-  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, children: [new TextRun({ text: 'TERMES DE RÉFÉRENCE', font: FONT, size: 44, bold: true, color: ACCENT })] }),
-  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 300 }, children: [new TextRun({ text: 'Étude de faisabilité détaillée technique, financière, économique, environnementale et sociale', font: FONT, size: 28, bold: true })] }),
-  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 800 }, children: [new TextRun({ text: 'Système intégré de gestion des déchets solides municipaux et de valorisation énergétique « Kia Mona II », Commune de Maluku, Ville de Kinshasa', font: FONT, size: 24 })] }),
+  k.Eyebrow('00', 'Termes de référence  •  Version V4.1', false),
+  k.Title('Termes de référence'),
+  k.Subtitle('Étude de faisabilité détaillée technique, financière, économique, environnementale et sociale'),
+  k.Small('Système intégré de gestion des déchets solides municipaux et de valorisation énergétique « Kia Mona II »'),
+  k.Small('Commune de Maluku, Ville de Kinshasa  •  République démocratique du Congo'),
+  k.Small('Protocole d’accord CSSPEVK-VIPRO S.A (version de juillet 2026)'),
+  k.Gap(120),
   ...T(['Rubrique', 'Information'], [
     ['Statut du document', 'Version V4.1, budget chiffré et annexes obligatoires de L1. À approuver par le Comité d’investissement de VIPRO S.A, puis à valider par le Comité de Suivi CSSPEVK-VIPRO S.A'],
     ['Date', '17 décembre 2026 (révision rédactionnelle de la V4.0 du même jour)'],
@@ -164,9 +143,10 @@ add(
   B('**Mode V, validation indépendante** : contrôle par une entité distincte de l’auteur (laboratoire accrédité, ingénieur indépendant, auditeur de modèle, autorité compétente, gestionnaire de réseau).'),
   Note('Avertissement : les textes juridiques, statistiques de déchets, capacités et caractéristiques technologiques cités proviennent du Protocole et n’ont pas été vérifiés de manière indépendante pour la rédaction des présents TdR. Les ordres de grandeur numériques présentés au chapitre 11 sont des calculs illustratifs fondés sur des paramètres hypothétiques, non des données de conception.'),
   BR(),
-  new Paragraph({ children: [new TextRun({ text: 'Sommaire', font: FONT, size: 28, bold: true, color: ACCENT })], spacing: { after: 200 } }),
-  new TableOfContents('Sommaire', { hyperlink: true, headingStyleRange: '1-2' }),
-  Note('Mettre à jour le sommaire dans Word : clic droit > Mettre à jour les champs.'),
+  k.Eyebrow('00', 'Sommaire'),
+  new Paragraph({ spacing: { after: 160 }, children: [new TextRun({ text: 'Sommaire', font: 'Calibri', size: 44, bold: true, color: NAVY })] }),
+  new TableOfContents('Sommaire', { hyperlink: true, headingStyleRange: '1-1' }),
+  ...Note('Dans Word, mettre à jour le sommaire : clic droit, puis « Mettre à jour les champs ».'),
   BR(),
 );
 
@@ -189,7 +169,7 @@ add(
     [`Plafond de T1 : ${fmt(TR[0][1])} EUR`, 'Montant de la redevance de traitement'],
     ['Budget et calendrier des campagnes (T2), sous condition du G1', 'Investissement EPC'],
     ['Critères de passage G1 à G4 et critères éliminatoires X1 à X7', 'Endettement'],
-    ['Politique des outils et confidentialité (Annexe L)', 'Demande de garantie souveraine'],
+    ['Politique des outils et confidentialité (Annexe K)', 'Demande de garantie souveraine'],
     ['Choix des valideurs indépendants', 'Attribution foncière non documentée'],
     ['Conditions de divulgation aux financeurs', '-'],
   ], [4800, 4800]),
@@ -214,7 +194,7 @@ add(
     ['Livrables L0 à L12 et contenu obligatoire de chaque livrable', 'Note V2', 'Chapitre 15'],
     ['Bordereau par lots avec tranche déclenchante', 'Note V2', 'Annexe D'],
     ['Data room à accès gradué ; droits après transfert BOT', 'Note V2', 'Chapitre 19'],
-    ['Annexes RACI, essais technologiques, tests du modèle, politique des outils, fiche GO/NO-GO', 'Note V2', 'Annexes I à M'],
+    ['Annexes RACI, essais technologiques, tests du modèle, politique des outils, fiche GO/NO-GO', 'Note V2', 'Annexes H à L'],
     ['Organisation de la production et contrôle qualité à trois niveaux', 'Instruction du 28 octobre 2026, maintenue', 'Chapitre 6'],
     ['Quantités minimales [Q] et analyse des incohérences du Protocole', 'V1.0, maintenues', 'Chapitres 2 et 9, Annexe C'],
     ['Budget chiffré aux prix de marché, décote de 50 % sur les travaux d’analyse au bureau', 'Demande du 13 novembre 2026', '§ 16.5 et Annexe D'],
@@ -365,7 +345,7 @@ add(
   B('Tout calcul clé (puissance nette, CAPEX, TRI, DSCR) est recalculé par une seconde méthode, tableur et code, et relu par une personne distincte.'),
   B('Un relecteur ne révise jamais son propre travail ; les désaccords sont consignés et tranchés par le Directeur d’étude.'),
   B('Le **Directeur d’étude**, désigné par VIPRO S.A, signe les livrables et en répond devant le Comité d’investissement et le Comité de Suivi (chapitres 16 et 17).'),
-  B('L’usage des outils numériques respecte la politique de sécurité de l’Annexe L.'),
+  B('L’usage des outils numériques respecte la politique de sécurité de l’Annexe K.'),
   H2('6.5 Confidentialité et données'),
   P('Les informations échangées sont protégées par l’article 16 et le NCNDA (Annexe B), qui limite la divulgation aux dirigeants, employés, conseils, affiliés et partenaires liés par une confidentialité équivalente. L’envoi de documents vers des outils ou des services hébergés par des tiers peut constituer une telle divulgation. En conséquence [TdR] :'),
   B('les Parties approuvent par écrit, avant le démarrage, la liste des outils, les offres utilisées (conservation et réutilisation des données par le prestataire) et les catégories d’informations autorisées pour chacun ;'),
@@ -420,7 +400,7 @@ const volets = [
     'Réaliser des essais de traitement sur échantillons représentatifs de Kinshasa (saison sèche et saison des pluies).',
     'Comparer avec au moins trois alternatives : incinération à grille, production de CSR, digestion anaérobie et compostage, et une option sans valorisation énergétique (tri et compostage avec enfouissement contrôlé).',
     'Examiner les garanties constructeur, la disponibilité des pièces, les besoins de formation et les conditions de la propriété intellectuelle (article 12), y compris la licence technologique nécessaire après le transfert BOT.',
-    'Vérifier selon le protocole de l’Annexe J les performances qui feront l’objet de garanties : débit traité, disponibilité, rendement net, consommation auxiliaire, émissions et qualité des résidus.',
+    'Vérifier selon le protocole de l’Annexe I les performances qui feront l’objet de garanties : débit traité, disponibilité, rendement net, consommation auxiliaire, émissions et qualité des résidus.',
     'Consulter les exploitants de référence et au moins un assureur sur l’assurabilité de la technologie.',
   ], 'Rapport technologique ; matrice de maturité technologique (TRL) ; bilans masse-énergie ; comparaison des options.', 'Ingénieur procédés indépendant du fournisseur ; données d’exploitation certifiées par les exploitants de référence.'],
   ['V5. Dimensionnement et production électrique', 'Déterminer la puissance nette soutenable et comparer les scénarios.', [
@@ -609,7 +589,7 @@ add(
     ['X2', 'Gisement mobilisable insuffisant pour le scénario considéré', 'Caractérisation saisonnière ; bilan P90 ; engagement de volume', 'G2 (provisoire), G3'],
     ['X3', 'Impossibilité démontrée de respecter les exigences environnementales et sociales', 'Cadrage EIES, modélisation, avis de l’ACE', 'G3'],
     ['X4', 'Absence de débouché électrique ou de raccordement viable', 'Avis écrit du gestionnaire de réseau ; acheteur identifié', 'G3'],
-    ['X5', 'Technologie sans garanties vérifiables ou à risque non acceptable', 'Références auditées, essais (Annexe J), avis de l’ingénieur indépendant', 'G2 (preuves), G3'],
+    ['X5', 'Technologie sans garanties vérifiables ou à risque non acceptable', 'Références auditées, essais (Annexe I), avis de l’ingénieur indépendant', 'G2 (preuves), G3'],
     ['X6', 'Incapacité juridique ou financière du payeur, sans dispositif de sécurisation crédible', 'Avis juridique ; analyse de la chaîne de paiement', 'G3'],
     ['X7', 'Économie non viable dans les sensibilités critiques', 'Modèle audité ; seuils approuvés au G1', 'G3, G4'],
   ], [700, 3500, 3700, 1700]),
@@ -655,14 +635,14 @@ add(
     ['L2', 'Protocole de terrain et rapport de la campagne pilote', 'G1 (M3)', 'Effectifs recalculés ; avis du statisticien'],
     ['L3', 'Caractérisation du gisement et logistique', 'M5 (saison 1), M8 (consolidé)', 'Représentativité démontrée ; rapports de laboratoire originaux'],
     ['L4', 'Sélection du site', 'G2 (M6)', 'Site et repli validés ; dossier foncier'],
-    ['L5', 'Vérification technologique', 'M8', 'Essais selon l’Annexe J ; avis de l’ingénieur indépendant'],
+    ['L5', 'Vérification technologique', 'M8', 'Essais selon l’Annexe I ; avis de l’ingénieur indépendant'],
     ['L6', 'APS et raccordement', 'M10', 'Avis du gestionnaire de réseau ; revue d’ingénierie'],
     ['L7', 'EIES, PGES et instruments connexes', 'Selon procédure ACE', 'Conformité aux TdR approuvés par l’ACE'],
     ['L8', 'Étude de marché actualisée (article 3.1 du Protocole)', 'M9', 'Triangulation des prix ; chaîne de paiement validée'],
-    ['L9', 'Modèle financier ouvert, code de recalcul et audit', 'M11 (audit M13)', 'Tests de l’Annexe K réussis ; rapport d’audit'],
+    ['L9', 'Modèle financier ouvert, code de recalcul et audit', 'M11 (audit M13)', 'Tests de l’Annexe J réussis ; rapport d’audit'],
     ['L10', 'Analyse économique', 'M10', 'Revue de l’économiste indépendant'],
     ['L11', 'Structuration BOT/PPA/WSA et matrice des risques', 'M12', 'Revue des conseils des Parties'],
-    ['L12', 'Note d’investissement pour les actionnaires, rapport final consolidé, data room', 'G4 (M14)', 'Fiche GO/NO-GO (Annexe M) ; réponses à toutes les observations de l’audit'],
+    ['L12', 'Note d’investissement pour les actionnaires, rapport final consolidé, data room', 'G4 (M14)', 'Fiche GO/NO-GO (Annexe L) ; réponses à toutes les observations de l’audit'],
   ], [700, 4200, 1800, 2900]),
   P('**Réception de L1 au jalon G1 (M3).** Le Consultant joint les quatre annexes suivantes au rapport L1. Le Comité de Suivi vérifie chacune d’elles lors de la réception du rapport.'),
   P('**L1-A. Liste élargie des sites potentiels.** Présenter une carte et une fiche par site indiquant sa localisation, sa superficie estimée, les accès, la situation foncière connue et les contraintes identifiées. Préciser les sources et les vérifications à conduire en T2.'),
@@ -760,7 +740,7 @@ add(
   ], [2300, 3300, 4000]),
   B('Le Comité de Suivi se réunit au moins une fois par trimestre et à chaque jalon G0 à G4.'),
   B('Registre des observations : chaque commentaire reçoit un numéro, une réponse, une modification tracée et un statut.'),
-  B('Les responsabilités détaillées figurent dans la matrice RACI de l’Annexe I.'),
+  B('Les responsabilités détaillées figurent dans la matrice RACI de l’Annexe H.'),
   P('**Procédure de réception proposée [TdR]** : observations écrites et motivées du CSSPEVK sous 30 jours calendaires (articles 9.1 et 10) ; à défaut, escalade aux instances dirigeantes (8 jours puis 15 jours, article 9.1) avant toute acceptation réputée. L’acceptation réputée vaut uniquement autorisation de poursuivre l’étape suivante. Elle ne vaut ni validation scientifique, ni approbation réglementaire, ni avis de l’ingénieur indépendant, conformément à la réserve de l’article 10 (« sans préjudice des vérifications pouvant être requises par les autorités compétentes »).'),
 );
 
@@ -770,7 +750,7 @@ add(
   ...T(['Valideur', 'Objet', 'Moment'], [
     ['Laboratoire accrédité ISO/IEC 17025', 'Analyses des déchets, de l’air, de l’eau et des sols', 'Campagnes G1-G2'],
     ['Ingénieur indépendant (profil de conseiller technique des prêteurs)', 'Technologie, essais, dimensionnement, APS, coûts', 'G2, G3, G4'],
-    ['Auditeur de modèle financier', 'Intégrité arithmétique, logique, conformité aux hypothèses (Annexe K)', 'G3-G4'],
+    ['Auditeur de modèle financier', 'Intégrité arithmétique, logique, conformité aux hypothèses (Annexe J)', 'G3-G4'],
     ['Gestionnaire de réseau', 'Faisabilité et conditions du raccordement', 'G3'],
     ['ACE', 'TdR de l’EIES puis EIES et PGES', 'G1, puis selon la procédure'],
     ['Cabinet d’avocats congolais', 'Avis juridique sur les compétences, le foncier et la structuration', 'G1, G4'],
@@ -928,7 +908,7 @@ add(
     ['', 'Relecture croisée (N2)', 'L2', '', '', 'Observation acceptée, rejetée ou transmise au N3', ''],
   ], [900, 1400, 900, 1800, 1700, 1700, 1200]),
 
-  H1('Annexe I. Matrice RACI'),
+  H1('Annexe H. Matrice RACI'),
   P('R : réalise ; A : approuve et répond ; C : consulté ; I : informé.'),
   ...T(['Activité', 'Comité d’invest.', 'Comité de Suivi', 'Directeur d’étude', 'Cellule d’analyse', 'Revue N2', 'Terrain', 'Valideurs N3'], [
     ['Tranches et budget', 'A', 'I', 'R', '-', '-', '-', '-'],
@@ -942,7 +922,7 @@ add(
     ['Décision GO / NO-GO', 'A', 'C', 'R', 'C', 'C', '-', 'C'],
   ], [2200, 1000, 1000, 1000, 900, 900, 900, 1000]),
 
-  H1('Annexe J. Protocole d’essais et de garanties de la technologie'),
+  H1('Annexe I. Protocole d’essais et de garanties de la technologie'),
   B('**Objet** : vérifier, sur des déchets représentatifs de Kinshasa, les performances qui feront l’objet de garanties contractuelles.'),
   B('**Échantillon** : fraction résiduelle reconstituée à partir de la composition mesurée de chaque saison ; masse et préparation fixées avec le fournisseur et l’ingénieur indépendant.'),
   B('**Durée** : fonctionnement continu suffisant pour atteindre et documenter un régime stabilisé, proposée par le fournisseur et approuvée par l’ingénieur indépendant.'),
@@ -951,7 +931,7 @@ add(
   B('**Extrapolation** : écart d’échelle entre l’essai et l’unité commerciale explicité et justifié par des références.'),
   B('**Garanties à obtenir dans l’offre EPC** : débit nominal, disponibilité, production nette ou rendement net, consommation auxiliaire, émissions, qualité des résidus ; pénalités et plafonds associés.'),
 
-  H1('Annexe K. Tests du modèle financier'),
+  H1('Annexe J. Tests du modèle financier'),
   ...T(['N°', 'Test', 'Critère de réussite'], [
     ['K1', 'Équilibre du bilan à chaque période', 'Écart nul'],
     ['K2', 'Sources = emplois en construction', 'Écart nul'],
@@ -964,7 +944,7 @@ add(
     ['K9', 'Fonctionnement des commutateurs de scénarios et de sensibilités', 'Résultats attendus sur cas tests'],
   ], [700, 5600, 3300]),
 
-  H1('Annexe L. Politique de sécurité des outils numériques'),
+  H1('Annexe K. Politique de sécurité des outils numériques'),
   ...T(['Classe d’information', 'Exemples', 'Outils autorisés'], [
     ['Publique', 'Textes de loi, publications', 'Tous les outils approuvés'],
     ['Interne', 'Notes de travail, code', 'Outils approuvés, offres sans entraînement sur les données'],
@@ -976,7 +956,7 @@ add(
   B('Durée de conservation des données chez chaque fournisseur vérifiée et documentée.'),
   B('Procédure d’incident : signalement au Directeur d’étude sous 24 heures, information des Parties, mesures correctives.'),
 
-  H1('Annexe M. Fiche de décision GO / NO-GO'),
+  H1('Annexe L. Fiche de décision GO / NO-GO'),
   ...T(['Rubrique', 'À renseigner'], [
     ['Jalon et date', ''],
     ['Décision demandée', ''],
@@ -989,7 +969,7 @@ add(
     ['Décision du Comité d’investissement', 'GO / GO conditionnel / NO-GO, signatures'],
   ], [3600, 6000]),
 
-  H1('Annexe N. Abréviations'),
+  H1('Annexe M. Abréviations'),
   ...T(['Sigle', 'Signification'], [
     ['ACE', 'Agence Congolaise de l’Environnement'], ['APD / APS', 'Avant-projet détaillé / sommaire'],
     ['ARE', 'Autorité de Régulation de l’Électricité'], ['BOT', 'Construction-exploitation-transfert'],
@@ -1004,40 +984,4 @@ add(
   ], [2000, 7600]),
 );
 
-const doc = new Document({
-  creator: 'CSSPEVK-VIPRO S.A (projet de TdR)',
-  lastModifiedBy: 'VIPRO S.A',
-  title: 'TdR-Étude de faisabilité détaillée Kia Mona II',
-  styles: {
-    default: { document: { run: { font: FONT, size: 20 } } },
-    paragraphStyles: [
-      { id: 'Heading1', name: 'Heading 1', basedOn: 'Normal', next: 'Normal', quickFormat: true,
-        run: { size: 28, bold: true, font: FONT, color: ACCENT }, paragraph: { spacing: { before: 360, after: 160 }, outlineLevel: 0, keepNext: true } },
-      { id: 'Heading2', name: 'Heading 2', basedOn: 'Normal', next: 'Normal', quickFormat: true,
-        run: { size: 23, bold: true, font: FONT, color: '2E75B6' }, paragraph: { spacing: { before: 240, after: 120 }, outlineLevel: 1, keepNext: true } },
-      { id: 'Heading3', name: 'Heading 3', basedOn: 'Normal', next: 'Normal', quickFormat: true,
-        run: { size: 21, bold: true, font: FONT }, paragraph: { spacing: { before: 160, after: 80 }, outlineLevel: 2, keepNext: true } },
-    ],
-  },
-  numbering: { config: [
-    { reference: 'bul', levels: [
-      { level: 0, format: LevelFormat.BULLET, text: '•', alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 500, hanging: 280 } } } },
-      { level: 1, format: LevelFormat.BULLET, text: '-', alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 1000, hanging: 280 } } } } ] },
-    { reference: 'num', levels: [{ level: 0, format: LevelFormat.DECIMAL, text: '%1.', alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 500, hanging: 320 } } } }] },
-    { reference: 'num3', levels: [{ level: 0, format: LevelFormat.DECIMAL, text: '%1.', alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 500, hanging: 320 } } } }] },
-    { reference: 'num2', levels: [{ level: 0, format: LevelFormat.DECIMAL, text: '%1.', alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 500, hanging: 320 } } } }] },
-  ] },
-  features: { updateFields: true },
-  sections: [{
-    properties: { page: { size: { width: 11906, height: 16838 }, margin: { top: 1134, bottom: 1134, left: 1134, right: 1134 } } },
-    headers: { default: new Header({ children: [new Paragraph({ alignment: AlignmentType.RIGHT, children: [new TextRun({ text: 'TdR, étude de faisabilité détaillée Kia Mona II, version V4.1', font: FONT, size: 16, color: '808080' })] })] }) },
-    footers: { default: new Footer({ children: [new Paragraph({ alignment: AlignmentType.CENTER, children: [
-      new TextRun({ text: 'Confidentiel. Protocole CSSPEVK-VIPRO S.A, articles 12 et 16. Page ', font: FONT, size: 16, color: '808080' }),
-      new TextRun({ children: [PageNumber.CURRENT], font: FONT, size: 16, color: '808080' }),
-      new TextRun({ text: ' / ', font: FONT, size: 16, color: '808080' }),
-      new TextRun({ children: [PageNumber.TOTAL_PAGES], font: FONT, size: 16, color: '808080' }) ] })] }) },
-    children: C,
-  }],
-});
-
-Packer.toBuffer(doc).then(b => { fs.writeFileSync(process.argv[2], b); console.log('written', process.argv[2]); });
+k.save(k.build(C, { title: 'Kia Mona II, termes de référence de l’étude de faisabilité détaillée, version V4.1', description: 'Termes de référence V4.1', updateFields: true }), process.argv[2] || 'docs/TdR_Kia_Mona_II_Faisabilite_Detaillee_V4.1.docx');

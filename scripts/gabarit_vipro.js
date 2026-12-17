@@ -72,6 +72,7 @@ function createKit({ code, footerLeft = 'CSSPEVK  /  VIPRO S.A.', status = 'PROJ
     lastModifiedBy: 'VIPRO S.A',
     title: meta.title,
     description: meta.description || '',
+    features: meta.updateFields ? { updateFields: true } : undefined,
     styles: {
       default: { document: { run: { font: FONT, size: 20, color: INK } } },
       paragraphStyles: [
