@@ -1,0 +1,58 @@
+{
+ "power_lines": {
+  "http": "200",
+  "ok": true,
+  "n": 26,
+  "timestamp": "2026-12-17T11:12:26Z",
+  "err": ""
+ },
+ "power_substations": {
+  "http": "504",
+  "ok": false,
+  "n": null,
+  "timestamp": null,
+  "err": ""
+ },
+ "power_plants": {
+  "http": "200",
+  "ok": true,
+  "n": 120,
+  "timestamp": "2026-12-17T11:13:27Z",
+  "err": ""
+ },
+ "roads_main": {
+  "http": "200",
+  "ok": true,
+  "n": 571,
+  "timestamp": "2026-12-17T11:14:27Z",
+  "err": ""
+ },
+ "waterways": {
+  "http": "200",
+  "ok": true,
+  "n": 877,
+  "timestamp": "2026-12-17T11:14:27Z",
+  "err": ""
+ },
+ "water_areas": {
+  "http": "200",
+  "ok": true,
+  "n": 1589,
+  "timestamp": "2026-12-17T11:15:24Z",
+  "err": ""
+ },
+ "protected_areas": {
+  "http": "200",
+  "ok": true,
+  "n": 5,
+  "timestamp": "2026-12-17T11:15:24Z",
+  "err": ""
+ },
+ "landfill_industrial": {
+  "http": "200",
+  "ok": true,
+  "n": 68,
+  "timestamp": "2026-12-17T11:16:26Z",
+  "err": ""
+ }
+}

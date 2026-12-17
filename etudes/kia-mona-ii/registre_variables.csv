@@ -9,3 +9,18 @@ P-007;Population de Kinshasa;habitants;17000000;plus de 17 millions;2026-07;Kins
 P-008;Superficie du Projet d'Extension de la Ville de Kinshasa;ha;43323;;2026-07;Kinshasa Kia Mona;Protocole, préambule;Confidentiel (art. 16);Déclaration;C;Expert SIG;1
 P-009;Durée de la concession;ans;25;depuis le bouclage financier, construction incluse (art. 4) ou depuis la mise en service (annexe C);2026-07;Projet;Protocole, article 4 et annexe C;Confidentiel (art. 16);Déclaration contractuelle;C;Expert financement;1
 P-010;Budget de l'étude, tranches T1 à T4, aléas compris;EUR HT;1907500;1430600-2575100;2026-11-13;Projet;TdR V3.0, § 16.5;Interne VIPRO;Estimation sans devis;C;Directeur d'étude;1
+G-001;Production de déchets de Kinshasa (repère récent);t/j;12000;7800-12750 selon ratio 0,46 à 0,75 kg/hab/j;2026-04-28;Kinshasa;Banque mondiale, communiqué Kin la Belle (vérifié);Public;Déclaration, méthode non indiquée;B;Expert déchets;1
+G-002;Part des déchets déversée ou brûlée à l'air libre;%;98;;2026-04-28;Kinshasa;Banque mondiale, communiqué Kin la Belle (vérifié);Public;Déclaration;B;Expert déchets;1
+G-003;Production par habitant, ménages, district de Lukunga;kg/hab/j;0,64;;2024-10;Kinshasa, Lukunga;Pembi et al. 2025, pesée 3 jours, 384 ménages;Public;Mesure locale, une saison;A;Expert déchets;1
+G-004;Part organique des déchets;%;65;64-65;2019;Kinshasa;ACCP/JICA 2019 ; ONUDI/FEM 2018;Public;Méthode non publiée;B;Expert déchets;1
+G-005;Part des plastiques;%;15;14-15;2019;Kinshasa;ACCP/JICA 2019 ; ONUDI/FEM 2018;Public;Méthode non publiée;B;Expert déchets;1
+G-006;Humidité des déchets;%;65;60-70;2019;Kinshasa;ONU-Habitat, fiche Kinshasa;Public;Méthode non publiée;B;Expert déchets;1
+G-007;Pouvoir calorifique inférieur des déchets de Kinshasa;MJ/kg;;non mesuré ; plancher prêteurs 6, moyenne minimale 7;;Kinshasa;Aucune mesure publiée ; Banque mondiale 1999, ISWA 2013;Public;À mesurer;C;Expert déchets;1
+G-008;Tonnage mis en décharge à Mpasa;t/an;22100;;2018;Mpasa;ONUDI/FEM, document d'approbation;Public;Bilan de flux;B;Expert déchets;1
+S-001;Poste 220 kV de Maluku, transformation;MVA;150;2 x 75;2025-10;Maluku;Bulletin SNEL relayé par l'ACP;Public;Déclaration;B;Ingénieur réseau;1
+S-002;Distance routière Gombe à Maluku;km;77;;2026-12-17;Kinshasa;Calcul sur graphe OpenStreetMap;ODbL;Routage à vide;B;Expert SIG;1
+S-003;Part de la commune de Maluku en aires protégées;%;30;;2026-12-17;Maluku;Calcul sur géométries OpenStreetMap;ODbL;À confirmer par la WDPA;C;Expert SIG;1
+S-004;Superficie déclarée d'utilité publique à Maluku;ha;43159;plus de 43 000;2026-04-20;Maluku;Arrêtés du ministre des Affaires foncières, résumés;Public;Résumé, texte non lu;B;Juriste;1
+J-001;Seuil de puissance pour une concession de production accordée par le Gouvernement central;MW;5;;2025-02-05;RDC;Ordonnance-loi n° 25/025, article 47 modifié (vérifié);Public;Texte officiel;A;Juriste;1
+J-002;Part minimale de production réservée à la population locale;%;10;;2025-02-05;RDC;Ordonnance-loi n° 25/025, article 54 modifié;Public;Texte officiel;A;Juriste;1
+T-001;Pertes cumulées de Biocrude Technologies au 30 septembre 2026;USD;9764258;;2026-11-12;Société cotée aux États-Unis;Rapport trimestriel déposé à la SEC (vérifié);Public;Document réglementaire;A;Ingénieur procédés;1

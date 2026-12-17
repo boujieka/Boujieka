@@ -1,0 +1,169 @@
+Maluku polygon type: Polygon area km2: 8643.7
+Dates: {'power_lines': '2026-12-17T11:12:26Z', 'power_substations': '2026-12-17T11:17:27Z', 'power_plants': '2026-12-17T11:13:27Z', 'roads_main': '2026-12-17T11:14:27Z', 'waterways': '2026-12-17T11:14:27Z', 'water_areas': '2026-12-17T11:15:24Z', 'protected_areas': '2026-12-17T11:15:24Z', 'landfill_industrial': '2026-12-17T11:16:26Z', 'admin_boundaries': '2026-12-17T11:12:26Z', 'ports_aero': '2026-12-17T11:12:26Z', 'places': '2026-12-17T11:18:31Z'}
+
+## Postes
+node 6041495823 | SNEL | ? |  |  | -4.33756, 15.34438 | in Maluku: False | in Nsele: False
+node 6115556936 | (sans nom) | ? | SNEL | distribution | -4.34761, 15.35485 | in Maluku: False | in Nsele: False
+node 6124914035 | Maternité | ? |  | distribution | -4.35214, 15.35823 | in Maluku: False | in Nsele: False
+node 12700644410 | (sans nom) | ? |  |  | -4.43096, 16.52032 | in Maluku: False | in Nsele: False
+way 282407163 | Poste 220kV de Kimwenza | 220000 | SNEL | transmission | -4.46803, 15.33942 | in Maluku: False | in Nsele: False
+way 361353336 | Poste 220kV de Funa | 220000 | SNEL | transmission | -4.33265, 15.32452 | in Maluku: False | in Nsele: False
+way 362880206 | Poste 220kV de Liminga | 220000 | SNEL | transmission | -4.36359, 15.35491 | in Maluku: False | in Nsele: False
+way 520785837 | (sans nom) | ? |  | minor_distribution | -4.43963, 15.30789 | in Maluku: False | in Nsele: False
+way 596546878 | Cabine Electrique | ? |  |  | -4.41120, 15.35455 | in Maluku: False | in Nsele: False
+way 620941395 | Cabine électrique | ? |  |  | -4.40170, 15.34008 | in Maluku: False | in Nsele: False
+way 662215995 | (sans nom) | 220000 |  | transmission | -4.13414, 15.32065 | in Maluku: False | in Nsele: False
+way 1233235881 | Poste 220kV de Maluku | 220000 |  | transmission | -4.09162, 15.53296 | in Maluku: True | in Nsele: False
+way 1233236770 | Poste 220kV de Kimbanseke | 220000 |  | transmission | -4.45276, 15.41730 | in Maluku: False | in Nsele: False
+way 1348180100 | Limete | ? | SNEL | minor_distribution | -4.35984, 15.34003 | in Maluku: False | in Nsele: False
+way 1371364468 | (sans nom) | ? |  |  | -4.43096, 16.52036 | in Maluku: False | in Nsele: False
+way 1383796880 | (sans nom) | ? |  |  | -4.40964, 15.30296 | in Maluku: False | in Nsele: False
+way 1390419591 | (sans nom) | ? |  |  | -4.07271, 16.42910 | in Maluku: False | in Nsele: False
+way 1433632188 | (sans nom) | ? |  |  | -4.36487, 15.49851 | in Maluku: False | in Nsele: True
+
+## Lignes
+220000 / line | total km 857.6 | dans Maluku km 119.7 | (sans nom); 220kV Inga - Kimwenza; 220kV Kimwenza - Kimbanseke; 220kV Kimwenza - Liminga; 220kV Kimwenza - Lingwala; 220kV Kimwenza - Maluku; 220kV Kwilu - Kimwenza; 220kV Maluku - Bandundu
+30000 / line | total km 17.7 | dans Maluku km 12.8 | (sans nom)
+500000 / line | total km 679.2 | dans Maluku km 147.6 | HVDC Inga - Kolwezi
+non renseignée / cable | total km 0.0 | dans Maluku km 0.0 | (sans nom)
+non renseignée / line | total km 44.3 | dans Maluku km 27.0 | (sans nom)
+non renseignée / minor_line | total km 3.0 | dans Maluku km 0.0 | (sans nom); 300 METERS ON DOTS
+
+## Centrales/générateurs
+105 x ('way', 'generator', 'solar', None, None, None)
+12 x ('node', 'generator', None, 'generator', 'redigesco', None)
+1 x ('node', 'generator', 'wind', None, None, None)
+1 x ('node', 'generator', 'solar', None, None, None)
+1 x ('way', 'generator', None, 'generator', 'redigestor', None)
+
+## Routes
+primary | total km 124.1 | dans Maluku km 46.6 | Poit lourd1; RN17; nom:Avenue Kasa-Vubu; nom:Avenue Kase Vubu; nom:Avenue d'Isiro; nom:Avenue de Kintélé; nom:Avenue des Sénégalais; nom:Boulevard du 30 Juin; nom:Deuxième Sortie Nord; nom:Place de la Gare; nom:Poids Lourd; nom:Pont Kinsele; nom:RAIL
+primary_link | total km 0.1 | dans Maluku km 0.0 | 
+secondary | total km 72.3 | dans Maluku km 21.2 | RN43
+trunk | total km 342.4 | dans Maluku km 108.3 | RN 2; RN1; nom:Avenue By Pass; nom:Avenue Sendwe; nom:Boulevard Lumumba; nom:Boulevard Sendwe; nom:Boulevard Triomphal; nom:Pont Kinkole I; nom:Pont Kinkole II; nom:Pont Kwango; nom:Pont Matete; nom:Pont Maï ndombe; nom:Pont N'djili; nom:Pont Ngembo; nom:Pont Nsele; nom:Rond-Point Ngaba; nom:Rond-Point de Ngaba; nom:Saut-de-Mouton; nom:Viaduc Talangaï-Kintélé; nom:pont de la Lufimi
+trunk_link | total km 7.2 | dans Maluku km 0.0 | RN1
+surface dans Maluku: {('trunk', 'asphalt'): 108.3, ('secondary', 'asphalt'): 21.2, ('primary', 'dirt'): 46.6, ('primary', 'concrete'): 0.0}
+
+## Aires protégées
+way 48504392 Réserve forestière de Mai-Mpili national_park protect_class 2 | geom Polygon | ha 147279 | ha dans Maluku 0
+way 407519784 Réserve de Bombo-Lumene national_park protect_class None | geom LineString | ha None | ha dans Maluku 0
+relation 402020 Domaine de Bombo-Lumene national_park protect_class 2 | geom Polygon | ha 167875 | ha dans Maluku 167875
+relation 402021 Réserve de Bombo-Lumene national_park protect_class None | geom Polygon | ha 97079 | ha dans Maluku 85751
+relation 14112713 Parc de la Vallée de la N’sele nature_reserve protect_class None | geom Polygon | ha 10247 | ha dans Maluku 10241
+
+## Eau
+stream km dans Maluku 254.2
+river km dans Maluku 909.3
+canal km dans Maluku 1.5
+rivières nommées: Beke; Bombi; Bombo; Congo; Didingi; Djiri; Funa; Kalekala; Kwango; Lidji; Lifoula; Lombimi; Ludizi; Lufimi; Lukalala; Lukaya; Lumene; Luzumu; Lwa; Mai-Mpili; Mati; Mayi-Ndombe; Mbali; Mbilu; Mfusu; Muti Mutiene; Mwana; N'djili; Ndjili; Nsele; Tshangu; Tshenke; Tsiémé; Wuungu; kitshuakela
+
+## Industriel / ports / aéro
+landfill_industrial way 23380380 Concession SEP Congo industrial -4.37397,15.37752 in Maluku: False
+landfill_industrial way 23466677 lll industrial -4.34895,15.33686 in Maluku: False
+landfill_industrial way 37555729 Bralima industrial -4.30839,15.32818 in Maluku: False
+landfill_industrial way 354099808 Beltexco industrial -4.37069,15.34628 in Maluku: False
+landfill_industrial way 590231120 None industrial -4.31735,16.29775 in Maluku: True
+landfill_industrial way 590231121 None industrial -4.31736,16.29949 in Maluku: True
+landfill_industrial way 644094612 None industrial -4.38318,16.29083 in Maluku: True
+landfill_industrial way 644094613 None industrial -4.38344,16.29084 in Maluku: True
+landfill_industrial way 644094614 None industrial -4.38327,16.29328 in Maluku: True
+landfill_industrial way 644094619 None industrial -4.38646,16.30659 in Maluku: True
+landfill_industrial way 701036786 Dépôt Transco Limete industrial -4.37583,15.34844 in Maluku: False
+landfill_industrial way 725047347 Port de bois industrial -4.05546,15.55259 in Maluku: True
+landfill_industrial way 995316409 None industrial -4.19855,15.62102 in Maluku: True
+landfill_industrial way 995319507 None industrial -4.43763,16.22409 in Maluku: True
+landfill_industrial way 1055431414 Usine des Chinois industrial -4.13340,15.30754 in Maluku: False
+landfill_industrial way 1057879512 None industrial -4.34496,15.75560 in Maluku: True
+landfill_industrial way 1233237539 Zone Economique Spéciale de Maluku industrial -4.09230,15.52850 in Maluku: True
+landfill_industrial way 1472347395 Boulangerie industrial -4.39017,15.37535 in Maluku: False
+ports_aero way 324597178 Aéroport International Maya-Maya aerodrome -4.25104,15.25308 in Maluku: False
+ports_aero way 719672590 None aerodrome -4.07092,15.54334 in Maluku: True
+ports_aero way 784957020 Aéroport International de Ndjili aerodrome -4.38578,15.44439 in Maluku: False
+ports_aero way 998303567 Aéroport de Ndolo aerodrome -4.32673,15.32767 in Maluku: False
+
+## Lieux
+Mbankana town -4.44916,16.19944 Maluku: True Nsele: False
+Kimbanseke town -4.42319,15.39055 Maluku: False Nsele: False
+Masina town -4.38127,15.39660 Maluku: False Nsele: False
+Gombe suburb -4.31496,15.28344 Maluku: False Nsele: False
+Limete suburb -4.35491,15.33498 Maluku: False Nsele: False
+Kinkole Pêcheurs suburb -4.32810,15.51581 Maluku: False Nsele: True
+Dumi village -4.17933,15.92717 Maluku: True Nsele: False
+Mpasa I suburb -4.38961,15.47237 Maluku: False Nsele: True
+Maluku town -4.05489,15.56121 Maluku: True Nsele: False
+Dumi village -4.28642,15.99053 Maluku: True Nsele: False
+Mongata village -4.54077,16.31561 Maluku: True Nsele: False
+Menkao village -4.19022,15.69614 Maluku: True Nsele: False
+Kimpoko-Nsele village -4.21751,15.56267 Maluku: False Nsele: True
+Kingakati village -4.35456,15.74427 Maluku: True Nsele: False
+N'djili town -4.40484,15.37378 Maluku: False Nsele: False
+
+## Distances à vol d'oiseau depuis le poste 220 kV de Maluku (km)
+Mbankana 83.9
+Kimbanseke 39.9
+Masina 35.4
+Gombe 37.1
+Limete 36.5
+Kinkole Pêcheurs 26.2
+Dumi 44.8
+Mpasa I 33.6
+Maluku 5.1
+Dumi 55.2
+Mongata 100.1
+Menkao 21.1
+Kimpoko-Nsele 14.3
+Kingakati 37.4
+N'djili 38.9
+
+Kinshasa province area km2: 10741.7
+
+## Lignes par nom: km dans emprise / dans Maluku
+('220000', '(sans nom)', '', 'line') 40.1 / 0.0
+('220000', '220kV Inga - Kimwenza', 'SNEL', 'line') 5.1 / 0.0
+('220000', '220kV Kimwenza - Kimbanseke', 'SNEL', 'line') 1.0 / 0.0
+('220000', '220kV Kimwenza - Liminga', 'SNEL', 'line') 11.7 / 0.0
+('220000', '220kV Kimwenza - Lingwala', 'SNEL', 'line') 5.9 / 0.0
+('220000', '220kV Kimwenza - Maluku', 'SNEL', 'line') 68.8 / 21.3
+('220000', '220kV Kwilu - Kimwenza', '', 'line') 6.1 / 0.0
+('220000', '220kV Maluku - Bandundu', 'SNEL', 'line') 133.2 / 98.4
+('30000', '(sans nom)', '', 'line') 17.7 / 12.8
+('500000', 'HVDC Inga - Kolwezi', '', 'line') 290.8 / 147.6
+('?', '(sans nom)', '', 'cable') 0.0 / 0.0
+('?', '(sans nom)', '', 'line') 44.3 / 27.0
+('?', '(sans nom)', '', 'minor_line') 0.3 / 0.0
+('?', '300 METERS ON DOTS', '', 'minor_line') 2.3 / 0.0
+
+## Routes par catégorie: km dans emprise / dans Maluku
+primary 115.0 / 46.6
+primary_link 0.1 / 0.0
+secondary 71.3 / 21.2
+trunk 311.8 / 108.3
+trunk_link 7.2 / 0.0
+
+## Routes par ref dans Maluku
+('primary', 'RN17', 'dirt') 46.6
+('secondary', 'RN43', 'asphalt') 21.2
+('trunk', 'RN1', 'asphalt') 108.3
+
+## Postes: dans province Kinshasa ?
+6041495823 SNEL True
+6115556936 None True
+6124914035 Maternité True
+12700644410 None False
+282407163 Poste 220kV de Kimwenza True
+361353336 Poste 220kV de Funa True
+362880206 Poste 220kV de Liminga True
+520785837 None True
+596546878 Cabine Electrique True
+620941395 Cabine électrique True
+662215995 None False
+1233235881 Poste 220kV de Maluku True
+1233236770 Poste 220kV de Kimbanseke True
+1348180100 Limete True
+1371364468 None False
+1383796880 None True
+1390419591 None False
+1433632188 None True
+
+## Générateurs solaires: dans Maluku ?
+106 0 bounds (15.307195809401279, -4.4517367, 15.34983695, -4.141255049745519)
